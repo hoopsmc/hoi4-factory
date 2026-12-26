@@ -610,7 +610,7 @@ const staticPages = {
 <p>The <a href="${OWNER}/HOI4-Mod-Setup/blob/HEAD/docs/LINUX.md">Linux guide</a> covers missing FUSE, Steam and mod locations, and API keys.</p>
 <h2 id="set-up-your-mod">Set up your mod</h2>
 <ol>
-<li>Open HOI4 Agentic Setup. On <strong>Start a mod project</strong>, choose <strong>Create new mod</strong>, which starts from a short description, or <strong>Import existing mod</strong>, which scans your folder without changing it. Then click <strong>Continue</strong>.</li>
+<li>Open HOI4 Agentic Setup. On <strong>Home</strong>, choose <strong>Create new mod</strong>, which starts from a short description, or <strong>Import existing mod</strong>, which scans your folder without changing it. Then click <strong>Continue</strong>.</li>
 <li>Pick your mod folder when the app asks for it.</li>
 <li>Under <strong>Setup assistant</strong>, keep <strong>Free model</strong> or choose <strong>Use my own AI</strong> and pick a provider, a local model or another one. The assistant reads your description and fills in your mod's details. It does not choose the AI you use later for development.</li>
 <li>Follow the steps in the list on the left: <strong>Project</strong>, <strong>Components</strong>, <strong>Workflows</strong> and <strong>Git</strong>. On <strong>Components</strong>, tick the coding clients you use and pick your <strong>Main client</strong>. Each client gets its files in the place and format it reads. Every step can be checked and changed before anything is written.</li>

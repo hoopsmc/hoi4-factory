@@ -163,8 +163,8 @@ Remove components works the same way in reverse. Unchanged setup files are delet
 ## How to start
 
 1. Have your coding client installed and signed in, for example Claude Code or Codex.
-2. Download the app from the [latest release](https://github.com/hoopsmc/HOI4-Mod-Setup/releases/latest) (1.0.4 at the time of writing) for Windows, macOS or Linux. Or use the [web edition](https://hoi4factory.app/setup/).
-3. Choose **Create new mod** or **Import existing mod** and follow the steps. Nothing is written before **Start installation**.
+2. Download the app from the [latest release](https://github.com/hoopsmc/HOI4-Mod-Setup/releases/latest) (1.0.5 at the time of writing) for Windows, macOS or Linux. Or use the [web edition](https://hoi4factory.app/setup/).
+3. On **Home**, choose **Create new mod** or **Import existing mod** and follow the steps. Nothing is written before **Start installation**.
 4. Choose **Open in** with your client's name, approve the project's tools, and ask: `Use hoi4_mod_index on this mod.`
 
 If that returns an index of your mod, the chain works. The details are in the [docs](https://docs.hoi4factory.app/hoi4-agentic-setup/).
