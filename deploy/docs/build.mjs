@@ -73,6 +73,10 @@ async function fetchReadme(repo) {
   return t.replace(/hoops-mccann-dev(?=\/)/g, "hoopsmc");
 }
 
+function gameClip(src, still, height, alt, caption, href, label) {
+  return `<figure class="pic"><a href="${href}" aria-label="${label}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${still}"><img src="${src}" width="630" height="${height}" alt="${alt}"></picture></a><figcaption>${caption}</figcaption></figure>`;
+}
+
 // Turns a README into the text this site renders. Removed blocks are blanked so line numbers stay those of the README.
 function prepare(repo, md) {
   const abs = (u, kind) => `${kind === "img" ? "https://raw.githubusercontent.com" : "https://github.com"}/hoopsmc/${repo}/${kind === "img" ? "HEAD" : "blob/HEAD"}/${u.replace(/^\.?\//, "")}`;
@@ -95,6 +99,18 @@ function prepare(repo, md) {
     s = s.replace(/\b(href)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `href="${abs(u, "link")}"` : m));
     // The Setup page's picture shows the app itself, not the old video poster.
     if (repo === "HOI4-Mod-Setup") s = s.replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup on its Start a mod project screen">');
+    if (repo === "hoi4-agent-tools") {
+      s = s.replace(/<p>\s*<a href="([^"]+)">\s*<img [^>]*agent-tools-demo-thumbnail\.png[^>]*>\s*<\/a>\s*<\/p>/,
+        (_, video) => gameClip("/img/world-map.gif", "/img/world-map-still.webp", 268, "A flight over snowy mountains, province borders, rivers and the coast",
+          "We used HOI4 Agent Tools to turn hand-drawn maps into a whole new world, with its own land, provinces, rivers and mountains.",
+          video, "Watch the HOI4 Agent Tools demo on YouTube"));
+    }
+    if (repo === "hoi4-script-extender") {
+      s = s.replace(/<p>\s*<a [^>]*>\s*<img [^>]*\/docs\/images\/banner\.webp[^>]*>\s*<\/a>\s*<\/p>/,
+        () => gameClip(`${SITE}/img/workshop/extender-scenes.gif`, `${SITE}/img/workshop/extender-still.webp`, 396, "A meteor hits Italy, Etna erupts, a light follows the mouse in darkness, an island rises and lightning strikes beside a walled city",
+          "In these demo scenes, a meteor hits Italy, a volcano erupts at night, the sun goes out and an island rises from the sea. Some demo effects are still in development.",
+          `${SITE}/img/workshop/extender-scenes.gif`, "Open the Script Extender demo scenes"));
+    }
     return s;
   });
 }
@@ -663,6 +679,9 @@ copyFileSync(join(here, "..", "site", "src", "account-state.js"), join(dist, "ac
 for (const f of ["chaosx-chat.js", "chaosx-chat.css"]) copyFileSync(join(here, "..", "site", "src", f), join(dist, f));
 mkdirSync(join(dist, "img"), { recursive: true });
 copyFileSync(join(here, "assets", "setup-home.webp"), join(dist, "img", "setup-home.webp"));
+for (const suffix of [".gif", "-still.webp"]) {
+  copyFileSync(join(here, "..", "site", "src", "img", "workshop", "zin-map" + suffix), join(dist, "img", "world-map" + suffix));
+}
 copyFileSync(join(here, "node_modules", "mermaid", "dist", "mermaid.min.js"), join(dist, "mermaid.min.js"));
 for (const p of pages) {
   mkdirSync(join(dist, p.slug), { recursive: true });
