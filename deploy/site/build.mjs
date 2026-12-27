@@ -382,7 +382,7 @@ if (imgNames.length) {
 }
 
 // The Steam Workshop pages show these pictures from their own site, which asks for them with CORS.
-await writeFile(path.join(distDir, '_headers'), '/img/workshop/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=86400\n');
+await writeFile(path.join(distDir, '_headers'), '/img/workshop/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=600\n');
 
 for (const file of await readdir(srcDir)) {
   if (file.startsWith('_') || file === 'img') continue;
