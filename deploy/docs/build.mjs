@@ -700,7 +700,7 @@ const CARDS = [
   ["hoi4-blender-tools", "i-mesh", "Open, edit and export game models."],
   ["hoi4-script-extender", "i-plug", "New reactions and map effects for mods."],
   ["hoi4-live-tools", "i-play", "Experimental. Test your mod in the game."],
-  ["hoi4-engine-accelerator", "i-gauge", "In testing, no release yet."],
+  ["hoi4-engine-accelerator", "i-gauge", "Experimental, no release yet."],
   ["chaosx-bot", "i-discord", "The community bot, in Discord and in the chat at the bottom."],
   ["hoi4-factory", "i-sparkles", "Upcoming. Every tool together in one app."],
 ];
