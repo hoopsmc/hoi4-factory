@@ -398,3 +398,27 @@ for (const file of await readdir(srcDir)) {
 }
 
 await buildBlog(articles, distDir, (html) => render(html, '/', partials, 'blog'));
+
+// The header and footer of this very build, for the web edition at /setup/: it draws them in a shadow
+// root with the site's own style sheet, so its menu is always the site's menu of that day.
+async function siteChrome() {
+  const inner = (name) => {
+    const found = new RegExp(`<${name} class="site">\\s*([\\s\\S]*?)\\s*</${name}>`).exec(render(partials[name], '/', partials, ''));
+    if (!found) throw new Error(`no <${name} class="site"> in the ${name} partial`);
+    return found[1];
+  };
+  const sprite = (html) => {
+    const ids = [...new Set([...html.matchAll(/<use href="#([\w-]+)"/g)].map((m) => m[1]))];
+    const symbols = ids.map((id) => {
+      const symbol = new RegExp(`<symbol id="${id}"[\\s\\S]*?</symbol>`).exec(partials.icons);
+      if (!symbol) throw new Error(`site icon ${id} missing`);
+      return symbol[0];
+    });
+    return symbols.length ? `<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">${symbols.join('')}</svg>` : '';
+  };
+  const css = (await readFile(path.join(srcDir, 'style.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/:root\b/g, ':host').replace(/\r\n/g, '\n');
+  const [header, footer] = [inner('header'), inner('footer')];
+  return { header: header + sprite(header), footer: footer + sprite(footer), css };
+}
+await writeFile(path.join(distDir, 'site-chrome.json'), JSON.stringify(await siteChrome()));
+console.log('wrote dist/site-chrome.json');

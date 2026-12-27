@@ -93,18 +93,23 @@
     status: 'checking'
   };
 
-  fetch(API + '/auth/me', { credentials: 'include', headers: { Accept: 'application/json' } }).then(function (r) {
-    if (r.status === 401 || r.status === 403) { window.HFAccount.status = 'up'; clear(); return; }
-    if (!r.ok) { window.HFAccount.status = 'down'; emit(); return; }
-    return r.json().then(function (d) {
-      window.HFAccount.status = 'up';
-      if (d && d.account) set(d.account); else clear();
+  function check() {
+    fetch(API + '/auth/me', { credentials: 'include', headers: { Accept: 'application/json' } }).then(function (r) {
+      if (r.status === 401 || r.status === 403) { window.HFAccount.status = 'up'; clear(); return; }
+      if (!r.ok) { window.HFAccount.status = 'down'; emit(); return; }
+      return r.json().then(function (d) {
+        window.HFAccount.status = 'up';
+        if (d && d.account) set(d.account); else clear();
+      });
+    }, function () {
+      // Offline or blocked: keep what the hint showed.
+      window.HFAccount.status = 'down';
+      emit();
     });
-  }, function () {
-    // Offline or blocked: keep what the hint showed.
-    window.HFAccount.status = 'down';
-    emit();
-  });
+  }
+  check();
+  // Signing in or out elsewhere (another tab, the web edition at /setup/) shows when this tab is looked at again.
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
 
   function wire() {
     all('details.acct').forEach(function (menu) {
