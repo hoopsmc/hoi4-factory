@@ -663,6 +663,11 @@ section.tight { padding-top: var(--space-6); }
 .picgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
 .shot.pic { position: relative; aspect-ratio: 1 / .92; }
 .shot.pic img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center; }
+/* Keep the full height of both recordings and leave room for the caption on a phone. */
+.shot.pic.demo { aspect-ratio: auto; background: var(--color-surface); }
+.shot.pic.demo img { position: static; height: auto; aspect-ratio: 630 / 396; flex: none; }
+.shot.pic.demo:hover img { transform: none; }
+.shot.pic.demo .cap { position: relative; flex: 1; align-items: center; margin-top: -3rem; padding: 4rem var(--space-4) var(--space-3); background: linear-gradient(transparent, var(--color-dim-strong) 3rem); }
 .shot.pic img.zoom { transform: scale(2.1); transform-origin: 62% 58%; }
 .shot.pic .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 5rem var(--space-5) var(--space-4); background: linear-gradient(180deg, transparent, var(--color-dim-strong) 62%); }
 .shot.pic .ctext strong { font-size: var(--fs-xl); font-weight: var(--fw-bold); }
