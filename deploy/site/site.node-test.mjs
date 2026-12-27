@@ -167,3 +167,25 @@ test('blog.css, which the home page also loads, never restyles a bare class of t
   const bare = [...css.matchAll(/([^{}]+)\{/g)].flatMap((m) => m[1].split(',')).map((s) => s.trim().match(/^\.([\w-]+)(::?[\w-]+)?$/)?.[1]).filter(Boolean);
   assert.deepEqual(bare.filter((c) => used.has(c)), []);
 });
+
+test('site-chrome.json carries the header of this build, every menu link included, for the web edition', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const { mkdtempSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const root = mkdtempSync(path.join(tmpdir(), 'site-chrome-'));
+  try {
+    const dist = path.join(root, 'dist');
+    const built = spawnSync(process.execPath, [path.join(here, 'build.mjs')], { env: { ...process.env, SITE_OFFLINE: '1', SITE_DIST: dist }, encoding: 'utf8' });
+    assert.equal(built.status, 0, built.stderr);
+    const chrome = JSON.parse(readFileSync(path.join(dist, 'site-chrome.json'), 'utf8'));
+    const page = readFileSync(path.join(dist, 'index.html'), 'utf8');
+    const links = (html) => [...html.slice(0, html.indexOf('class="hactions"')).matchAll(/<li><a href="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepEqual(links(chrome.header), links(page.slice(page.indexOf('<header class="site">'))));
+    assert.ok(links(chrome.header).includes('/blog'));
+    for (const html of [chrome.header, chrome.footer]) assert.doesNotMatch(html, /\{\{|<script/);
+    for (const [, id] of chrome.header.matchAll(/<use href="#([\w-]+)"/g)) assert.ok(chrome.header.includes(`<symbol id="${id}"`), id);
+    assert.ok(chrome.css.includes(':host') && !chrome.css.includes(':root'));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
