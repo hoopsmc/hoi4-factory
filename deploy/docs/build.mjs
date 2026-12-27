@@ -662,7 +662,7 @@ for (const p of pages) {
     const stable = await latestTag(p.repo);
     const named = [...new Set(prepared.match(/\bv\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?/g) || [])].filter((t) => t !== stable);
     const note = stable && named.length ? `<p class="notice warn">The install commands on this page name the newest test release (${esc(named[0])}). The stable release is ${esc(stable)}, on the <a href="${OWNER}/${p.repo}/releases/latest">latest release</a> page.</p>` : "";
-    body = `<div class="pagehead"><h1>${esc(p.title)}</h1></div><div class="notice toolbox"><p>${esc(p.blurb)}${p.note ? " " + esc(p.note) : ""}</p><p>${p.noRelease ? `No release yet · <a href="${OWNER}/${p.repo}">GitHub</a>` : `<a href="${OWNER}/${p.repo}/releases/latest">Latest release</a> · <a href="${OWNER}/${p.repo}">GitHub</a>`}</p></div>${note}<div class="prose">${r.html}</div>`;
+    body = `<div class="pagehead"><h1>${esc(p.title)}</h1></div><div class="notice toolbox"><p>${esc(p.blurb)}${p.note ? " " + esc(p.note) : ""}</p><p>${p.noRelease ? `No release yet · <a href="${OWNER}/${p.repo}">GitHub</a>` : `<a href="${OWNER}/${p.repo}/releases/latest">Latest release</a> · <a href="${OWNER}/${p.repo}">GitHub</a>`}${p.steam ? ` · <a class="nb" href="${esc(p.steam)}">Also on Steam</a>` : ""}</p></div>${note}<div class="prose">${r.html}</div>`;
   }
   p.desc = p.kind === "static" ? staticPages[p.slug].lead : p.blurb;
   p.body = body; p.toc = toc; p.mermaid = mermaid;
