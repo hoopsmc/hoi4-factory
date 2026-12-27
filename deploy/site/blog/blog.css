@@ -132,12 +132,12 @@ h2:hover .hlink, h3:hover .hlink, .hlink:focus-visible { opacity: 1; }
 .ptable tr:last-child td { border-bottom: 0; }
 
 /* the big picture */
-.big { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(5, 7, 16, .96); overflow: auto; }
-.big::backdrop { background: rgba(5, 7, 16, .9); }
-.big .bwrap { display: grid; place-items: center; min-width: 100%; min-height: 100%; width: max-content; padding: 56px 16px 24px; }
-.big img { display: block; max-width: calc(100vw - 32px); max-height: calc(100dvh - 90px); width: auto; height: auto; cursor: zoom-in; }
-.big.full img { max-width: none; max-height: none; cursor: zoom-out; }
-.big button { position: fixed; top: 10px; right: 14px; z-index: 1; min-width: 44px; height: 40px; padding: 0 16px; border: var(--border-w) solid var(--color-line-strong); border-radius: var(--radius-pill); background: var(--color-surface-strong); color: var(--color-text-strong); font: inherit; cursor: pointer; }
+dialog.big { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(5, 7, 16, .96); overflow: auto; }
+dialog.big::backdrop { background: rgba(5, 7, 16, .9); }
+dialog.big .bwrap { display: grid; place-items: center; min-width: 100%; min-height: 100%; width: max-content; padding: 56px 16px 24px; }
+dialog.big img { display: block; max-width: calc(100vw - 32px); max-height: calc(100dvh - 90px); width: auto; height: auto; cursor: zoom-in; }
+dialog.big.full img { max-width: none; max-height: none; cursor: zoom-out; }
+dialog.big button { position: fixed; top: 10px; right: 14px; z-index: 1; min-width: 44px; height: 40px; padding: 0 16px; border: var(--border-w) solid var(--color-line-strong); border-radius: var(--radius-pill); background: var(--color-surface-strong); color: var(--color-text-strong); font: inherit; cursor: pointer; }
 
 @media (max-width: 1000px) {
   .pgrid { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
@@ -156,7 +156,7 @@ h2:hover .hlink, h3:hover .hlink, .hlink:focus-visible { opacity: 1; }
   .blist, .blist:not(.first) { grid-template-columns: minmax(0, 1fr); }
   .first .bcard, .blist > .bcard:last-child:nth-child(3n + 1) { grid-template: auto 1fr / minmax(0, 1fr); }
   .first .bbody, .blist > .bcard:last-child:nth-child(3n + 1) .bbody { padding: var(--space-4); gap: var(--space-2); }
-  .big.full img { width: 230vw; }
+  dialog.big.full img { width: 230vw; }
   .first strong { font-size: var(--fs-lg); }
   .fig .cols { grid-template-columns: minmax(0, 1fr); }
   .strip .cols { grid-template-columns: repeat(min(var(--n), 2), minmax(0, 1fr)); }

@@ -160,3 +160,10 @@ test('the zero-allowance note is a keyboard-accessible popup offering the Discor
   for (const s of ['.cx-overlay', '.cx-modal', '.cx-discord-mark', '.cx-pill-discord', '.cx-pill-quiet', '.cx-actions']) assert.ok(css.includes(s), s);
   assert.match(css, /\.cx-overlay \{ position: fixed; inset: 0;/);
 });
+
+test('blog.css, which the home page also loads, never restyles a bare class of the site', () => {
+  const css = readFileSync(path.join(here, 'blog', 'blog.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  const used = new Set([...(src('index.html') + src('_header.html') + src('_footer.html')).matchAll(/class="([^"]*)"/g)].flatMap((m) => m[1].split(/\s+/)));
+  const bare = [...css.matchAll(/([^{}]+)\{/g)].flatMap((m) => m[1].split(',')).map((s) => s.trim().match(/^\.([\w-]+)(::?[\w-]+)?$/)?.[1]).filter(Boolean);
+  assert.deepEqual(bare.filter((c) => used.has(c)), []);
+});
