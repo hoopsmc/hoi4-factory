@@ -2,6 +2,7 @@
 title: "What a coding agent has to read before it writes HOI4 script"
 short: "Skills, specialist agents, an offline wiki, plan files and checks. How the Agentic HOI4 Modding kit keeps an agent from guessing, and where it still guesses."
 date: 2026-12-26
+updated: 2026-12-28
 kind: article
 topic: Modding kit
 order: 6
@@ -116,9 +117,13 @@ Each line is something a player can check. Every feature in the plan has to name
 
 ::figure src="plan-tree.webp" alt="Planned opening focus tree of Hy-Brasil with twelve focuses" caption="The opening 12 focuses, rendered from the draft file at the plan checkpoint. The reply was to build it."
 
-The same kit in another run, from the sentence "Make me an Atlantis mod.":
+## What changes on a larger mod
 
-::figure src="loop-atlantis.mp4" alt="Time lapse of a coding agent session: the plan, flag and leader, the island, the focus tree, portraits, icons and events" caption="A time lapse of a run of 18 December, 94 minutes long. Waits and shell error output are cut. The island and the event at the end are drawn by the tools, not game screenshots."
+In ZIN the same port can be a destination for a caravan, the start of a raid and a place a hero passed through. Give three agents the name of the port and each can invent a convincing version of it. Give them one place on the map and one identifier to use and the raid can actually catch the caravan.
+
+::figure src="zin-coast.webp" alt="The mountains, borders and coast of ZIN" caption="A frame from the ZIN map in the [Showcase](/showcase). A change to this coast can affect several parts of the mod."
+
+Chaos Redux has a different problem. In its Kraken fight the time a tentacle takes to cross the screen matters more than the number of frames in the art. When the fight felt too easy, the first useful number was the time between seeing the arm move and losing the chance to hit it. A faster crossing and a dodge can both shorten that chance. I want to try them separately before combining them.
 
 ## Files that remember the mod
 

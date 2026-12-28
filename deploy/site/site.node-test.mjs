@@ -6,6 +6,35 @@ import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { liveRelease } from '../tool-release.mjs';
+
+test('Live Tools chooses the newest complete public Windows and Mac release even when GitHub Latest lags', () => {
+  const release = (version, day) => ({
+    tag_name: `v${version}`,
+    published_at: `2026-12-${day}T08:00:00Z`,
+    draft: false,
+    prerelease: false,
+    assets: [
+      `hoi4-live-tools-${version}.zip`,
+      `hoi4-live-native-${version}-windows-x86_64.tar.gz`,
+      `hoi4-live-native-${version}-macos-arm64.tar.gz`,
+      'SHA256SUMS.txt',
+    ].map(name => ({ name, state: 'uploaded', size: 1024 })),
+  });
+  const published = release('1.6.0', 27);
+  const incomplete = release('1.6.1', 28);
+  incomplete.assets[2].size = 0;
+  const rejected = [
+    { ...published, draft: true, published_at: null },
+    { ...release('1.7.0', 29), prerelease: true },
+    { ...release('1.8.0', 30), draft: true },
+    { ...release('1.9.0', 31), assets: published.assets },
+    incomplete,
+    { ...incomplete, assets: incomplete.assets.slice(0, 2) },
+  ];
+  assert.equal(liveRelease(rejected), undefined);
+  assert.equal(liveRelease([...rejected, release('1.5.2', 25), published]), published);
+});
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const src = (name) => readFileSync(path.join(here, 'src', name), 'utf8');

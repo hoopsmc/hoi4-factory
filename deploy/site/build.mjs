@@ -4,6 +4,7 @@
 import { readFile, writeFile, readdir, mkdir, rm, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { toolRelease } from '../tool-release.mjs';
 import { loadArticles, buildBlog, homeCard } from './blog/blog.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -36,24 +37,13 @@ const REPOS = {
 };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const latestUrl = (key) => `https://github.com/${OWNER}/${REPOS[key]}/releases/latest`;
+const latestUrl = (key) => `https://github.com/${OWNER}/${REPOS[key]}/releases${key === 'live' ? '' : '/latest'}`;
 
 async function fetchLatest(repo) {
   if (OFFLINE) return null;
-  const headers = {
-    Accept: 'application/vnd.github+json',
-    'User-Agent': 'hoi4factory-site-build',
-    'X-GitHub-Api-Version': '2022-11-28',
-  };
-  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   try {
-    const res = await fetch(`https://api.github.com/repos/${OWNER}/${repo}/releases/latest`, {
-      headers,
-      signal: AbortSignal.timeout(15000),
-    });
-    if (res.status === 404) return { none: true };
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const j = await res.json();
+    const j = await toolRelease(repo);
+    if (!j) return { none: true };
     return {
       tag: String(j.tag_name || ''),
       date: String(j.published_at || '').slice(0, 10),
@@ -65,7 +55,7 @@ async function fetchLatest(repo) {
       })).filter((a) => a.url.startsWith('https://github.com/')),
     };
   } catch (err) {
-    console.warn(`warn: ${repo}: ${err.message}, using the plain latest-release link`);
+    console.warn(`warn: ${repo}: ${err.message}, using the release page`);
     return null; // null = failed, fall back to the link
   }
 }
@@ -124,7 +114,8 @@ function labelFor(name, key) {
   if (key === 'hse' && /\.zip$/i.test(name)) return 'Windows x64, manual install (zip)';
   const plat = platformName(name);
   const fmt = formatName(name);
-  if (key === 'live' && plat) return `${plat}, native runtime${/Linux/.test(plat) ? ' for developers' : ''} (${fmt})`;
+  if (key === 'live' && name === 'install.ps1') return 'Windows installer (PowerShell)';
+  if (key === 'live' && name === 'install.sh') return 'macOS Apple silicon installer (shell)';
   if (key === 'live' && /\.zip$/i.test(name)) return 'Windows and Apple silicon Macs, installer package (zip)';
   if (key === 'tools' && /\.tgz$/i.test(name)) return 'npm package (tgz)';
   if (key === 'kit' && /\.zip$/i.test(name)) return 'Kit with skills, specialist agents and wiki (zip)';
@@ -139,6 +130,36 @@ function tagText(key) {
   const m = r.tag.match(/^package-(\d{4}-\d{2}-\d{2})(?:\.\d+)?$/);
   return m ? m[1] : r.tag;
 }
+// The site and Setup share the same list. A hosted tool has no download tag.
+const catalog = [
+  ['setup', 'hoi4-agentic-setup', 'gear', 'HOI4 Agentic Setup', 'Create a mod or prepare an existing one for your agent.'],
+  ['kit', 'agentic-hoi4-modding-kit', 'layers', 'Agentic HOI4 Modding kit', 'Give the agent HOI4 guides, examples and checks.'],
+  ['tools', 'hoi4-agent-tools', 'cube', 'HOI4 Agent Tools', 'Build maps, edit focus trees and check events.'],
+  ['imagegen', 'hoi4-imagegen', 'image', 'HOI4 Imagegen', 'Make flags, icons and other art in game formats.'],
+  ['portraits', 'comfyui-hoi4-portraits', 'portrait', 'HOI4 Portraits for ComfyUI', 'Turn a photograph into a leader portrait.'],
+  ['blender', 'hoi4-blender-tools', 'mesh', 'HOI4 Blender Tools', 'Edit 3D units and check their animations in Blender.'],
+  ['hse', 'hoi4-script-extender', 'plug', 'HOI4 Script Extender', 'React to battles and change the map during play.'],
+  ['live', 'hoi4-live-tools', 'play-tri', 'HOI4 Live Tools', 'Let your agent test the mod in a running game.'],
+  ['accel', 'hoi4-engine-accelerator', 'gauge', 'HOI4 Engine Accelerator', 'Experiment with faster simulation for testing.'],
+  ['bot', 'chaosx-bot', 'discord', 'ChaosX Bot', 'Ask about the tools or Chaos Redux in chat.'],
+].map(([key, docs, icon, name, purpose]) => ({
+  key, docs, icon, name, purpose,
+  version: key === 'bot' ? 'Online' : releases[key]?.none ? 'Unreleased' : tagText(key),
+}));
+
+function toolRows() {
+  const steam = { setup: '3864302265', hse: '3864353188' };
+  return catalog.map(({ key, docs, icon, name, purpose, version }) => {
+    const links = [`<a href="https://docs.hoi4factory.app/${docs}/" aria-label="${esc(name)} documentation">Docs</a>`];
+    if (articles.some(a => a.slug === docs)) links.push(`<a href="/blog/${docs}" aria-label="Read the article about ${esc(name)}">Article</a>`);
+    if (steam[key]) links.push(`<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${steam[key]}" aria-label="${esc(name)} on Steam">Steam</a>`);
+    const status = { hse: ' Experimental, for the Windows open beta.', live: ' Experimental.' }[key] || '';
+    return `<article class="row tool-row"><span class="ricon"><svg class="icon" aria-hidden="true"><use href="#i-${icon}"/></svg></span>
+<div class="rtext"><h2>${esc(name)}</h2><span>${esc(purpose + status)}</span><div class="tool-links">${links.join('')}</div></div>
+<span class="tool-version">${esc(version)}</span></article>`;
+  }).join('\n');
+}
+
 function dateText(key) {
   const r = releases[key];
   return r && !r.none && r.date ? `Released ${r.date}` : '';
@@ -174,8 +195,10 @@ function platformsHtml(key) {
 function filesHtml(key) {
   const r = releases[key];
   if (r && r.none) return `<p class="note allfiles"><a href="https://github.com/${OWNER}/${REPOS[key]}">View the repository on GitHub</a>.</p>`;
-  const assets = visibleAssets(r).filter((a) => !(key === 'live' && /native/i.test(a.name)));
-  const all = `<p class="note allfiles"><a href="${esc(latestHref(key))}">All release files on GitHub</a>.</p>`;
+  const assets = visibleAssets(r).filter((a) => !(key === 'live' && (/native/i.test(a.name) || a.name === 'install.py')));
+  const linuxPending = key === 'live' && r && !r.assets.some(a => a.name.endsWith('-linux-x86_64.tar.gz'));
+  const linuxNote = linuxPending ? '<p class="note">On Linux, keep your current installation until the Linux reader is available.</p>' : '';
+  const all = linuxNote + `<p class="note allfiles"><a href="${esc(latestHref(key))}">All release files on GitHub</a>.</p>`;
   if (!assets.length) {
     return all;
   }
@@ -339,6 +362,7 @@ function render(html, root, partials, page) {
     .replace(/\{\{blog\}\}([\s\S]*?)\{\{\/blog\}\}/g, (_, inner) => (articles.length ? inner : ''))
     .replace(/\{\{blogcard\}\}/g, () => homeCard(articles))
     .replace(/\{\{cur:([\w-]+)\}\}/g, (_, p) => (p === page ? ' aria-current="page"' : ''))
+    .replace(/\{\{toolrows\}\}/g, () => toolRows())
     .replace(/\{\{dlcards\}\}/g, () => dlCardsHtml())
     .replace(/\{\{root\}\}/g, root)
     .replace(/\{\{builtnote\}\}/g, esc(builtNote))
@@ -418,7 +442,7 @@ async function siteChrome() {
   };
   const css = (await readFile(path.join(srcDir, 'style.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/:root\b/g, ':host').replace(/\r\n/g, '\n');
   const [header, footer] = [inner('header'), inner('footer')];
-  return { header: header + sprite(header), footer: footer + sprite(footer), css };
+  return { header: header + sprite(header), footer: footer + sprite(footer), css, tools: catalog };
 }
 await writeFile(path.join(distDir, 'site-chrome.json'), JSON.stringify(await siteChrome()));
 console.log('wrote dist/site-chrome.json');

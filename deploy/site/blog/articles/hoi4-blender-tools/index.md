@@ -2,6 +2,7 @@
 title: "From one picture to a moving unit in Hearts of Iron IV"
 short: "How the kit's 3D workflow turns a picture into a unit, what the game's mesh and animation files hold, and why I wrote HOI4 Blender Tools to open and check them."
 date: 2026-12-26
+updated: 2026-12-28
 kind: article
 topic: Blender Tools
 next: hoi4-live-tools
@@ -9,19 +10,21 @@ cover: cover.jpg
 coverAlt: "A blue and grey propeller aircraft rendered in Blender beside the title HOI4 Blender Tools"
 ---
 
-The add-on used before for the game's models did three things to files that nobody had asked for.
+Take a soldier who completes a step in one second. Keep all 31 poses but change the file's frame rate from 30 to 24 and the step takes a quarter of a second longer. The foot lands after the sound. You can spend a long time adjusting the animation when the only wrong number is the frame rate.
 
-- **It split edges.** The import marked faces as flat-shaded, and the export then split every corner of those faces. An edited model could end up with more than the 65,535 vertices one material can hold.
-- **It wrote the wrong speed.** It put the frame rate of the Blender scene into the animation. A new scene runs at 24 frames a second. Most of the game's soldiers play at about 30.
-- **It cut and padded clips.** The export command ignored its own start and end frames unless a separate scene setting was on. Clips came out at 80 or 85 frames, whatever their real length was.
+That is one of three things I check when a model comes back from Blender.
 
-None of these stops the export. You find them later, in a file check or in the game. Each has a workaround, and the workarounds were written. I did not want to depend on remembering all of them every time a model is touched, so I wrote [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools).
+- **Vertices.** Two faces can share a corner until they need different normals. Splitting those corners can push one material over the limit of 65,535 vertices.
+- **Speed.** An animation carries its own frame rate. A new Blender scene usually starts at 24 frames per second. Most of the game's soldiers move at about 30.
+- **Length.** A clip that starts on frame 11 and ends on frame 40 should contain 30 samples. Exporting the whole scene can leave the unit standing still before and after the movement.
+
+I wrote [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) so I could open the exported files, check those numbers and see how a unit moves on its own skeleton.
 
 ::drawing name="split" alt="Two triangles share two vertices when smooth, 4 in total. Split apart they need 6. One material holds at most 65,535 vertices" caption="Why a flat face costs vertices. Each vertex has one normal, so two faces that shade differently cannot share a corner. The 24 vertices of a sharp box are noted in the kit's repair script."
 
-## What the add-on does
+## What HOI4 Blender Tools does
 
-It is a Blender extension for version 5.1 or 5.2, under GPL-3.0-or-later. Release 0.1.0 does this:
+HOI4 Blender Tools is a Blender extension under GPL-3.0-or-later. In [release 0.1.0](https://github.com/hoopsmc/hoi4-blender-tools/releases/tag/v0.1.0) you can open a unit and check it before you export it.
 
 - Imports and exports meshes, materials, UV layers, skin weights, bones, collision shapes and locators.
 - Keeps the frame rate of an imported animation, whatever your scene is set to.
@@ -89,7 +92,7 @@ A model that is lovely up close can be a blob on the map. **Map Distance** turns
 
 ## How a picture becomes a unit
 
-The add-on opens and checks files. Making a new unit is the job of the 3D workflow in the [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit): your coding agent runs it, and you make the decisions.
+The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). When the agent needs to work in an open scene, Blender Lab MCP 1.0.3 connects it to Blender. For example, I can ask it to put a rider and horse in the same scene and show me the frame where a boot leaves the stirrup. HOI4 Blender Tools handles the game's mesh and animation files.
 
 ::drawing name="route" alt="Nine steps from reference picture to unit on the map, with who does each and what costs credits" caption="The route as the kit's 3D unit skill and guide describe it, for the Tripo generator."
 
@@ -99,7 +102,7 @@ The add-on opens and checks files. Making a new unit is the job of the 3D workfl
 
 A standard military unit reuses what the game already proves. A tank goes on the game's light tank skeleton with its idle, move, attack and death clips, and its entity is a copy of the game's. An **entity** is the text block that says which mesh and which clips a unit uses. Guns, ships and planes also lean on the game's clips. Soldiers are different: they get Tripo's rig and clips, and the Blender stage fits them to the game's size, ground and bone limit.
 
-The export step of the kit still writes its files with the community add-on `io_pdx_mesh`, with the three workarounds from the top built into its scripts. HOI4 Blender Tools reads every exported file as a second, independent reader. When you open a finished unit to look at it, do it with my add-on. Export the kit's own units only through the kit.
+When I edit a unit by hand, I open its mesh in HOI4 Blender Tools, load an animation onto the skeleton and export a copy. Then I open the copy in a clean scene. A working pose in the original scene can hide a missing bone or a material that only exists in that file.
 
 ### What costs money
 
@@ -116,11 +119,11 @@ A foot unit with empty hands, where presets fit, comes to 50 credits. Through Tr
 
 - You can rename the parts and locators of an imported model. You cannot add new ones to it.
 - An imported mesh must keep its material groups, skeleton, rest pose and locators, or the export is refused.
-- It is tested in Blender 5.1.2 and 5.2.2 LTS only.
+- The published tests for version 0.1.0 ran in Blender 5.1.2 and 5.2.2 LTS.
 - A passed check means the file is sound. It does not mean the unit looks good.
 
 > [!LIMIT]
-> Not every kind of unit is proven in the kit's workflow. A light tank has passed. Planes and ships have passed only with test models, winged four-legged beasts not at all, and weapons in a soldier's hands are still the open part. The table at the top of the kit's [3D units guide](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/main/docs/3d-units.md) is the current list. Read it before you spend credits.
+> Before you spend credits, check the kit's [3D units guide](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/main/docs/3d-units.md) for your type of unit. A tank can reuse a set of tracks and a turret. A rider has to keep his hands on the reins as two skeletons move together.
 
 ## How to start
 

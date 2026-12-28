@@ -1,4 +1,6 @@
 /* The blog. Tokens come from style.css, the few extra colours stand here. */
+.btopics { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-block: 0 var(--space-4); font-size: var(--fs-sm); }
+.btopics a { padding-block: 5px; }
 :root { --blog-pill: #cfc4ff; --blog-fault: #ffb3b5; --blog-code-text: #d9e0ff; --blog-key: #a9bcff; --blog-string: #9fe3c2; --blog-number: #f2c987; --blog-comment: #7f8ab0; }
 .pgrid h2, .pgrid h3 { scroll-margin-top: var(--scroll-offset); }
 .bmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0; color: var(--color-muted-strong); font-size: var(--fs-sm); }
