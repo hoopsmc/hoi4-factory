@@ -92,7 +92,7 @@ A model that is lovely up close can be a blob on the map. **Map Distance** turns
 
 ## How a picture becomes a unit
 
-The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). When the agent needs to work in an open scene, Blender Lab MCP 1.0.3 connects it to Blender. For example, I can ask it to put a rider and horse in the same scene and show me the frame where a boot leaves the stirrup. HOI4 Blender Tools handles the game's mesh and animation files.
+The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). HOI4 Blender Tools handles the game's mesh and animation files. For example, I can put a rider and horse in the same scene and check the frame where a boot leaves the stirrup. The kit runs these checks through its Blender adapter. Kit maintainers can also install Blender Lab MCP 1.0.3 to let an agent work in an open scene.
 
 ::drawing name="route" alt="Nine steps from reference picture to unit on the map, with who does each and what costs credits" caption="The route as the kit's 3D unit skill and guide describe it, for the Tripo generator."
 
