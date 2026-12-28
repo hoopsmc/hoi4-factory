@@ -21,6 +21,8 @@ HOI4 Agent Tools is an MCP server. MCP (Model Context Protocol) is a standard wa
 
 The functions look things up, check script, render focus trees, technology folders and windows, and edit focus trees, events, decisions and maps. The run used version 4.24.0. What I describe here is release 4.25.0.
 
+[How Agent Tools finds the right file and redraws a focus tree](/blog/how-agent-tools-works) follows one edit through the file index, the renderer and the checks that can undo the write.
+
 ## Reading the mod the way the game does
 
 A mod is a layer on top of the game. A file at the same path replaces the earlier one, and `replace_path` in `descriptor.mod` unloads whole folders. A tool that reads only your mod folder misses most of what your script refers to. A tool that mixes everything up reports files the game never loads.
