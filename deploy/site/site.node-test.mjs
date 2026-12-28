@@ -3,9 +3,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { verifiedSetup } from './verified-setup.mjs';
 import { liveRelease } from '../tool-release.mjs';
 
 test('Live Tools chooses the newest complete public Windows and Mac release even when GitHub Latest lags', () => {
@@ -34,6 +36,24 @@ test('Live Tools chooses the newest complete public Windows and Mac release even
   ];
   assert.equal(liveRelease(rejected), undefined);
   assert.equal(liveRelease([...rejected, release('1.5.2', 25), published]), published);
+});
+
+test('Setup redeploys only the files of the approved web build after the CI artifact expires', async () => {
+  const hash = data => createHash('sha256').update(data).digest('hex');
+  const commit = 'a'.repeat(40);
+  const files = { 'index.html': '<main>Setup</main>', 'core/hoi4_setup_web_bg.wasm': 'core' };
+  const manifest = entries => JSON.stringify({ commit, files: Object.fromEntries(Object.entries(entries).map(([name, data]) => [name, hash(data)])) });
+  const original = manifest(files);
+  const pin = hash(original);
+  const source = { ...files, 'build-info.json': original, 'extra.js': 'unlisted' };
+  const copied = {};
+  const verify = () => verifiedSetup('123', pin, name => source[name], (name, data) => { copied[name] = data; });
+  assert.equal(await verify(), 'run 123, commit ' + commit);
+  assert.deepEqual(copied, { ...files, 'build-info.json': original });
+  source['index.html'] = 'another build';
+  await assert.rejects(verify(), /does not match/);
+  source['build-info.json'] = manifest({ ...files, 'index.html': source['index.html'] });
+  await assert.rejects(verify(), /differs from the approved artifact/);
 });
 
 const here = path.dirname(fileURLToPath(import.meta.url));

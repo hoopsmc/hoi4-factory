@@ -18,7 +18,7 @@ on:
         type: boolean
         default: false
       setup_web_run:
-        description: HOI4-Mod-Setup CI run id whose web-edition-site artifact is served at /setup/ (empty uses SETUP_WEB_RUN, then the web-edition release zip)
+        description: Setup main CI run ID for /setup/ (empty uses the approved SETUP_WEB_RUN)
         type: string
         default: ""
       setup_web_artifact:
@@ -38,7 +38,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Checking a different artifact must never deploy a site without Setup.
+  probe:
+    if: inputs.setup_web_artifact && inputs.setup_web_artifact != 'web-edition-site'
+    runs-on: ubuntu-latest
+    steps:
+      - name: List the requested Setup artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.setup_web_run || vars.SETUP_WEB_RUN }}
+          ARTIFACT: ${{ inputs.setup_web_artifact }}
+        run: |
+          id="${RUN%%:*}"
+          [[ "$id" =~ ^[0-9]+$ ]]
+          gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$id/artifacts" --paginate |
+            jq -se --arg name "$ARTIFACT" '.[] | .artifacts[] | select(.name == $name) | {name, size_in_bytes, expired}'
   deploy:
+    if: github.event_name == 'schedule' || inputs.setup_web_artifact == '' || inputs.setup_web_artifact == 'web-edition-site'
     runs-on: ubuntu-latest
     # The Cloudflare token lives in this environment.
     environment: improvement-store
@@ -104,39 +120,36 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RUN: ${{ inputs.setup_web_run || vars.SETUP_WEB_RUN }}
-          ARTIFACT: ${{ inputs.setup_web_artifact || 'web-edition-site' }}
-          ZIP_URL: https://github.com/hoopsmc/HOI4-Mod-Setup/releases/download/web-edition/web-edition-site.zip
+          SAVED_RUN: ${{ vars.SETUP_WEB_RUN }}
         run: |
-          # Setup's own CI builds the web edition. A run id takes its artifact, otherwise the zip on
-          # Setup's rolling web-edition prerelease. With neither, the site links no web app.
+          # SETUP_WEB_RUN can be ID:SHA256, with the hash of build-info.json from the
+          # approved web-edition-site artifact. An explicit matching ID keeps its pin.
+          if [ "$RUN" = "${SAVED_RUN%%:*}" ]; then RUN="$SAVED_RUN"; fi
+          if [[ ! "$RUN" =~ ^([0-9]+)(:([0-9a-f]{64}))?$ ]]; then
+            echo "Expected a Setup main CI run ID and optional build-info.json SHA-256" >&2
+            exit 1
+          fi
+          id="${BASH_REMATCH[1]}"
+          pin="${BASH_REMATCH[3]}"
           dir="$RUNNER_TEMP/setup-web"
-          mkdir -p "$dir"
-          if [ -n "$RUN" ]; then
-            case "$RUN" in *[!0-9]*) echo "setup_web_run must be a number" >&2; exit 1 ;; esac
-            gh run download "$RUN" --repo hoopsmc/HOI4-Mod-Setup -n "$ARTIFACT" -D "$dir"
-            if [ "$ARTIFACT" != web-edition-site ]; then
-              echo "Probe only, not deployed: $(find "$dir" -type f | wc -l) files in $ARTIFACT."
-              exit 0
-            fi
-            source="run $RUN, commit $(gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$RUN" -q .head_sha)"
-          elif curl -fsSL --max-time 120 -o "$RUNNER_TEMP/web.zip" "$ZIP_URL"; then
-            unzip -q "$RUNNER_TEMP/web.zip" -d "$dir"
-            source="release web-edition: $(gh release view web-edition --repo hoopsmc/HOI4-Mod-Setup --json body -q .body | head -3 | tr '\n' ' ')"
+          download="$RUNNER_TEMP/setup-download"
+          if gh run download "$id" --repo hoopsmc/HOI4-Mod-Setup -n web-edition-site -D "$download"; then
+            commit="$(gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$id" --jq '
+              select(.path == ".github/workflows/ci.yml" and .event == "push" and .head_branch == "main" and .conclusion == "success") | .head_sha')"
+            [[ "$commit" =~ ^[0-9a-f]{40}$ ]]
+            unpacked="$RUNNER_TEMP/setup-ci"
+            unzip -q "$download/web-edition-site.zip" -d "$unpacked"
+            if [ -z "$pin" ]; then pin="$(sha256sum "$unpacked/build-info.json" | cut -d " " -f1)"; fi
+            source="$(node deploy/site/verified-setup.mjs "$id" "$pin" "$dir" "$unpacked")"
+            test "$source" = "run $id, commit $commit"
+          elif [ -n "$pin" ]; then
+            echo "The artifact is unavailable. Checking the deployed files against the approved build."
+            source="$(node deploy/site/verified-setup.mjs "$id" "$pin" "$dir")"
           else
-            echo "No web edition published yet: the site links no web app."
-            exit 0
+            echo "The Setup artifact is unavailable and has no saved hash." >&2
+            exit 1
           fi
-          # The CI artifact holds web-edition-site.zip itself: open one inner zip.
-          if [ ! -f "$dir/index.html" ] && [ "$(ls -A "$dir" | wc -l)" = 1 ] && [ -f "$dir/$(ls -A "$dir")" ]; then
-            case "$(ls -A "$dir")" in
-              *.zip) inner="$dir/$(ls -A "$dir")"; echo "inner zip sha256 $(sha256sum "$inner" | cut -c1-64)"; mv "$inner" "$RUNNER_TEMP/inner.zip"; unzip -q "$RUNNER_TEMP/inner.zip" -d "$dir" ;;
-            esac
-          fi
-          # A zip that wraps one folder is unwrapped.
-          if [ ! -f "$dir/index.html" ] && [ "$(ls -A "$dir" | wc -l)" = 1 ] && [ -d "$dir/$(ls -A "$dir")" ]; then
-            inner="$dir/$(ls -A "$dir")"; mv "$inner" "$RUNNER_TEMP/setup-web-inner"; rmdir "$dir"; mv "$RUNNER_TEMP/setup-web-inner" "$dir"
-          fi
-          test -f "$dir/index.html"
+          echo "Verified SETUP_WEB_RUN=$id:$pin"
           echo "Web edition: $(find "$dir" -type f | wc -l) files, from $source"
           printf '%s\n' "$source" > "$dir/build-source.txt"
           echo "SETUP_WEB_DIR=$dir" >> "$GITHUB_ENV"
