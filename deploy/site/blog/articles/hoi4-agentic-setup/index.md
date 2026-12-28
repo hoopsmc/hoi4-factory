@@ -2,7 +2,7 @@
 title: "HOI4 Agentic Setup: from an empty folder to a mod your agent can work on"
 short: "How one app finds the game, writes the kit into your mod, registers the tools with your coding client, and takes it all back if something goes wrong."
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 kind: article
 topic: Agentic Setup
 order: 8
@@ -23,11 +23,13 @@ You can do that by hand. The kit's [manual setup](https://github.com/hoopsmc/Age
 
 The app walks through your project, the components, optional workflows, Git and a review. A setup assistant, an AI that is separate from your coding client, can fill in the mod's ID, script prefix, tags and folders from a short description. The free one needs no account, and there is a local model if nothing should leave your computer. You can change every value.
 
-::figure src="identity.webp" alt="The suggested project ID, prefix, tags and files for a mod called Atlantis Rising" caption="The example mod from the project's site. The assistant proposes, you confirm, and the list says which files will be created." size="text"
+::figure src="identity.webp" alt="The suggested project ID, prefix, tags and files on the identity screen" caption="The example mod from the project's site. The assistant proposes, you confirm, and the list says which files will be created." size="text"
 
-Then you tick your coding clients and the parts you want. The kit, HOI4 Agent Tools and hoi4-imagegen are the usual set. 3D models, Super Events, ComfyUI portraits, HOI4 Live Tools and the [HOI4 Script Extender](/blog/hoi4-script-extender) are optional, and the last two are experimental. The extender is for the desktop app on Windows and works only with the open beta 1.20.3.0.bb4c (9926). Setup puts version 0.1.1 as one file into your game folder and takes it out again. Back up your saves first, because what a mod changed in a save stays there.
+Then you tick your coding clients and the parts you want. The kit, HOI4 Agent Tools and hoi4-imagegen are the usual set. 3D models, Super Events, ComfyUI portraits, HOI4 Live Tools and the [HOI4 Script Extender](/blog/hoi4-script-extender) are optional, and the last two are experimental. The extender is for the desktop app on Windows and works only with the open beta 1.20.3.0.bb4c (9926). Setup 1.0.5 includes extender 0.1.1. For the newer camera and lighting features, use the [standalone extender download](/downloads#d-hse). Back up your saves first, because what a mod changed in a save stays there.
 
 ::figure src="parts.mp4" alt="Ticking the Super Events workflow and adding Codex as a second client" caption="Web edition, same recording session: one more workflow, one more client. The 3D workflow is greyed out here because it needs the desktop app."
+
+The choice of tools depends on the work. For a ZIN rider, the useful check is to open the horse and rider together in Blender, move through a turn and watch the stirrups. For a Chaos Redux event I want to launch the game, pick an option, read the result and load a save. Those jobs call for [Blender Tools](/blog/hoi4-blender-tools) and [Live Tools](/blog/hoi4-live-tools) respectively.
 
 ## How it finds the game and the mod
 

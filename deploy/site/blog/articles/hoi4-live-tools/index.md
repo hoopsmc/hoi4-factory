@@ -2,6 +2,7 @@
 title: "HOI4 Live Tools: an agent that tests your mod in the running game"
 short: "Files can pass every check and the game still refuses them. How an agent reads Hearts of Iron IV, presses the keys, checks what happened and reports back."
 date: 2026-12-26
+updated: 2026-12-28
 kind: article
 topic: Live Tools
 order: 4
@@ -28,7 +29,7 @@ Somebody has to start the game, look, and read the log after every change. I wro
 
 HOI4 Live Tools is an [MCP](https://modelcontextprotocol.io/) server. MCP is the protocol a coding agent (Claude Code, Codex, Cursor, OpenCode) uses to call tools. With it the agent can read the game while it runs, act through the same mouse and keyboard a player uses, fire events and effects in a testing session, read the logs and write a report. It can also play campaigns from a plan.
 
-It is experimental. The newest release is 1.5.2.
+Live Tools is experimental. [Version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0) brings the Windows and Apple silicon readers to the same Steam open beta, 1.20.3.0.bb4c (9926).
 
 ::figure src="loop-poland.mp4" alt="Battle plan arrows advancing into Poland in the running game" caption="The running game on macOS during test runs, cut and reframed for the tool's trailer."
 
@@ -119,39 +120,28 @@ The tester never edits your mod. The report goes back to the agent that writes i
 
 Test tools such as the console, effects and events are for testing sessions. In a campaign started with `hoi4-live play` they are refused. `hoi4-live stop` ends a run and leaves the game open.
 
-## What it cannot do
+## Which version to install
 
-The platform table of the README:
+On a Windows test run I can ask whether the right event opened and which flag it set. On an Apple silicon Mac the agent can read the running game, issue an order, save and reload. Those checks answer different questions. Seeing a flag change tells me the script ran. Loading that save again tells me whether its effect lasted.
 
-| | macOS (Apple silicon) | Windows | Linux (x86_64) |
-| --- | --- | --- | --- |
-| Runtime | native: reads the game's memory, over 200 tools | Python server: reads the screen, 57 tools | native, for developers |
-| Mod testing | yes | yes, including launching with your playset | no |
-| Campaigns (`hoi4-live play`) | yes | through the Python server | no |
-| Game version | 1.20.3.0 (build A7252CC4) | 1.20.3.0 (first live run on 23 December 2026) | 1.20.1.0 |
+| Platform | What to use |
+| --- | --- |
+| Windows x64 | The 1.6.0 installer for the current open beta |
+| Apple silicon Mac | The 1.6.0 installer and the [macOS notes](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/STATUS.md#limits-on-macos) |
+| Linux | Keep the installed version until a reader for build 9926 is available |
 
 > [!LIMIT]
-> Most live tests of the macOS runtime ran with game 1.20.1.0 and development builds, and the released runtime itself has not been run against the game yet. On Windows a mod test on 1.20.3.0 passed 59 of 60 steps on 23 December. The native test plan runner is unit-tested and not yet run in the game. By the release notes no naval landing or paradrop has been shown in a game. No full 1936 to 1945 campaign has been finished, and the western campaign is not won yet.
+> The native reader checks the game build. If the check fails on Windows, some clock and state tools can still answer from other sources.
 
 And a passed claim only says that the claim holds. It cannot tell you that your focus tree is dull.
 
 ## How to start
 
-You need Python 3.9 or newer and an MCP client. On macOS and Linux:
-
-```
-curl -fsSL https://github.com/hoopsmc/HOI4-Live-Tools/releases/latest/download/install.sh | sh
-```
-
-On Windows, in PowerShell:
-
-```
-irm https://github.com/hoopsmc/HOI4-Live-Tools/releases/latest/download/install.ps1 | iex
-```
+With Python 3.9 or newer and an MCP client installed, use the [download for your platform](/downloads#d-live). To move from 1.5.2 to 1.6.0, run the installer again and restart the client. GitHub keeps its Latest link on the older version while Linux waits for its reader.
 
 Then run `hoi4-live doctor`, which names each missing item and the step that fixes it. To test a mod, set `HOI4_TEST_MODE=1` in the `env` block of the server in your client's settings, restart the client, open your mod and say "Test my mod."
 
-On macOS a test session still takes a few manual commands to attach to your running game, listed under [Testing a mod](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.5.2/docs/MOD_TESTING.md). The [README](https://github.com/hoopsmc/HOI4-Live-Tools) has the rest. The licence is PolyForm Noncommercial 1.0.0: free for non-commercial use. Monetised videos and streams made with it need permission.
+See [Testing a mod](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/MOD_TESTING.md) for the test session and [the README](https://github.com/hoopsmc/HOI4-Live-Tools) for installation details. Live Tools is free for non-commercial use under PolyForm Noncommercial 1.0.0. Monetised videos and streams need permission.
 
 ## Where it sits
 

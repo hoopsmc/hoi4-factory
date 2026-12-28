@@ -2,7 +2,7 @@
 title: "From one sentence to a country you can play: how an agent builds a HOI4 mod"
 short: "An agent got the sentence \"Make me a Hy-Brasil mod.\" and two hours. The plan, the island, the art, 37 error lines, the repair, and how the tools work together."
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 kind: article
 topic: Workflow
 order: 9
@@ -17,7 +17,7 @@ Hy-Brasil is an island that never existed. Sailors drew it west of Ireland from 
 
 77 minutes later the island stood in the game with a capital and a leader. Its army was missing, for a reason I come to below. After 97 minutes the army was there and the window of the country's own mechanic opened. After 118 minutes the last piece was in, and it broke something. The picture above is from that evening.
 
-I use this one run for everything below, with the pictures it made and the answers it got. Most of the replies were written beforehand: build it live and very thorough, find the big mechanic yourself, and after that mostly "Use your suggestion, and show me a picture of it". Only the lines from the error log came from the run itself.
+I follow this run from the first prompt to the last repair, with the pictures it made and the answers it got. Most of the replies were written beforehand: build it live and very thorough, find the big mechanic yourself, and after that mostly "Use your suggestion, and show me a picture of it". Only the lines from the error log came from the run itself.
 
 ::drawing name="loop" alt="A loop: one sentence, plan, pictures of the plan, write, check, load the game, repair or your word, and the mod folder that remembers everything" caption="The whole way. Click through it or press play."
 
@@ -217,7 +217,7 @@ The rule moved again, from 80 to 82. In one more load the script called the acti
 
 ::pair left="veil-82.webp" leftAlt="The Veil window in the game, Veil 82 of 100" leftLabel="After the monthly rule: 82" right="veil-70.webp" rightAlt="The same window, Veil 70 of 100 and a shorter bar" rightLabel="After Lift: 70" caption="The repaired mod in the running game, two loads. A script called the rule, opened the window and called the action. No hand clicked a button."
 
-The `oob` line, the name list and the constants are now checks in the kit's source, for every mod. Setup installs them, the older ZIP of the kit does not have them yet. This is the most useful part of the run, because the next agent has to find a new mistake.
+The `oob` line, the name list and the constants are now checks in the kit's source, for every mod. This is the most useful part of the run, because the next agent has to find a new mistake.
 
 ## What is still missing
 
@@ -229,6 +229,12 @@ And nobody has played this mod for an evening. It loads and its rule moves. Whet
 
 > [!LIMIT]
 > Two hours gave a prototype: 12 focuses, 21 events, 14 decisions, one mechanic with a window, an army, a fleet, a flag and four portraits. A longer history, balance and a long focus tree are more work, done in the same loop, piece by piece. A slow PC, a picture limit of your plan or a new game version makes it slower.
+
+## What I ask the agent to bring back
+
+On ZIN I asked for a mounted archer. In a still picture the rider sat nicely in the saddle. In motion his shin went through the horse and the bow passed through his body. For the next pass I wanted to see the rider and the horse together, including the frame where he falls. If his boot stays in the stirrup, you can spot the mistake in [Blender](/blog/hoi4-blender-tools) before opening the game.
+
+In Chaos Redux the Kraken gives you a moment to hit a moving tentacle. Suppose I make it cross the screen faster. I want a recording that starts just before the arm moves and shows the last moment a click still counts. Then I can tell how much time I actually gave the player. A log saying that the hit registered tells me very little about whether I could land it twice.
 
 ## Try it with your own sentence
 

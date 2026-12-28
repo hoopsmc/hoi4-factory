@@ -334,9 +334,12 @@ ${near.length ? `<section class="hsec" aria-labelledby="h-more"><div class="wrap
 
 function listPage(all) {
   const first = all.find((a) => a.kind !== 'news') || all[0];
+  const topics = new Map();
+  for (const a of all) if (a.kind !== 'news' && !topics.has(a.topic)) topics.set(a.topic, a.slug);
   const part = (id, head, items) => (items.length ? `<h2 id="${id}">${head}</h2><div class="blist">${items.map((a) => card(a)).join('')}</div>` : '');
   return page(headTags({ title: TITLE, text: LEAD, url: '/blog', image: coverUrl(first), size: first.coverSize }), `<div class="bhead"><div class="wrap"><h1>Blog</h1><p class="lead">${LEAD}</p></div></div>
 <div class="wrap bpage">
+<nav class="btopics" aria-label="Articles by topic">${[...topics].map(([topic, slug]) => `<a href="/blog/${slug}">${esc(topic)}</a>`).join('')}</nav>
 <div class="blist first">${card(first, true)}</div>
 ${part('news', 'News', all.filter((a) => a.kind === 'news' && a !== first))}
 ${part('articles', 'All articles', all.filter((a) => a.kind !== 'news' && a !== first))}
