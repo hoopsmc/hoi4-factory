@@ -101,7 +101,7 @@ function media(ctx, src, alt) {
 }
 const caption = (t, ctx) => (t ? `<figcaption>${inline(t, ctx)}</figcaption>` : '');
 
-function drawing(ctx, a) {
+function drawing(ctx, a, overview = false) {
   const base = `drawings/${a.name}`;
   const file = (n) => path.join(ctx.dir, n);
   if (!existsSync(file(`${base}.svg`))) throw new Error(`${ctx.slug}: drawing ${a.name} is missing`);
@@ -117,9 +117,18 @@ function drawing(ctx, a) {
     const [pw, ph] = sizeOf(file(`${base}-phone.svg`));
     small = `<source media="(max-width: 700px)" srcset="${url}-phone.svg" width="${pw}" height="${ph}">`;
   }
-  const img = `<picture>${small}<img src="${url}.svg" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${esc(a.alt)}"></picture>`;
-  const cap = `<figcaption>${inline(a.caption || '', ctx)} <a class="dsource" href="${url}.excalidraw" download>Excalidraw source</a></figcaption>`;
-  if (!existsSync(file(`${base}.steps.json`))) return `<figure class="fig wide drawing"><a class="zoom" href="${url}.svg" data-zoom>${img}</a>${cap}</figure>`;
+  const img = `<picture>${small}<img src="${url}.svg" width="${w}" height="${h}" loading="${overview ? 'eager' : 'lazy'}" decoding="async" alt="${esc(a.alt)}"></picture>`;
+  const related = (a.inside || '').split(/\s+/).filter(slug => ctx.topics.has(slug))
+    .map(slug => `<a href="/blog/${slug}">Inside ${esc(ctx.topics.get(slug))}</a>`);
+  const cap = `<figcaption>${inline(a.caption || '', ctx)} <a class="dsource" href="${url}.excalidraw" download>Excalidraw source</a>${related.length ? `<span class="map-links">${related.join(' ')}</span>` : ''}</figcaption>`;
+  if (overview) return mapFigure(ctx, base, img, cap);
+  if (a.part) {
+    const section = ctx.toc.at(-1)?.id;
+    if (!section || ctx.parts.has(a.name)) throw new Error(`${ctx.slug}: ${a.name} needs a unique part under a heading`);
+    ctx.parts.set(a.name, { title: a.part, section });
+  }
+  if (!existsSync(file(`${base}.steps.json`))) return `<figure class="fig wide drawing"${a.part ? ` id="detail-${esc(a.name)}"` : ''}><a class="zoom" href="${url}.svg" data-zoom>${img}</a>${cap}</figure>`;
+  if (a.part) throw new Error(`${ctx.slug}: a walkthrough cannot be a map detail`);
   // a drawing to click through: a light moves over the parts, the text below says what happens there
   const json = (n) => JSON.parse(readFileSync(file(n), 'utf8'));
   const steps = json(`${base}.steps.json`);
@@ -130,6 +139,37 @@ function drawing(ctx, a) {
   return `<figure class="fig wide drawing walk" data-spots="${at(spots)}" data-spots-phone="${at(spotsPhone)}"><div class="stage">${img}<span class="lamp" aria-hidden="true"></span></div>`
     + `<div class="walkbar"><div class="wbtns"><button type="button" class="wprev" aria-label="Previous step">${icon('arrow')}</button><button type="button" class="wplay" aria-label="Play all steps">${icon('play-solid')}</button><button type="button" class="wnext" aria-label="Next step">${icon('arrow')}</button></div>`
     + `<ol class="wsteps" aria-live="polite">${steps.map((s, i) => `<li${i ? '' : ' class="on"'}><strong><span>${i + 1}/${steps.length}</span> ${esc(s.title)}</strong><p>${inline(s.text, ctx)}</p></li>`).join('')}</ol></div>${cap}</figure>`;
+}
+
+// Each spot belongs to the detail named before the first dot in its key.
+// The section and the enlarged view share one picture, caption and source.
+function mapFigure(ctx, base, img, cap) {
+  const read = suffix => JSON.parse(readFileSync(path.join(ctx.dir, base + suffix + '.spots.json'), 'utf8'));
+  const wide = read(''), phone = read('-phone');
+  if (!ctx.parts.size || Object.keys(wide).sort().join('|') !== Object.keys(phone).sort().join('|')) {
+    throw new Error(`${ctx.slug}: expected details and matching phone and desktop spots`);
+  }
+  const rect = (p, prefix) => p.map((n, i) => `--${prefix}${'xywh'[i]}:${n}%`).join(';');
+  const choices = [], hits = [], seen = new Set();
+  for (const [key, box] of Object.entries(wide)) {
+    const name = key.split('.')[0], part = ctx.parts.get(name);
+    if (!part) throw new Error(`${ctx.slug}: missing detail for ${key}`);
+    const first = !seen.has(name);
+    if (first) choices.push(`<option value="${esc(name)}">${esc(part.title)}</option>`);
+    seen.add(name);
+    hits.push(`<a href="#${part.section}" data-part="${esc(name)}" class="map-hit" aria-label="${esc(part.title)}"${first ? '' : ' tabindex="-1" aria-hidden="true"'} style="${rect(box, '')};${rect(phone[key], 'p')}"></a>`);
+  }
+  if (seen.size !== ctx.parts.size) throw new Error(`${ctx.slug}: a detail has no spot on the map`);
+  return `<div class="drawing-map" aria-label="Interactive diagram" role="region">
+    <div class="map-bar" hidden>
+      <button type="button" class="map-back" hidden>${icon('arrow')} Overview</button>
+      <select aria-label="Choose a part"><option value="">Whole diagram</option>${choices.join('')}</select>
+      <span class="map-hint">Open any box for a closer look</span>
+      <a class="map-read" hidden>Read this section</a>
+    </div>
+    <figure class="fig drawing map-main"><div class="stage">${img}${hits.join('')}</div>${cap}</figure>
+    <div class="map-detail" hidden></div>
+  </div>`;
 }
 
 function fence(info, code) {
@@ -148,6 +188,11 @@ const BLOCKS = {
     const alt = a.alt.split(/\s*\|\s*/);
     if (src.length !== alt.length) throw new Error(`${ctx.slug}: ::row needs one alt text for each picture`);
     return `<figure class="fig wide strip"><div class="cols" style="--n:${src.length}">${src.map((p, k) => media(ctx, p, alt[k])).join('')}</div>${caption(a.caption, ctx)}</figure>`;
+  },
+  overview: (a, ctx) => {
+    if (ctx.overview) throw new Error(`${ctx.slug}: duplicate overview`);
+    ctx.overview = a;
+    return '';
   },
   drawing: (a, ctx) => drawing(ctx, a),
   youtube: (a, ctx) => `<figure class="fig wide"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${esc(a.id)}" title="${esc(a.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>${caption(a.caption, ctx)}</figure>`,
@@ -244,9 +289,12 @@ export async function loadArticles() {
   }
   found.sort((a, b) => b.date.localeCompare(a.date) || Number(b.order) - Number(a.order));
   const slugs = new Set(found.map((a) => a.slug));
+  const topics = new Map(found.map(a => [a.slug, a.topic]));
   for (const a of found) {
-    const ctx = { slug: a.slug, dir: a.dir, slugs, toc: [], files: new Set([a.cover]), later: new Set() };
+    const ctx = { slug: a.slug, dir: a.dir, slugs, topics, toc: [], files: new Set([a.cover]), later: new Set(), parts: new Map() };
     a.html = markdown(a.body, ctx);
+    if (ctx.overview) a.map = drawing(ctx, ctx.overview, true);
+    else if (ctx.parts.size) throw new Error(`${a.slug}: missing overview`);
     a.toc = ctx.toc;
     a.files = ctx.files;
     a.coverSize = sizeOf(path.join(a.dir, a.cover));
@@ -320,7 +368,7 @@ function articlePage(a, all) {
   <h1>${esc(a.title)}</h1>
   <p class="lead">${esc(a.short)}</p>
   <p class="byline">By ${AUTHOR}${a.updated && a.updated !== a.date ? `, updated ${longDate(a.updated)}` : ''}</p>
-  <img class="pcover" src="${coverUrl(a)}" width="${a.coverSize[0]}" height="${a.coverSize[1]}" alt="${esc(a.coverAlt)}">
+  ${a.map || `<img class="pcover" src="${coverUrl(a)}" width="${a.coverSize[0]}" height="${a.coverSize[1]}" alt="${esc(a.coverAlt)}">`}
 </div></header>
 <div class="wrap pgrid${toc ? '' : ' notoc'}">
 ${toc ? `<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol>${toc}</ol></details></nav>` : ''}

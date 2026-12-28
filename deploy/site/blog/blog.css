@@ -82,6 +82,30 @@ h2:hover .hlink, h3:hover .hlink, .hlink:focus-visible { opacity: 1; }
 
 /* a drawing to click through */
 .stage { position: relative; }
+.drawing-map { scroll-margin-top: var(--scroll-offset); }
+.drawing-at-corner .cx-root:not(.open) .cx-launch:not(:focus-visible) { visibility: hidden; }
+.drawing-map [hidden] { display: none; }
+.drawing-map figure { margin: 0; }
+.drawing-map picture { display: block; }
+.drawing-map .stage { isolation: isolate; }
+.map-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; padding: 10px 0; color: var(--color-muted-strong); font-size: var(--fs-sm); background: var(--color-canvas); }
+.map-bar:has(.map-back:not([hidden])) { position: sticky; top: var(--scroll-offset); z-index: 2; }
+.map-bar select, .map-back { max-width: 100%; min-width: 0; min-height: 44px; padding: 8px 14px; font: inherit; color: var(--color-text-strong); background: var(--color-surface-strong); border: 1px solid var(--color-line-strong); border-radius: var(--radius-md); cursor: pointer; }
+.map-back { display: inline-flex; gap: 8px; align-items: center; }
+.map-back .icon { width: 16px; height: 16px; transform: rotate(180deg); }
+.map-bar select:hover, .map-back:hover { border-color: var(--color-violet); }
+.map-read { margin-left: auto; }
+.map-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 8px; }
+.map-hit { position: absolute; left: var(--x); top: var(--y); width: var(--w); height: var(--h); border-radius: 12px; }
+.map-hit:hover, .map-hit:focus-visible { background: rgb(190 202 255 / 14%); outline: 3px solid #e4ddff; outline-offset: 2px; }
+.map-detail .drawing { max-width: 1040px; margin-inline: auto; }
+@media (max-width: 700px) {
+  .drawing-map, .drawing-map .stage { max-width: 420px; margin-inline: auto; }
+  .map-bar { gap: 6px 10px; }
+  .map-bar select { flex: 1 1 140px; width: 140px; }
+  .map-hint { width: 100%; }
+  .map-hit { left: var(--px); top: var(--py); width: var(--pw); height: var(--ph); }
+}
 .lamp { position: absolute; border: 3px solid var(--color-violet); border-radius: 14px; box-shadow: 0 0 26px rgba(169, 139, 255, .75), inset 0 0 18px rgba(169, 139, 255, .3); pointer-events: none; transition: left .45s ease, top .45s ease, width .45s ease, height .45s ease; }
 .walkbar { display: grid; grid-template-columns: auto 1fr; gap: var(--space-4); align-items: start; margin-top: var(--space-3); }
 .wbtns { display: flex; gap: var(--space-1); }

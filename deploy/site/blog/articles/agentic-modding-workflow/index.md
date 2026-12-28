@@ -19,6 +19,8 @@ Hy-Brasil is an island that never existed. Sailors drew it west of Ireland from 
 
 I follow this run from the first prompt to the last repair, with the pictures it made and the answers it got. Most of the replies were written beforehand: build it live and very thorough, find the big mechanic yourself, and after that mostly "Use your suggestion, and show me a picture of it". Only the lines from the error log came from the run itself.
 
+Open [the technical map of the workflow](/blog/how-the-modding-workflow-works) to follow the same request through the tool calls, the files they change and the checks that grew out of this run.
+
 ::drawing name="loop" alt="A loop: one sentence, plan, pictures of the plan, write, check, load the game, repair or your word, and the mod folder that remembers everything" caption="The whole way. Click through it or press play."
 
 ## What an agent is, in one picture
