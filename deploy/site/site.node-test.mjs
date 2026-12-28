@@ -9,6 +9,30 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { verifiedSetup } from './verified-setup.mjs';
 import { changedReleases, liveRelease, REPOS, toolRelease } from '../tool-release.mjs';
+import { loadArticles } from './blog/blog.mjs';
+
+test('diagram links reach the same section and detail at both widths', async () => {
+  const articles = await loadArticles();
+  const maps = articles.filter(a => a.map);
+  assert.ok(maps.length);
+  for (const a of maps) {
+    const hits = [...a.map.matchAll(/href="#([^"]+)" data-part="([^"]+)"[^>]+style="([^"]+)"/g)];
+    const names = new Set(hits.map(hit => hit[2]));
+    assert.ok(names.size >= 4 && names.size <= 8, a.slug);
+    for (const [, section, part, geometry] of hits) {
+      assert.ok(a.html.includes(`<h2 id="${section}">`), section);
+      assert.ok(a.html.includes(`id="detail-${part}"`), part);
+      for (const p of ['', 'p']) {
+        const values = Object.fromEntries(geometry.split(';').map(pair => pair.split(':')));
+        const [x, y, w, h] = [...'xywh'].map(k => parseFloat(values['--' + p + k]));
+        assert.ok(x >= 0 && y >= 0 && w > 0 && h > 0 && x + w <= 100 && y + h <= 100, part);
+      }
+    }
+    assert.ok(a.map.includes('-phone.svg'));
+    assert.equal((a.html.match(/id="detail-/g) || []).length, names.size);
+  }
+  assert.ok(articles.some(a => a.html.includes('class="fig wide drawing walk"') && !a.map));
+});
 
 test('the release check shares the website labels and notices the first release and a same-day kit revision', async () => {
   const versions = Object.fromEntries(Object.values(REPOS).map(repo => [repo, 'v1.0.0']));
