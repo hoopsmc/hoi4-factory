@@ -31,6 +31,8 @@ HOI4 Live Tools is an [MCP](https://modelcontextprotocol.io/) server. MCP is the
 
 Live Tools is experimental. [Version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0) brings the Windows and Apple silicon readers to the same Steam open beta, 1.20.3.0.bb4c (9926).
 
+The [technical map of Live Tools](/blog/how-live-tools-works) follows one focus order through the journal and shows how a test plan and a campaign use the next reading of the game.
+
 ::figure src="loop-poland.mp4" alt="Battle plan arrows advancing into Poland in the running game" caption="The running game on macOS during test runs, cut and reframed for the tool's trailer."
 
 ## Read, act, read again
