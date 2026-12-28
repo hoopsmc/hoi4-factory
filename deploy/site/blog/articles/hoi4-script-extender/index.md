@@ -2,7 +2,7 @@
 title: "HOI4 Script Extender: battles your script can hear, ground your mod can burn"
 short: "Script is told when a state changes hands and hears nothing about a single province. No script can burn the ground. A DLL beside hoi4.exe adds both and more for your mod."
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 kind: article
 topic: Script Extender
 next: hoi4-live-tools
@@ -14,7 +14,21 @@ Italy attacks into Tigray. Provinces change hands one by one, and your mod hears
 
 ::pair left="lazio-plain.webp" leftAlt="Central Italy on the game map, green hills around Ancona" leftLabel="The game's ground" right="lazio-ash-frost.webp" rightAlt="The same place covered in brown and black ash in the north and white frost in the south" rightLabel="With two flags" caption="Abruzzo burned, Lazio under frost. From a test run of version 0.1.0 before its release."
 
-I wrote the HOI4 Script Extender for this kind of gap. It is one DLL beside `hoi4.exe`, under the MIT license, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. Version 0.1.1 is an early release for Windows and exactly one game build.
+I wrote the HOI4 Script Extender for this kind of gap. It is one DLL beside `hoi4.exe`, under the MIT license, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
+
+## When the clock is part of the event
+
+In Chaos Redux I want to put a player on speed five for three months. Then the lights go out. The only patch of map you can see follows the pointer. To see the port you have to take the light off the front. That is a much harder decision when the game keeps running.
+
+The interesting bug here would be restoring the clock too early. If darkness starts in February and the speed limit ends in April, removing the speed limit should leave the lamp alone. The two events each need their own end date. That is how I would test the combination, including a save in March.
+
+The pieces for this example are in 0.2.0. A mod can hold a speed, control pausing and illuminate the ground under the pointer. That combination is a design for Chaos Redux. The recordings below show what individual effects look like in the game.
+
+## Taking the camera across a fantasy map
+
+ZIN is a total conversion with its own geography. A character can leave a town before news reaches the player. A useful camera move would take us to the place the messenger last saw him. Moving straight to the character would give away where he went.
+
+A camera scene in 0.2.0 takes a path across the map and can carry a model along it. Pressing Escape or Skip should put the player back at the old view, speed and pause state. When I check a route I want to skip it halfway through as well as watch it to the end. The [scene and ability guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/ABILITIES.md) also covers moving light, coloured water, weather and experimental islands raised from prepared land.
 
 ## What a mod gets
 
@@ -33,7 +47,7 @@ Closing or opening a state or a border and changing terrain, with flags such as 
 
 ::figure src="loop-closed.mp4" alt="Red states along the front in Ethiopia turn blue when the front closes" caption="Red states are fighting. Then the script closes the states along the front with hse_closed and paints them blue. From a test run of 0.1.0."
 
-There is more that has only been tested without the game: a focus or technology finished, a building finished or destroyed, a locked game speed, a pause, your own text instead of the date, an order to retreat or win all battles, strength and organisation changes in battle, parachute targets, hidden messages, production lines down to zero factories, and an experimental way between two far provinces. The [ability list](https://github.com/hoopsmc/hoi4-script-extender/blob/main/docs/ABILITIES.md) marks each entry. Treat the untested group as untested.
+The [ability list](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/ABILITIES.md) records the evidence for each hook. For instance, a message in a log can prove the extender saw an order. To prove a unit obeyed, I have to follow it on the map.
 
 Division events now cover deployment from training, scripted creation, combat losses, surrender, disbanding and scripted removal. Each event gives the owning country as ROOT. Transfers, ships, intelligence decoys and loading a save stay silent. Removing a template and all its units at once falls outside these events. They too have only been tested without the game.
 
@@ -162,9 +176,8 @@ The extender collects these files from all active mods and applies them while th
 ## What it cannot do
 
 > [!LIMIT]
-> Windows x64 and the 1.20.3.0.bb4c (9926) open beta, nothing else. Multiplayer: every player needs the same version of the extender and the same mods. This is new and not tested yet. In 0.1.1 the effects pause in shared games.
+> The Windows x64 build above is required. In a shared game everyone needs the same extender and mods. Rules and scenes switch off in shared games. Multiplayer is still untested.
 
-- A feature trigger can answer yes in a shared game while the hourly work behind it pauses.
 - Script gets the state of a province, not the province's number.
 - Battles and captures count only while time runs. A decision, the console or a peace conference that moves a province fires nothing.
 - Ground colours are only looks. Terrain, supply and combat stay the same.
@@ -176,7 +189,7 @@ The extender collects these files from all active mods and applies them while th
 ## Start
 
 1. Close the game and back up your saves.
-2. Tick **HOI4 Script Extender** in [HOI4 Agentic Setup](/blog/hoi4-agentic-setup), the desktop app on Windows. Or, from the [latest release](https://github.com/hoopsmc/hoi4-script-extender/releases/latest), run `HOI4-Script-Extender-Setup.exe`, or copy only `winmm.dll` from the ZIP next to `hoi4.exe`. The files are unsigned, checksums come with the release, updates are manual.
+2. For [version 0.2.0](/downloads#d-hse), run `HOI4-Script-Extender-Setup.exe` or copy only `winmm.dll` from the ZIP next to `hoi4.exe`. [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) 1.0.5 offers extender 0.1.1, which predates the camera scenes. The files are unsigned. The release includes checksums, and you install updates by hand.
 3. Start the game and open `hse.log` in the folder `hoi4-script-extender` under `%LOCALAPPDATA%`. It says **ON** with the game version or **OFF** with the reason.
 4. To try it, copy a folder from `demo-mod/` and its `.mod` file into the `mod` folder under `Documents`, `Paradox Interactive`, `Hearts of Iron IV`, and enable it in your playset.
 

@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Marked } from "marked";
+import { toolRelease } from "../tool-release.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dist = join(here, "dist");
@@ -83,7 +84,10 @@ function prepare(repo, md) {
   const isRel = (u) => !/^[a-z][a-z0-9+.-]*:/i.test(u) && !u.startsWith("#") && !u.startsWith("//") && u !== "";
   return outsideFences(md, (s) => {
     s = s.replace(/<!--[\s\S]*?-->/g, blank);
-    // Live Tools runs on Apple silicon Macs only.
+    // A rebuild can still see an older kit or extension README while the two projects update.
+    if (repo === "agentic-hoi4-modding") s = s.replace(/, then Blender and `[^`]+`(?=\. See \[3D units\])/, ", then Blender");
+    if (repo === "hoi4-blender-tools") s = s.replace(", in Blender 5.1 or 5.2.", ".").replace("In Blender 5.1 or 5.2,", "In Blender 5.3.1,");
+    // On macOS, Live Tools requires Apple silicon.
     s = s.replace(/(\| HOI4 Live Tools \(experimental\) \| Yes \| )Yes( \| No \|)/g, "$1Apple silicon$2");
     // The web edition lives at the site: point its temporary address there.
     s = s.replace(/\[((?:[^\]\\]|\\.)*)\]\(https?:\/\/(?:hoopsmc|hoops-mccann-dev)\.github\.io\/[^)]*\)/gi, `[$1](${SITE}/setup/)`);
@@ -115,12 +119,6 @@ function prepare(repo, md) {
   });
 }
 
-async function latestTag(repo) {
-  const headers = { Accept: "application/vnd.github+json", "User-Agent": "hoi4-factory-docs-build" };
-  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const r = await fetch(`https://api.github.com/repos/hoopsmc/${repo}/releases/latest`, { headers });
-  return r.ok ? (await r.json()).tag_name || "" : "";
-}
 function linkHost(h) { try { return new URL(h).hostname; } catch { return ""; } }
 const referralReport = [];
 
@@ -659,10 +657,14 @@ for (const p of pages) {
     if (hits.length) { console.error(`PRIVACY GATE: page "${p.title}" left out, ${hits.join(", ")}`); skipped.push({ p, hits }); continue; }
     const r = render(p.repo, prepared);
     toc = r.toc; mermaid = r.mermaid;
-    const stable = await latestTag(p.repo);
+    const release = await toolRelease(p.repo);
+    const stable = release?.tag_name || "";
+    const liveTools = p.repo.toLowerCase() === "hoi4-live-tools";
+    const releaseLink = liveTools && stable ? `${OWNER}/${p.repo}/releases/tag/${encodeURIComponent(stable)}` : `${OWNER}/${p.repo}/releases/latest`;
+    const releaseLabel = liveTools && stable ? `Download ${esc(stable)}` : "Latest release";
     const named = [...new Set(prepared.match(/\bv\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?/g) || [])].filter((t) => t !== stable);
-    const note = stable && named.length ? `<p class="notice warn">The install commands on this page name the newest test release (${esc(named[0])}). The stable release is ${esc(stable)}, on the <a href="${OWNER}/${p.repo}/releases/latest">latest release</a> page.</p>` : "";
-    body = `<div class="pagehead"><h1>${esc(p.title)}</h1></div><div class="notice toolbox"><p>${esc(p.blurb)}${p.note ? " " + esc(p.note) : ""}</p><p>${p.noRelease ? `No release yet · <a href="${OWNER}/${p.repo}">GitHub</a>` : `<a href="${OWNER}/${p.repo}/releases/latest">Latest release</a> · <a href="${OWNER}/${p.repo}">GitHub</a>`}${p.steam ? ` · <a class="nb" href="${esc(p.steam)}">Also on Steam</a>` : ""}</p></div>${note}<div class="prose">${r.html}</div>`;
+    const note = !liveTools && stable && named.length ? `<p class="notice warn">The install commands on this page name the newest test release (${esc(named[0])}). The stable release is ${esc(stable)}, on the <a href="${OWNER}/${p.repo}/releases/latest">latest release</a> page.</p>` : "";
+    body = `<div class="pagehead"><h1>${esc(p.title)}</h1></div><div class="notice toolbox"><p>${esc(p.blurb)}${p.note ? " " + esc(p.note) : ""}</p><p>${p.noRelease ? `No release yet · <a href="${OWNER}/${p.repo}">GitHub</a>` : `<a href="${releaseLink}">${releaseLabel}</a> · <a href="${OWNER}/${p.repo}">GitHub</a>`}${p.steam ? ` · <a class="nb" href="${esc(p.steam)}">Also on Steam</a>` : ""}</p></div>${note}<div class="prose">${r.html}</div>`;
   }
   p.desc = p.kind === "static" ? staticPages[p.slug].lead : p.blurb;
   p.body = body; p.toc = toc; p.mermaid = mermaid;
