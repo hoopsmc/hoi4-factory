@@ -1,0 +1,37 @@
+[
+ {
+  "at": "branch",
+  "title": "Take the Gold Way",
+  "text": "Both focuses need this one. Finishing either of them rules out the other."
+ },
+ {
+  "at": "audit",
+  "title": "Follow the money",
+  "text": "The audit opens an event about publishing the accounts. It also unlocks ways to pay for remounts and iron if the other conditions hold."
+ },
+ {
+  "at": "sale",
+  "title": "Choose the other branch",
+  "text": "The Sale of Offices sets a country flag. The decision looks for that flag before it shows up."
+ },
+ {
+  "at": "target",
+  "title": "Choose where to sell",
+  "text": "The state must be a core you own and control, in the marches and outside the capital. A sold seat is out. The decision costs 10 political power."
+ },
+ {
+  "at": "state",
+  "title": "The state pays",
+  "text": "The script switches to the state you picked. It removes one shared building slot and records the sale there."
+ },
+ {
+  "at": "crown",
+  "title": "The treasury collects",
+  "text": "The gold goes to Aenor, up to the treasury limit of 2,000. Splendour and corruption are tracked at court. These changes belong to the decision itself."
+ },
+ {
+  "at": "limit",
+  "title": "The next click has to wait",
+  "text": "A country flag keeps every seat off the market for 120 days. A separate count stops the sales after six, even if there are eligible states left."
+ }
+]
