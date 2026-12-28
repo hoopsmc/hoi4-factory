@@ -1,7 +1,7 @@
 name: Deploy the websites
 
-# Manual, plus a plain redeploy twice a day so new tool versions on Downloads and Releases
-# appear without anyone running it (the build reads them from GitHub). Builds and deploys the three static parts to Cloudflare Workers with static
+# Refresh on release changes between the two regular builds and on manual dispatch.
+# Builds and deploys the static parts to Cloudflare Workers with static
 # assets: the main website (hoi4factory.app), the documentation (docs.) and the panel (panel.),
 # whose small Worker forwards the server paths to the API. Each is live on its workers.dev
 # address. With attach_domains the same deploy also attaches the custom domains, which needs the
@@ -11,6 +11,8 @@ on:
     # 15:30 and 17:00 UTC (17:30 and 19:00 in Finland in winter)
     - cron: "30 15 * * *"
     - cron: "0 17 * * *"
+    # Check only the public directory between builds. Stagger away from the top of the hour.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       attach_domains:
@@ -53,8 +55,38 @@ jobs:
           [[ "$id" =~ ^[0-9]+$ ]]
           gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$id/artifacts" --paginate |
             jq -se --arg name "$ARTIFACT" '.[] | .artifacts[] | select(.name == $name) | {name, size_in_bytes, expired}'
+  releases:
+    if: github.event.schedule == '7,22,37,52 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      changed: ${{ steps.compare.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /deploy/tool-release.mjs
+      - name: Compare published versions without loading deploy credentials
+        id: compare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS'
+          import { appendFileSync } from 'node:fs';
+          import { changedReleases } from './deploy/tool-release.mjs';
+          const response = await fetch('https://hoi4factory.app/site-chrome.json', { signal: AbortSignal.timeout(15000) });
+          if (!response.ok) throw new Error('Public directory: HTTP ' + response.status);
+          const changed = await changedReleases((await response.json()).tools);
+          console.log(changed.length ? 'Changed: ' + changed.join(', ') : 'Versions are current');
+          appendFileSync(process.env.GITHUB_OUTPUT, 'changed=' + (changed.length > 0) + '\n');
+          JS
   deploy:
-    if: github.event_name == 'schedule' || inputs.setup_web_artifact == '' || inputs.setup_web_artifact == 'web-edition-site'
+    needs: releases
+    if: >-
+      !cancelled() &&
+      (needs.releases.result == 'skipped' || needs.releases.outputs.changed == 'true') &&
+      (github.event_name == 'schedule' || inputs.setup_web_artifact == '' || inputs.setup_web_artifact == 'web-edition-site')
     runs-on: ubuntu-latest
     # The Cloudflare token lives in this environment.
     environment: improvement-store
