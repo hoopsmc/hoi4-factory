@@ -1,3 +1,16 @@
+// key -> repository name
+export const REPOS = {
+  setup: 'HOI4-Mod-Setup',
+  tools: 'hoi4-agent-tools',
+  kit: 'agentic-hoi4-modding',
+  live: 'hoi4-live-tools',
+  imagegen: 'hoi4-imagegen-mcp',
+  portraits: 'comfyui-hoi4-portraits',
+  accel: 'hoi4-engine-accelerator',
+  blender: 'hoi4-blender-tools',
+  hse: 'hoi4-script-extender',
+};
+
 // Live Tools can publish readers for Windows and Mac before the Linux reader is ready.
 // GitHub Latest stays on the updater's previous version during that interval.
 export function liveRelease(rows) {
@@ -20,11 +33,36 @@ export async function toolRelease(repo) {
   if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
   const url = 'https://api.github.com/repos/hoopsmc/' + repo + '/releases';
   const response = await fetch(url + (live ? '?per_page=30' : '/latest'), { headers, signal: AbortSignal.timeout(15000) });
-  if (response.status === 404 && !live) return null;
+  if (response.status === 404 && repo === REPOS.accel) {
+    // The Accelerator may not have shipped yet. A hidden or renamed repo is a lookup error.
+    const list = await fetch(url + '?per_page=30', { headers, signal: AbortSignal.timeout(15000) });
+    if (list.ok && (await list.json()).every(r => r.draft || r.prerelease)) return null;
+  }
   if (!response.ok) throw new Error(repo + ': HTTP ' + response.status);
   const data = await response.json();
-  if (!live) return data;
-  const release = liveRelease(data);
-  if (!release) throw new Error('No complete public Windows and Mac release for Live Tools');
+  const release = live ? liveRelease(data) : data;
+  const tag = repo === REPOS.kit ? /^package-\d{4}-\d{2}-\d{2}(?:\.\d+)?$/ : /^v\d+\.\d+\.\d+$/;
+  if (!release || release.draft || release.prerelease || !release.published_at ||
+      !release.html_url?.startsWith('https://github.com/') || !tag.test(release.tag_name) ||
+      !Array.isArray(release.assets) || !release.assets.length ||
+      release.assets.some(a => a.state !== 'uploaded' || !(a.size > 0) || !a.browser_download_url?.startsWith('https://github.com/'))) {
+    throw new Error(repo + ': incomplete public release');
+  }
   return release;
+}
+
+// Keep same-day kit revisions distinct, e.g. package-2026-12-19.2.
+export function releaseLabel(tag) {
+  return tag.replace(/^package-(?=\d{4}-\d{2}-\d{2}(?:\.\d+)?$)/, '');
+}
+
+export async function changedReleases(tools, lookup = toolRelease) {
+  const versions = new Map(tools.map(t => [t.key, t.version]));
+  const changed = [];
+  for (const [key, repo] of Object.entries(REPOS)) {
+    const release = await lookup(repo);
+    const version = release ? releaseLabel(release.tag_name) : 'Unreleased';
+    if (versions.get(key) !== version) changed.push(key);
+  }
+  return changed;
 }

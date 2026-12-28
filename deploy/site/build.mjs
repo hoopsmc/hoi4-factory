@@ -4,7 +4,7 @@
 import { readFile, writeFile, readdir, mkdir, rm, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { toolRelease } from '../tool-release.mjs';
+import { REPOS, releaseLabel, toolRelease } from '../tool-release.mjs';
 import { loadArticles, buildBlog, homeCard } from './blog/blog.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -23,48 +23,27 @@ const SETUP_WEB_ENABLED = process.env.SETUP_WEB_ENABLED === '1';
 const TUTORIAL_VIDEO_URL = (process.env.TUTORIAL_VIDEO_URL || '').trim() || '';
 const CHANNEL_URL = 'https://www.youtube.com/@ChaosRedux';
 
-// key -> repository name
-const REPOS = {
-  setup: 'HOI4-Mod-Setup',
-  tools: 'hoi4-agent-tools',
-  kit: 'agentic-hoi4-modding',
-  live: 'hoi4-live-tools',
-  imagegen: 'hoi4-imagegen-mcp',
-  portraits: 'comfyui-hoi4-portraits',
-  accel: 'hoi4-engine-accelerator',
-  blender: 'hoi4-blender-tools',
-  hse: 'hoi4-script-extender',
-};
-
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const latestUrl = (key) => `https://github.com/${OWNER}/${REPOS[key]}/releases${key === 'live' ? '' : '/latest'}`;
 
 async function fetchLatest(repo) {
   if (OFFLINE) return null;
-  try {
-    const j = await toolRelease(repo);
-    if (!j) return { none: true };
-    return {
-      tag: String(j.tag_name || ''),
-      date: String(j.published_at || '').slice(0, 10),
-      url: typeof j.html_url === 'string' && j.html_url.startsWith('https://github.com/') ? j.html_url : null,
-      assets: (j.assets || []).map((a) => ({
-        name: String(a.name),
-        size: Number(a.size) || 0,
-        url: String(a.browser_download_url || ''),
-      })).filter((a) => a.url.startsWith('https://github.com/')),
-    };
-  } catch (err) {
-    console.warn(`warn: ${repo}: ${err.message}, using the release page`);
-    return null; // null = failed, fall back to the link
-  }
+  // During a failed refresh leave the published site intact. Only previews use empty labels.
+  const j = await toolRelease(repo);
+  if (!j) return { none: true };
+  return {
+    tag: j.tag_name,
+    date: j.published_at.slice(0, 10),
+    url: j.html_url,
+    assets: j.assets.map(a => ({ name: a.name, size: a.size, url: a.browser_download_url })),
+  };
 }
 
 const releases = {};
 for (const key of Object.keys(REPOS)) {
   releases[key] = await fetchLatest(REPOS[key]);
   const r = releases[key];
-  console.log(`${key.padEnd(9)} ${r === null ? 'fallback link' : r.none ? 'no release' : `${r.tag} ${r.date} ${r.assets.length} assets`}`);
+  console.log(`${key.padEnd(9)} ${r === null ? 'offline preview' : r.none ? 'no release' : `${r.tag} ${r.date} ${r.assets.length} assets`}`);
 }
 
 const size = (n) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
@@ -126,9 +105,7 @@ function labelFor(name, key) {
 function tagText(key) {
   const r = releases[key];
   if (!(r && !r.none && r.tag)) return '';
-  // a tag such as package-2026-12-05.1 shows as its date
-  const m = r.tag.match(/^package-(\d{4}-\d{2}-\d{2})(?:\.\d+)?$/);
-  return m ? m[1] : r.tag;
+  return releaseLabel(r.tag);
 }
 // The site and Setup share the same list. A hosted tool has no download tag.
 const catalog = [
@@ -168,7 +145,7 @@ function verHtml(key) {
   if (releases[key] && releases[key].none) return '<span class="ver">No release yet</span>';
   const t = tagText(key);
   if (!t) return '';
-  if (key === 'kit') return `<span class="ver">Released ${esc(t)}</span>`; // the kit's tag already is its date
+  if (key === 'kit') return `<span class="ver">Released ${esc(t)}</span>`; // the kit uses a date with an optional revision
   const live = key === 'setup';
   const d = dateText(key);
   return `<span class="ver${live ? ' js-ver' : ''}">${esc(t)}</span>${d ? `<span class="date${live ? ' js-date' : ''}">${esc(d)}</span>` : ''}`;
@@ -314,18 +291,16 @@ async function fetchReleaseList(repo) {
   if (OFFLINE) return [];
   const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'hoi4factory-site-build', 'X-GitHub-Api-Version': '2022-11-28' };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  try {
-    const res = await fetch(`https://api.github.com/repos/${OWNER}/${repo}/releases?per_page=30`, { headers, signal: AbortSignal.timeout(15000) });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const j = await res.json();
-    return j
-      .filter((r) => !r.prerelease && !r.draft && !/web-edition/i.test(String(r.tag_name)) && typeof r.html_url === 'string' && r.html_url.startsWith('https://github.com/'))
-      .slice(0, 6)
-      .map((r) => ({ tag: String(r.tag_name), date: String(r.published_at || '').slice(0, 10), url: r.html_url, points: mainPoints(r.body) }));
-  } catch (err) {
-    console.warn(`warn: release list: ${err.message}, the releases page shows only the latest-release link`);
-    return [];
-  }
+  const res = await fetch(`https://api.github.com/repos/${OWNER}/${repo}/releases?per_page=30`, { headers, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const j = await res.json();
+  const list = j
+    .filter((r) => !r.prerelease && !r.draft && !/web-edition/i.test(String(r.tag_name)) && typeof r.html_url === 'string' && r.html_url.startsWith('https://github.com/'))
+    .map((r) => ({ tag: String(r.tag_name), date: String(r.published_at || '').slice(0, 10), url: r.html_url, points: mainPoints(r.body) }));
+  // GitHub orders the list by creation time, which can differ from its published Latest tag.
+  const current = list.find(r => r.tag === releases.setup.tag);
+  if (!current) throw new Error('Setup release changed during the build');
+  return [current, ...list.filter(r => r !== current).slice(0, 5)];
 }
 const releaseList = await fetchReleaseList(REPOS.setup);
 console.log(`release list ${releaseList.length}: ${releaseList.map((r) => r.tag).join(', ')}`);

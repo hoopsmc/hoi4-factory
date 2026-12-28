@@ -649,7 +649,7 @@ for (const p of pages) {
     const releaseLabel = liveTools && stable ? `Download ${esc(stable)}` : "Latest release";
     const named = [...new Set(prepared.match(/\bv\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?/g) || [])].filter((t) => t !== stable);
     const note = !liveTools && stable && named.length ? `<p class="notice warn">The install commands on this page name the newest test release (${esc(named[0])}). The stable release is ${esc(stable)}, on the <a href="${OWNER}/${p.repo}/releases/latest">latest release</a> page.</p>` : "";
-    body = `<div class="pagehead"><h1>${esc(p.title)}</h1></div><div class="notice toolbox"><p>${esc(p.blurb)}${p.note ? " " + esc(p.note) : ""}</p><p>${p.noRelease ? `No release yet · <a href="${OWNER}/${p.repo}">GitHub</a>` : `<a href="${releaseLink}">${releaseLabel}</a> · <a href="${OWNER}/${p.repo}">GitHub</a>`}${p.steam ? ` · <a class="nb" href="${esc(p.steam)}">Also on Steam</a>` : ""}</p></div>${note}<div class="prose">${r.html}</div>`;
+    body = `<div class="pagehead"><h1>${esc(p.title)}</h1></div><div class="notice toolbox"><p>${esc(p.blurb)}${p.note ? " " + esc(p.note) : ""}</p><p>${!stable ? `No release yet · <a href="${OWNER}/${p.repo}">GitHub</a>` : `<a href="${releaseLink}">${releaseLabel}</a> · <a href="${OWNER}/${p.repo}">GitHub</a>`}${p.steam ? ` · <a class="nb" href="${esc(p.steam)}">Also on Steam</a>` : ""}</p></div>${note}<div class="prose">${r.html}</div>`;
   }
   p.desc = p.kind === "static" ? staticPages[p.slug].lead : p.blurb;
   p.body = body; p.toc = toc; p.mermaid = mermaid;
@@ -706,7 +706,7 @@ const CARDS = [
   ["hoi4-blender-tools", "i-mesh", "Open, edit and export game models."],
   ["hoi4-script-extender", "i-plug", "New reactions and map effects for mods."],
   ["hoi4-live-tools", "i-play", "Experimental. Test your mod in the game."],
-  ["hoi4-engine-accelerator", "i-gauge", "Experimental, no release yet."],
+  ["hoi4-engine-accelerator", "i-gauge", "Experimental. Test faster game simulation."],
   ["chaosx-bot", "i-discord", "The community bot, in Discord and in the chat at the bottom."],
   ["hoi4-factory", "i-sparkles", "Upcoming. Every tool together in one app."],
 ];
