@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { verifiedSetup } from './verified-setup.mjs';
+import { verifiedCommit, verifiedSetup } from './verified-setup.mjs';
 import { changedReleases, liveRelease, REPOS, toolRelease } from '../tool-release.mjs';
 import { loadArticles } from './blog/blog.mjs';
 
@@ -96,6 +96,22 @@ test('Live Tools chooses the newest complete public Windows and Mac release even
   ];
   assert.equal(liveRelease(rejected), undefined);
   assert.equal(liveRelease([...rejected, release('1.5.2', 25), published]), published);
+});
+
+test('Setup takes a build whose web jobs passed, whatever the desktop jobs do', () => {
+  const run = { path: '.github/workflows/ci.yml', event: 'push', head_branch: 'main', head_sha: 'a'.repeat(40) };
+  const names = ['Changed paths', 'repository-integrity', 'frontend', 'Portable core (wasm32)', 'Web edition',
+    ...['chromium', 'firefox', 'webkit'].flatMap(b => [1, 2].map(i => `Web edition in ${b} (${i} of 2)`))];
+  const jobs = names.map(name => ({ name, conclusion: 'success' }));
+  jobs.push({ name: 'Desktop E2E (macos-15)', conclusion: null });
+  const check = (list, on = run) => verifiedCommit(on, [{ total_count: list.length, jobs: list }]);
+  assert.equal(check(jobs), run.head_sha);
+  for (const name of names) {
+    assert.throws(() => check(jobs.filter(job => job.name !== name)), /Setup/, name + ' is missing');
+    assert.throws(() => check(jobs.map(job => job.name === name ? { name, conclusion: 'failure' } : job)), /Setup/, name);
+  }
+  assert.throws(() => verifiedCommit(run, [{ total_count: jobs.length + 1, jobs }]), /Incomplete/);
+  assert.throws(() => check(jobs, { ...run, event: 'pull_request' }), /push to main/);
 });
 
 test('Setup redeploys only the files of the approved web build after the CI artifact expires', async () => {

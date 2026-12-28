@@ -20,6 +20,35 @@ async function readLive(name) {
   return Buffer.from(await response.arrayBuffer());
 }
 
+// The jobs of Setup's CI that build or test the web edition or its shared parts. Desktop,
+// native Rust and fuzz jobs are not asked: the web edition does not depend on them, and the
+// run may still wait for them.
+const webJobs = ['Changed paths', 'repository-integrity', 'frontend', 'Portable core (wasm32)', 'Web edition'];
+const browsers = ['chromium', 'firefox', 'webkit'];
+
+// run is the workflow run, pages are all pages of its jobs in their latest attempt.
+export function verifiedCommit(run, pages) {
+  if (run.path !== '.github/workflows/ci.yml' || run.event !== 'push' || run.head_branch !== 'main' ||
+      !/^[0-9a-f]{40}$/.test(run.head_sha)) throw new Error('Expected a Setup CI run of a push to main');
+  const jobs = pages.flatMap(page => page.jobs);
+  if (jobs.length !== pages[0]?.total_count) throw new Error('Incomplete list of Setup jobs');
+  const part = /^Web edition in (\w+) \(\d+ of (\d+)\)$/;
+  const required = new Set(webJobs);
+  for (const browser of browsers) {
+    const parts = Math.max(0, ...jobs.map(job => part.exec(job.name)).filter(Boolean).map(m => Number(m[2])));
+    if (!parts) throw new Error('No Setup web tests for ' + browser);
+    for (let i = 1; i <= parts; i++) required.add(`Web edition in ${browser} (${i} of ${parts})`);
+  }
+  for (const job of jobs) if (job.name.startsWith('Web edition')) required.add(job.name);
+  for (const name of required) {
+    const found = jobs.filter(job => job.name === name);
+    if (!found.length || found.some(job => job.conclusion !== 'success')) {
+      throw new Error('Setup job is missing or did not succeed: ' + name);
+    }
+  }
+  return run.head_sha;
+}
+
 export async function verifiedSetup(run, pin, read, write) {
   if (!/^\d+$/.test(run) || !digest.test(pin)) throw new Error('Expected Setup run ID and build-info.json SHA-256');
   const bytes = await read('build-info.json');
@@ -39,7 +68,11 @@ export async function verifiedSetup(run, pin, read, write) {
   return 'run ' + run + ', commit ' + commit;
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+const isMain = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain && process.argv[2] === 'commit') {
+  const [run, pages] = await Promise.all(process.argv.slice(3, 5).map(async file => JSON.parse(await readFile(file, 'utf8'))));
+  console.log(verifiedCommit(run, pages));
+} else if (isMain) {
   const [, , run, pin, output, source] = process.argv;
   const read = source ? name => readFile(join(source, name)) : readLive;
   const origin = await verifiedSetup(run, pin, read, async (name, data) => {
