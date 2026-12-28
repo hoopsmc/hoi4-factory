@@ -49,3 +49,19 @@ Python with `draw/kit.py`, whose head explains the calls. The result is a real .
 Colours say who acts, the same everywhere: `you` gold, `agent` violet, `tool` blue, `file` grey, `game` green, `bad` red and dashed for what goes wrong. A drawing explains a mechanism. It has a few boxes with short words, and never repeats the paragraph above it.
 
 `<name>.steps.json` is a list of `{ "at": key, "title": "...", "text": "..." }`. The keys are the names of the boxes.
+
+## Opening a part of a drawing
+
+Start a technical article with one overview. It takes the place of the cover in the article. The list and the share card still use the cover. Put each detail under the heading that explains it.
+
+```md
+::overview name="workflow" alt="The route from a request to a game test" caption="Open a box to see the work inside it."
+
+## The first choice
+
+::drawing name="scope" part="Scope and setup" inside="how-agentic-setup-works" alt="The planning command and its possible answers" caption="The opening turn."
+```
+
+In the overview give every box a key beginning with the detail name and a dot, for example `scope.ask`. Use the same keys in both layouts. The build checks the pair and matches each key to one detail. The optional `inside` attribute lists related article slugs separated by spaces. Links appear when those articles exist.
+
+The helpers in `draw/atlas.py` lay out parallel routes, branching flows, independent cases and message sequences with the same colours and fonts as `draw/kit.py`. See the drawing programs in `articles/how-the-modding-workflow-works/drawings/`. A custom drawing can use the kit directly.

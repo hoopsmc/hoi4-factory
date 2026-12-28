@@ -13,6 +13,7 @@ text under 17) and a phone version (<name>-phone, 370 units wide, no text under 
 Colours say who acts, the same in every article: you, agent, tool, file, game, bad (what goes wrong), plain.
 """
 import json, os, random
+from functools import lru_cache
 from PIL import ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +32,11 @@ KINDS = {
 }
 
 
+@lru_cache(maxsize=len(FONT))
+def _font(f):
+    return ImageFont.truetype(FONTS + FONT[f], 100)
+
+
 class Drawing:
     def __init__(self, name, width=1000, seed=None, out=None):
         self.name, self.width, self.e, self.spots = name, width, [], {}
@@ -46,8 +52,9 @@ class Drawing:
         return b
 
     @staticmethod
+    @lru_cache(maxsize=4096)
     def size(t, z, f=5):
-        font = ImageFont.truetype(FONTS + FONT[f], 100)
+        font = _font(f)
         lines = t.split("\n")
         return max(font.getlength(l) for l in lines) * z / 100, len(lines) * z * 1.25
 

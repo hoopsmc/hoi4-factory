@@ -23,9 +23,80 @@
     });
   });
 
+  // Keep the floating chat control clear of the art and its click targets.
+  var diagrams = all('.post .drawing');
+  if (diagrams.length && window.IntersectionObserver) {
+    var corner;
+    function watchCorner() {
+      if (corner) corner.disconnect();
+      var touching = new Set();
+      var margin = '-' + Math.max(0, innerHeight - 84) + 'px 0px 0px -' + Math.max(0, innerWidth - 84) + 'px';
+      corner = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) touching.add(entry.target);
+          else touching.delete(entry.target);
+        });
+        document.body.classList.toggle('drawing-at-corner', !!touching.size);
+      }, { rootMargin: margin });
+      all('.post .drawing, .drawing-map').forEach(function (d) { corner.observe(d); });
+    }
+    watchCorner();
+    addEventListener('resize', watchCorner);
+  }
+
+  all('.drawing-map').forEach(function (map) {
+    var main = map.querySelector('.map-main');
+    var detail = map.querySelector('.map-detail');
+    var bar = map.querySelector('.map-bar');
+    var select = bar.querySelector('select');
+    var back = bar.querySelector('.map-back');
+    var read = bar.querySelector('.map-read');
+    var hint = bar.querySelector('.map-hint');
+    var hits = all('.map-hit', map);
+    var origin, offset;
+    function openPart(name, hit) {
+      if (!main.hidden) {
+        origin = hit || select;
+        offset = origin.getBoundingClientRect().top;
+      }
+      select.value = name;
+      main.hidden = !!name;
+      back.hidden = read.hidden = detail.hidden = !name;
+      hint.hidden = !!name;
+      detail.replaceChildren();
+      if (name) {
+        var copy = document.getElementById('detail-' + name).cloneNode(true);
+        copy.removeAttribute('id');
+        copy.querySelector('img').loading = 'eager';
+        detail.appendChild(copy);
+        read.href = hits.find(function (a) { return a.dataset.part === name; }).hash;
+        if (hit) back.focus({ preventScroll: true });
+        map.scrollIntoView({ block: 'start', behavior: 'instant' });
+      } else if (origin) {
+        origin.focus({ preventScroll: true });
+        window.scrollBy({ top: origin.getBoundingClientRect().top - offset, behavior: 'instant' });
+      }
+    }
+    hits.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        openPart(a.dataset.part, a);
+      });
+    });
+    select.addEventListener('change', function () { openPart(select.value); });
+    back.addEventListener('click', function () { openPart(''); });
+    map.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && main.hidden) openPart('');
+    });
+    select.value = '';
+    bar.hidden = false;
+  });
+
   var big;
-  all('a[data-zoom]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
+  document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-zoom]');
+      if (!a) return;
       if (e.metaKey || e.ctrlKey || !window.HTMLDialogElement) return;
       e.preventDefault();
       if (!big) {
@@ -44,7 +115,6 @@
       img.src = inner.currentSrc || inner.src;
       img.alt = inner.alt;
       big.showModal();
-    });
   });
 
   var loops = all('video.loop');
