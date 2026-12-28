@@ -49,7 +49,7 @@ The kit separates the size of the mod from how often to ask about it. The defaul
 
 ## Names that let two writers start together
 
-::drawing name="writing" inside="how-agent-tools-works" part="Map and parallel work" alt="A geography request produces province files and state history. Seven states need six supplied names plus one more. HYB has to exist before those states can have an owner." caption="The map call from the run, then the handoff the kit describes in [Building side by side](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/3d6ed95e43a9d716921b77f87da09fd4252757dd/.claude/skills/hoi4-new-mod/references/side-by-side.md)."
+::drawing name="writing" inside="how-agent-tools-works how-the-modding-kit-works" part="Map and parallel work" alt="The map needs a seventh name and an owner. Two writers then share a reserved event id, write separate files and check the joined focus, event and localisation." caption="The island map call followed by an example of two writers using the kit’s [shared names and file assignments](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/3d6ed95e43a9d716921b77f87da09fd4252757dd/.claude/skills/hoi4-new-mod/references/side-by-side.md)."
 
 A **ledger** is a JSON file with a row for each piece that can be built and checked on its own. In `docs/mod/ledger.json`, a row names the features it needs in `depends_on`, the files its writer may change in `owns`, and the promises it serves in `vision`. It starts with `passes` set to `false`. A file can exist before a single one of the player’s wishes works.
 

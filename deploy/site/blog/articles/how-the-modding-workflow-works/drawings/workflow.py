@@ -73,4 +73,4 @@ draw(__file__, "routes", [
         ("bad", "Flag the if", "give the file and line"),
         ("game", "Next mod", "catch it before launch")
     ])
-])
+], destinations={f"assets.{key}": "writing" for key in ("in", "a0", "a1", "a2", "out")})

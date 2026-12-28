@@ -130,7 +130,7 @@ class Sheet(Drawing):
             self.y += h * 2 + 26
         return start, end
 
-    def routes(self, groups):
+    def routes(self, groups, *, destinations=None):
         """A continuous route folds at the edges. On phones each row has two stops."""
         previous, reverse = None, False
         for number, (name, title, symbol, nodes) in enumerate(groups, 1):
@@ -171,6 +171,14 @@ class Sheet(Drawing):
                         x1 = x2 = self.width - 37 if reverse else 37
                     self.arrow([(x1, y1), (x2, y2)], kind="file")
                 previous, reverse = keys[-1], not reverse
+        # A branch may belong to another section than the rest of the group.
+        # Keep its original key after the prefix so both layouts agree.
+        if destinations:
+            unknown = destinations.keys() - self.spots.keys()
+            if unknown:
+                raise ValueError(f"Unknown route keys: {sorted(unknown)}")
+            self.spots = {f"{destinations[k]}.{k}" if k in destinations else k: v
+                          for k, v in self.spots.items()}
         self.save()
 
     def flow(self, title, rows, *, loop=None, symbol="robot"):

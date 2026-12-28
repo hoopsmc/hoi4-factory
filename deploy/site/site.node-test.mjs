@@ -30,6 +30,14 @@ test('diagram links reach the same section and detail at both widths', async () 
     }
     assert.ok(a.map.includes('-phone.svg'));
     assert.equal((a.html.match(/id="detail-/g) || []).length, names.size);
+    if (a.slug === 'how-the-modding-workflow-works') {
+      // The writing and flag branches share a row, but explain different work.
+      for (const suffix of ['', '-phone']) {
+        const spots = JSON.parse(readFileSync(path.join(a.dir, `drawings/workflow${suffix}.spots.json`), 'utf8'));
+        for (const key of ['in', 'a0', 'a1', 'a2', 'out']) assert.ok(spots[`writing.assets.${key}`]);
+        for (const key of ['b0', 'b1', 'b2']) assert.ok(spots[`assets.${key}`]);
+      }
+    }
   }
   assert.ok(articles.some(a => a.html.includes('class="fig wide drawing walk"') && !a.map));
 });
