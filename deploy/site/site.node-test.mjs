@@ -8,7 +8,7 @@ import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { verifiedSetup } from './verified-setup.mjs';
-import { liveRelease } from '../tool-release.mjs';
+import { changedReleases, liveRelease, REPOS, toolRelease } from '../tool-release.mjs';
 import { loadArticles } from './blog/blog.mjs';
 
 test('diagram links reach the same section and detail at both widths', async () => {
@@ -40,6 +40,34 @@ test('diagram links reach the same section and detail at both widths', async () 
     }
   }
   assert.ok(articles.some(a => a.html.includes('class="fig wide drawing walk"') && !a.map));
+});
+
+test('the release check shares the website labels and notices the first release and a same-day kit revision', async () => {
+  const versions = Object.fromEntries(Object.values(REPOS).map(repo => [repo, 'v1.0.0']));
+  versions[REPOS.kit] = 'package-2026-12-19';
+  versions[REPOS.accel] = null;
+  const lookup = async repo => versions[repo] && { tag_name: versions[repo] };
+  const tools = Object.keys(REPOS).map(key => ({ key, version: { kit: '2026-12-19', accel: 'Unreleased' }[key] || 'v1.0.0' }));
+  tools.push({ key: 'bot', version: 'Online' });
+  assert.deepEqual(await changedReleases([...tools].reverse(), lookup), []);
+  versions[REPOS.kit] += '.2';
+  versions[REPOS.accel] = 'v0.1.0';
+  versions[REPOS.setup] = 'v1.0.1';
+  assert.deepEqual(await changedReleases(tools, lookup), ['setup', 'kit', 'accel']);
+});
+
+test('missing release metadata cannot replace the last published directory', async t => {
+  const offline = t.mock.method(globalThis, 'fetch', async () => new Response(null, { status: 404 }));
+  await assert.rejects(toolRelease(REPOS.tools), /404/);
+  await assert.rejects(toolRelease(REPOS.accel), /404/);
+  offline.mock.mockImplementation(async url => Response.json(url.endsWith('/latest') ? null : [], {
+    status: url.endsWith('/latest') ? 404 : 200,
+  }));
+  assert.equal(await toolRelease(REPOS.accel), null);
+  offline.mock.mockImplementation(async () => Response.json({ tag_name: '' }));
+  await assert.rejects(toolRelease(REPOS.setup), /incomplete/);
+  offline.mock.mockImplementation(async () => new Response(null, { status: 503 }));
+  await assert.rejects(changedReleases([]), /503/);
 });
 
 test('Live Tools chooses the newest complete public Windows and Mac release even when GitHub Latest lags', () => {
