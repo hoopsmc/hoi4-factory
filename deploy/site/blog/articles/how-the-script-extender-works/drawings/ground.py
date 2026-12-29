@@ -6,7 +6,7 @@ draw(__file__, "flow", "A glow can hide the ash while the flag remains set", [
     [("game", "Glow present", "An edge light takes priority over the tint."),
      ("tool", "No glow", "Burned takes priority over frost, then dark.")],
     [("file", "Clear the glow", "Leave the burned flag in place for the next update."),
-     ("game", "Burned wins", "The state asks for a 80% tint.")],
+     ("game", "Burned wins", "The state asks for an 80% tint.")],
     ("tool", "Province colours", "Carry the request in the layer that normally draws occupation stripes."),
     [("game", "Shader accepted", "Sample 16 points to soften the edge of the ash."),
      ("bad", "Shader change refused", "Show the tint with ordinary stripes.")],

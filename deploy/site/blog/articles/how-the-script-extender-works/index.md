@@ -1,7 +1,7 @@
 ---
 title: "How the Script Extender turns a battle into ash on the map"
 short: "Follow a battle through the end of the game hour, into a mod’s script and back to the ground under the units. Then let two mods change the same window and load an earlier save."
-date: 2026-12-28
+date: 2026-12-29
 kind: article
 topic: Script Extender
 order: 17
