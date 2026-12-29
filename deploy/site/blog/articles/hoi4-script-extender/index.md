@@ -16,6 +16,8 @@ Italy attacks into Tigray. Provinces change hands one by one, and your mod hears
 
 I wrote the HOI4 Script Extender for this kind of gap. It is one DLL beside `hoi4.exe`, under the MIT license, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
 
+[How the Script Extender turns a battle into ash on the map](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
+
 ## When the clock is part of the event
 
 In Chaos Redux I want to put a player on speed five for three months. Then the lights go out. The only patch of map you can see follows the pointer. To see the port you have to take the light off the front. That is a much harder decision when the game keeps running.
