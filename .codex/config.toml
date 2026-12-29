@@ -7,9 +7,8 @@ sandbox_mode = "workspace-write"
 project_doc_max_bytes = 184320
 
 [agents]
-# Current canonical key. The source legacy max_threads value was 24.
-max_concurrent_threads_per_session = 4
-# Source max_depth is V1-only and ignored by V2, so it is not a starter guarantee.
+# Keep the four-thread limit on clients that only recognize the documented alias.
+max_threads = 4
 
 [mcp_servers.hoi4_agent_tools]
 enabled = false

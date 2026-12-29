@@ -289,7 +289,7 @@ def main() -> int:
         if set(c) - allowed: config_errors.append("Unexpected active Codex root keys")
         if c["approval_policy"] != "on-request" or c["sandbox_mode"] != "workspace-write":
             config_errors.append("Unexpected Codex starter permission defaults")
-        if c["agents"] != {"max_concurrent_threads_per_session":4}:
+        if c["agents"] != {"max_threads":4}:
             config_errors.append("Unexpected Codex concurrency shape")
         expected_servers = {"hoi4_agent_tools", "comfy_cloud_portraits"}
         if set(c["mcp_servers"]) != expected_servers:

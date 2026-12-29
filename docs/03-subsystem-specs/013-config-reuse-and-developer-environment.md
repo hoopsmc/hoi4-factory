@@ -26,7 +26,7 @@ The audited upstream is Agentic-HOI4-Modding at commit `856940f2a629e0e2f3e03fc4
 
 The root source sets never approval, danger-full-access, 184320 instruction bytes, 24 legacy concurrent threads and V1 depth two. It defines HOI4 Agent Tools stdio and Comfy Cloud HTTP connections. It does not set a root model, provider, model context window, auto-compaction threshold, private trust path or credential. Referenced roles select reasoning effort and sandbox mode but do not fix a model. None of these absent fields may be invented as observed source values.
 
-Current Codex documentation names `max_concurrent_threads_per_session` as the canonical concurrency key and documents `max_threads` as a legacy alias. Its current schema says `max_depth` is ignored by V2. The starter uses the canonical key with four threads and omits a depth guarantee. This is an explicit resource-policy adaptation, not a faithful copy of every default. [SRC-C10](https://developers.openai.com/codex/config-reference) [SRC-C11](https://github.com/openai/codex/blob/f71c6afc30031011fe0b4d757b981fd0301b2536/codex-rs/core/config.schema.json)
+Current Codex documentation names `max_concurrent_threads_per_session` as the canonical concurrency key and documents `max_threads` as a legacy alias. Its current schema says `max_depth` is ignored by V2. The starter sets `max_threads = 4` so clients that only recognize the alias can load project instructions. It makes no depth guarantee. This is an explicit resource-policy adaptation, not a faithful copy of every default. [SRC-C10](https://developers.openai.com/codex/config-reference) [SRC-C11](https://github.com/openai/codex/blob/f71c6afc30031011fe0b4d757b981fd0301b2536/codex-rs/core/config.schema.json)
 
 ## Active starter and migration contract
 

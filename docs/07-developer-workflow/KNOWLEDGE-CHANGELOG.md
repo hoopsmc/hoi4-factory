@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.144, 2026-12-29, website contributor instructions
+
+- The Codex project configuration uses `max_threads = 4` to keep the same limit on clients that only recognize the alias.
+- The contributor guide covers website development, checks and cleanup. Edit CLAUDE.md and regenerate AGENTS.md with the skill sync script.
+
 ## 0.2.143, 2026-12-23, Live Tools trailer and script extender
 
 - Maintainer decisions D-419 and D-420. CLAUDE.md, the game runs page and the release roadmap follow them.
