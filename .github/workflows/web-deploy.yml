@@ -166,9 +166,11 @@ jobs:
           dir="$RUNNER_TEMP/setup-web"
           download="$RUNNER_TEMP/setup-download"
           if gh run download "$id" --repo hoopsmc/HOI4-Mod-Setup -n web-edition-site -D "$download"; then
-            commit="$(gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$id" --jq '
-              select(.path == ".github/workflows/ci.yml" and .event == "push" and .head_branch == "main" and .conclusion == "success") | .head_sha')"
-            [[ "$commit" =~ ^[0-9a-f]{40}$ ]]
+            # Asks the web jobs, not the whole run: a waiting desktop test never holds a deploy back.
+            gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$id" > "$RUNNER_TEMP/setup-run.json"
+            gh api "repos/hoopsmc/HOI4-Mod-Setup/actions/runs/$id/jobs?filter=latest&per_page=100" \
+              --paginate --slurp > "$RUNNER_TEMP/setup-jobs.json"
+            commit="$(node deploy/site/verified-setup.mjs commit "$RUNNER_TEMP/setup-run.json" "$RUNNER_TEMP/setup-jobs.json")"
             unpacked="$RUNNER_TEMP/setup-ci"
             unzip -q "$download/web-edition-site.zip" -d "$unpacked"
             if [ -z "$pin" ]; then pin="$(sha256sum "$unpacked/build-info.json" | cut -d " " -f1)"; fi
