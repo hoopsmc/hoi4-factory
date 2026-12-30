@@ -153,7 +153,7 @@ Remove components works the same way in reverse. Unchanged setup files are delet
 - The builds are not signed with a paid certificate, so Windows and macOS warn on the first start.
 - Once an install has finished there is no Undo button. Commit your mod before you update. If it has no Git repository yet, Setup can create one.
 - A game installed outside Steam's libraries is not found. The instructions then name the default Steam folder, and you correct the path yourself.
-- On Intel Macs, HOI4 Agent Tools and the 3D workflow are not available. Linux has no HOI4 Live Tools.
+- On Intel Macs, HOI4 Agent Tools and the 3D workflow are not available. On Linux x86_64, [install the Live Tools reader separately](/downloads#d-live).
 - It prepares the agent. It does not make the mod, and it does not test whether your client behaves well.
 
 > [!LIMIT]
