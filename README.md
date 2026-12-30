@@ -1,10 +1,39 @@
 # HOI4 Factory
 
-A free, open-source, hosted HOI4 modding workspace with optional visual editing, bounded agent work, GitHub integration and collaboration over real mod source files.
+<p align="center">
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
+</p>
 
-Website: [hoi4factory.app](https://hoi4factory.app) · Docs: [docs.hoi4factory.app](https://docs.hoi4factory.app) · HOI4 Agentic Setup web edition: [hoi4factory.app/setup](https://hoi4factory.app/setup/)
+<p align="center">
+  <a href="https://hoi4factory.app/wiki"><b>Factory wiki</b></a> · <a href="https://hoi4factory.app/wiki/tools">All guides</a> · <a href="#hoi4-factory-tools">Compare</a>
+</p>
 
-**Status, 2026-10-25:** stages S01 to S03 are implemented. They cover bootstrap and architecture probes, then accounts, server workspaces, Agentic Setup and GitHub import, then the native agent loop with durable attempts and scoped tools. A user can sign up, bring in a mod, run HOI4 Agentic Setup on it, then give the agent a bounded task. The agent reads the mod, uses read-only HOI4 tools and writes only on the task's own branch. The task can be paused, interrupted or revoked, and survives a restart. Usage is paid by the free monthly allowance or the user's own API key. The next session is the UI design track, then S04. See [package status](docs/PACKAGE_STATUS.md) and the [S03 handoff](evidence/S03/handoff.md). The planning baseline and the [maintainer decisions](docs/02-architecture/maintainer-decisions-2026-10-24.md) still define the full product.
+Create a Hearts of Iron IV mod in [Setup for the browser](https://hoi4factory.app/setup/) and download the project as a ZIP. To work directly in an existing mod folder, [download desktop Setup](https://hoi4factory.app/downloads).
+
+[![Selecting Super Events and adding a second coding client in the browser edition of Setup](https://hoi4factory.app/img/workshop/parts.gif)](https://hoi4factory.app/blog/hoi4-agentic-setup/parts.mp4)
+
+[Watch the Setup walkthrough](https://hoi4factory.app/blog/hoi4-agentic-setup/parts.mp4). The recording shortens the waits and highlights the pointer.
+
+## HOI4 Factory tools
+
+| Tool | What it does | How to get it |
+| --- | --- | --- |
+| [HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) | Creates a mod or updates an existing project. | [Desktop app](https://hoi4factory.app/downloads) or [browser ZIP export](https://hoi4factory.app/setup/) |
+| [Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding) | Gives a coding agent HOI4 skills, specialist agents and an offline wiki. | Desktop or browser Setup |
+| [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) | Checks scripts and previews focus trees, maps and interfaces. | Desktop Setup |
+| [HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp) | Makes icons, flags and event art in game formats. | Desktop Setup |
+| [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) | Turns reference photos into painted leader portraits. | Desktop Setup with ComfyUI or RunPod |
+| [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) | Imports, checks and exports models and animations. | Desktop Setup’s 3D workflow or separate add-on |
+| [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) | Lets an agent playtest a mod in the running game. | Desktop Setup on Windows and macOS. Separate Linux reader |
+| [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) | Lets scripts react to battles and change terrain. | Separate Windows install |
+| [HOI4 Engine Accelerator](https://github.com/hoopsmc/hoi4-engine-accelerator) | Explores faster simulation for playtests. | Experimental, no release yet |
+| [ChaosX Bot](https://github.com/hoopsmc/chaosx-discord-bot) | Answers questions about Chaos Redux and Factory tools in Discord. | Separate Discord bot |
+
+## Develop the hosted workspace
+
+This repository also contains the open-source modding workspace under development. It keeps mods as native game files in Git. You can import a mod, run Setup and give an agent a task on its own branch. The [focus editor](evidence/S04/handoff.md) brings visual editing into that workflow.
+
+See the [implementation status](docs/PACKAGE_STATUS.md) for what runs locally and the [roadmap](docs/04-implementation-stages/ROADMAP.md) for planned features.
 
 ## Planned product
 
@@ -26,7 +55,6 @@ Website: [hoi4factory.app](https://hoi4factory.app) · Docs: [docs.hoi4factory.a
 1. Follow the [developer setup](docs/07-developer-workflow/DEVELOPER-SETUP.md) to install the tools, create the local configuration and start the stack with `docker compose up -d --build --wait`. The app runs at http://127.0.0.1:8080.
 2. Read the [documentation index](docs/README.md), [master goal](docs/MASTER_GOAL.md) and [current status](docs/PACKAGE_STATUS.md).
 3. Review the [architecture options](docs/02-architecture/options-and-decisions.md) and [implementation roadmap](docs/04-implementation-stages/ROADMAP.md).
-4. To continue development, launch Claude Code from the repository root and give it the [UI design track prompt](docs/06-agent-handoffs/GOAL-UI.md). After that, run `/start-implementation-stage S04` with the [S04 goal prompt](docs/06-agent-handoffs/GOAL-S04.md).
 
 [CLAUDE.md](CLAUDE.md) holds the project instructions. [AGENTS.md](AGENTS.md) is its generated identical copy for clients that read that name. Project settings and skills are already in their working locations.
 
@@ -39,7 +67,7 @@ HOI4 Factory is licensed under the GNU Affero General Public License version 3 w
 | Location | Purpose |
 |---|---|
 | `docs/` | All research, goals, requirements, architecture, specifications, stage packets, verification plans, handoffs and engineering documentation |
-| `crates/` | Rust workspace: `accounts`, `workspace`, `game-ref`, `intake`, `setup-adapter`, `server` and `agent` |
+| `crates/` | Rust server, workspaces, task execution, agent and tool integrations |
 | `web/` | React and TypeScript browser client, built with Vite |
 | `migrations/` | PostgreSQL migrations, numbered by owning crate |
 | `docker/`, `compose.yaml` | Server image, Linux test image, database setup and the development stack |
@@ -48,9 +76,9 @@ HOI4 Factory is licensed under the GNU Affero General Public License version 3 w
 | `scripts/` | Package validator, skill synchronization, Linux test runner and the live onboarding flow |
 | `CLAUDE.md` | Canonical project instructions |
 | `AGENTS.md` | Generated identical copy of CLAUDE.md |
-| `.claude/` | Claude project settings and eight skills |
+| `.claude/` | Claude project settings and skills |
 | `.codex/` | Codex project settings and portable skill copies |
-| `.agents/` | Codex discovery copies of the same eight skills |
+| `.agents/` | Codex discovery copies of the same skills |
 | `.mcp.json` | Claude MCP definitions, disabled until their setup is reviewed |
 
 Stage evidence is written to project-root `evidence/SNN/`. Detailed navigation and the full file inventory are in [docs/README.md](docs/README.md) and [docs/MANIFEST.md](docs/MANIFEST.md).
