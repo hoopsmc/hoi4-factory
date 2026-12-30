@@ -102,7 +102,7 @@ function prepare(repo, md) {
     s = s.replace(/\b(src)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `src="${abs(u, "img")}"` : m));
     s = s.replace(/\b(href)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `href="${abs(u, "link")}"` : m));
     // The Setup page's picture shows the app itself, not the old video poster.
-    if (repo === "HOI4-Mod-Setup") s = s.replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup on its Start a mod project screen">');
+    if (repo === "HOI4-Mod-Setup") s = s.replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup Home with Create new mod, Import existing mod and three tutorial videos">');
     if (repo === "hoi4-agent-tools") {
       s = s.replace(/<p>\s*<a href="([^"]+)">\s*<img [^>]*agent-tools-demo-thumbnail\.png[^>]*>\s*<\/a>\s*<\/p>/,
         (_, video) => gameClip("/img/world-map.gif", "/img/world-map-still.webp", 268, "A flight over snowy mountains, province borders, rivers and the coast",
@@ -609,15 +609,14 @@ const staticPages = {
 <p>The <a href="${OWNER}/HOI4-Mod-Setup/blob/HEAD/docs/LINUX.md">Linux guide</a> covers missing FUSE, Steam and mod locations, and API keys.</p>
 <h2 id="set-up-your-mod">Set up your mod</h2>
 <ol>
-<li>Open HOI4 Agentic Setup. On <strong>Home</strong>, choose <strong>Create new mod</strong>, which starts from a short description, or <strong>Import existing mod</strong>, which scans your folder without changing it. Then click <strong>Continue</strong>.</li>
-<li>Pick your mod folder when the app asks for it.</li>
-<li>Under <strong>Setup assistant</strong>, keep <strong>Free model</strong> or choose <strong>Use my own AI</strong> and pick a provider, a local model or another one. The assistant reads your description and fills in your mod's details. It does not choose the AI you use later for development.</li>
-<li>Follow the steps in the list on the left: <strong>Project</strong>, <strong>Components</strong>, <strong>Workflows</strong> and <strong>Git</strong>. On <strong>Components</strong>, tick the coding clients you use and pick your <strong>Main client</strong>. Each client gets its files in the place and format it reads. Every step can be checked and changed before anything is written.</li>
-<li>On <strong>Install</strong>, review the list of changes and let HOI4 Agentic Setup apply them. It downloads only what you select and checks every file first.</li>
+<li>Open HOI4 Agentic Setup. On <strong>Home</strong>, choose <strong>Create new mod</strong>, which starts from a short description, or <strong>Import existing mod</strong>, which scans your folder without changing it.</li>
+<li>Under <strong>Setup assistant</strong>, choose <strong>Free model</strong>, <strong>Your account</strong> or <strong>API key</strong>, then click <strong>Continue</strong>. The assistant reads your description and fills in your mod's details. It does not choose the AI you use later for development.</li>
+<li>Describe the new mod or select your existing mod folder. Check the project details and follow the steps on the left: <strong>Project</strong>, <strong>Components</strong>, <strong>Workflows</strong> and <strong>Git</strong>. On <strong>Components</strong>, tick the coding clients you use and pick your <strong>Main client</strong>. Each client gets its files in the place and format it reads. Every step can be checked and changed before anything is written.</li>
+<li>On <strong>Install</strong>, review the list of changes and choose <strong>Start installation</strong>. It downloads only what you select and checks every file first.</li>
 </ol>
-<p>The free setup assistant may keep what you send, so choose <strong>Use my own AI</strong> and a local model if you want everything to stay on your computer.</p>
+<p>The free setup assistant may keep what you send, so select a local model if you want everything to stay on your computer.</p>
 <h2 id="work-with-the-agent">Work with the agent</h2>
-<p>The last screen, <strong>Project ready</strong>, has a button named after your main client, such as <strong>Open in Codex</strong> or <strong>Open in Claude Code</strong>. It opens your mod in that client and starts the agent. The screen warns that the agent runs commands on your computer without asking each time, and <strong>Agent settings</strong> changes that. It also shows your mod folder with a <strong>Copy</strong> button, so you can open the folder in a client yourself.</p>
+<p>The last screen, <strong>Setup complete</strong>, has a button named after your main client, such as <strong>Open in Codex</strong> or <strong>Open in Claude Code</strong>. It opens your mod in that client and starts the agent. Before opening the client, click the <strong>Agent settings</strong> gear beside the button. Check <strong>Command permissions</strong> to see whether the agent can run commands without asking each time. It also shows your mod folder with a <strong>Copy</strong> button, so you can open the folder in a client yourself.</p>
 <p>Then ask the agent for what you want, such as a new focus tree, an event chain or a localisation pass. The screen offers a first message to try. The kit's <a href="${OWNER}/Agentic-HOI4-Modding/blob/main/docs/first-run.md">first-run guide</a> shows how to check that your agent works.</p>
 <p>The other pages describe each tool in detail.</p>`,
   },

@@ -2,13 +2,13 @@
 title: "HOI4 Agentic Setup: from an empty folder to a mod your agent can work on"
 short: "How one app finds the game, writes the kit into your mod, registers the tools with your coding client, and takes it all back if something goes wrong."
 date: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 kind: article
 topic: Agentic Setup
 order: 8
 next: agentic-hoi4-modding-kit
 cover: cover.jpg
-coverAlt: "HOI4 Agentic Setup showing Atlantis Rising is ready, with its checks passed"
+coverAlt: "Setup complete for the example mod Atlantis Rising, with Open in Codex and a suggested first message"
 ---
 
 You want to ask a coding agent for a focus tree. Before the first useful answer it needs a mod folder the launcher can see, instructions that name your mod and your game folder, the skills of the kit, an offline wiki, a tool server that reads HOI4 script, a second one if it should draw, and an entry for each of them in the file your AI client reads.
@@ -23,9 +23,9 @@ You can do that by hand. The kit's [manual setup](https://github.com/hoopsmc/Age
 
 The app walks through your project, the components, optional workflows, Git and a review. A setup assistant, an AI that is separate from your coding client, can fill in the mod's ID, script prefix, tags and folders from a short description. The free one needs no account, and there is a local model if nothing should leave your computer. You can change every value.
 
-::figure src="identity.webp" alt="The suggested project ID, prefix, tags and files on the identity screen" caption="The example mod from the project's site. The assistant proposes, you confirm, and the list says which files will be created." size="text"
+::figure src="identity.webp" alt="The suggested project ID, prefix, tags and files on the identity screen" caption="In the desktop app, check the folder and script prefix for the example mod Atlantis Rising. The list below shows what Setup will create." size="text"
 
-Then you tick your coding clients and the parts you want. The kit, HOI4 Agent Tools and hoi4-imagegen are the usual set. 3D models, Super Events, ComfyUI portraits, HOI4 Live Tools and the [HOI4 Script Extender](/blog/hoi4-script-extender) are optional, and the last two are experimental. The extender is for the desktop app on Windows and works only with the open beta 1.20.3.0.bb4c (9926). Setup 1.0.5 includes extender 0.1.1. For the newer camera and lighting features, use the [standalone extender download](/downloads#d-hse). Back up your saves first, because what a mod changed in a save stays there.
+Then you tick your coding clients and the parts you want. The kit, HOI4 Agent Tools and hoi4-imagegen are the usual set. 3D models, Super Events, ComfyUI portraits, HOI4 Live Tools and the [HOI4 Script Extender](/blog/hoi4-script-extender) are optional, and the last two are experimental. The extender is for the desktop app on Windows and works only with the open beta 1.20.3.0.bb4c (9926). Setup 1.0.6 offers Script Extender 0.2.0, including the camera and lighting features. You can also [install it separately](/downloads#d-hse). Back up your saves first, because what a mod changed in a save stays there.
 
 ::figure src="parts.mp4" alt="Ticking the Super Events workflow and adding Codex as a second client" caption="Web edition, same recording session: one more workflow, one more client. The 3D workflow is greyed out here because it needs the desktop app."
 
@@ -49,7 +49,7 @@ The kit is pinned to one exact commit. Setup downloads only your parts and check
 
 Writing is done as a transaction, the way a database does it: either the whole set arrives or you can get back to where you were. A journal in the app's own data folder records each file operation. If the PC sleeps in the middle, reopening the folder offers to continue or to undo.
 
-::figure src="recovery.webp" alt="The recovery screen after an interrupted installation" caption="From the app's user guide, taken in an earlier version: this run stopped before any project file was changed, so there is nothing to restore." size="text"
+::figure src="recovery.webp" alt="The recovery screen after an interrupted installation" caption="In this desktop example the project folder changed before Setup wrote any files. Discard the prepared files and select the right folder." size="text"
 
 The file `install.lock.json` comes last. It names every file the app owns and the hash it had when it was written. Everything about updating later depends on those hashes.
 
@@ -126,7 +126,7 @@ This is the Claude Code file from that Harbor Republic ZIP:
 
 The web edition cannot install programs, so it writes the bare command and tells you how to get it. The desktop app downloads hoi4-imagegen into `.tools/image_generation/` and points the entry at that copy. If your file already lists other servers, they stay. Setup only touches its own entries.
 
-::figure src="clients.webp" alt="The coding clients step with Claude Code and Codex ticked" caption="One main client, any number of others. Picture from the app's user guide, taken in an earlier version." size="text"
+::figure src="clients.webp" alt="The coding clients step with Claude Code and Codex ticked" caption="In this desktop example both clients get the project files. Codex is the main client, so Setup offers to open it at the end." size="text"
 
 Cline, Devin Desktop, Augment and Continue keep MCP servers in their own settings, so you add the entry yourself. Aider has no MCP support and gets instructions only.
 
@@ -139,7 +139,7 @@ Open the app again and choose your existing project. For every file it compares 
 - **Both changed it:** you choose. Keep yours, use the new one, merge line by line, keep both or skip.
 - **It is missing:** Repair puts it back.
 
-::figure src="maintain.webp" alt="The update and repair screen with Update everything, Repair installation and Add or remove parts" caption="Desktop app, picture from an earlier version. Update moves to the newest kit, Repair stays on the installed commit."
+::figure src="maintain.webp" alt="The update and repair screen with Update everything, Repair installation and Add or remove parts" caption="In the desktop app, Update everything gets the newest kit. Repair installation keeps the installed version."
 
 For the recording below, three skill files (events, focus trees, localisation) were deleted from an installed mod before pressing Repair.
 
@@ -165,9 +165,9 @@ Remove components works the same way in reverse. Unchanged setup files are delet
 ## How to start
 
 1. Have your coding client installed and signed in, for example Claude Code or Codex.
-2. Download the app from the [latest release](https://github.com/hoopsmc/HOI4-Mod-Setup/releases/latest) (1.0.5 at the time of writing) for Windows, macOS or Linux. Or use the [web edition](https://hoi4factory.app/setup/).
-3. On **Home**, choose **Create new mod** or **Import existing mod** and follow the steps. Nothing is written before **Start installation**.
-4. Choose **Open in** with your client's name, approve the project's tools, and ask: `Use hoi4_mod_index on this mod.`
+2. [Download the desktop app](/downloads#d-setup) for Windows, macOS or Linux. The [web edition](/setup/) gives you a ZIP instead of opening your client.
+3. On **Home**, choose **Create new mod** or **Import existing mod** and choose your setup assistant. Click **Continue**, check the project details and pick your main coding client. Review the changes before **Start installation**.
+4. On **Setup complete**, click **Open in Codex** or the button for your main client. Approve the project’s tools and ask: `Use hoi4_mod_index on this mod.`
 
 If that returns an index of your mod, the chain works. The details are in the [docs](https://docs.hoi4factory.app/hoi4-agentic-setup/).
 
