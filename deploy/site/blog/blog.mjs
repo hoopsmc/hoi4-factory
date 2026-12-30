@@ -18,7 +18,7 @@ const longDate = (d) => { const [y, m, day] = d.split('-').map(Number); return `
 const slugify = (s) => s.toLowerCase().replace(/<[^>]+>|&\w+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 // width and height of a picture, so that the page does not jump while it loads
-function sizeOf(file) {
+export function sizeOf(file) {
   const b = readFileSync(file);
   if (file.endsWith('.svg')) { const m = b.toString('utf8', 0, 2000).match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/); return m ? [Math.round(m[1]), Math.round(m[2])] : [1000, 600]; }
   if (b.toString('latin1', 1, 4) === 'PNG') return [b.readUInt32BE(16), b.readUInt32BE(20)];
@@ -200,7 +200,7 @@ const BLOCKS = {
 
 const ITEM = /^(\s*)(?:[-*]|\d+\.)\s+(.*)$/;
 
-function markdown(src, ctx) {
+export function markdown(src, ctx) {
   const lines = src.split('\n');
   const out = [];
   const list = (start) => { // one list, with lists inside it
@@ -296,6 +296,8 @@ export async function loadArticles() {
     if (ctx.overview) a.map = drawing(ctx, ctx.overview, true);
     else if (ctx.parts.size) throw new Error(`${a.slug}: missing overview`);
     a.toc = ctx.toc;
+    // The short silent GIF from flight.mp4 has a stable address for repository guides.
+    if (a.slug === 'how-zin-is-built' && ctx.files.has('flight.mp4')) ctx.files.add('dragon-flight.gif');
     a.files = ctx.files;
     a.coverSize = sizeOf(path.join(a.dir, a.cover));
     a.words = a.body.replace(/```[\s\S]*?```|^:.*$/gm, ' ').replace(/[#>*|`]/g, ' ').split(/\s+/).filter(Boolean).length;
@@ -316,7 +318,7 @@ export const homeCard = (articles) => (articles.length ? `<section class="hsec" 
   <p class="more-link note"><a class="more" href="/blog">All articles<svg class="icon rarrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
 </div></section>` : '');
 
-const headTags = ({ title, text, url, image, size, article }) => `<title>${esc(title)}</title>
+export const headTags = ({ title, text, url, image, size, article }) => `<title>${esc(title)}</title>
 <meta name="description" content="${esc(text)}">
 <link rel="canonical" href="${ORIGIN}${url}">
 <meta property="og:type" content="${article ? 'article' : 'website'}">

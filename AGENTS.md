@@ -13,6 +13,7 @@ The users are hobbyist modders. Prefer simple features over enterprise practice:
 | Rust code, Rust tests, tests that need Linux, the Agent Tools pin | [Rust notes](docs/07-developer-workflow/RUST-NOTES.md) |
 | Pull requests, CI, releases, the kit, Setup and Agent Tools repositories | [GitHub and releases](docs/07-developer-workflow/GITHUB-AND-RELEASES.md) |
 | A new machine | [Developer setup](docs/07-developer-workflow/DEVELOPER-SETUP.md) |
+| A mod, tool, feature or release that changes what people can do | [HOI4 Factory Wiki](deploy/site/wiki/README.md) |
 | A repeated workflow | The skills in `.claude/skills/`. `validate-stage` holds the definition of done and the review of visual work |
 
 ## Commands and formats
@@ -33,6 +34,10 @@ scripts/py.sh scripts/sync_skills.py --check     # --write after editing CLAUDE.
 - Do not run `cargo fmt` on a crate, because the code is not rustfmt-clean. Format only your own new files with `rustfmt --edition 2024 <file>`.
 - Text files are LF. On Windows pass `-c core.autocrlf=false` to every Git command that checks out or commits another repository or a fixture, and write files from Python with `newline="\n"`.
 - Work in your own worktree: `git worktree add -b <branch> ../hoi4-factory-wt-<name> main`.
+
+## Keep the wiki with each feature
+
+Start a mod or tool with an illustrated guide. When a rule, story, command, interface, translation or release changes, update the affected entries, examples and links with the feature. Preserve permanent addresses. Check the result against the applicable build. Keep confidential material out of public sources and indexes. Follow the [article and release guide](deploy/site/wiki/README.md) for coverage, review and export.
 
 ## Working on the website
 

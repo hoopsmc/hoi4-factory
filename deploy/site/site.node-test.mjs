@@ -10,6 +10,9 @@ import path from 'node:path';
 import { verifiedCommit, verifiedSetup } from './verified-setup.mjs';
 import { changedReleases, liveRelease, REPOS, toolRelease } from '../tool-release.mjs';
 import { loadArticles } from './blog/blog.mjs';
+import { loadWiki, pictures } from './wiki/content.mjs';
+import { bundle, fingerprint } from './wiki/edition.mjs';
+import { prepare, search } from './wiki/search.mjs';
 
 test('diagram links reach the same section and detail at both widths', async () => {
   const articles = await loadArticles();
@@ -304,13 +307,130 @@ test('site-chrome.json carries the header of this build, every menu link include
     assert.equal(built.status, 0, built.stderr);
     const chrome = JSON.parse(readFileSync(path.join(dist, 'site-chrome.json'), 'utf8'));
     const page = readFileSync(path.join(dist, 'index.html'), 'utf8');
+    const example = 'blog/how-zin-is-built/dragon-flight.gif';
+    assert.deepEqual(readFileSync(path.join(dist,example)),readFileSync(path.join(here,'blog/articles/how-zin-is-built/dragon-flight.gif')));
     const links = (html) => [...html.slice(0, html.indexOf('class="hactions"')).matchAll(/<li><a href="([^"]+)"/g)].map((m) => m[1]);
     assert.deepEqual(links(chrome.header), links(page.slice(page.indexOf('<header class="site">'))));
     assert.ok(links(chrome.header).includes('/blog'));
+    assert.ok(links(chrome.header).includes('/wiki'));
+    assert.match(chrome.footer, /href="\/wiki"/);
+    checkWiki(dist);
     for (const html of [chrome.header, chrome.footer]) assert.doesNotMatch(html, /\{\{|<script/);
     for (const [, id] of chrome.header.matchAll(/<use href="#([\w-]+)"/g)) assert.ok(chrome.header.includes(`<symbol id="${id}"`), id);
     assert.ok(chrome.css.includes(':host') && !chrome.css.includes(':root'));
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+function checkWiki(dist) {
+  const read = url => readFileSync(path.join(dist, url), 'utf8');
+  const library = read('/wiki.html');
+  assert.equal((library.match(/href="\/wiki" aria-current="page"/g) || []).length, 2);
+  const mods = JSON.parse(read('/wiki/index.json'));
+  assert.deepEqual(mods.map(m => m.key), ['zin', 'chaos-redux', 'tools']);
+  const urls = new Set(['/wiki']);
+  const hrefs = new Set();
+  for (const mod of mods) {
+    assert.match(mod.digest,/^[0-9a-f]{64}$/);
+    assert.ok(library.includes(`href="${mod.url}"`));
+    const originals = {
+      zin:'8752f08a132d4c1b22935f79713634748e4ee6a685043be7a2ab510a0823148e',
+      'chaos-redux':'1e5af867b33a05269a4b282310a3aad868af7cb8ed7c9248db1b1b4ff456ac62'
+    };
+    if (originals[mod.key] || mod.key === 'tools') {
+      const cover = `/img/wiki/${mod.key}/cover.png`;
+      assert.ok(library.includes(`src="${cover}"`));
+      assert.deepEqual(readFileSync(path.join(dist,cover)), readFileSync(path.join(here,'src',cover)));
+      if (originals[mod.key]) assert.equal(createHash('sha256').update(readFileSync(path.join(dist,cover))).digest('hex'), originals[mod.key]);
+      const home = read(mod.url + '.html');
+      assert.ok(home.includes(`property="og:image" content="https://hoi4factory.app${cover}"`));
+      assert.ok(home.includes(`name="twitter:image" content="https://hoi4factory.app${cover}"`));
+      assert.match(home, /property="og:image:alt" content="[^"]+"/);
+    }
+    urls.add(mod.url);
+    const entries = JSON.parse(read(mod.index));
+    if (mod.key === 'chaos-redux') {
+      assert.equal(search(prepare(entries),'chaosx.nr4.2')[0].e.slug,'random-war');
+    }
+    if (mod.key === 'zin') {
+      const prepared = prepare(entries);
+      for (const phrase of ['Gilded Plate','Nolivar','Giant Killer','Houses of the First Light','Charge','Shelter','Rally']) {
+        const hit = search(prepared,phrase,'heroes').find(x => x.e.slug === 'heroes');
+        assert.ok(hit?.part, `No section in Heroes for ${phrase}`);
+      }
+      assert.equal(search(prepared,'Houses of the First Light')[0].e.slug,'lore-houses-first-light');
+    }
+    assert.ok(entries.length && entries.length === mod.count);
+    for (const entry of entries) {
+      urls.add(entry.url);
+      urls.add(`${mod.url}/topics/${entry.topic}`);
+      assert.equal(entry.body, undefined);
+      const detail = read(entry.url + '.html');
+      for (const h of entry.headings) assert.ok(detail.includes(`id="${h.id}"`), entry.url);
+    }
+  }
+  for (const url of urls) {
+    const html = read(url + '.html');
+    const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
+    assert.equal(schema.url, 'https://hoi4factory.app' + url);
+    if (url !== '/wiki') assert.equal(schema.breadcrumb.itemListElement.at(-1).item, schema.url);
+    assert.ok(html.includes(`rel="canonical" href="https://hoi4factory.app${url}"`), url);
+    assert.match(html, /property="og:image"/);
+    assert.doesNotMatch(html, /\{\{/);
+    for (const [, href] of html.matchAll(/href="(\/wiki(?:\/[^"#]*)?)(?:#[^"]*)?"/g)) {
+      if (!href.endsWith('.json')) hrefs.add(href);
+    }
+  }
+  for (const target of hrefs) assert.ok(urls.has(target), target);
+  for (const url of urls) assert.ok(hrefs.has(url), `No way to reach ${url}`);
+}
+
+test('Wiki keeps aliases and reciprocal links and stops broken references before rendering', async t => {
+  const { mkdtemp, mkdir, writeFile, rm } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const root = await mkdtemp(path.join(tmpdir(), 'site-wiki-'));
+  t.after(() => rm(root,{recursive:true,force:true}));
+  const a = {slug:'port', title:'Old port', category:'Places', summary:'An old harbour', aliases:['Harbour'],
+    body:'### Arrival\n\n**Choose** a [boat](/wiki/zin/boat).\n\n- *Row*'};
+  const b = {...a,slug:'boat',title:'Boat',body:'A vessel.'};
+  for (const mod of ['zin','chaos-redux','tools']) {
+    await mkdir(path.join(root,mod));
+    await writeFile(path.join(root,mod,'a.json'), JSON.stringify([a,b]));
+  }
+  const load = () => loadWiki(root,pictures(root));
+  const [{entries:[boat,port]}] = await load();
+  assert.equal(boat.back[0], port);
+  assert.equal(port.near[0], boat);
+  assert.equal(port.aliases[0], 'Harbour');
+  assert.match(port.html, /<li><em>Row<\/em><\/li>/);
+  const change = row => writeFile(path.join(root,'zin','b.json'),JSON.stringify([row]));
+  await change(a);
+  await assert.rejects(load, /Duplicate Wiki entry/);
+  await change({...b,slug:'other',related:['lost']});
+  await assert.rejects(load, /missing entry/);
+  await change({...b,slug:'other',body:'[boat](/wiki/zin/boat#missing)'});
+  await assert.rejects(load, /missing entry or section/);
+  await change({...b,slug:'other',image:'/img/wiki/unknown.webp'});
+  await assert.rejects(load, /alt text/);
+  await change({...b,slug:'other',body:'[redirect](https://github.com/hoopsmc/../elsewhere/private)'});
+  await assert.rejects(load, /Invalid reference/);
+  await change({...b,slug:'other',body:'[unknown](/blog/no-such-article)'});
+  await assert.rejects(load, /Invalid reference/);
+  await change({...b,slug:'other',body:'## An example\n\n[Port](/wiki/tools/port#arrival) and [docs](https://docs.hoi4factory.app/)'});
+  const books = await load();
+  const other = books[0].entries.find(e => e.slug === 'other');
+  assert.deepEqual(other.references,['https://docs.hoi4factory.app/']);
+  assert.equal(other.sectionsByURL.get('/wiki/tools/port'),'#an-example');
+  assert.ok(other.near[0].back.includes(other));
+  const data = bundle(books[0],pictures(root));
+  data.media = ['sample.png'];
+  const sample = path.join(root,'sample.png');
+  await writeFile(sample,'abc');
+  const original = await fingerprint(data,root);
+  await writeFile(sample,'def');
+  assert.notEqual(await fingerprint(data,root),original);
+  await writeFile(sample,'abc');
+  data.entries[0].body += ' Corrected cost.';
+  assert.notEqual(await fingerprint(data,root),original);
 });

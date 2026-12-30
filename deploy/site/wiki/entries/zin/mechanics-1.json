@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "heroes",
+    "title": "Heroes and the Hall",
+    "category": "Heroes",
+    "summary": "The Hall governs recruitment, active seats, battle experience and the abilities available to each hero.",
+    "aliases": [
+      "Hall of Heroes",
+      "Hero upgrades",
+      "Battle days",
+      "Recruit heroes"
+    ],
+    "related": [
+      "raids",
+      "bosses",
+      "magic",
+      "lore-golden-king"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/heroes.png",
+    "alt": "In the Hall of Heroes, Learn previews Gilded Plate for the Golden King beside the alternative, The Houses of the First Light.",
+    "caption": "An assisted demonstration in a development build. At ten battle days the king can learn Gilded Plate to raise his maximum health by 30. His current health stays at 100.",
+    "status": "In development",
+    "body": "A hero has a name, a place in the world and a record of battles. The same person can change courts. A second court cannot recruit another copy. This matters when a traveller or a war takes a hero far from the place where you first met them.\n\n### How many can I use?\n\nMost courts begin with one seat. Aenor and Noris begin with two. Some realms must study before opening their first. The ordinary limit is three, with additional seats coming from Study, national focuses and decisions. Gaining a hero and opening a seat are separate rewards. A quest, recruitment, a focus or taking a particular land can bring someone into your service even if all the seats are occupied.\n\nChoose who is active in the Hall. In the field, a hero has health to lose and powers to use. As an army commander the same hero leads troops. You cannot leave the figure on one front and give the commander an army on another.\n\n### What does a level buy?\n\nUnder the Hall’s upgrade rules the [Golden King](/wiki/zin/lore-golden-king) earns a pair of alternatives at 10, 25, 45 and 70 days of battle. Days resting at court do not earn these choices. Inspect either branch before choosing Learn. Closing the preview keeps the choice. Learning closes the competing branch at that level and preserves the days already earned.\n\nThe Golden King’s first choice has been checked in two separate saves with the first pair of abilities already available. The Houses of the First Light gave him six health per day at rest instead of three. Gilded Plate left him at 100 health with room for 130. In each save, reloading kept the chosen ability and blocked the other one. A king at 60 health can reach 100 after seven days with the Houses. With the Plate he will be at 81 then, but after a long peace he can take the field at 130. The timing of the next battle matters more than the size of either number in isolation.\n\nOther heroes have their own choices. Nolivar begins with Charge and Shelter. At 25 battle days he can learn Giant Killer or Rally. One gives him a particular quarry, the other gives him a way to help the whole host.\n\nRead [Aenor’s opening comic](/wiki/zin/comics-aenor-1748) for the king’s place at court.\n\n### Can I lend a hero to a raid?\n\nChoose the field hero in the Hall and appoint a leader at the [raid table](/wiki/zin/raids). The seat stays occupied. Looking at another portrait does not change the order. The leader cannot use field powers or lead another expedition while away.\n\nThe same living hero must still be free and serving the same court when the party strikes. Recall or a stun can break the expedition. Returning the figure to the field later cannot repair that order. Check for [a warning on the front](/wiki/zin/bosses) before sending away the person who could stop the attack.\n\nThe Hall currently uses a compact panel. The larger chamber with a full branching display is in development."
+  },
+  {
+    "slug": "magic",
+    "title": "Spells and battlefield strikes",
+    "category": "Spells",
+    "summary": "Each strike has a cost, a range and a recovery period.",
+    "aliases": [
+      "Magic",
+      "Spellbook",
+      "Rain of Arrows",
+      "Boulder from the Heights"
+    ],
+    "related": [
+      "runes",
+      "heroes",
+      "minibosses",
+      "armies"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/storm.mp4",
+    "alt": "Lightning by a river throws stones into the air near a city",
+    "caption": "A demonstration of a ground effect in the game. The great battle design gives the player time to act before an impact.",
+    "status": "In development",
+    "body": "A strike is an order against a place. Before casting, check who holds the land, what protects the target, what the court must pay and when the court will next be able to cast. These are separate limits.\n\n### Which price am I paying?\n\nTwo opening strikes in [Aenor](/wiki/zin/lore-founding-of-aenor) illustrate the choice. Rain of Arrows takes 60 Authority and 300 arms. Its shared recovery lasts 225 days. Boulder from the Heights takes 80 Authority and leaves the court resting for 270 days. The boulder damages infrastructure. It can leave the road in poor shape for the very troops about to advance along it.\n\nThe boulder saves arms and costs 20 more Authority and 45 more days. Both attacks strike against steel protection. Changing between them will not solve the problem of an enemy particularly strong against steel. Lightning attacks magical protection.\n\n### Why can I still see a target that I cannot hit?\n\nA place has seven days of protection after a strike. The caster has a separate recovery shared by strikes. Once the seven days pass a different court may be able to attack there. Buying another weapon or selecting another land does nothing to shorten your own recovery.\n\nA live regional hunt allows a damaging strike in your own land during peace. Seeing a creature pass through is insufficient. The hunt must be active. Computer rulers check hunts before looking for their usual wartime targets at the monthly opportunity.\n\n### What does study change?\n\nLearning the first spell from another school through conquest still leaves its advanced lessons to learn. Counterweight Trebuchets opens the way to Great Engines. Studying Great Engines is one route to Siege Stones. Scholars’ Conclaves offers another. The result costs 120 Authority and a 315-day recovery when cast. Researching the means to use a spell and paying to use it are two different investments.\n\nThe [Rune Table](/wiki/zin/runes) has its own costs and rests. The larger design for magic also includes great spells that gather essence over time and risk failure. That part is in development. Immediate battlefield strikes use the individual prices above."
+  },
+  {
+    "slug": "runes",
+    "title": "The Rune Table",
+    "category": "Spells",
+    "summary": "Three signs determine the form and cost of a working. Named weapons have separate equipment rules.",
+    "aliases": [
+      "Rune words",
+      "Winterbrand",
+      "Great works",
+      "Small works"
+    ],
+    "related": [
+      "magic",
+      "bosses",
+      "heroes"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/table.webp",
+    "alt": "The Rune Table in play with two signs on the rim and empty shelves",
+    "caption": "The Rune Table in a running campaign. The signs available to this court are on the rim.",
+    "status": "In development",
+    "body": "The rim of the table holds signs your people know. A sign has a different meaning in each position. The first names the deed, the second describes how it travels or lasts and the third names what the realm gives up. Read the sentence under the ring after changing a position. The same three signs in another order can ask an entirely different price.\n\n### How do I recognise a working?\n\nThe table has twelve possible signs. Only known ones are available. When two signs sit in the right positions for a great work the table gives a hint. Completing a pattern can still leave a requirement unmet. Read the missing condition before spending resources on an army or a target that the work cannot use.\n\nA small work normally asks 20 Authority and a 60-day rest. A great work starts at 50 Authority and 180 days. Individual prices come on top of that. Some affect how soon you can use the table again. A circle of four signs around the name of a great enemy belongs to that encounter.\n\n![A glowing sword lies above three signs in the stone ring](/blog/how-zin-is-built/winterbrand.webp \"A preview of Winterbrand on the table. The objects on the shelf illustrate a fuller collection than the campaign pictured above.\")\n\n### What happens to a weapon?\n\nWinterbrand asks for 2,000 weapons. Its bearer gains two points of attack skill while its power holds. During the sixth, seventh and eighth months it behaves like an ordinary sword. The same lord can therefore have a different advantage in two battles on the same road. Check the calendar before paying to arm a summer offensive.\n\n### Can a work help my army move?\n\nThe Quiet Road gives hosts 25% more speed for 30 days. They begin fights with less organisation, and the court gives up great works for a year. The gain is strongest when reaching a position early lets the army recover before it must fight. The cost is steep if a [great enemy](/wiki/zin/bosses) is near enough to demand another working soon."
+  },
+  {
+    "slug": "raids",
+    "title": "Raids and counterraids",
+    "category": "Gameplay",
+    "summary": "A raid depends on a valid target, a protected route and a party still able to strike on arrival.",
+    "aliases": [
+      "Dusk Ride",
+      "Dusk Standard",
+      "Harbour raid",
+      "Granary raid"
+    ],
+    "related": [
+      "heroes",
+      "towers",
+      "economy",
+      "trade"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/coast.webp",
+    "alt": "Harbour piers below a walled city where a river runs inland",
+    "caption": "Ports offer raiders two kinds of prize. A damaged harbour costs its owner access, while stolen convoys can serve the attacker.",
+    "status": "In development",
+    "body": "A raid sends a party against a particular target without requiring a declaration of war. The prize depends on the target. A granary loses the grain stored there. A harbour may suffer damage or surrender two convoys and twelve coins. A goblin company undermining a settlement can deepen that warren and add to the wider Brood. Local tunnel depth and the size of the Brood are separate.\n\n### How long is the commitment?\n\nThe Dusk Ride from Aenor to Torn Weald takes 40 people and six days. The order rests for 90 days. The return of the riders and the next date the court can send them are therefore quite far apart. Other targets have their own terms.\n\nA party can leave with a field hero. The appointment reserves that person, even while you inspect someone else in the [Hall](/wiki/zin/heroes). A leader overtaken by a stun, a change of court or the loss of their host can no longer carry out the order.\n\n### What can the defender do?\n\nThe watch costs ten Authority. A ward or a tower can also stop the attack. Compare what is actually at risk with what it costs to protect it. Three grain in a full growing season are easier to replace than three grain in an isolated city on the eve of winter.\n\n### Who keeps a trophy?\n\nThe first winning realm on the Dusk Ride receives the Dusk Standard once. It can stay in the Hall or go to a rider. A mounted bearer leading a repulsed expedition brings eight more people home. Owning the Standard is only the first step. Who carries it and who leads the next party determine whether it helps.\n\nA Dusk Ride has returned in play with 38 of the original 40 people. That is one result of the encounter. It gives no fixed loss rate for another departure."
+  }
+]

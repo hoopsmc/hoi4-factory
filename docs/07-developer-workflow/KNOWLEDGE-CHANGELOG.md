@@ -2,6 +2,10 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.145, 2026-12-30, wiki maintenance
+
+- The contributor guide and release checklist route changes to the [wiki article guide](../../deploy/site/wiki/README.md). A feature change can invalidate a cost, a command example or an illustration on another page. Check related entries and their sources when the feature changes and again at release.
+
 ## 0.2.144, 2026-12-29, website contributor instructions
 
 - The Codex project configuration uses `max_threads = 4` to keep the same limit on clients that only recognize the alias.
