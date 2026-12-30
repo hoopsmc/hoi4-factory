@@ -399,6 +399,13 @@ for (const file of await readdir(srcDir)) {
 
 await buildBlog(articles, distDir, (html) => render(html, '/', partials, 'blog'));
 
+// Keep the tool guides' demo URLs independent of the article slug.
+const demos = path.join(distDir, 'img', 'modding');
+await mkdir(demos, { recursive: true });
+for (const name of ['wings.webp', 'ochre.webp', 'ember.webp', 'flight.mp4', 'ridge.mp4', 'dragon-flight.gif']) {
+  await cp(path.join(distDir, 'blog', 'how-zin-is-built', name), path.join(demos, name));
+}
+
 await buildWiki(distDir, (html) => render(html, '/', partials, 'wiki'));
 
 // The header and footer of this very build, for the web edition at /setup/: it draws them in a shadow
