@@ -36,7 +36,7 @@
 <section class="first" id="d-setup" aria-label="HOI4 Agentic Setup downloads">
   <div class="wrap colwrap">
     <div class="sitenotice">
-      <p>Setup now installs Git, Python and Node.js by itself. For a mod you already set up, run <strong>Update everything</strong> once to get the new workflow.</p>
+      <p>Setup checks for Git, Python and Node.js and offers to install missing programs on supported systems. For a mod you already set up, run <strong>Update everything</strong> once to get the new workflow.</p>
       <p>If you have Setup 1.0.0 or 1.0.1, open it and choose <strong>Update now</strong>. The old versions can no longer set up or update mods.</p>
     </div>
     <div class="dlgrid">{{dlcards}}</div>
@@ -91,14 +91,14 @@
     <div class="dltool" id="d-hse">
       <h3>HOI4 Script Extender</h3>
       <p class="vline">{{ver:hse}} <span class="note"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3864353188" aria-label="Also on Steam: HOI4 Script Extender">Also on Steam</a></span></p>
-      <p class="note">Early release for Windows x64. It works only with the Steam open beta 1.20.3.0.bb4c (9926). With any other build of the game it does nothing. HOI4 Agentic Setup 1.0.5 includes extender 0.1.1. For the camera and lighting features in 0.2.0, use the downloads below. Close the game and back up your saves first. In multiplayer every player needs the same version and the same mods. Multiplayer is untested. Rules and scenes are off in shared games. The files are unsigned. See the <a href="https://docs.hoi4factory.app/hoi4-script-extender/">docs page</a>.</p>
+      <p class="note">Early release for Windows x64. It works only with the Steam open beta 1.20.3.0.bb4c (9926). With any other build of the game it does nothing. HOI4 Agentic Setup 1.0.6 offers Script Extender 0.2.0, including the camera and lighting features. You can also install it separately below. Close the game and back up your saves first. In multiplayer every player needs the same version and the same mods. Multiplayer is untested. Rules and scenes are off in shared games. The files are unsigned. See the <a href="https://docs.hoi4factory.app/hoi4-script-extender/">docs page</a>.</p>
       {{files:hse}}
     </div>
 
     <div class="dltool" id="d-live">
       <h3>HOI4 Live Tools</h3>
       <p class="vline">{{ver:live}}</p>
-      <p class="note">Experimental. Works on Windows and Apple silicon Macs. Unpack the zip and run <code>python install.py</code> on Windows or <code>python3 install.py</code> on macOS. It needs Python 3.9 or newer. The installer fetches the runtime files, so you do not need to download them yourself.</p>
+      <p class="note">Experimental. Use Python 3.9 or newer and the installer for your platform. It downloads the runtime and registers it with supported coding clients. See <a href="https://docs.hoi4factory.app/hoi4-live-tools/">installation and game versions</a>.</p>
       {{files:live}}
     </div>
 

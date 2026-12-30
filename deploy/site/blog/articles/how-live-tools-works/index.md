@@ -2,6 +2,7 @@
 title: "How Live Tools reads a running game and checks an order"
 short: "Start a national focus, prove which one started and keep enough evidence to recover if the reply disappears. The same game also has to answer a mod test and carry a campaign plan."
 date: 2026-12-28
+updated: 2026-12-30
 kind: article
 topic: Live Tools
 order: 19
@@ -24,7 +25,7 @@ The [introduction to HOI4 Live Tools](/blog/hoi4-live-tools) shows the game and 
 
 A running game already has the answer to “Which focus is active?” somewhere in its memory. On macOS the native program asks the operating system for access to read the game process. It copies out the fields it needs. The computer can have two copies of the game with the same version printed on the menu and a different arrangement of data inside.
 
-That is why the reader identifies the build before it attaches. Think of the build table as the description that tells a reader how to interpret the program’s data. A patch can invalidate that description while leaving the focus names alone. The Windows and Mac readers in this release accept the Steam open beta `1.20.3.0.bb4c`, build `9926`. A different build gets `unsupported_build`. The table for the previous release is of historical interest at that point.
+That is why the reader identifies the build before it attaches. Think of the build table as the description that tells a reader how to interpret the program’s data. A patch can invalidate that description while leaving the focus names alone. The Windows, Mac and Linux readers in this release accept the Steam open beta `1.20.3.0.bb4c`, build `9926`. A different build gets `unsupported_build`. The table for the previous release is of historical interest at that point.
 
 There is a second identity to keep straight. A process number can be reused after a program exits. In the Mac attach path the session also records the start time, executable and user. A read has to belong to the same game the player attached to.
 
@@ -130,7 +131,7 @@ The first use of a new picture is to check orders still waiting for a result. Ne
 
 A game hour and a second of real time are different units. At high speed another game hour can go by while a busy cycle is still running. The plan’s `speed.max` sets a ceiling from 1 to 5. The core measures the work and can leave lower priority work out of a cycle. The next picture tells it what actually took effect. There is no need to wait for a language model to read a fresh transcript every hour.
 
-## Windows and Mac expose different evidence
+## What each platform can check
 
 ::drawing name="platforms" part="Windows and macOS" alt="The Windows Python server combines native reads with other sources. On macOS the native runtime attaches to a loaded country. The two paths have different control and test coverage." caption="The [platform table and current limits](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/STATUS.md) for build 9926 and the Python server’s [state assembly](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/hoi4_live/state/assemble.py)."
 
@@ -139,6 +140,8 @@ On Windows the Python server can launch a playset for a test. Its native reader 
 The Python state model also knows how to use daily reports written to `game.log` by a companion mod, a plain-text save and the visible top bar. The dates travel with the sources. A save can have a detailed construction queue that is a month old. A figure read from the top bar can be current and tell you nothing about what is next in that queue.
 
 On the Mac, starting a test involves attaching to the game the user loaded. There are limits even where the native reader recognises the build. In 1.6.0 it can list open events while the event choice tool cannot locate the option buttons on 9926. The sample report above is useful for understanding the protocol. It cannot establish that the Mac can press that particular button.
+
+On Linux x86_64, the [eight reads in 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/blob/bb44dc0911d5cdf0e05c542b97b37fac9dbdba1c/docs/dev/PORTING_STATUS.md#linux-build-9926) work in a game started through Live Tools. In the German test game, `hoi4_events` showed both options before the player answered. Afterwards the event disappeared and `hoi4_focus_completed` listed the focus granted by the answer. The player supplies the input on Linux.
 
 ## When the player stops answering
 

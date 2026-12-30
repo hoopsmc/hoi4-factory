@@ -2,7 +2,7 @@
 title: "HOI4 Script Extender: battles your script can hear, ground your mod can burn"
 short: "Script is told when a state changes hands and hears nothing about a single province. No script can burn the ground. A DLL beside hoi4.exe adds both and more for your mod."
 date: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 kind: article
 topic: Script Extender
 next: hoi4-live-tools
@@ -191,7 +191,7 @@ The extender collects these files from all active mods and applies them while th
 ## Start
 
 1. Close the game and back up your saves.
-2. For [version 0.2.0](/downloads#d-hse), run `HOI4-Script-Extender-Setup.exe` or copy only `winmm.dll` from the ZIP next to `hoi4.exe`. [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) 1.0.5 offers extender 0.1.1, which predates the camera scenes. The files are unsigned. The release includes checksums, and you install updates by hand.
+2. For [version 0.2.0](/downloads#d-hse), run `HOI4-Script-Extender-Setup.exe` or copy only `winmm.dll` from the ZIP next to `hoi4.exe`. [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) 1.0.6 also offers Script Extender 0.2.0 as an optional workflow. The files are unsigned. The release includes checksums, and you install updates by hand.
 3. Start the game and open `hse.log` in the folder `hoi4-script-extender` under `%LOCALAPPDATA%`. It says **ON** with the game version or **OFF** with the reason.
 4. To try it, copy a folder from `demo-mod/` and its `.mod` file into the `mod` folder under `Documents`, `Paradox Interactive`, `Hearts of Iron IV`, and enable it in your playset.
 

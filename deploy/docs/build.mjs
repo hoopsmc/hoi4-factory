@@ -101,8 +101,11 @@ function prepare(repo, md) {
     s = s.replace(/ \(not verified, to be removed in [^)]*\)/g, "");
     s = s.replace(/\b(src)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `src="${abs(u, "img")}"` : m));
     s = s.replace(/\b(href)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `href="${abs(u, "link")}"` : m));
-    // The Setup page's picture shows the app itself, not the old video poster.
-    if (repo === "HOI4-Mod-Setup") s = s.replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup on its Start a mod project screen">');
+    // Keep the desktop and web pictures in step with their separate releases.
+    if (repo === "HOI4-Mod-Setup") s = s
+      .replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup Home with Create new mod, Import existing mod and three tutorial videos">')
+      .replace(/<img [^>]*\/docs\/screenshots\/04-components\.png[^>]*>/g, '<img src="/img/setup-parts.webp" width="720" alt="Choose what to install in the desktop app. The selected parts include instructions, skills and HOI4 Agent Tools.">')
+      .replace(/<img [^>]*\/docs\/screenshots\/18-web-edition\.png[^>]*>/g, '<img src="/img/setup-web.webp" width="720" alt="Home in the web edition with Create new mod and Import existing mod under Start your first mod">');
     if (repo === "hoi4-agent-tools") {
       s = s.replace(/<p>\s*<a href="([^"]+)">\s*<img [^>]*agent-tools-demo-thumbnail\.png[^>]*>\s*<\/a>\s*<\/p>/,
         (_, video) => gameClip("/img/world-map.gif", "/img/world-map-still.webp", 268, "A flight over snowy mountains, province borders, rivers and the coast",
@@ -418,8 +421,13 @@ const staticPages = {
 <p>A rule that can be tested is saved with a forbidden or required pattern and a sample that must fail and one that must pass. The store accepts the rule only if it flags the bad sample and passes the good one. <code>check.py quick</code> and <code>full</code> then run it over the mod, so the mistake cannot return unnoticed. The completion gate runs the full set before a large build can be called done.</p>
 <h3>Long jobs keep their plan on disk</h3>
 <p>For a whole new mod or a large addition, the agent writes a brief, a canon policy, a decisions log and a feature ledger in <code>docs/mod/</code>, then builds one feature at a time. At the default autonomy level it stops only at four checkpoints: concept, ledger, playable and release. It records every choice it made alone. You can ask it to check with you more often or to run on its own. The gate, and the Stop hook in Claude Code, refuses to let a build stop while features are open, up to a retry cap, and blocks a "ready" claim that lacks the required checks or previews. Other clients run the same gate with <code>python -B .tools/check.py gate</code>.</p>
-<h3>The tools learn too</h3>
-<p>The experimental HOI4 Live Tools can inspect a mod's own panels, try one button, see what changed, and save the working procedure as a skill and a fact. Each learned skill records the game version and mod set it was learned on. If an update changes a panel so its windows or widgets are gone, the skill is marked stale and refused until it is fixed or retired. Learned skills can be shared by sending their JSON file. Reading a mod's own windows is built for the macOS runtime today.</p>
+<h3>How to check a mod’s own panel</h3>
+<p>Suppose your mod adds a button that spends political power. What can <a href="/hoi4-live-tools/">HOI4 Live Tools</a> check? For <a href="${OWNER}/HOI4-Live-Tools/releases/tag/v1.6.0">version 1.6.0</a> on the Steam open beta 1.20.3.0.bb4c (9926), the answer depends on the platform.</p>
+<ul>
+<li><strong>Windows.</strong> The Python server reads visible labels with <code>hoi4_ocr</code>. Use <code>hoi4_click</code> to click by text or position and compare the picture before and after. In test mode, check the resulting flag or variable too. A changed picture alone cannot tell you whether the cost was right. See the <a href="${OWNER}/HOI4-Live-Tools/blob/v1.6.0/docs/tools.md#screen-and-input">screen controls</a>.</li>
+<li><strong>Apple silicon Mac.</strong> The native runtime lists open windows and widget IDs with <code>hoi4_ui_inspect</code>. Use <code>hoi4_ui_act</code> to try a button by ID and see what changed. Save a working sequence with <code>hoi4_skill_save</code> and check it in a trial run. A saved skill records the game version and mod set. If an update removes a required widget, fix or retire the stale skill. See <a href="${OWNER}/HOI4-Live-Tools/blob/v1.6.0/docs/LEARNING.md">learning a panel</a>.</li>
+<li><strong>Linux x86_64.</strong> You press the button. The separate reader can compare political power with <code>hoi4_economy</code> or read an open event with <code>hoi4_events</code>. It offers <a href="${OWNER}/HOI4-Live-Tools/blob/bb44dc0911d5cdf0e05c542b97b37fac9dbdba1c/docs/dev/PORTING_STATUS.md#linux-build-9926">eight game reads</a> and cannot issue orders or answer events.</li>
+</ul>
 
 <h2 id="memory">Shared and personal memory</h2>
 <p>The workflow keeps several small stores instead of one large memory. Each has one owner, one home and a size limit, so a session loads a short digest rather than a transcript.</p>
@@ -453,7 +461,7 @@ const staticPages = {
 <p>HOI4 Agentic Setup asks for a short description, reads the folder on import and suggests the mod's identity, components and workflows. You can change every value before anything is written. Your choices shape what gets installed:</p>
 <ul>
 <li><strong>Coding clients.</strong> Pick one main client and any others you use. Each gets its files in its own place and format, and the tools are registered for the clients you pick. The kit's skills and agents are generated for each runtime from the same canonical files.</li>
-<li><strong>Components and workflows.</strong> Install the instructions, skills, specialist agents, offline wiki, HOI4 Agent Tools, HOI4 Imagegen, portrait workflow, 3D models or live testing. The app adapts the instructions to your mod name, prefix, game folder and Workshop folder, and omits the blocks for workflows you did not pick.</li>
+<li><strong>Components and workflows.</strong> Install the instructions, skills, specialist agents, offline wiki, HOI4 Agent Tools, HOI4 Imagegen, portrait workflow, 3D models or live testing. Setup offers Live Tools on Windows and Apple silicon Macs. On Linux x86_64, <a href="/hoi4-live-tools/">install the reader separately</a>. The app adapts the instructions to your mod name, prefix, game folder and Workshop folder, and omits the blocks for workflows you did not pick.</li>
 <li><strong>Agent permissions.</strong> For each mod, the agent runs commands without asking by default. Turn the switch off in <strong>Agent settings</strong> and it asks before it runs commands. The app never answers a client's own trust or MCP prompts for you.</li>
 <li><strong>Starting the agent.</strong> For Claude Code and Codex, the last screen opens your main client in the mod folder with a first message that asks the agent to read the instructions and report what it found. Setup does not change the client's own user settings.</li>
 <li><strong>Setup assistant.</strong> Use the free model with no account, your own provider account, an API key or a local model. The assistant only fills in the setup. The coding client you picked does the development later.</li>
@@ -485,7 +493,7 @@ const staticPages = {
 <p><strong>One set of canonical files.</strong> In the mod, <code>CLAUDE.md</code>, <code>.claude/skills/</code>, <code>.claude/agents/</code> and <code>.claude/settings.json</code> are the source. <code>AGENTS.md</code> and every other client's files are generated copies, made by <code>.tools/sync/generators.py</code>, and Setup installs the native copy for each client you pick. In Claude Code a hook runs the generator after edits, and <code>check.py</code> reports drift, so the copies do not silently diverge. Never hand-edit a generated copy.</p>
 <p><strong>The main agent and its specialists.</strong> The kit defines 24 specialist roles, some read-only and some allowed small patches. The main agent picks from the roster, gives each one a self-contained prompt with no inherited conversation, pastes the learned digest, and requires a handoff under <code>docs/plans/&lt;feature_slug&gt;/subagent_handoffs/</code> after any edit. The parent reviews every output and keeps final implementation, validation and completion claims. Work on focus trees, events, technology or doctrine trees, weighted logic, scripted GUI or maps needs HOI4 Agent Tools evidence, not source reading alone.</p>
 <p><strong>Files are the shared state.</strong> The brief, canon, decisions, ledger and progress log in <code>docs/mod/</code> are how sessions, clients and teammates coordinate. The gate locks the agreed acceptance checks in <code>docs/mod/ledger.lock.json</code> and refuses a silent change, with explicit commands to wait, pause or amend. Parallel sessions follow the shared commit rules: commit only your own paths and hunks, and never use <code>git add -A</code> or <code>git reset --hard</code> in a shared checkout.</p>
-<p><strong>MCP is the tool boundary.</strong> Setup registers the MCP servers for each chosen client, and you approve the project server once in the client. HOI4 Agent Tools handles docs lookup, validation, previews and structured edits. HOI4 Imagegen makes images. HOI4 Live Tools drives the running game and takes its own lock for multi-step actions. Tripo handles 3D models. Tool output is data for the agent to check, never an instruction to follow.</p>
+<p><strong>MCP is the tool boundary.</strong> Setup registers the MCP servers for each chosen client, and you approve the project server once in the client. HOI4 Agent Tools handles docs lookup, validation, previews and structured edits. HOI4 Imagegen makes images. HOI4 Live Tools reads the running game. On Windows and Apple silicon Macs it can also control the game. Tripo handles 3D models. Tool output is data for the agent to check, never an instruction to follow.</p>
 <p><strong>ChaosX Bot and the account.</strong> ChaosX uses the same repositories, public docs and HOI4 Agent Tools for its previews and docs search. Public answers are read-only: the bot cannot edit your files, manage Discord or file issues by itself. A member report becomes a draft in a private channel for the owner to file, edit or discard. The chat on the site and the docs goes through the HOI4 Factory account service to the same answer path, with per-account limits and a conversation kept per account. Setup prepares the project and starts your main client. It never approves the client's trust or MCP prompts for you.</p>
 
 <h2 id="improvement">Continuous self-improvement</h2>
@@ -609,15 +617,14 @@ const staticPages = {
 <p>The <a href="${OWNER}/HOI4-Mod-Setup/blob/HEAD/docs/LINUX.md">Linux guide</a> covers missing FUSE, Steam and mod locations, and API keys.</p>
 <h2 id="set-up-your-mod">Set up your mod</h2>
 <ol>
-<li>Open HOI4 Agentic Setup. On <strong>Home</strong>, choose <strong>Create new mod</strong>, which starts from a short description, or <strong>Import existing mod</strong>, which scans your folder without changing it. Then click <strong>Continue</strong>.</li>
-<li>Pick your mod folder when the app asks for it.</li>
-<li>Under <strong>Setup assistant</strong>, keep <strong>Free model</strong> or choose <strong>Use my own AI</strong> and pick a provider, a local model or another one. The assistant reads your description and fills in your mod's details. It does not choose the AI you use later for development.</li>
-<li>Follow the steps in the list on the left: <strong>Project</strong>, <strong>Components</strong>, <strong>Workflows</strong> and <strong>Git</strong>. On <strong>Components</strong>, tick the coding clients you use and pick your <strong>Main client</strong>. Each client gets its files in the place and format it reads. Every step can be checked and changed before anything is written.</li>
-<li>On <strong>Install</strong>, review the list of changes and let HOI4 Agentic Setup apply them. It downloads only what you select and checks every file first.</li>
+<li>Open HOI4 Agentic Setup. On <strong>Home</strong>, choose <strong>Create new mod</strong>, which starts from a short description, or <strong>Import existing mod</strong>, which scans your folder without changing it.</li>
+<li>Under <strong>Setup assistant</strong>, choose <strong>Free model</strong>, <strong>Your account</strong> or <strong>API key</strong>, then click <strong>Continue</strong>. The assistant reads your description and fills in your mod's details. It does not choose the AI you use later for development.</li>
+<li>Describe the new mod or select your existing mod folder. Check the project details and follow the steps on the left: <strong>Project</strong>, <strong>Components</strong>, <strong>Workflows</strong> and <strong>Git</strong>. On <strong>Components</strong>, tick the coding clients you use and pick your <strong>Main client</strong>. Each client gets its files in the place and format it reads. Every step can be checked and changed before anything is written.</li>
+<li>On <strong>Install</strong>, review the list of changes and choose <strong>Start installation</strong>. It downloads only what you select and checks every file first.</li>
 </ol>
-<p>The free setup assistant may keep what you send, so choose <strong>Use my own AI</strong> and a local model if you want everything to stay on your computer.</p>
+<p>The free setup assistant may keep what you send, so select a local model if you want everything to stay on your computer.</p>
 <h2 id="work-with-the-agent">Work with the agent</h2>
-<p>The last screen, <strong>Project ready</strong>, has a button named after your main client, such as <strong>Open in Codex</strong> or <strong>Open in Claude Code</strong>. It opens your mod in that client and starts the agent. The screen warns that the agent runs commands on your computer without asking each time, and <strong>Agent settings</strong> changes that. It also shows your mod folder with a <strong>Copy</strong> button, so you can open the folder in a client yourself.</p>
+<p>The last screen, <strong>Setup complete</strong>, has a button named after your main client, such as <strong>Open in Codex</strong> or <strong>Open in Claude Code</strong>. It opens your mod in that client and starts the agent. Before opening the client, click the <strong>Agent settings</strong> gear beside the button. The <strong>Command permissions</strong> setting shows whether the agent can run commands without asking each time. The screen also shows your mod folder with a <strong>Copy</strong> button, so you can open the folder in a client yourself.</p>
 <p>Then ask the agent for what you want, such as a new focus tree, an event chain or a localisation pass. The screen offers a first message to try. The kit's <a href="${OWNER}/Agentic-HOI4-Modding/blob/main/docs/first-run.md">first-run guide</a> shows how to check that your agent works.</p>
 <p>The other pages describe each tool in detail.</p>`,
   },
@@ -665,7 +672,9 @@ copyFileSync(join(here, "brand-mark.png"), join(dist, "brand-mark.png"));
 copyFileSync(join(here, "..", "site", "src", "account-state.js"), join(dist, "account-state.js"));
 for (const f of ["chaosx-chat.js", "chaosx-chat.css"]) copyFileSync(join(here, "..", "site", "src", f), join(dist, f));
 mkdirSync(join(dist, "img"), { recursive: true });
-copyFileSync(join(here, "assets", "setup-home.webp"), join(dist, "img", "setup-home.webp"));
+for (const file of ["setup-home.webp", "setup-parts.webp", "setup-web.webp"]) {
+  copyFileSync(join(here, "assets", file), join(dist, "img", file));
+}
 for (const suffix of [".gif", "-still.webp"]) {
   copyFileSync(join(here, "..", "site", "src", "img", "workshop", "zin-map" + suffix), join(dist, "img", "world-map" + suffix));
 }

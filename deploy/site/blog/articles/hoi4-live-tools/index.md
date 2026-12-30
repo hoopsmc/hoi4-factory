@@ -2,7 +2,7 @@
 title: "HOI4 Live Tools: an agent that tests your mod in the running game"
 short: "Files can pass every check and the game still refuses them. How an agent reads Hearts of Iron IV, presses the keys, checks what happened and reports back."
 date: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-30
 kind: article
 topic: Live Tools
 order: 4
@@ -29,7 +29,7 @@ Somebody has to start the game, look, and read the log after every change. I wro
 
 HOI4 Live Tools is an [MCP](https://modelcontextprotocol.io/) server. MCP is the protocol a coding agent (Claude Code, Codex, Cursor, OpenCode) uses to call tools. With it the agent can read the game while it runs, act through the same mouse and keyboard a player uses, fire events and effects in a testing session, read the logs and write a report. It can also play campaigns from a plan.
 
-Live Tools is experimental. [Version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0) brings the Windows and Apple silicon readers to the same Steam open beta, 1.20.3.0.bb4c (9926).
+Live Tools is experimental. [Version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0) supports Windows, Apple silicon Macs and Linux x86_64 on the same Steam open beta, 1.20.3.0.bb4c (9926).
 
 The [technical map of Live Tools](/blog/how-live-tools-works) follows one focus order through the journal and shows how a test plan and a campaign use the next reading of the game.
 
@@ -45,9 +45,9 @@ Actions on the macOS runtime answer with a receipt: `Verified`, `NotApplied` wit
 
 ::figure src="loop-orders.mp4" alt="The order Take Poland, the game on the map, and a list of orders each marked verified" caption="Orders given and verified in the running game, cut from the trailer of the tool. Base game, test runs on macOS."
 
-For a panel that no typed tool knows, such as one your mod adds, `hoi4_ui_inspect` lists every open window and widget. `hoi4_ui_act` then clicks one by its id and answers with what changed: windows that opened, text that changed, numbers that moved. It refuses before any input if the widget is hidden or greyed out. A click that spends something or cannot be undone needs `confirm_irreversible`.
+On an Apple silicon Mac, for a panel your mod adds, `hoi4_ui_inspect` lists every open window and widget. `hoi4_ui_act` then clicks one by its id and answers with what changed: windows that opened, text that changed, numbers that moved. It refuses before any input if the widget is hidden or greyed out. A click that spends something or cannot be undone needs `confirm_irreversible`.
 
-On Windows the check is weaker. The Python server grabs the screen before and after a click and reports how much changed, overall and near the click, with a picture. An action that knows what to expect fails with that picture when the expectation does not hold.
+On Windows, `hoi4_ocr` reads visible labels and `hoi4_click` can press a button by its text. The Python server grabs the screen before and after a click and reports how much changed, overall and near the click, with a picture. An action that knows what to expect fails with that picture when the expectation does not hold.
 
 ## Where the knowledge comes from
 
@@ -130,7 +130,7 @@ On a Windows test run I can ask whether the right event opened and which flag it
 | --- | --- |
 | Windows x64 | The 1.6.0 installer for the current open beta |
 | Apple silicon Mac | The 1.6.0 installer and the [macOS notes](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/STATUS.md#limits-on-macos) |
-| Linux | Keep the installed version until a reader for build 9926 is available |
+| Linux x86_64 | Follow the [Linux installation steps](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0). Start the native Steam game with `hoi4-live start`. The reader can inspect an event while you choose the answer. |
 
 > [!LIMIT]
 > The native reader checks the game build. If the check fails on Windows, some clock and state tools can still answer from other sources.
@@ -139,7 +139,7 @@ And a passed claim only says that the claim holds. It cannot tell you that your 
 
 ## How to start
 
-With Python 3.9 or newer and an MCP client installed, use the [download for your platform](/downloads#d-live). To move from 1.5.2 to 1.6.0, run the installer again and restart the client. GitHub keeps its Latest link on the older version while Linux waits for its reader.
+With Python 3.9 or newer and an MCP client installed, use the [download for your platform](/downloads#d-live). To move from 1.5.2 to 1.6.0, run the installer again and restart the client. On Linux the release notes supersede the older installation guide inside the ZIP.
 
 Then run `hoi4-live doctor`, which names each missing item and the step that fixes it. To test a mod, set `HOI4_TEST_MODE=1` in the `env` block of the server in your client's settings, restart the client, open your mod and say "Test my mod."
 

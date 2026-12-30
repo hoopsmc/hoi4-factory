@@ -82,7 +82,7 @@ function formatName(n) {
   return '';
 }
 
-function labelFor(name, key) {
+function labelFor(name, key, linuxReader) {
   if (key === 'setup') for (const p of PLATFORMS) if (p.test(name)) return `${p.label} (${p.note})`;
   if (key === 'portraits') {
     if (/\.exe$/i.test(name)) return 'Windows installer wizard (exe)';
@@ -95,8 +95,8 @@ function labelFor(name, key) {
   const plat = platformName(name);
   const fmt = formatName(name);
   if (key === 'live' && name === 'install.ps1') return 'Windows installer (PowerShell)';
-  if (key === 'live' && name === 'install.sh') return 'macOS Apple silicon installer (shell)';
-  if (key === 'live' && /\.zip$/i.test(name)) return 'Windows and Apple silicon Macs, installer package (zip)';
+  if (key === 'live' && name === 'install.sh') return linuxReader ? 'Apple silicon Macs and Linux x86_64 (shell)' : 'macOS Apple silicon installer (shell)';
+  if (key === 'live' && /\.zip$/i.test(name)) return 'Manual installation package (zip)';
   if (key === 'tools' && /\.tgz$/i.test(name)) return 'npm package (tgz)';
   if (key === 'kit' && /\.zip$/i.test(name)) return 'Kit with skills, specialist agents and wiki (zip)';
   if (plat) return fmt ? `${plat} (${fmt})` : plat;
@@ -174,15 +174,17 @@ function filesHtml(key) {
   const r = releases[key];
   if (r && r.none) return `<p class="note allfiles"><a href="https://github.com/${OWNER}/${REPOS[key]}">View the repository on GitHub</a>.</p>`;
   const assets = visibleAssets(r).filter((a) => !(key === 'live' && (/native/i.test(a.name) || a.name === 'install.py')));
-  const linuxPending = key === 'live' && r && !r.assets.some(a => a.name.endsWith('-linux-x86_64.tar.gz'));
-  const linuxNote = linuxPending ? '<p class="note">On Linux, keep your current installation until the Linux reader is available.</p>' : '';
+  const linuxReader = key === 'live' && r?.assets.some(a => a.name === `hoi4-live-native-${r.tag.slice(1)}-linux-x86_64.tar.gz`);
+  const linuxNote = key !== 'live' || !r ? '' : linuxReader
+    ? `<p class="note">Linux x86_64 has a separate reader. Follow the <a href="${esc(latestHref(key))}">Linux release notes</a> and start the native Steam game with <code>hoi4-live start</code>. You control the game while your agent reads it.</p>`
+    : '<p class="note">On Linux, keep your current installation until the Linux reader is available.</p>';
   const all = linuxNote + `<p class="note allfiles"><a href="${esc(latestHref(key))}">All release files on GitHub</a>.</p>`;
   if (!assets.length) {
     return all;
   }
   const rank = (n) => { const i = ['Windows', 'macOS Apple', 'macOS Intel', 'Linux x64', 'Linux ARM'].findIndex((p) => platformName(n).startsWith(p)); return i < 0 ? 9 : i; };
   const rows = [...assets].sort((a, b) => rank(a.name) - rank(b.name)).map((a) => {
-    const label = labelFor(a.name, key);
+    const label = labelFor(a.name, key, linuxReader);
     return `<tr><td class="f-name">${esc(label)}</td><td class="f-size">${size(a.size)}</td><td class="f-link"><a href="${esc(a.url)}" aria-label="Download ${esc(label)}">Download</a></td></tr>`;
   }).join('');
   return `<div class="tablewrap"><table class="files" aria-label="Files of the latest ${esc(key)} release"><thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col"><span>Link</span></th></tr></thead><tbody>${rows}</tbody></table></div>${all}`;
