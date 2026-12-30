@@ -12,7 +12,11 @@ Create a Hearts of Iron IV mod in [Setup for the browser](https://hoi4factory.ap
 
 [![Selecting Super Events and adding a second coding client in the browser edition of Setup](https://hoi4factory.app/img/workshop/parts.gif)](https://hoi4factory.app/blog/hoi4-agentic-setup/parts.mp4)
 
-[Watch the Setup walkthrough](https://hoi4factory.app/blog/hoi4-agentic-setup/parts.mp4). The recording shortens the waits and highlights the pointer.
+The clip shows how to add Super Events and a second coding client. It shortens the waits and highlights the pointer.
+
+<p align="center">
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Join the HOI4 Factory Discord"></a>
+</p>
 
 ## HOI4 Factory tools
 
