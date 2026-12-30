@@ -1,0 +1,970 @@
+[
+  {
+    "slug": "lore-aoaz",
+    "title": "Aoaz",
+    "category": "Places",
+    "summary": "Aoaz stretches from the black north to the warm archipelagos. Its mountains divide the great forests from the Middle Lands, and the Rift cuts off the eastern empires.",
+    "body": "### Crossing the continent\n\nBegin at [Parim](/wiki/zin/lore-parim) on the Great Lake. To the east the road climbs to the [Wall](/wiki/zin/lore-great-wall), then descends towards the forests. A second crossing, this time by ship through the [Narrows](/wiki/zin/lore-rift-sea), brings a traveller to the eastern shores. In the other direction the harbours of the Huno coast face the settlements of the West. The sea between them once carried settlers and now carries tariffs, grain and competing claims.\n\n### The shape of the continent · Chronicle tradition\n\nAoaz is a continent of thirteen lands, with the [Middle Lands](/wiki/zin/lore-middle-lands) at its heart. They are the [Cold Lands](/wiki/zin/lore-cold-lands), the [West Lands](/wiki/zin/lore-west-lands), [Maelwen’s Isles](/wiki/zin/lore-tritons-islands), the [North Lands](/wiki/zin/lore-north-lands), the [Dark Lands](/wiki/zin/lore-dark-lands), the Middle Lands with [Aenor Isle](/wiki/zin/lore-aenor-isle) off their west coast, the [Magical Lands](/wiki/zin/lore-magical-lands), [Umbravel](/wiki/zin/lore-umbravel), the East Lands, the South Lands, the Ember Lands, the Islands of the South and the Lands of the Sun. The north is cold and the south hot, and no land lies on a burning middle of the world: the further south a traveller goes, the hotter it grows, until the heat becomes the fire of the lands beyond every chart.\n\nThe far west and north of the Cold Lands and the far east beyond the East Lands run off the edge of every chart, and no chronicle tells what lies beyond them. South of the South Lands and the Ember Lands lie the lands of eternal suffering, barren and hot as a sea of lava, where most devils and many demonic creatures live. They are known by name and by a red glow on the southern sky on still nights, and no traveller’s chart shows them. A wide sea parts the West Lands from the Middle Lands, wider than the old charts draw it, and it has kept the West’s quarrels with Aenor alive for three ages.\n\nAbout three hundred million people live in Aoaz, most of them men. The East Lands hold more of them than any other land, nearly two in every three, but divided among many empires and kingdoms. Aenor, with some forty-six million, is the most populous realm of men west of the Rift Sea, and Parim, its seat, is the largest city of men on that side of the water. The north is thin, and the further north, the fewer: the whole of the Cold Lands holds about two million, and the Dead Lands of Umbravel hold almost no living soul.\n\nThe lands differ as much in their age as in their climate. The Middle Lands live in walled towns under guild halls and river tolls, the North in brick sea-halls, the West in settler towns beside the standing stones of the native clans. The Cold Lands and the Dark Lands keep timber halls and hill-forts. The East keeps canal cities, desert wells and hill communes far older in their ways than Aenor. The islands of the south and the elven lands keep customs that no age of men has changed. No land of Aoaz knows gunpowder.\n\nThe Middle Lands have known peace for more than seventeen centuries, since Elzon’s death, and the realms of men remember the Fourth Age as the longest good time the world has had. At its edges the peace was never whole. In 4A 1748 four wars are fought at once, in the West, the Cold Lands, the Dark Lands and the East, and in the south Mirolon’s warnings about the Ember Lands go unheeded.\n\n### See also\n\n[The Ages of Aoaz](/wiki/zin/lore-ages) · [The East Lands](/wiki/zin/lore-east-lands) · [The Lands of the Sun](/wiki/zin/lore-lands-of-sun) · [The Crowns of Aoaz](/wiki/zin/lore-great-powers)",
+    "related": [
+      "lore-ages",
+      "lore-middle-lands",
+      "lore-magical-lands",
+      "lore-east-lands",
+      "lore-lands-of-sun",
+      "lore-great-powers"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/world.webp",
+    "alt": "Aenor and neighbouring realms around the sea, with mountain ridges to the east",
+    "caption": "The Middle Lands of Aoaz on the political map."
+  },
+  {
+    "slug": "lore-middle-lands",
+    "title": "The Middle Lands",
+    "category": "Places",
+    "summary": "The Great Lake and its roads join the old crowns of Aenor to independent neighbours in the forests and hills.",
+    "body": "### Lake, Vale and Weald · Chronicle tradition\n\nThe Middle Lands are the round, rich land at the centre of Aoaz, between the wide Crown Sea on the west and the [Great Wall of Aenor](/wiki/zin/lore-great-wall) on the east. The Wall is no built wall but an enormous range of mountains, dwarf lands, through which one wheel road climbs to the Wall Gates. The west coast is low and green, salt meadow, dune and river mouth. The north coast is wet and forested. The south coast opens warm on the Nesmael. The Great Lake lies in the middle of the land, with [Parim](/wiki/zin/lore-parim) on the bluff above its north shore and Safeton at its mouth on the sea.\n\nThe land is temperate and fertile, with wet westerly winters and long warm summers. The black soil of the Vale gives two barley harvests in good years, and the lake shores, the Novez Fields and the Huno coast are the richest farmland of men in Aoaz. About sixty million people live here, crowded along the lake, the Vale, the Huno plain and the Novez Fields, and thin on the downs and under the Wall. Their ways are those of a late and settled age: walled towns, guild halls, river tolls and many small lordships under one great crown.\n\nAenor holds most of the land: forty-six million people, the greatest realm of men west of the Rift. It is a union, not a people. Under its crown stand the old crowns that knelt beneath [Aen](/wiki/zin/lore-aen)’s cloak, each with its own law, speech and house: [Leimon](/wiki/zin/lore-leimon-crown) of the upper Vale, [Arcedor](/wiki/zin/lore-arcedor-crown) of the western uplands, [Merandor](/wiki/zin/lore-merandor-crown) of the Huno coast, [Eronola](/wiki/zin/lore-eronola-crown) of the white hills, [Avenora](/wiki/zin/lore-avenora-crown) of the Novez lands and [Torenor](/wiki/zin/lore-torenor-crown) under the Wall. Parim is no crown’s: Aen built it on ground no crown held. Aenor Isle is the crown’s own land, and within Eronola’s old hills lies Lororotume, where the white city of Dardan stood, a waste since the battle that banished Volgan.\n\nAround Aenor stand realms that were never its own. Selen’s rangers keep the Weald and the Oath-Oak, the felt riders of Konori and Hunhun keep the downs, Herez keeps the South Pass, Safeton the lake’s mouth, and Freshon, Pazoma, Noleksun and Tezmona their springs, guilds, towns and dragon-watch. The peoples who are not men are members of the Oath of Parim and not its subjects: the giants of Hirolon, the ents of Kilinti, the walking tree people of Baelimor in the Aenor Forest, the dwarves of the Wall’s face and crest, the gnomes of Olodor and two elven houses that stayed in the west.\n\nOthers keep outside the Oath. The Veiled of Corduma, heirs of the drowned Low Country, keep the soured Cursed Lands and their grudge against Aen’s union. The goblins of Burrikkrit sell their under-roads through the Wall. Orc bands that Elzon left unpaid hold Skurmoroth, and King Smash, a troll who walked out of the Troll Forest rather than stand as stone, keeps Krokkum, a ring of mountains where he lets nobody in. In the north the Bloody Forest is ruled by nobody: Zol’s beasts den there, and on the nights they come out they eat every soul in a village.\n\nThe Middle Lands are the heart of the ages. Here Aen won the War of Men and made the first kingdom of all men. Here Volgan destroyed Parim and was broken at Dardan. Here Elzon ruled for twelve centuries. Here a restored king raised the remade crown. In 4A 1748 Aenor is whole and great, the Golden Court of King Edranel shines over the lake, and the Oath it leads keeps the peace. Its old crowns remember what they were, and they are waiting.\n\n### See also\n\n[Selen](/wiki/zin/lore-selen) · [The Folk of the Middle Lands](/wiki/zin/lore-folk-of-middle-lands)",
+    "related": [
+      "lore-parim",
+      "lore-selen",
+      "lore-great-wall",
+      "lore-folk-of-middle-lands"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-middle-lands.png",
+    "alt": "Wooded islands and farmland surround a broad stretch of sunlit water.",
+    "caption": "The Great Lake at the heart of the Middle Lands."
+  },
+  {
+    "slug": "lore-aenor-isle",
+    "title": "Aenor Isle",
+    "category": "Places",
+    "summary": "The island once called Suvaira gave Aenor its first king. The island houses preserve laws that predate his victory.",
+    "body": "### The island of the winds · Chronicle tradition\n\nAenor Isle lies off the west coast of the [Middle Lands](/wiki/zin/lore-middle-lands) across the Inner Seas and is counted a part of them. Its name is Aenoro, [Aen](/wiki/zin/lore-aen)’s isle. Before he was born there it was called Suvaira, the isle of the winds, and its seat keeps that name. It is fertile and maritime, a green isle of harbours and high ground, with about a million and a half people. The crown of Aenor holds it directly under a Warden of the Isle, and its Isle Houses keep their own tide-law beneath him.\n\nThe five Isle Houses are the Water clan of the Low Country, the land the sea took long before Aen, and they say their eldest woman steered the last boat through the Night of the Sea. They are ruled by their eldest women, who choose the speaker of their tide-moot as she holds her house’s steering-oar at the turn of the tide, and they give their dead to the tide. On the high ground stand the tide-chambers, rock-cut halls that flood at every high water. The Houses keep their law without knowing why they keep it.\n\nAen was born on the isle. The Isle Houses say he was born in the tide-moot’s hall to a woman of the eldest house, on a night when a storm went still over the harbour, and that her name is a thing the house keeps to itself. The temples of the Twelve say only that he came into the world under the gods’ eyes. The isle kept a shrine of the Twelve on its western headland, older than the Houses’ landing, and the boy was given to it to be taught. [Parim](/wiki/zin/lore-parim)’s chroniclers, who wrote three centuries later, give him no birth at all and begin with his landing on the mainland.\n\nHe left from here with a handful of isle ships, and the isle believes he came back at the end. Parim’s chronicle says Aen died in his hall on the bluff and was laid in a tomb cut into the cliff under the lake. The Isle Houses say he sailed home to Suvaira one autumn, walked up to the shrine on the western headland and was not seen again. [Volgan](/wiki/zin/lore-volgan) razed the cliff-tomb with the rest of Parim, so no grave can settle it, and the headland shrine still keeps a lamp for him.\n\nWest of the isle the sea lies shallow, and the fishers’ nets bring up field-walls and quern-stones from the banks. The near sea along the Huno coast, from the isle to [Selen](/wiki/zin/lore-selen)’s point, is called the Sea of Aenor, and the isle’s pilots have guided the crown’s ships through it since the first royal fleet was built in the Huno yards. The isle speaks the coast speech of Huno with words of the Low Country in it.\n\n### The first harbour · Campaign story\n\nLittle square sails hang from the quay on the anniversary of the first voyage. The story island children hear gives pride of place to the grandmothers who fed the hungry sailors when they landed.\n\n### See also\n\n[The Low Country and the Drowned Fields](/wiki/zin/lore-low-country)",
+    "related": [
+      "lore-aen",
+      "lore-low-country"
+    ],
+    "updated": "2026-12-30",
+    "aliases": [
+      "Suvaira",
+      "Aenoro"
+    ],
+    "image": "/img/wiki/zin/lore-aenor-isle.png",
+    "alt": "A ruined arch overlooks a small harbour on a rocky island.",
+    "caption": "The Chronicle shows the sheltered landing on the Isle of Aenor."
+  },
+  {
+    "slug": "lore-cold-lands",
+    "title": "The Cold Lands",
+    "category": "Places",
+    "summary": "The Fandan valley, the frozen interior and the coastal shelves support different ways of surviving the Long Dark.",
+    "body": "### Across the frozen interior · Chronicle tradition\n\nThe Cold Lands are the largest landmass of Aoaz, and they run off every chart to the west and the north into lands nobody has fixed. The charts show only their southern and eastern part, where people can live. Ice lies in the north and west, and cold forest, moor and tundra in the south. Three great ranges break a white plain: the Icy Mountains sheathed in ice down the west coast, the Cold Mountains across the middle, the highest of the north, and the Coldor Mountains along the south, whose deep valleys hold hot springs. Between them lie the Frozen Lands, a snow plain where nothing grows.\n\nThe great river of the south is the [Long Ice](/wiki/zin/lore-long-ice), a broad water that freezes from the first deep frost to the thaw. When it freezes, yeti, other creatures of the north and northern men cross it into the south, and so the southern realms keep forts along its south bank. Many bridges, dams and roads cross it, guarded and seldom raided except when the ice comes. The year has two halves, the Long Dark and the Long Light, and on the night between them every hearth is relit from the clan fire. Almost no grain ripens. The land lives by iron, timber, furs, seal, whale fat and reindeer.\n\nAbout two million people live here: the men of the Winter Crown in the Fandan valley, the ice clans of the moors and coasts, the march folk of Melkgard, the reindeer clans of the north-east, the seafarers of Vindael and the harbour folk of Poloto. Among them live goblins in the warm valleys, dwarf goblins in the iron lowland, sea orcs on the north coast, the yeti of the southern shelf, the ice giants of the Nivaros Heights and a few ice trolls.\n\nIn 4A 850 Coldor’s kings brought the interior under one crown, first worn by a king of the Fandan line, and swore the Kept Fire with Horidor, the clan that keeps the Neck Road south. Melkgard, the march of the Ormolak valley, refused. Coldor’s bread is bought from the south, and since about 4A 1200 the south has paid for it partly in people: under the Exile Compact the realms of the south send their condemned north, and the Winter Crown keeps them in holds in the Frozen Lands as the Given. The crown rules by the granary.\n\nMelkgard took in the Given who ran from the holds, and a third of its people are runaways and their children. In 4A 1747 the Given of three holds ran to the march, and the Frost Moot voided Melkgard’s oath. On the first day of 4A 1748 Coldor and Horidor are at war with Melkgard, and the rest of the north watches to see which way the bread will go.\n\nFar in the north-west, some days inland from the coast, the Yeldenne Heights close a high valley, the Vale of Yeldenne, with a small town in it and a castle above it. The Silent Road leads from the town up to the castle, and nobody walks it to the end. The clans say the castle is the hall of [Horos](/wiki/zin/lore-horos) and that it has stood through the ages, who built it, no chronicle tells. When southern scholars came asking in Arnhavn about a castle in the ice, the clans sent them away.\n\n### Before the harbours close · Campaign story\n\nLanterns let crews load the last pelts while the harbours remain free of ice. Western buyers who paid in advance have the first choice. A month’s early departure of seabirds can change another market almost as quickly. Villages begin stacking wood against the winter.\n\n### See also\n\n[The Cold Lands Through the Ages](/wiki/zin/lore-history-cold-lands) · [The Folk of the Cold Lands](/wiki/zin/lore-folk-of-cold-lands)",
+    "related": [
+      "lore-history-cold-lands",
+      "lore-folk-of-cold-lands",
+      "lore-long-ice"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-cold-lands.png",
+    "alt": "A line of covered wagons crosses an icy plain between snowy ridges.",
+    "caption": "A winter journey across the Cold Lands."
+  },
+  {
+    "slug": "lore-west-lands",
+    "title": "The West Lands",
+    "category": "Places",
+    "summary": "River settlements and clan territories meet along a frontier left by Aenor’s expansion and retreat.",
+    "body": "### The divided West · Chronicle tradition\n\nThe West Lands hang south from the [Cold Lands](/wiki/zin/lore-cold-lands) like a broad leaf from its stalk. The stalk is the neck, a belt of high forest and hill where the Neck Road crosses the Neridor Gap from the north. Below it the chalk downs of Gunwyn roll open to the north-west sea, the hilly finger of the Erg points into the sea, and the Grey River runs from east to west, the first great water of the West and its oldest frontier. South of the river the land breaks into hills, plain and the valley of the Kulolo, and it ends in the two long peninsulas of Kradlon and Varnondor, with Corogon between them.\n\nAbout eleven million people live in the West, thinly beside Aenor. Two in three are of settler descent, some three in ten are native, and the rest are dwarves and small folk. The settlers hold the warm south, the river valleys and the coasts. They speak Outland Common, the Common tongue of Aenor worn by distance into its own accents, and keep Vale law and the Twelve. The natives hold the cold downs of the north, the western hills and pockets of fen and forest in the south. They speak Gunwynic and keep the standing stones, the oath-law and the Lawspeakers.\n\nThe West had peoples and kingdoms before Aenor’s ships came. Other clans came down the coast by boat. In the warm south-west lived the olive folk, who fed the newcomers and married them, and beyond them much of the south was forest, fen and grass with nobody in it. By the time [Aen](/wiki/zin/lore-aen)’s charts reached the West the clans had built three kingdoms of their own: a river kingdom of the Kulolo, sea-clans on the capes and a hill kingdom at Kradlon’s tip.\n\nIn 1A 640 the [Western Settlements](/wiki/zin/lore-western-settlements) sailed from the Huno coast and the Novez lands, and Aenor founded Corogon as the crown’s own city on an empty peninsula. Eighty years of Settler Wars followed. The river kingdom fell, the capes were taken one by one, and the downs clans held the Grey River and were never conquered. The settlers brought the heavy plough, the mill, the walled town and the paved road, and large parts of the West are peopled to this day by their descendants. At Aenor’s height six Wardenries sent from [Parim](/wiki/zin/lore-parim) governed most of the West.\n\nAenor lost the West in three waves. The western dominions fell away under the weight of [Volgan](/wiki/zin/lore-volgan)’s war, and [Edran](/wiki/zin/lore-edran)’s Charter set them free to fight under their own banners. In the [Second Age](/wiki/zin/lore-second-age) the southern settler kingdoms swore the [Kin-Oath](/wiki/zin/lore-kin-oath) with Aenor, and it died when Parim closed its ports in the plague of 2A 1012. In the West a door shut on kin is still a Parim door. When [Elzon](/wiki/zin/lore-elzon) took Aenor, the western kings refused the summons, and after that no western realm owed Aenor anything. Only Corogon never broke its oath, and it kept a seat empty in its council for the king that did not exist.\n\nFrom 4A 1702 Gunwyn of the downs and Girdon of the fords fought for fifty years over a stone pulled from the line of the Grey Ford, and in 4A 1745 they swore a truce of three winters at the ford-stone, each giving a hostage of royal blood. On the morning the truce was to be renewed, Gunwyn’s hostage was found drowned below the ford. Gunwyn calls it murder and Girdon calls it the river, and nobody knows. On the first day of 4A 1748 the moot has broken up, the stone has not been laid back, and the West’s oldest line is at war again.\n\n### A peace for hire · Campaign story\n\nBuldor captains learn that a merchant who pays for an escort wants his wagon wheels delivered intact. The smiths of Kradlon make their case against iron tariffs by falling silent. When the forges stop for a week the whole city hears the difference.\n\n### See also\n\n[Settlers and Natives](/wiki/zin/lore-settlers-and-natives) · [The War of the Pulled Stone](/wiki/zin/lore-pulled-stone-war)",
+    "related": [
+      "lore-western-settlements",
+      "lore-settlers-and-natives",
+      "lore-pulled-stone-war"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-west-lands.png",
+    "alt": "Bridges connect settlements below castles on green hills.",
+    "caption": "The rivers and hill forts of the West Lands."
+  },
+  {
+    "slug": "lore-tritons-islands",
+    "title": "Maelwen’s Isles",
+    "category": "Places",
+    "summary": "Charts, reefs and sheltered harbours shape the history of the islands off the western routes.",
+    "body": "### The chart houses and the sea · Chronicle tradition\n\nMaelwen’s Isles are three arcs of windy islands round the Pupor, an inner sea west of the [West Lands](/wiki/zin/lore-west-lands). They are named for [Maelwen](/wiki/zin/lore-maelwen), the New God of fair weather and safe waters: every harbour keeps a sea-chapel of his on its skerry, no ship is launched without his name, and Aenor’s chart-makers wrote the arcs as the isles where Maelwen is sworn. The islanders call their own world the Roads and themselves Maelwen’s folk. The isles are mild, wet and windy, and about a million people live on their inner shores and in their harbours.\n\nThe people of Maelwen’s Isles are known to the mainland as pilots and chart-makers. Their words for reef, strait, cape and tide are older than any chart. They live by fish, kelp and sheep, by charts and pilots hired to every crown, by freight, by ransom and raiding and by what the gales throw ashore. Grain and iron come from the West. The isles pay with fish, charts and pilots. Their halls are turf halls and stone brochs beside the chart-house and the guild ledger.\n\nAt sea it was greater than Aenor ever was. Its fleets carried the supply of [Edran](/wiki/zin/lore-edran)’s [Grand Alliance](/wiki/zin/lore-grand-alliance), and island ships carried food, weapons and wounded to [Dardan](/wiki/zin/lore-field-of-dardan) where roads could not.\n\nWhen the isles understood, they closed the Roads, and ships that tried to leave were burned at the harbour mouth by their own kin, who gave that order is not recorded, and every chart-house says it was another.\n\nThe league broke into chart-houses, a sea-king and corsairs, and each keeps one piece of the dead league that none can use alone. The chart-houses of Adel, Pollos, Raerby, Fineger and Seitai sell their charts to every crown and keep the Sealed Chart on dues, wreck-shares and the protection of pilots. Nondondor’s kings wear a crown twisted from an anchor cable, because the first of them had no gold. The corsairs of Santon and Benan take every crown’s pay and are hunted by all, and the wreck-lords of Surla keep what the storms bring to their shores.\n\nThe harpies of Iskaklevo nest on the north isle, and the drowned dead keep the Cursed Square. The islanders do not agree whether the [Grey Breath](/wiki/zin/lore-grey-breath) still waits in its wrecks. In 4A 1748 the isles are at peace among themselves in the way they always are: the banks disputed, the corsairs paid and hunted at once, the charts for sale. Every western court that thinks of crossing the Crown Sea will need island pilots, and every chart-house knows it.\n\n### Justice on the quay · Campaign story\n\nA condemned captain at Adel claims he missed a toll written in a script nobody could read. The crowd cannot decide whether it has seen justice done. Another harbour tale begins with a bell sounding in an empty tower. The official blames the wind. His apprentice asks for another place to sleep.\n\n### See also\n\n[Lusticos and the Chart Hall](/wiki/zin/lore-lusticos) · [Maelwen’s Folk](/wiki/zin/lore-maelwens-folk) · [The Sea-Roads and the Cursed Square](/wiki/zin/lore-sea-roads)",
+    "related": [
+      "lore-lusticos",
+      "lore-maelwens-folk",
+      "lore-sea-roads"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-tritons-islands.png",
+    "alt": "Rings of jagged rock surround a small island and a beacon.",
+    "caption": "A view of the reefs around Maelwen’s Isles."
+  },
+  {
+    "slug": "lore-north-lands",
+    "title": "The North Lands",
+    "category": "Places",
+    "summary": "The narrow water that divides the North from Aenor has served in turn as a trade route, a refuge and a line of defence.",
+    "body": "### Along the strait · Chronicle tradition\n\nThe North Lands are one great island north of the [Middle Lands](/wiki/zin/lore-middle-lands) across the Narrow Strait. The snow country of Eilaar lies in the west behind the Loron Mountains. The High Mountains in the middle are dwarf lands. The Wely and Fair Mountains ring an inland lake, the Evian Sea, with walled lake towns round it. The Eekedor Vale in the east is the island’s grain plain, and the cape of R’en reaches south to the strait’s narrowest point. West of the island lies Londolo, the Sea of the Great Leviathan, the open northern sea.\n\nThe island is cool and maritime, with snow in the west and the mountains and the longest summer in the Eekedor Vale. The strait is its wealth: every ship through the Narrow Strait pays Lerendor’s dues. About three and a half million people live here, most of them [Leren](/wiki/zin/lore-the-leren) of the strait shore and the Vale, with the Pine Crowns’ folk of the lakes and hills, the snow-country Leren of Eilaar, dwarves in the mountains and the dwarf goblins of the southern hills, a people of their own. Their towns are brick sea-halls with stepped gables, counting houses and temples of the Twelve under green copper roofs.\n\nThe North was Aenor’s ally and never its subject. Leren and Aenoran ships charted the strait together in the [First Age](/wiki/zin/lore-first-age), and the capital rose at the mouth of the Leren. In the middle of the age the crown of Lerendor was raised in the likeness of Aenor’s. In [Volgan](/wiki/zin/lore-volgan)’s war the dwarves let the sea into their road under the strait, and the hold at its northern end sealed its Sea-Door. In the [Second Age](/wiki/zin/lore-second-age) raiders crossed from the [Dark Lands](/wiki/zin/lore-dark-lands) and the free crowns built hill-forts. In the Third the Narrow Strait was the border of [Elzon’s Order](/wiki/zin/lore-elzons-order), and Leren fleets carried refugees north and raided the occupied coast. The North stayed free.\n\nIn 4A 411 a marriage joined the royal houses of the strait and the north, and the Leren crowns were one kingdom for twelve centuries. In 4A 512 the [Treaty of the Narrow Strait](/wiki/zin/lore-narrow-strait) bound the North to defend Aenor in war. The union broke in the Sundering of 4A 1698 to 1700: the Mast Levy, the White King of Eilaar, the Winter of Closed Passes and the peace made in the Loron passes. Since the toll quarrel of 4A 1716, when Lerendor’s envoys were humiliated in [Parim](/wiki/zin/lore-parim), the Leren court has doubted the treaty.\n\nLerendor is the strongest crown of the island and keeps the strait, with Eekedor of the grain plain beside it. Eilaar’s White King holds the snow country, Silgour wears a double crown forged of silver and gold, and the smaller crowns, Tolvael, Tolhon, Mina, Molot, Heodwa and R’en, look to Lerendor or to Parim as it suits them. On the Etonia ridge above R’en lives a noble house that bought its people’s lives from a demon lord, pact by pact, in the plagues of the Second Age. The peasants call it the blood house.\n\nLeren fishers have wintered on the black isles beyond the outer skerries since 4A 230 and keep open the rings of the dead they find there. In 4A 1748 the island is at peace, the Treaty of the Narrow Strait is in force and doubted, the White King and Lerendor are cold to each other, and the fishers tell of black hulls among the isles, which nobody in a court believes.\n\n### The paperwork of the strait · Campaign story\n\nMolot receives nearly identical requests from Sonargur and Parim. Its seal-keeper composes matching replies and then has to sort out the seals. At R’en the keeper of the gateway toll has a different way of recording cross-strait agreement. His list of complaints from both shores has outgrown the schedule of dues.\n\n### See also\n\n[The North Lands Through the Ages](/wiki/zin/lore-history-north-lands) · [Lorvik](/wiki/zin/lore-lorvik)",
+    "related": [
+      "lore-history-north-lands",
+      "lore-lorvik",
+      "lore-narrow-strait"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-north-lands.png",
+    "alt": "Ships with green sails pass between high cliffs guarded by forts.",
+    "caption": "A fleet in the narrow waters between the North and Aenor."
+  },
+  {
+    "slug": "lore-dark-lands",
+    "title": "The Dark Lands",
+    "category": "Places",
+    "summary": "A traveller through the Dark Lands crosses roads disputed by garrisons, free holds and the old kings of men.",
+    "body": "### The contested roads · Chronicle tradition\n\nThe Dark Lands are two dark arms of forest, ridge and volcano round an inner sea, the Sea of Darkness, between the [North Lands](/wiki/zin/lore-north-lands) and the [Middle Lands](/wiki/zin/lore-middle-lands). The northern arm is Dondor’s plain and forest, with the harbours of Blackton on its eastern slope. The western arm is Goldoroth’s, with the smoking cone of the Goldoroth Volcano and the one pass through its mountains, the Dark Gate. Between them run the black ridges called the Darks. North of the land lies Dulundur, the Dark Sea, and to the south the Sea of Death. The land is temperate, wet and foggy, and the volcano’s ash keeps the sun weak, which suits orcs and goblins, whom strong sun tires.\n\nAbout two and three-quarter million people live here. The men of Dondor live in timber hill-forts behind palisades and keep an iron bar at every hearth. The men of Blackton keep the eastern harbours. The men of Goldoroth keep the old court and its black stone halls of the [First Age](/wiki/zin/lore-first-age), whose carved lintels nobody has dared to change. Orcs are the most numerous people of the land: the Volcano Clans sworn to Goldoroth, the Iron Clans and the wild holds of the middle hills, and the sea orcs of Belonton’s isles. Goblins, ogres, giants behind their cairns, forest trolls and a few demons with their thralls live beside them.\n\nMen ruled the Dark Lands once. Early in the First Age Kerath, a First Man of another line than [Aen](/wiki/zin/lore-aen)’s, crossed the Southern Dark Strait as lord of the land’s men and Aen’s ally, and made them a kingdom of his own. Aen’s heirs kept soldiers on the Dondor plain and paid them in iron bars, and when the ships from Aenor stopped, about 1A 352, the captains divided the last pay-chest among the hearths, one bar each, and swore to hold the plain as if relief were coming. [Volgan](/wiki/zin/lore-volgan) later opened dealings with the land’s powers, and at [Dardan](/wiki/zin/lore-field-of-dardan) Dark Lands soldiers fought on both sides.\n\nEarly in the [Second Age](/wiki/zin/lore-second-age) the king sailed north over the Dark Sea to ask Death for his sons, and he came back taken by [Zol](/wiki/zin/lore-zol)’s shadow. The garrison of the plain refused him, and Dondor and Goldoroth parted. He has been king of Goldoroth ever since, and he does not die. In the [Third Age](/wiki/zin/lore-third-age) Elzon leaned on orc and goblin levies, and the Buried Wars of 3A 431 to 690 between his garrisons and the free holds wore his strength down. Many of today’s holds were born of those years: orcs who broke their chains in the fens, rowers who broke the shackles of the galleys, goblins who lit sulphur fires to keep the recruiters away.\n\nThe Dark Lands were never one realm, and none of their peoples is Volgan’s by nature. In the Fourth Age the great invasions ceased. The Volcano Clans came into the volcano lands and found it under the king, and they keep their own moot and pay him the Iron Yoke. About 4A 1600 Dondor and the sea orcs of Belonton swore the Hearth-Iron, a league of the hearth bars, and Blackton joined it. The free holds keep laws of their own: a road-peace in a gorge, a winter rule that gives the moor to whoever stays through a winter, a meat-moot of the ogres’ caves.\n\nIn 4A 1746 and 1747 the Fire-Mountain smoked black, and the king’s heralds came down to demand the iron bars of the hearths. The moot of the Hearth-Iron refused them. On the first day of 4A 1748 the War of the Hearth-Iron has begun between Goldoroth and the league, and the free holds of the hills are choosing whom to sell their spears to.\n\n### Visitors to the border · Campaign story\n\nForty missing cattle and a burned barn are enough for two courts to begin keeping careful records. A second border tale concerns a visitor from the Ember Lands whose mules carry wine, salt and iron. He is prepared to discuss almost anyone except the person who sent him.\n\n### See also\n\n[The Dark Lands Through the Ages](/wiki/zin/lore-history-dark-lands) · [Holds of the Dark Lands](/wiki/zin/lore-cities-dark-lands) · [The War of the Hearth-Iron](/wiki/zin/lore-hearth-iron-war)",
+    "related": [
+      "lore-history-dark-lands",
+      "lore-cities-dark-lands",
+      "lore-hearth-iron-war"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-dark-lands.png",
+    "alt": "Waves break against a rocky headland below a fortress.",
+    "caption": "A coastal stronghold in the Dark Lands."
+  },
+  {
+    "slug": "lore-magical-lands",
+    "title": "The Magical Lands",
+    "category": "Places",
+    "summary": "The Great Wall shelters a country of elven forests, mountain roads and communities descended from an occupying army.",
+    "body": "### The eastern face of the Wall · Chronicle tradition\n\nThe Magical Lands lie east of the [Middle Lands](/wiki/zin/lore-middle-lands) on the same landmass, behind the [Great Wall of Aenor](/wiki/zin/lore-great-wall), and a long sea, the [Rift Sea](/wiki/zin/lore-rift-sea), parts them from the [East Lands](/wiki/zin/lore-east-lands). From west to east they run in bands: the Wall, the high plateau of Kingson inside the Wall’s thinner outer range, the snow ridges of the Magic Mountains, the basin of the Magical Forest and the fungal coast of the Mushroom Forest. North of the forest the land climbs to Herrodon and the lakelands of Andos Enda. South of it, it falls through the Zilin Hills to the Lake of [Mirolon](/wiki/zin/lore-mirolon).\n\nElves have lived here longer than any human reckoning. They number about four hundred thousand. Nearly a million men live on Kingson’s plateau, in the Teste Vale and the hill towns, at the White Loch and on the Rift quays. Three-quarters of a million orcs and goblins live in lands that grew out of [Elzon](/wiki/zin/lore-elzon)’s camps. [Dwarves](/wiki/zin/lore-dwarves) and the mycids of the fungal coast also live in the region.\n\nThe elven houses are many cultures, not one. At their heart is Lyralora, the council of the Listeners in the Magical Forest, which speaks only while a house holds a bough that the grove has let fall. Its seat is Lyrion. Around it stand the houses of the hills and the lakes, the shore-houses of the rift coast, the pass-wardens of Nolorim, the roost-keepers of Yavieth under [Dragon Mountain](/wiki/zin/lore-dragon-mountain) and the dark elves of the fens. The houses helped the [Grand Alliance](/wiki/zin/lore-grand-alliance) in Volgan’s war and lost thousands in Edran’s invasion of the Ember Lands, since then they have kept the Elven Refusal, sending healers to men’s wars and never armies.\n\nThe elves were never conquered, but in the Third Age Elzon came near it. His hosts came over the Wall, up from the Ember Lands and by sea. On the Sung Ground, the forest’s heart, the hill hollows, the lake waters and the high passes, which the eldest elves sang long ago, the raised dead lay down, but the living orcs and goblins did not, and the elves nearly lost. The open lands fell. After 3A 910 Elzon left his hosts where they stood as siege-camps round the warded lands, and when he died the camps found themselves realms: Zarghoroth on the Wall’s foothills, Brogmar, Ghurgorak on the black heights, Ghrimdurg, Skurmdurg and the goblin warrens.\n\nVarner, the Lesser Spirit and wizard who taught the Lantern Chain, began his teaching at Lumorniel in the Gaelyariel heights, in the heart of the Magical Lands, in 3A 212, and in the Magical Lands it stayed a living teaching after the Chain broke up in Aenor. Men fleeing the Great Hunt came over the Wall for it, and those who would not live under elven sufferance built the hill towns of Ondelor on the Living Forest’s edge and lit a lamp in every window. Kingson, Aenor’s ally in the Oath of Parim, keeps the plateau and the tolls of the Wall Gates. In the Zilin valleys stands the Worshipdom, a temple-state of the Deliverer that feeds and doctors a guest before it asks who he is.\n\nOn Dragon Mountain the dragon-keepers of Irukir, heirs of a prince of Aen’s blood who fled the wars of the Four Branches in 1A 1013, keep the dragons that the elven powers can command. In 4A 1748 no elven realm is at war. The council debates a petition of one of its houses, the orc realms watch the warded lands as their fathers did, and on the plateau Kingson’s watch-families still keep an ember in their tongs.\n\n### See also\n\n[The Magical Lands Through the Ages](/wiki/zin/lore-history-magical-lands) · [The Houses of the Kindred](/wiki/zin/lore-elven-houses) · [The Camps of Elzon](/wiki/zin/lore-elzons-camps)",
+    "related": [
+      "lore-history-magical-lands",
+      "lore-elven-houses",
+      "lore-elzons-camps"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-magical-lands.png",
+    "alt": "Light falls through the branches of a pale tree beside a forest pool.",
+    "caption": "A woodland pool in the forests beyond the Great Wall."
+  },
+  {
+    "slug": "lore-umbravel",
+    "title": "Umbravel",
+    "category": "Places",
+    "summary": "The northern wastes hold few living inhabitants. To understand the dead who roam them, begin with Zol’s earliest presence in Aoaz.",
+    "body": "### The lands of the dead · Chronicle tradition\n\nThe Dead Lands are the whole black north, from the shore of the Kusmeel to the edge of every chart, with the black isles of the Kusmeel. Umbravel, the realm that holds them, is held in the name of [Zol](/wiki/zin/lore-zol), the Old God of Death and the only Old God in Aoaz, who has no body here. The north was not desolate when Zol came, long before [Aen](/wiki/zin/lore-aen) and [Volgan](/wiki/zin/lore-volgan): he made it so, and nobody knows what stood there before him. No other realm stands inside the Dead Lands. Umbravel also holds a grey cape at the northern tip of the [East Lands](/wiki/zin/lore-east-lands), which the Noric songs call the dark hall.\n\nIt is a ruined land. Black ranges split by frost rise without a level top, their lowest passes choked with ash. The living fishers call them the black mountains. Long dead valleys still run to the sea, their floors terraced as if fields had been laid along them, with no soil on the terraces. Grey ash lies knee-deep in the hollows and hard as slate on the rises, and no wind moves it. In the middle of the north lies a great sunken basin with a floor fused like glass, and at its centre stands something too broken for the eye to make into a hill, a tower, a tree or a city. Every account of it differs.\n\nA grey light falls on the land at noon. Black frost and patches of lichen cover the rock. The stillness of the sea has long troubled sailors. The great black island of the Kusmeel holds Šodolôro. On the southern coast a dead river reaches the sea at Furviatlon, a harbour without a living inhabitant.\n\nNo northern army came to [Dardan](/wiki/zin/lore-field-of-dardan). The chronicles of the [Second Age](/wiki/zin/lore-second-age) tell of a king of the [Dark Lands](/wiki/zin/lore-dark-lands) who sailed to the black shore and returned under a shadow. Later travellers describe nights when all sound ceased around old graves. Nobody knows the allegiance of the dead who roam the wastes.\n\nUmbravel has no founder, no first king and no tongue the living speak, so the living tell its roots from the sea. On the outer isles someone laid the dead inside rings of black stones, each ring left open on its northern side, and nobody knows whose hand that was. About fifteen hundred [Leren](/wiki/zin/lore-the-leren) and snow-country fishers winter on the isles and keep the custom, because the dead belong to the Old God of Death and a closed ring would be a theft from him. In 4A 1450 a priest persuaded a family to close the ring of their dead in the name of the Twelve. Their boat was lost before the next still night, and no priest has asked it again.\n\nIn 4A 1744 fishermen of the isles told of black ships among the islands of the Kusmeel. Nobody in a royal court believed them. Far to the south, in the Bloody Forest of the [Middle Lands](/wiki/zin/lore-middle-lands), the beasts that the villagers call Zol’s come out on nights nobody can foresee.\n\n### See also\n\n[The Restless Dead](/wiki/zin/lore-the-dead) · [Furviatlon and Šodolôro](/wiki/zin/lore-furviatlon)",
+    "related": [
+      "lore-zol",
+      "lore-the-dead",
+      "lore-furviatlon"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-east-lands",
+    "title": "The East Lands",
+    "category": "Places",
+    "summary": "Beyond the Rift, a broken land bridge and a fallen empire still shape rival claims to the stairs, lakes and wells of the East.",
+    "body": "### The heirs of two empires · Chronicle tradition\n\nThe East Lands are the great land across the [Rift Sea](/wiki/zin/lore-rift-sea), reaching off the eastern edge of every chart. They hold more land than any region but the [Cold Lands](/wiki/zin/lore-cold-lands), mild and rainy in the north and hot in the south, and they fall into many lands, each of which made a different people: the terraced Rift Shore, the North Coast on the Kusmeel. The [Hot Lake](/wiki/zin/lore-hot-lake), warm from below and steaming in its reeds, the dry highland basin of Noris. The Great Plain, the widest open land of Aoaz, the red Flaming Forests, the Alodale Desert. The Melty Mountains and the far coast beyond them, the copper hills of the south-east, and the smoking volcanic south.\n\nAbout a hundred and ninety million people live here, nearly two in three of all the people of Aoaz, but no eastern realm is much larger than Aenor. The East is several empires, not one culture, late in its ways and older. Ostoroth, the lake and canal empire, is ruled by a god-king held to be the lake’s own son, and its scribes are the engineers of every canal. It holds forty-four million. Castrova is a league of hilltop cities under one bronze Measure, where a debt outlives a king. Noris is a realm of well-lords who swear that water belongs to no man. Kethria, the stair crown, keeps the oldest written law of the East.\n\nTwo memories underlie the East. The older is the Bridge Kingdom, when one Eastern people with one tongue held both shores and the isthmus between them, until the land broke and the Rift opened. What broke it stays a mystery, and the temples and the elves tell it differently. Its heirs, Ostoroth and Kethria, each claim to be the true heir of its Eastern Stair. The younger memory is the [Kalioth Crown](/wiki/zin/lore-kalioth-crown), a fortress empire of heavy horse, iron and slave-worked mines that held the whole south in the [First Age](/wiki/zin/lore-first-age), paid its tribute to [Volgan](/wiki/zin/lore-volgan) and marched with him to [Dardan](/wiki/zin/lore-field-of-dardan). Almost every realm of the south remembers it from underneath.\n\nAenor once held a march of trading towns on the Rift’s far shore, until Ostoroth took it in 1A 968 by buying its garrison’s arrears. Its townsfolk stayed, and still keep a Common speech with Vale words. After Dardan the Noric tribes broke the iron lids the Kalioth had set on their wells and swore that water would never belong to one man, and about 2A 300 the [Hesmar](/wiki/zin/lore-hesmar) came down the Melty Pass with their herds from beyond the edge of the charts, nine horse clans of a tongue no eastern scribe can read. [Elzon](/wiki/zin/lore-elzon) conquered nobody in the East. Aenoran exiles fleeing him crossed the Rift and founded the free city of Kersian.\n\nOne strand of Varner’s teaching crossed the Rift with a quay-man of the Narrows and went to the lake-readers of Ostoroth, who read omens in the Hot Lake’s steam. In 3A 515, when the old royal line failed, they set a floating lantern on the lake. It drifted to the house of a canal scribe, and his line has reigned since. The great caravan roads opened between 4A 600 and 780, and Noris and Castrova grew rich on them and became rivals. The Faith of the Deliverer came to the eastern courts later, and met there god-kings, oaths and temples older than itself.\n\nOn the far coast beyond the Melty Mountains, Ambareth keeps the one door of Aoaz to the travellers from beyond the eastern sea, whose ships come in a few times a generation. What lies beyond that sea they tell, and nobody can prove. In 4A 1748 Noris and Castrova are at war over the caravan roads and the wells, each with a client: the War of the Seven Wells. At the northern tip of the land, the coast peoples burn their dead and scatter the ash on running water, and every Naamis chart stops a day’s sail short of the grey cape.\n\n### Three cities see a star · Campaign story\n\nA falling star over the desert earns the court astrologers three fees. One opinion finds a portent. The next denies it. The last points out that someone paid for both opinions.\n\n### See also\n\n[The East Lands Through the Ages](/wiki/zin/lore-history-east-lands) · [The Bridge Kingdom and the Breaking](/wiki/zin/lore-bridge-kingdom)",
+    "related": [
+      "lore-history-east-lands",
+      "lore-bridge-kingdom",
+      "lore-kalioth-crown"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-east-lands.png",
+    "alt": "A domed city stands above a deep cleft filled with water.",
+    "caption": "A view across the Rift in the Chronicle’s account of the East."
+  },
+  {
+    "slug": "lore-south-lands",
+    "title": "The South Lands",
+    "category": "Places",
+    "summary": "The well roads of the dry country lead towards the flood lands and the river cities of the south.",
+    "body": "### The route from well to river · Chronicle tradition\n\nThe South Lands are the great hot desert in the south-west of the eastern landmass, south of the [Ember Lands](/wiki/zin/lore-ember-lands) and west of the smoking volcanic south of the East, with the Naam-Maqr on their western and southern coasts. They are hot in every month. On the west the volcanoes of the Hardtmuth stand over deep gorges and the passes of the Sand Road. In the middle lies the great dune sea, its oases strung along old buried watercourses. The river Iddun crosses the desert for weeks of barge travel to the sea. In the south the red Furanow Hills give way to a rim of grass and thorn, where the last wells are.\n\nIn the age of the Bridge Kingdom the South was savanna, and the rock walls of the deep desert are still carved with cattle, long-necked beasts and swimmers. Over three thousand years the rains moved south and failed, the herds went to the river and the rim, and the dunes walked over the old lakes. Every people of the South keeps a memory of the green time, and that is why water is law here before it is wealth. About eight million people live in the South, dense in the Iddun valley and the Hardtmuth gorges and thin everywhere else. Most of them are dark-skinned.\n\nThe dune clans of Wahatud give water before they ask a name, by the tale of the white dune, where a dying clan-mother left her last water for a stranger and her clan found a spring and a white feather. Their Well-Moot of 4A 1637 made them one realm of many clans. The gorge-houses of Miaed sell water to anyone and remember whom they sold it to: their pass-lords sold water and guides to the Kalioth host going north and again to its starving remnant coming back. The river kings of Ombarat are drowned in the Iddun when they die, so that the flood comes back.\n\nAbout 1A 1310, when the Kalioth marched on the richest oasis city of the dunes to take its wells, its ruler bound the sandstorms to defend it. The host was buried in one night, and the storms did not leave when the ruler died. The city starved behind its own wind, and Zirqaal is a ruin held by the bound spirits to this day. In the [Third Age](/wiki/zin/lore-third-age) the river kingdom built the Thorn Line, a chain of mud-brick forts across the north of the river lands against the Ember march, and the harbours of Shindor first sailed to the [Lands of the Sun](/wiki/zin/lore-lands-of-sun). The pilgrim road began then.\n\nThe rim folk of Tumo keep the last wells before the burning lands and the knowledge of what comes out of them. Beyond the last well, off every chart, lie the lands of eternal suffering, home of devils, demons and other evil beings that live in fire. The South knows them as dread, and as a red glow on the southern sky on still nights. Late in the [Second Age](/wiki/zin/lore-second-age) raids came out of the Ember march and the [Nether](/wiki/zin/lore-nether)’s creatures came over the northern wells. In 4A 1748 the South is at peace, and its danger lies to the north, where [Volgan](/wiki/zin/lore-volgan)’s march begins, and to the south, where the glow is.\n\n### See also\n\n[The South Lands Through the Ages](/wiki/zin/lore-history-south-lands) · [The Well Peoples](/wiki/zin/lore-well-peoples) · [Ommadu](/wiki/zin/lore-ommadu)",
+    "related": [
+      "lore-history-south-lands",
+      "lore-well-peoples",
+      "lore-ommadu"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-south-lands.png",
+    "alt": "Two boats sail between riverside houses and stands of palms.",
+    "caption": "The river towns of the South Lands lie beyond the dry roads between wells."
+  },
+  {
+    "slug": "lore-ember-lands",
+    "title": "The Ember Lands",
+    "category": "Places",
+    "summary": "The crossing to Dumoro lies behind a belt of storms. Further south the Nether and the Abyss have powers of their own.",
+    "body": "### Three seats of power · Chronicle tradition\n\nThe Ember Lands lie south of the [Middle Lands](/wiki/zin/lore-middle-lands) and are the dominion of [Volgan](/wiki/zin/lore-volgan), the Great Spirit and the first of the dark lords. They have three parts: the peninsula of [Mirolon](/wiki/zin/lore-mirolon) on the southern neck of the central landmass, below the Lake of Mirolon. The volcanic island of [Dumoro](/wiki/zin/lore-veil-of-storms) across the Mirolon Sound, which is Volgan’s own, with his seat at [Nafeher](/wiki/zin/lore-nafeher) on its grey plateau, and the [Nether](/wiki/zin/lore-nether), a large red island in the far south ringed by the Sea of Lava, the seat of the King of Demons. A belt of storms rings Dumoro, and the heat grows heavier southward, with no cold beyond it.\n\nAbout seven million live here, most of them on the peninsula, the only good land of the Ember Lands: watered, forested and thickly farmed round the lake. Mirolon holds it north of the Nan Mountains, the largest realm of men in the south, with three million people, because it is the gate. On Dumoro live Volgan’s dead, his orcs and ogres and his necromantic orders. The three demon houses hold the island’s southern coasts. The [Abyss](/wiki/zin/lore-abyss) of [Roka](/wiki/zin/lore-roka) opens at the eastern end of the Nether Mountains, and devils lair in the black chain of the Death Islands. Neither the Nether nor the Abyss is the Void that once held Volgan.\n\nIn 1A 1150 Volgan invaded Mirolon, then a crowned lake-kingdom outside [Aen](/wiki/zin/lore-aen)’s union, and made it the opening of his war against Aenor. The herders of the Nolorim heights blew their great horn until its bell split, too late. The lake-kingdom’s survivors hid five centuries in the Great Swamp. After Dardan a captain named Hadric came out of the swamp behind the beaten host, retook Miherta, and hung the crown in the beacon tower, to be worn again when the watch is no longer needed. Edran’s invasion of the Ember Lands crossed the Sound with Mirolonese guides and broke on Dumoro, where Elzon raised the Alliance’s own dead against it for nine nights.\n\nElzon held the Ember Lands in Volgan’s name through the Second Age, and their magic sustained him. When he brought Volgan back from the Void, the storms round Dumoro thickened into the Veil of Storms, which no fleet has crossed since. Sixty-two years before Aenor fell, Mirolon’s High Warden signed the Bent Treaty with Elzon, and for the whole Third Age Mirolon was the Order’s toll-gate to the south and paid its dead as a tithe. Many refused, burning their dead before the tithe-men came. When Elzon died, the High Warden burned the tithe-rolls in Miherta’s square, and Mirolon’s long watch began that day, as an atonement as much as a defence.\n\nIn 4A 31 Mirolon swore the Watch Charter and entered the Oath of Parim, to watch Volgan and light the Long Fire, the beacon line north to Parim, when he moved. The Lamp-Lords of Luminor keep the beacon coast as Mirolon’s march. The landholders of Gerelon refused the Watch and stay outside the Oath. Halia salts its dead against the Dominion. Nan’s storm-wayfarers fled it across the storm belt. Olen keeps its lamp-cliffs. On Dumoro, Nazerun is Volgan’s own realm about the Gate of Nafeher, the demon houses of Dolon, Nezer and Khorvrath are bound to him under the Nether’s seal, and the Dark Knights of Gornlur are sworn to Nafeher.\n\nThe Long Fire has been lit four times in the Fourth Age, and four times Volgan did not come. Aenor’s chronicles blame Mirolon’s guides for the disaster of Edran’s invasion and its court remembers the Bent Years, and when Mirolon’s envoy warned Parim in 4A 1736 he was laughed at. In 4A 1748 Mirolon’s warnings say that Volgan has rebuilt behind the Veil for a century, and only Mirolon believes them.",
+    "related": [
+      "lore-nafeher",
+      "lore-nether",
+      "lore-abyss"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-ember-lands.png",
+    "alt": "Lightning breaks through a mass of clouds above a red plain.",
+    "caption": "The storm belt on the approach to the Ember Lands."
+  },
+  {
+    "slug": "lore-islands-of-south",
+    "title": "The Islands of the South",
+    "category": "Places",
+    "summary": "A shared sea language connects the lagoon towns and distant islands of the southern routes.",
+    "body": "### Life on the Long-sea routes · Chronicle tradition\n\nThe Islands of the South are two arcs of islands south of the [West Lands](/wiki/zin/lore-west-lands), across the Long Sea. They are hot and wet all year, with a season of storms that come from the south-east, and they are islands of volcanic peaks, terraced slopes, mangrove coasts, reefs and lagoons. The northern arc runs from the Far Islands by the cave isle of Kamu Lamo to the Great Isle, the largest of them, with its Wide Mountains and its great lagoon, and on to the forest isle of Ngiruwa. The southern arc runs by the Rice Islands and the long isle of Ancha with its Night Reef to the lagoon ring of Yong.\n\nAbout seventeen million people live on the islands, the densest land outside the East and the [Middle Lands](/wiki/zin/lore-middle-lands), crowded on the terraces and the rice islands and thin on the far isles. They grow rice, taro and breadfruit, gather coconut, spice-bark, pearls and shell, take whale fat and bone on the whale coast of Howan and cut teak and ironwood. They are sailors because they live on a coast, and they live on land. Their craft is the outrigger and the great double-hulled voyaging canoe, steered by wave and star without charts, and their tongues are those of the Long-sea family.\n\nWhere the first canoes came from, nobody remembers. They counted their dead as waves on the reef, and so began the Wave-Tally, and the islands share the guest-right. On Kamu Lamo the first comers blew red ochre over their hands on the deepest cave wall, and the hands are the first goblins’. The terrace families of Kea brought a wooden divider that splits one stream into two equal streams, and no island lets another go hungry. Every realm keeps one object of its oldest tale as sacred: a diving stone, an upswept roof, a mangrove, a quenched torch, a fish-trap, a slit-drum.\n\nAenoran voyages reached the islands in the [First Age](/wiki/zin/lore-first-age), and the island peoples supplied the [Grand Alliance](/wiki/zin/lore-grand-alliance) in [Volgan](/wiki/zin/lore-volgan)’s war. One shrine of the islands repeats [Aen](/wiki/zin/lore-aen)’s name, and the islanders do not know why, who carved the name there, and when, no chronicle tells. The Rising Tide of 2A 40 drowned the shrine, and a diver of the Great Isle went down to it with a holed stone and came up alive. The divers have visited it every year since. Nor does any chronicle tell what calls from the Night Reef, which nobody crosses after dark.\n\nAbout 2A 880 a fever came on the trade canoes and emptied the southern arc. One house on the whale coast kept the guest-right alive when every other door was shut, and its guest’s house has stood ever since. Some clans of the south took to their canoes and sailed to the [Lands of the Sun](/wiki/zin/lore-lands-of-sun), where the Sunhot took them in. Their descendants are the [Sunfolk](/wiki/zin/lore-sunfolk) of Goodin. In the [Third Age](/wiki/zin/lore-third-age) corsairs on the Long Sea sold captives to the dead lords’ ships, and in 3A 410 the chiefs of the Great Isle united against them under the first high chief of the lagoon, from whom Lanuyo dates itself.\n\nLanuyo of the lagoon is the greatest of the island realms, beside Howan of the whale coast, Verde of the mangroves, Sidea, Tamoyyan, Nara and many smaller ones. The goblins of Kamu Lamo and the small folk of Kea hold their own isles. On the first day of 4A 1748 the islands are at peace, and their dangers are the sea’s: storms, corsairs, sea beasts and the drowned dead.\n\n### See also\n\n[The Long-Sea Islanders](/wiki/zin/lore-long-sea-islanders) · [Suyowan](/wiki/zin/lore-suyowan) · [The Southern Seas Through the Ages](/wiki/zin/lore-history-isles-and-sun)",
+    "related": [
+      "lore-long-sea-islanders",
+      "lore-suyowan",
+      "lore-history-isles-and-sun"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-islands-of-south.png",
+    "alt": "A boat with a curved sail crosses clear water beneath a terraced hillside.",
+    "caption": "A lagoon on the sailing routes between the southern islands."
+  },
+  {
+    "slug": "lore-lands-of-sun",
+    "title": "The Lands of the Sun",
+    "category": "Places",
+    "summary": "The Gala preserve a memory of Lao on shores also inhabited by the Sunhot elves and the human Sunfolk.",
+    "body": "### The shores of the sun · Chronicle tradition\n\nThe Lands of the Sun lie in the far south-west of the world, with the sea to their south. They are hot, blessed and golden, and never cold. On the mainland a land of grass and light woods lies round the Sun Lake, with the golden ridge of the Sun Mountains on its north-west, the Hot Forest on its west and the God Forest in its centre-east. The Godrela peninsula in the north is the home of the [Gala](/wiki/zin/lore-gala-elves), and the Goodin peninsula in the north-east the home of the [Sunfolk](/wiki/zin/lore-sunfolk). The white-ship isles of Soyano, the cape and isles of Elvana and the volcanic isles of Hol lie off the coasts.\n\nEverything that wants sun grows here: grain twice a year, vines, figs, citrus, silk from Elvana’s moths, healing herbs, and gold in the streams of the Sun Mountains. The Sunhot say that the magic which fades everywhere else fades slowest here, because their shore lies nearest the sea-road by which the Gala sailed from [Lao](/wiki/zin/lore-lao), the land of the gods. That is their belief, and nobody in Aoaz has charted that road. About three million live in these lands, and the Sunfolk men of Goodin and Guuden are the most numerous of them.\n\nThe Sunhot are elves of Aoaz who say they woke under the sun in this land and have lived nowhere else. They have never fought a war among themselves. Their realms are sanctuaries rather than states, joined in the Noon Council, and their custom is to share water and grain with anyone who asks, since the drought of 1A 840 when the first Radiant Speaker of the Lands of Light was chosen to share it. Their houses have tall doors facing noon. Their arts are light, silk, music and healing, and they age so slowly that men think they do not age at all.\n\nIn the telling of the Gala, the Gala are the only elves in Aoaz whose heritage goes back directly to Lao: they sailed from there to serve the greater good. Most have since died in battle, faded or sailed on, and a few thousand high lords and their children remain in Gala, served by Sunhot who chose to serve them. They are the most powerful of the elves, and very few of them remember anything of Lao. Their High Lord [Lerion](/wiki/zin/lore-lerion) led them in [King Edran](/wiki/zin/lore-edran)’s [Grand Alliance](/wiki/zin/lore-grand-alliance) and to [Dardan](/wiki/zin/lore-field-of-dardan), and opposed the invasion of the [Ember Lands](/wiki/zin/lore-ember-lands) that cost the elves so many dead.\n\nThe Sunfolk are men, descended from canoe-clans of the [Islands of the South](/wiki/zin/lore-islands-of-south) who fled a fever in the Second Age and walked up to the first sanctuary with their spears reversed, as guests who would fight for their hosts. They are the soldiers and farmers of the Lands of the Sun and the only people there who have fought wars. In the God Forest live its Keepers, forest spirits never fully shaped like men, and on still days watchers are seen on the terraces of Yeni Alang, silent and alien beings whom men take for saints or lesser gods. Their faces are never seen clearly.\n\nElzon’s age never reached these lands, but its refugees did, elves of the Magical Lands’ southern coasts and men who fled by sea, and the Sunhot sheltered them and sent them on. The Deliverer offered the Sunhot his creed, and they did not take it. The pilgrim ships of Shindor come every season from the South Lands. In 4A 1748 the Lands of the Sun are at peace, as they have been for longer than any land of Aoaz.\n\n### On a visit from the sun-courts · Campaign story\n\nA cargo of pale gold silk buys barrels of salted fish. The visiting merchants also know the harbour master’s mother by name, to the puzzlement of the people on the quay. At home the tall folk keep silence at noon on the longest day. A child’s cough in that silence supplies one version of the tale of how the sun began to move again.\n\n### See also\n\n[The Sunhot Elves](/wiki/zin/lore-sunhot-elves)",
+    "related": [
+      "lore-sunhot-elves",
+      "lore-gala-elves",
+      "lore-sunfolk"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-lands-of-sun.png",
+    "alt": "A waterside city of white towers and gold domes rises above palm trees.",
+    "caption": "A city on the shores of the Lands of the Sun."
+  },
+  {
+    "slug": "lore-parim",
+    "title": "Parim and the Great Lake",
+    "category": "Places",
+    "summary": "Parim has fallen twice. The first time its buildings burned, the second time its conqueror kept the city and ruled through it.",
+    "body": "### The capital on the lake · Chronicle tradition\n\nParim is the seat of Aenor, on the bluff above the north shore of the Great Lake of the [Middle Lands](/wiki/zin/lore-middle-lands). [Aen](/wiki/zin/lore-aen) built it in his reign as the capital of the union, on ground that no crown held, and it belongs to no crown but the king’s. About nine hundred thousand people live in it, and it is the largest city of men west of the [Rift Sea](/wiki/zin/lore-rift-sea).\n\n[Volgan](/wiki/zin/lore-volgan)’s armies took Parim in 1A 1612 and destroyed it completely. The last sea-king died on the bluff, the Mantle of Aen, the archives and the succession rolls were carried off or burned, and Aen’s tomb in the cliff was razed with the rest. The city lay in ash for nearly two centuries. [King Edran](/wiki/zin/lore-edran) never ruled from it, and his court sat at [Tavunel](/wiki/zin/lore-tavunel) in [Leimon](/wiki/zin/lore-leimon-crown) while the dead were cleared from the shore and the poisoned wells were filled.\n\nThe Raising of Parim began in 2A 118 and was finished in 2A 186, when the court came home. The new city stands on the bluff above the old one: the old streets lie under the lower town, and when the lake is low the bargemen can see the stumps of Aen’s quay. Its builders took stone from the ruins of [Dardan](/wiki/zin/lore-field-of-dardan), which is why the oldest walls of the new Parim are white, and why the hill crown of [Eronola](/wiki/zin/lore-eronola-crown) says Parim is built of its neighbour’s grave.\n\nElzon took the city in 2A 2133, and on that night the last king broke his crown and the Golden Cause was sworn on the bluff. In 4A 1 Harion of the Hidden Line was crowned here with the remade crown. In 4A 3 the Charters of Parim bound the free realms round Aenor into the Oath. Between 4A 40 and 120 the roads, canals and lake ports were rebuilt, and in 4A 340 the universities of Parim and Orsevel were founded, whose scholars keep the chronicle. In 4A 1000 Parim kept a thousand years of peace before envoys from every land.\n\nIn 4A 1748 King Edranel the Golden has reigned here since 4A 1729. His Golden Court, finished in 4A 1733, is a palace district of gilded halls where offices, titles and charters are bought. The great temple that Aen built for Glernaen on the bluff is the great shrine of the Houses of the First Light, and the Hall of the Twelve stands below it, one bay for each god round an empty floor.\n\n### Two days on the lake · Campaign story\n\nOne story has the grain ships packed against the breakwater and the wardens searching for somewhere to put the surplus. Another stills the entire lake for three days. Priests welcome the calm. The fishermen leave their nets ashore until the first ripple returns.\n\n### See also\n\n[The Fall of Parim](/wiki/zin/lore-fall-of-parim) · [The Fall of Aenor](/wiki/zin/lore-fall-of-aenor) · [The Charters of Parim](/wiki/zin/lore-charters-of-parim) · [Orsevel and the Oath-Oak](/wiki/zin/lore-orsevel)",
+    "related": [
+      "lore-fall-of-parim",
+      "lore-fall-of-aenor",
+      "lore-charters-of-parim",
+      "lore-orsevel"
+    ],
+    "updated": "2026-12-30",
+    "aliases": [
+      "Parim",
+      "Great Lake"
+    ],
+    "image": "/img/wiki/zin/lore-parim.png",
+    "alt": "Sailing boats at a stone quay below the domes and towers of Parim.",
+    "caption": "Parim seen from the waterfront in the Chronicle."
+  },
+  {
+    "slug": "lore-selen",
+    "title": "Selen",
+    "category": "Places",
+    "summary": "The Weald gave Aenor a place to crown a king after the capital burned. Its rangers still meet beneath the oak at Orsevel.",
+    "body": "### The woodland refuge · Chronicle tradition\n\nSelen is a region and a free realm of the [Middle Lands](/wiki/zin/lore-middle-lands), never Aenor’s, and it is sworn to the [Oath of Parim](/wiki/zin/lore-aenor-concord). It has long been known for its rangers. Its arrangements with the crown at [Parim](/wiki/zin/lore-parim) have changed across the ages.\n\nSelen’s roots lie in the [War of Men](/wiki/zin/lore-war-of-men). Three bands broken in that war fled into the Weald in one winter and swore the Quiet Law to the Lord of the Weald, a Wild Spirit whose rank the moots will not discuss. They laid three arrows point-down at the oak that is now the [Oath-Oak](/wiki/zin/lore-orsevel). The Host of Selen bears the three arrows still, and turns their points up when it musters.\n\nHarion of Selen was crowned at Parim in 4A 1, the first king of the restored monarchy. In 4A 340 the university of Selen was founded beside that of Parim, and physicians of the [Houses of the First Light](/wiki/zin/lore-houses-first-light) teach in both.\n\n### See also\n\n[Luisa of Selen](/wiki/zin/lore-luisa) · [King Edran](/wiki/zin/lore-edran)",
+    "related": [
+      "lore-orsevel",
+      "lore-luisa",
+      "lore-edran"
+    ],
+    "updated": "2026-12-30",
+    "aliases": [
+      "Weald of Selen"
+    ],
+    "image": "/img/wiki/zin/lore-selen.png",
+    "alt": "Four cloaked figures follow a forest track towards a waterfall.",
+    "caption": "A path through the woods of Selen."
+  },
+  {
+    "slug": "lore-great-wall",
+    "title": "The Great Wall of Aenor",
+    "category": "Places",
+    "summary": "The Great Wall is a mountain range. Its passes determine where armies, refugees and exchanges of learning can cross between two regions.",
+    "body": "### The mountain roads · Chronicle tradition\n\nThe Great Wall of Aenor is no wall built by hands but an enormous natural range of mountains. It runs from the Organ Mountains past Lunhrim and around Kingson, and parts the [Middle Lands](/wiki/zin/lore-middle-lands) from the [Magical Lands](/wiki/zin/lore-magical-lands). Its passes, valleys and snowlines decide the roads between the two lands, and dwarves hold the range.\n\n[Elzon’s Order](/wiki/zin/lore-elzons-order) held watch-posts in the passes against the Magical Lands, which it never conquered. In 4A 96, by the [Accord of the Passes](/wiki/zin/lore-accord-of-passes), Harion’s grandson and the elven realms agreed to keep a few passes guarded rather than open every road. The elves wanted their old separation. The kings wanted customs posts on the pass roads and a watch against the dragons of the east.\n\nThe vale of Kingson says that [Aen](/wiki/zin/lore-aen) set one of his sons to keep a fire at the pass. Under the Order’s ban on fire the watch-families carried the vigil ember from hearth to hearth in iron tongs for nearly twelve centuries, and in 3A 1244 they carried it up to open the forts again.\n\nThe Klungori Guard, heirs of the last company of the Unbinding, keep their tower in the range and have sworn not to disband until the last of the Order’s creatures leaves it. Dovhrim, the dwarf hold of the range, keeps a sealed door at the head of an old road.\n\n### See also\n\n[The Wall Accord](/wiki/zin/lore-wall-accord) · [Tellaron](/wiki/zin/lore-tellaron)",
+    "related": [
+      "lore-wall-accord",
+      "lore-accord-of-passes",
+      "lore-tellaron"
+    ],
+    "updated": "2026-12-30",
+    "aliases": [
+      "Great Wall"
+    ],
+    "image": "/blog/how-zin-is-built/ridge.jpg",
+    "alt": "A snow-covered ridge rising above a green valley",
+    "caption": "The Great Wall of Aenor."
+  },
+  {
+    "slug": "lore-refuse-crown",
+    "title": "Lands That Refuse the Crown",
+    "category": "Places",
+    "summary": "Independent communities around Aenor range from allies sworn to its defence to peoples who keep old grievances against the union.",
+    "body": "### Neighbours outside the union · Chronicle tradition\n\nTwo lands of the [Middle Lands](/wiki/zin/lore-middle-lands) reject the crown of Aenor: the Cursed Lands of the grey downs and the Bloody Forest of the red oaks. Neither belongs to the Oath. The Cursed Lands keep the Orran tongue and a law of mothers older than Aenor.\n\nThe Veiled of the Cursed Lands keep their law on cords. Every field the sea took from the Low Country was tied in black on the Moot’s cord, and the Last Cord lies in the eldest barrow of the downs. When the [Black Roots](/wiki/zin/lore-black-roots) soured the downs, the Veiled counted them the second land to die of asking.\n\nThe clans who once hung their cords in the red oaks of the Bloody Forest are gone. The forest belongs to beasts that men call the beasts of [Zol](/wiki/zin/lore-zol). They make war on no realm, but they are feared: when they come out at night, they eat everyone in a village.\n\nThe Veiled tell of the drowned land as “the land that was asked for too much”. The giants of Hirolon will say no more of it than that.\n\n### Two border stories · Campaign story\n\nVisitors to the Veiled Elder leave well fed, bearing gifts and carrying their letters home unopened. They cannot even agree on the appearance of their host. On the edge of the Bloody Forest another visitor takes a goat and leaves three marks high on a barn door. The farmer’s first concern is compensation for the damage.\n\n### See also\n\n[The Charters of Parim](/wiki/zin/lore-charters-of-parim) · [The Union of the Crowns](/wiki/zin/lore-union-of-crowns)",
+    "related": [
+      "lore-charters-of-parim",
+      "lore-union-of-crowns"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-mirolon",
+    "title": "Mirolon",
+    "category": "Places",
+    "summary": "Mirolon faces Volgan across the southern approaches. Its wardens carry a duty with roots in both resistance and submission.",
+    "body": "### The watching realm · Chronicle tradition\n\nMirolon is a kingdom of men in the [Ember Lands](/wiki/zin/lore-ember-lands), and the one realm of the Ember Lands that stands against [Volgan](/wiki/zin/lore-volgan). In the latter [First Age](/wiki/zin/lore-first-age) Volgan invaded Mirolon and made it the opening of his vast war against Aenor and its allies. After his defeat Mirolon was lost to him. In the [Third Age](/wiki/zin/lore-third-age) it bent the knee to [Elzon](/wiki/zin/lore-elzon), and its renegade lords became the first of the Dark Knights who serve Volgan. The Mirolonese call those the [Bent Years](/wiki/zin/lore-bent-years). Today Mirolon is a member of the [Oath of Parim](/wiki/zin/lore-aenor-concord), sworn to watch Volgan, and its watch is an atonement as much as a defence.\n\nThe lake-kingdom’s survivors hid for five centuries in the Great Swamp and read Volgan’s patrols by the herons. Hadric hung the crown in the beacon tower, and Mirolon’s sign is a grey heron standing watchful.\n\nIn about 4A 1650 Mirolon fortified its northern passes. In 4A 1736 a Mirolonese envoy warned [Parim](/wiki/zin/lore-parim) that the Ember Lands were arming. The court laughed: Mirolon had lit the Long Fire four times for nothing, and Volgan had not come.\n\nThe elves of Nolorim, the herders of the heights who traded with Mirolon’s shore, remember the night of Volgan’s invasion. Their eldest herder blew the great horn of the heights until its bell split, and the warning came too late. At dawn the families swore that the warning would never come late again.\n\n### Who believes the wardens? · Campaign story\n\nMirolon has warned Parim for twelve years. The capital has sent a scholar. A scout’s report counts three columns on the southern road and hints at a fourth, too large or too obscure to count. At Herez the letters from the High Warden have a drawer of their own. Its growing contents tell the wardens how much help to expect.\n\n### See also\n\n[The Watch Charter and the Long Fire](/wiki/zin/lore-watch-charter) · [Miherta](/wiki/zin/lore-miherta)",
+    "related": [
+      "lore-bent-years",
+      "lore-watch-charter",
+      "lore-miherta"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-mirolon.png",
+    "alt": "Fortified towers flank a road descending to a red plain.",
+    "caption": "Mirolon’s watch over the southern approaches."
+  },
+  {
+    "slug": "lore-nether",
+    "title": "The Nether",
+    "category": "Places",
+    "summary": "The Nether is the seat of Ulgoch and the source of the raids that terrorised the Second Age.",
+    "body": "### The domain of the demons\n\nThe Nether lies in the south of the [Ember Lands](/wiki/zin/lore-ember-lands) and is the seat of the demon king, whom men call the King of Demons. In the [Second Age](/wiki/zin/lore-second-age) the demon [Agon](/wiki/zin/lore-agon) and many other demons were active here, and demons came out through portals to raid Aenor and other lands. How far the demon king’s rule reaches is not known. The demons call him [Ulgoch](/wiki/zin/lore-ulgoch).\n\nThose who tell the stories of Ulgoch say his bargains end at death. Accounts of the Nether distinguish it from the Void of [Volgan](/wiki/zin/lore-volgan)’s exile and from the [Abyss](/wiki/zin/lore-abyss) associated with [Roka](/wiki/zin/lore-roka).\n\nAccording to the tales of the Nether, the houses of the Nether cut the Halls beneath Mount Nether and took a king whose seal is burned into every pact. That seal, the one five-pointed figure of Aoaz, stands inside a ring of fire. Whether the demon king commands all the Netherborn, and what he owes to Volgan, the scholars do not agree.\n\n### See also\n\n[The Open Gates](/wiki/zin/lore-open-gates) · [Angels and Demons](/wiki/zin/lore-angels-demons)",
+    "related": [
+      "lore-ulgoch",
+      "lore-open-gates",
+      "lore-angels-demons"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-nether.png",
+    "alt": "A river of lava winds between jagged peaks towards a smoking volcano.",
+    "caption": "The Nether as the Chronicle imagines it beyond the gates."
+  },
+  {
+    "slug": "lore-abyss",
+    "title": "The Abyss",
+    "category": "Places",
+    "summary": "Few visitors return from the Abyss. The best known accounts concern a people with the heads of rhinoceroses and a powerful necklace.",
+    "body": "### The far south\n\nThe Abyss lies within the [Ember Lands](/wiki/zin/lore-ember-lands). [Roka](/wiki/zin/lore-roka) and the [Necklace of the Abyss](/wiki/zin/lore-necklace) are bound up with its name. It opens at the eastern end of the [Nether](/wiki/zin/lore-nether) Mountains on [Dumoro](/wiki/zin/lore-veil-of-storms). What Roka is, and what powers the necklace holds, no chronicle tells.\n\nThe Abyss is not the Void that imprisoned [Volgan](/wiki/zin/lore-volgan), and it is not the Nether in the south, where the demon king has his seat. Whether these places touch one another in any way, the scholars do not agree.\n\n### See also\n\n[The People of the Abyss](/wiki/zin/lore-abyss-folk)",
+    "related": [
+      "lore-abyss-folk",
+      "lore-necklace"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-furviatlon",
+    "title": "Furviatlon and Šodolôro",
+    "category": "Places",
+    "summary": "The black north has a seat of power even though the god who holds it takes no bodily form.",
+    "body": "### The northern seat · Chronicle tradition\n\nFurviatlon is the harbour of [Umbravel](/wiki/zin/lore-umbravel), the black realm held in the name of [Zol](/wiki/zin/lore-zol), the Old God of Death. It is not known who keeps Furviatlon, or what kind of being keeps it. Aenor counts the black north its rival.\n\nŠodolôro lies on the great black island of the Kusmeel. Furviatlon faces the sea from the southern shore of the Dead Lands, where the old river ends.\n\nThe realm is held under the broken concentric rings of the Will of Zol. The rings first appear on an Aenoran chart of 1A 470, where a pilot of the northern voyages drew them on flat water beside the name, broken where his pen lifted. To the living the sign means that what dies is owed.\n\n### See also\n\n[The North Lands](/wiki/zin/lore-north-lands)",
+    "related": [
+      "lore-umbravel",
+      "lore-north-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-dragon-mountain",
+    "title": "Dragon Mountain",
+    "category": "Places",
+    "summary": "Dragon Mountain is a source of dragons across Aoaz. The allegiance of the creatures that leave it is another question.",
+    "body": "### The great roost · Chronicle tradition\n\nDragon Mountain is where the dragons of Aoaz chiefly come from. The dragons form no realm, and the elven powers can command them.\n\nThe keepers of Yavieth live under its three spurs. Long before [Aen](/wiki/zin/lore-aen), their tale says, elves fleeing a hard winter sheltered there, and a dragon came among them, spared them and left a shed scale by their fire. Their eldest climbed to give it back, and the dragon would not take it. The bond began with that refused gift.\n\nThe keepers take only shed scale, never a dragon’s blood, and keep no lists of names. Without their word no realm of the elven kindred asks a dragon for help. Since the Accord of 4A 96 the kings of Aenor have kept a watch in the passes of the [Great Wall](/wiki/zin/lore-great-wall) against the dragons of the east.\n\n### The evening count · Campaign story\n\nAt dusk the roost wardens call the count aloud while the dragons wheel above the mountain. In this account the tally matches the one they expected. The detail that matters to the wardens is that someone takes the trouble to check every evening.\n\n### See also\n\n[The Dragons](/wiki/zin/lore-dragons) · [Aurvel and the Dragons](/wiki/zin/lore-aurvel-dragons)",
+    "related": [
+      "lore-dragons",
+      "lore-aurvel-dragons"
+    ],
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/lore-dragon-mountain.png",
+    "alt": "Dragons fly close to the summit of a sharp peak above the clouds.",
+    "caption": "Dragon Mountain rises above the surrounding forest and lakes."
+  },
+  {
+    "slug": "lore-field-of-dardan",
+    "title": "Dardan, the White City",
+    "category": "Places",
+    "summary": "The white city once welcomed ships from across the alliance. Its ruins mark the place where Volgan was banished.",
+    "body": "### The city beneath the battlefield · Chronicle tradition\n\nDardan was a large and important city in Lororotume, a region of the western [Middle Lands](/wiki/zin/lore-middle-lands), and Lororotume is a wasteland now. The battle that banished [Volgan](/wiki/zin/lore-volgan) was fought there at the end of the [First Age](/wiki/zin/lore-first-age). It killed millions and left the waste behind. Every people of Aoaz had its dead on that field: Volgan’s host held corrupted elves, men of the east and south, orcs, goblins, demons, devils, monsters, dragons and spirits, and against them stood the [Grand Alliance](/wiki/zin/lore-grand-alliance) of Aenor, the West, the elves, the dwarves, the giants, the island peoples and some free forces of the [Dark Lands](/wiki/zin/lore-dark-lands).\n\nThe city stood on islands where the river comes down from the Vale to the western bay, between [Eronola](/wiki/zin/lore-eronola-crown)’s hills and the Huno coast, joined by bridges and built of the white stone of the Grano quarries. Every tongue of the Vale called it the white city. It was a free city, not the seat of a crown, governed by a White Council of merchant and shipwright houses. It opened its gates to [Aen](/wiki/zin/lore-aen) freely in the [War of Men](/wiki/zin/lore-war-of-men), and its kneeling, the White Kneeling, shamed the crowns that held out.\n\nFor sixteen centuries Dardan was Aenor’s second city: the yards of the western fleet, the Archive of the Charts and the great temple of [Lumae](/wiki/zin/lore-lumae) stood there. When Volgan took Parim in 1A 1612, Dardan became the refuge of the crown’s archives and the harbour where Edran’s allies landed, the western fleets, the island captains, the giants of Hirolon and the Gala elves by sea. Volgan marched west to break the Alliance before it gathered, and met it at Dardan.\n\nThe battle is counted as thirteen days, with the city’s islands as the crossings of the middle days and its temple as the place of the binding. The binding was worked beneath the temple of Lumae, and the city fell in on it. The white stone burned black, the river silted, the islands sank into a salt marsh, and the soil where millions died has borne no crop since. The scholars say the region stays waste because of what lies under it: the sealed threshold of the binding, and damned spirits that the dwarves walled in beneath the hills.\n\nThe crown has held the waste as crown land since the battle. The council houses that survived, the Ash Houses, live in Calaron on the Huno coast and keep the city’s charter. Eronola claims the waste as land of its old crown, and stone watchers keep the ruin, of whom little is told. After the battle the Alliance’s host broke on the Ember Lands, and the elves’ losses there left a long resentment of Aenor’s king.\n\n### See also\n\n[The Battle of Dardan](/wiki/zin/lore-dardan) · [Saudrin of the White Council](/wiki/zin/lore-saudrin) · [The Ash Houses of Dardan](/wiki/zin/lore-ash-houses)",
+    "related": [
+      "lore-dardan",
+      "lore-saudrin",
+      "lore-ash-houses"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-castle-yeldenne",
+    "title": "Castle of Yeldenne",
+    "category": "Places",
+    "summary": "The small settlement of Yeldenne shares its name with the northern stronghold of Horos, where a green crystal shines before the throne.",
+    "body": "### Town, castle and halls · Chronicle tradition\n\nThe Castle of Yeldenne stands in the far north of the [Cold Lands](/wiki/zin/lore-cold-lands), in Mp’E, above Yeldenne, an ordinary small town. Its lord is [Horos](/wiki/zin/lore-horos), a Great Spirit and an enormous armoured knight, who has kept his hall through the ages. Beneath the castle lie his halls under the earth.\n\nHoros guards [Glo](/wiki/zin/lore-glo), a green crystal of old and holy power. The people of the valley tell of its light in the hall.\n\nThe shepherds of Pertolor leave a loaf and a fleece at the last fire of their own vale, where the Silent Road begins its long way to the north-west, as the due of the black-faced ram that once led their lost flock down out of the valley of Mp’E. Nobody of the vale walks on. The people of Mp’E believe that the Watcher in the Hall is a sleeping king of the old north.\n\nNo chronicle tells who built the castle, how the crystal came into the keeping of Horos, or why it may pass only to one worthy of it.\n\n### A light in the north · Campaign story\n\nA trader describes the distant green light that made him turn back. The striking part of the fireside story is the reception he gets. Nobody asks him to prove his courage by approaching the castle a second time.",
+    "related": [
+      "lore-horos",
+      "lore-glo"
+    ],
+    "updated": "2026-12-30",
+    "aliases": [
+      "Yeldenne"
+    ],
+    "image": "/img/wiki/zin/lore-castle-yeldenne.png",
+    "alt": "A stone bridge crosses a snowy valley to a castle on a hill.",
+    "caption": "The northern stronghold of Horos at Yeldenne."
+  },
+  {
+    "slug": "lore-cities-middle-lands",
+    "title": "Cities of the Middle Lands",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The towns of the Vale divide the work of feeding the capital, defending the uplands and opening the roads to the sea.",
+    "body": "### The towns of the crowns · Chronicle tradition\n\nAfter [Parim](/wiki/zin/lore-parim), the great cities of Aenor are the seats of its old crowns. [Calaron](/wiki/zin/lore-calaron), the great harbour of the Huno coast, is Aenor’s door to the West, at the deepest river mouth on a coast of shallows, and the [Ash Houses of Dardan](/wiki/zin/lore-ash-houses) keep their halls there. [Aurekaer](/wiki/zin/lore-aurekaer), the gold city, is the great market of the Vale at the crossing of the Aenar and the road from the downs, a town of guild halls whose masters bought their charter twice. [Tavunel](/wiki/zin/lore-tavunel), [Leimon](/wiki/zin/lore-leimon-crown)’s old royal town, stands on the high bank above the fords where [Aen](/wiki/zin/lore-aen) beat the plough-kings. [Edran](/wiki/zin/lore-edran)’s court sat there while Parim lay in ash.\n\n[Merezon](/wiki/zin/lore-merezon), the marrying court of the south, has orchards to its walls at the head of Novez Bay. Rodenel, the siege-town that held out against Aen, keeps its broken wall as a monument on the upland spur that commands the road from the Vale to the coast. Tellaron is the last town before the Wall Gates: smiths, drovers, dwarf factors and elven envoys. Suvaira is Aen’s harbour on the isle, with the shrine on its western headland.\n\nOutside Aenor stand Safeton, the free port at the lake’s mouth with its ship-houses and toll-chains. Pazoma, the free guild city of the bell, and Orsevel, the moot-town of Selen’s Weald under the Oath-Oak, in the oldest clearing of the Weald, where Edran was crowned. On the islands of the western river mouth lies Dardan, the white city, black and sunken, with stone watchers on its broken rock.\n\n### See also\n\n[Rodenel](/wiki/zin/lore-rodenel) · [Tellaron](/wiki/zin/lore-tellaron)",
+    "related": [
+      "lore-calaron",
+      "lore-aurekaer",
+      "lore-tavunel",
+      "lore-merezon",
+      "lore-rodenel",
+      "lore-tellaron"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/coast.webp",
+    "alt": "Piers below a walled town, with a river flowing past a smaller settlement",
+    "caption": "Harbour piers and a riverside settlement in Aoaz."
+  },
+  {
+    "slug": "lore-cities-west-lands",
+    "title": "Cities of the West",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The largest western settlements grew around a harbour, a bridge and a place where clans made their oaths.",
+    "body": "### Three western centres · Chronicle tradition\n\n[Oslodon](/wiki/zin/lore-oslodon) is Corogon’s city on its bay, about sixty thousand people, with the consuls’ hall of two locks and the Crown Quay where Aenor’s ships still moor. Merzo, the river city of Saopon on the Merzo Water, keeps its warehouses on piles and the guild hall where an ingot lies on the guild book. Varlibo, the capes’ royal town of Varnondor, keeps the first lantern on its headland. Calro is the one western port that looks straight across the sea at Aenor. Bolbin is the guild port of Kradlon, where island pilots hire out by the day.\n\nArligon is Girdon’s bridge-city at the head of the stone line, half fortress and half market, and Davro Ford is the war-town at the Grey Ford’s south bank where the line begins. [Trowch-Stenn](/wiki/zin/lore-trowch-stenn), round Gunwyn’s Oath-Ring, is more a gathering than a city, full in moot season and half empty in winter. Toples is the crossroads of the south, with its toll-houses and company halls. Tummin in Thenon is the little hill of the Mother Olive.\n\n### See also\n\n[Arligon and the Stone Line](/wiki/zin/lore-arligon)",
+    "related": [
+      "lore-oslodon",
+      "lore-arligon",
+      "lore-trowch-stenn"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cities-north",
+    "title": "Cities of the North and the Cold",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The northern river mouths and ice roads lead to seats of power with very different defences.",
+    "body": "### From the valley to the gulf · Chronicle tradition\n\n[Lorvik](/wiki/zin/lore-lorvik), the capital of Lerendor at the [Leren](/wiki/zin/lore-the-leren) River’s mouth under a white cape, is the best natural harbour of the strait, about fifty-five thousand people, with the Singing Quay, the Speakers’ Hall and on the cape the old toll-fort of Sonargur. Vaagvik is the counting-house port of the Eekedor Vale, where a raider’s sword was once weighed on the harbour steelyard. Eilpeel, the White Gate below the Loron highland, is where the White King was raised on a shield. Farnardur keeps the gateway forts at the strait’s narrowest point. The Hold presides over the walled lake towns of the Evian Sea.\n\nIn the [Cold Lands](/wiki/zin/lore-cold-lands), [Fandanar](/wiki/zin/lore-fandanar), where the Neck Road leaves the Fandan, keeps the Frost-Hall and the crown granaries. It is the largest town of the north with some thirty thousand people. Arnhavn is the best harbour of the west coast, where exile ships land. [Vindklev](/wiki/zin/lore-vindklev) is Melkgard’s black fort-city under the cliff where a bargain was struck with the Black Wind. Fentene is the snowline fair where yeti, goblins and men trade, and Tannak is the ordinary town below the castle of Yeldenne, with the fire at the end of the Silent Road.",
+    "related": [
+      "lore-fandanar",
+      "lore-vindklev",
+      "lore-lorvik"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cities-dark-lands",
+    "title": "Holds of the Dark Lands",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The roads of the Dark Lands meet cities of the old human kings and holds founded in defiance of Elzon.",
+    "body": "### The strongholds · Chronicle tradition\n\n[Cocanoor](/wiki/zin/lore-cocanoor) is the black city of the [First Age](/wiki/zin/lore-first-age) at the foot of the Fire-Mountain, about thirty thousand people, with the king’s hall where his name is never spoken. Ardun is Dondor’s hold of the hearths on the forest’s edge, where the last pay-chest was divided, one bar to a hearth. Dontadur is the largest of Blackton’s walled harbours, where the Iron Road meets the sea, with the moot-hall and its empty seat. Lesderle keeps the hall of the Four Fires on its one hearthstone above the Dark Sea.\n\nGhrimbrak is the sea-orc harbour of Belonton, its quay built of melted shackles. Doldes is the gate-hold on the road south, with the chain across the narrows. Zubudor is the caravan inns of the Black Road’s gorge, with the horn on the cliff. Burnikzig is the goblins’ warm caves under the mountains, with sulphur in the air and some fifteen thousand in its warrens.\n\n### Rules for strangers · Campaign story\n\nBlackton posts the ban on drawn blades in four scripts. When a goblin trader takes out a knife, other goblins escort him out before anyone else has to act. At the bridge in Troll Forest a merchant has an equally hard time negotiating the toll. The keepers want iron regardless of how much gold he offers.\n\n### See also\n\n[The Buried Wars](/wiki/zin/lore-buried-wars)",
+    "related": [
+      "lore-cocanoor",
+      "lore-buried-wars"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cities-magical-lands",
+    "title": "Seats of the Magical Lands",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The settlements beyond the mountains preserve communities of learning alongside the remnants of long sieges.",
+    "body": "### The forest and the plateau · Chronicle tradition\n\nLyrion, the council city of the Listeners, is built of fallen-timber halls round the oldest Singing Grove, where the houses met for the First Listening. About twenty-five thousand elves live there. Hearthgate, Kingson’s walled toll-town round the old fire-tower at the head of the Gates road, is the largest town of men east of the [Great Wall](/wiki/zin/lore-great-wall). Verozo, the hill hall of Herrodon, is a warren of hollows round the Queen’s Hearth over the Teste Vale. Enliras, the lake elves’ town of boats on the largest lake, is never in quite the same place.\n\nHidirim, with its white quays and orchard terraces, is the best harbour of the northern rift coast. Hisemrak is the ferry-port under the half arch of the drowned bridge at the Narrows. Lenlakron is the pilgrim town of the [Worshipdom](/wiki/zin/lore-worshipdom), with its hostels and its one oven. Ennaton is the tower town of the West Pass round the Cracked Horn. Braghratz is an iron hold on a foothill river, where the Order’s roll is still read at muster. Otaul, the high hall of the dragon-keepers, is cut half into the mountain. Lanterholm, the hill town of Ondelor, has a lamp in every window and the largest library of magic left to men.\n\n### A song and a roll of names · Campaign story\n\nHerrodon’s singers have a new rhyme for Andos Enda, much to the dismay of the elders who remember the original slight. The spring change of guard at Nolorim is quieter. The old watch hands over a lantern, a staff and the short list of people who crossed the pass during winter.\n\n### See also\n\n[The Magical Lands Through the Ages](/wiki/zin/lore-history-magical-lands) · [Magic in Aenor](/wiki/zin/lore-magic-in-aenor) · [The Camps of Elzon](/wiki/zin/lore-elzons-camps)",
+    "related": [
+      "lore-history-magical-lands",
+      "lore-magic-in-aenor",
+      "lore-elzons-camps"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cities-ember-lands",
+    "title": "Seats of the Ember Lands",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · A chain of watches faces the island of Dumoro. Across the strait lies the seat of the power they watch.",
+    "body": "### The two shores · Chronicle tradition\n\n[Nafeher](/wiki/zin/lore-nafeher) is [Volgan](/wiki/zin/lore-volgan)’s seat on the plateau of [Dumoro](/wiki/zin/lore-veil-of-storms), round the Gate and the ring of names: a large city of the living and the bound, behind the storms and far from any shore a fleet could reach. [Miherta](/wiki/zin/lore-miherta) is [Mirolon](/wiki/zin/lore-mirolon)’s lake city under the Crown Tower, where the crown hangs, about sixty thousand people. Valimon is the watch-fortress of Fornoro, its walls facing the Veil, in sight of Gornlur, the Dark Knights’ black commandery on Dumoro’s north shore.\n\nDumorr is the court of the Halls under Mount [Nether](/wiki/zin/lore-nether). [Elzon](/wiki/zin/lore-elzon)’s empty tower stands at Gulmur, where the red necromancers of Oxur keep it. Halon is Halia’s town of salt pans and salt graves. Larorun is the warlord’s fort in the Nan Mountains at the peninsula’s tip. Fornlum is the first tower of the Long Fire on the beacon coast, seen from Miherta’s tower. Gelvia is the granary town of the green coast, its quays open to every flag.\n\n### The holy breeze of Olen · Campaign story\n\nA wind off the sea dries the washing in an hour for nine days running. By the tenth the priests lead a procession. The tale leaves room for more than one explanation of the tears of gratitude in the crowd.\n\n### See also\n\n[Tarvenis](/wiki/zin/lore-tarvenis)",
+    "related": [
+      "lore-miherta",
+      "lore-nafeher",
+      "lore-tarvenis"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cities-east-lands",
+    "title": "Cities of the East",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · A lake capital, merchant towers and a city cut around wells show how different kinds of power grew east of the Rift.",
+    "body": "### The eastern capitals · Chronicle tradition\n\n[Nethisar](/wiki/zin/lore-nethisar), the city of the god-king where the [Hot Lake](/wiki/zin/lore-hot-lake) pours into the Ithar, is seven stepped temple-terraces on reed islands joined by causeways, with the canal rolls kept in the scribes’ college of Luin-eth, and the god-king is shown to the people once a year. [Ushqaar](/wiki/zin/lore-ushqaar) is cut into a red cliff over the highland basin’s deepest well-shaft, where the under-channels of the seven tribes meet, and its lords sit in a hall of running water and never in a closed room. [Plaventa](/wiki/zin/lore-plaventa) is forty towers on one hill, each a merchant house, with the bronze Measure in the Hall of Scales on the summit, weighed against itself every new year.\n\n[Porrenva](/wiki/zin/lore-porrenva) is the stair city above the flood-line, with the first stair at its heart, worn into a bowl by the feet of four thousand years. Ilsarek is a city of felt that moves twice a year between two sites, with the mounds of the [Hesmar](/wiki/zin/lore-hesmar)’s dead round both. [Tarvenis](/wiki/zin/lore-tarvenis) is a grey city on a cape over the strait facing [Dumoro](/wiki/zin/lore-veil-of-storms), ringed by fire-towers, where the watch-kings of Selmoth are crowned in a burnt hall left roofless since the [First Age](/wiki/zin/lore-first-age). Aiseth, the salt city on the Hot Lake’s north shore, sets the price of salt for the whole East, and Biriaketh, the River Temples’ mother-house on Sedo Mountain, keeps rolls older than the Breaking.\n\n### An audience and an assembly · Campaign story\n\nNan’s warlord recruits the winners of his games into the guard and watches the faces of the losers as they take their seats. At Mora, speakers from the lake towns spend a month negotiating fishing rights. A single clause about nets distinguishes the new law from the old one.",
+    "related": [
+      "lore-nethisar",
+      "lore-plaventa",
+      "lore-ushqaar",
+      "lore-porrenva"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cities-south-isles-sun",
+    "title": "Cities of the Isles and the South",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The southern routes link floating streets, stilt houses and a hall of white stone above a spring.",
+    "body": "### Cities at the water’s edge · Chronicle tradition\n\nIn the [South Lands](/wiki/zin/lore-south-lands), [Ommadu](/wiki/zin/lore-ommadu) is the boat-city of the Iddun where the drowned kings are given to the river. Half its streets float and are moored to the other half. Erdozan is a gorge of tower-houses nine storeys high, each with its own cistern and its own ledger of water sold. Biir-Raab is the well of the white dune, where the Well-Moot sits under the feather, and Hesakhoss is the pilgrim harbour under red cliffs, with the Sunhot’s blessing carved over its gate.\n\nIn the [Islands of the South](/wiki/zin/lore-islands-of-south), [Suyowan](/wiki/zin/lore-suyowan) is the lagoon city on stilts round the channel mouth, with the high chief’s men’s house of a hundred carved posts, and under the channel lies the drowned shrine where the divers touch [Aen](/wiki/zin/lore-aen)’s name once a year. The Luma Maya on the whale coast is the guest’s house, never shut since the fevers. In the [Lands of the Sun](/wiki/zin/lore-lands-of-sun), Sodoli is [Lerion](/wiki/zin/lore-lerion)’s hall of white stone above the spring of the [Mirror of First Rain](/wiki/zin/lore-mirror). Eldoga, the sanctuary city of the noon-door, runs its streets north and south so that at noon no street has a shadow, and Ileslia keeps the white-ship yards and the Mother-Keel under its roof.\n\nOn [Maelwen’s Isles](/wiki/zin/lore-tritons-islands), Lusticos keeps the Chart Hall, where every chart is copied and every reef’s first name recorded. Ese is the broker-captains’ harbour, where the banks-court sits on a moored hulk so that it judges on the water. Havnai in Pollos is the market of the isles and the strong-room of the three keys, and Straton, which the corsairs took in 2A 130, is where the Ransom Tide is read.\n\n### An excess of good fortune · Campaign story\n\nA double harvest leaves the headmen of Howan surrounded by sacks the granaries cannot hold. A canoe judge faces the reverse predicament. Each island has witnesses to its victory and neither will take the disputed cup. The judge spends two days rowing it between them.\n\n### See also\n\n[Sodoli and the Mirror](/wiki/zin/lore-sodoli)",
+    "related": [
+      "lore-ommadu",
+      "lore-suyowan",
+      "lore-sodoli"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-long-ice",
+    "title": "The Long Ice",
+    "category": "Places",
+    "summary": "A river separates the peoples of the Cold Lands until it freezes. In winter it becomes a road and sometimes a battlefield.",
+    "body": "### The seasonal crossing · Chronicle tradition\n\nThe Long Ice is the great river of the south of the [Cold Lands](/wiki/zin/lore-cold-lands), a broad water that freezes. North of it lie Holdon, Horidor, Poloto and the lands of the yeti. South of it lie Worlond and the [West Lands](/wiki/zin/lore-west-lands). When it freezes, yeti, other creatures of the north and northern men cross it into the south, and so the southern realms keep forts along its south bank. Many bridges, dams and roads cross it. They are guarded and seldom raided, except when the ice comes.\n\nIt freezes from the first deep frost to the thaw, a few weeks to two months depending on the winter. Goblins crossed it frozen in the [Second Age](/wiki/zin/lore-second-age), and in the Third the coast clans and the shelf yeti fought the [Red Ice](/wiki/zin/lore-red-ice) on it, a winter war ended at Fentene when the yeti’s Eldest pressed its hand in seal-blood on a hide and the eldest coast chief pressed his inside it. The one bridge the condemned of the south cross is the Last Bridge, and nobody crosses it back.",
+    "related": [
+      "lore-red-ice",
+      "lore-cold-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-rift-sea",
+    "title": "The Rift Sea and the Narrows",
+    "category": "Places",
+    "summary": "The narrow crossings of the Rift Sea connect two shores whose traditions remember a single kingdom.",
+    "body": "### The waters of the Breaking · Chronicle tradition\n\nThe Rift Sea is the long water between the [Magical Lands](/wiki/zin/lore-magical-lands) and the [East Lands](/wiki/zin/lore-east-lands), and it bears that name in every speech, chart and map. Its narrowest place is the Rift Narrows, where the ferries cross between the shores, and its southern reach along the fungal coast is the Mushroom Seas.\n\nThe East names the water for the Breaking, when the land of the Bridge Kingdom that joined the shores broke and the sea came in. What broke it is a mystery, and the temples and the elves tell it differently. The ferry of the Narrows crosses its drowned road under the half arch of a fallen bridge at Hisemrak. In the [Long Assault](/wiki/zin/lore-long-assault) the sea orcs came up the Mushroom Seas to take the Narrows, and the quay-folk sank their own ferries to stop them crossing. One strand of [Varner](/wiki/zin/lore-varner)’s teaching crossed the water with a quay-man of the Narrows.\n\n### See also\n\n[The Bridge Kingdom and the Breaking](/wiki/zin/lore-bridge-kingdom) · [The Founding of Kersian](/wiki/zin/lore-kersian)",
+    "related": [
+      "lore-bridge-kingdom",
+      "lore-kersian"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-veil-of-storms",
+    "title": "The Veil of Storms",
+    "category": "Places",
+    "summary": "Storms surround Dumoro, the island from which Volgan rules. Sailors remember the intensification of the storms in the Black Years.",
+    "body": "### The approach to Dumoro · Chronicle tradition\n\nA belt of storms rings Dumoro, [Volgan](/wiki/zin/lore-volgan)’s island in the [Ember Lands](/wiki/zin/lore-ember-lands). Fierce storms at sea and the heavy heat farther south long kept the explorers of men out of the Ember Lands, and they kept the [First Age](/wiki/zin/lore-first-age)’s sailors from charting the island’s coast.\n\nWhen [Elzon](/wiki/zin/lore-elzon) brought Volgan back from the Void in the [Second Age](/wiki/zin/lore-second-age), the storms round Dumoro thickened into a wall that no fleet has crossed since, the Veil of Storms. A fleet of [Edran](/wiki/zin/lore-edran)’s Alliance sent round the west was broken by the storm belt in 1A 1674, in the water that has been called the Sea of Deaths since. [Mirolon](/wiki/zin/lore-mirolon)’s proof of what lies behind the Veil is the word of scouts and herons, and its wardens say that its storms have once parted the wrong way.\n\n### See also\n\n[The Black Years](/wiki/zin/lore-black-years) · [Nafeher](/wiki/zin/lore-nafeher)",
+    "related": [
+      "lore-black-years",
+      "lore-nafeher"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-hot-lake",
+    "title": "The Hot Lake",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The Hot Lake sustains the canals of Ostoroth. Its steam gives the lake-readers signs to interpret and its current once chose a king.",
+    "body": "### Water and kingship · Chronicle tradition\n\nThe Hot Lake is the great lake of the north-centre of the East, warm from below, steaming in its reed shallows and ringed by salt pans and fishing towns. Rivers from the eastern range feed it, and it drains west by one great river, the Ithar, through a plain cut with canals to the [Rift Sea](/wiki/zin/lore-rift-sea). The lake turned hot in the Breaking, the folk of Mora say, and they stayed beside it.\n\nOstoroth’s god-king is held to be the lake’s own son, and its lake-readers read omens in the lake’s steam. In 3A 515, when the old royal line failed, they set a floating lantern on the lake. It drifted to the house of a canal scribe, and his line has reigned since. In 4A 1655 the lake boiled at its south shore for a season, the Year of Steam. The salt-boilers say that something breathes under the lake, and the scholars do not agree whether they are right.\n\n### See also\n\n[The Lantern on the Lake](/wiki/zin/lore-lantern-on-lake) · [The Saraun Builders](/wiki/zin/lore-saraun-builders) · [Nethisar](/wiki/zin/lore-nethisar)",
+    "related": [
+      "lore-lantern-on-lake",
+      "lore-saraun-builders",
+      "lore-nethisar"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-calaron",
+    "title": "Calaron",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The surviving houses of Dardan found a new harbour on the Huno coast and brought their old charter with them.",
+    "body": "### The harbour of the Ash Houses · Chronicle tradition\n\nCalaron is the great harbour of the Huno coast and Aenor’s door to the West, built at the deepest river mouth on a coast of shallows. It was the seat of [Merandor](/wiki/zin/lore-merandor-crown)’s sea-kings, the house of Daveron, who held the throne of Aenor from 1A 1188 to 1612 and the West by sea for a century of it, and its families still write to their kin across the water, for most of the West’s settlers sailed from this coast.\n\nThe [Ash Houses of Dardan](/wiki/zin/lore-ash-houses) have been its harbour-lords for eight centuries. They keep the white city’s charter in their halls and claim no crown. Calaron’s quays smell of salt, hides and tar, and its shipwrights still build to the patterns of the Huno yards where Alamor I built the first royal fleet.\n\n### See also\n\n[Saudrin of the White Council](/wiki/zin/lore-saudrin)",
+    "related": [
+      "lore-ash-houses",
+      "lore-saudrin"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-aurekaer",
+    "title": "Aurekaer",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The gold city gathers merchants from the Vale. Its market connects the produce of the old crowns to the traffic of the lake.",
+    "body": "### The market of the Vale · Chronicle tradition\n\nAurekaer, the gold city, is the great market of the Vale at the crossing of the Aenar and the road down from the downs. It is a town of guild halls whose masters bought their charter twice: once from [Leimon](/wiki/zin/lore-leimon-crown)’s plough-kings and once again, the townsfolk say, from King [Edranel](/wiki/zin/lore-golden-king)’s court, which sold it a second time in the Great Sale. Barley, flax and the felt of the downs pass through it to the lake.\n\n### See also\n\n[Parim and the Great Lake](/wiki/zin/lore-parim) · [Cities of the Middle Lands](/wiki/zin/lore-cities-middle-lands)",
+    "related": [
+      "lore-parim",
+      "lore-cities-middle-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-tavunel",
+    "title": "Tavunel",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Leimon’s royal town fed a wider kingdom and once sheltered a court without a capital.",
+    "body": "### The bread-giver · Chronicle tradition\n\nTavunel, the bread-giver, is the old royal town of [Leimon](/wiki/zin/lore-leimon-crown) on the high bank above the fords of the Aenar, where [Aen](/wiki/zin/lore-aen) beat the plough-kings in the [War of Men](/wiki/zin/lore-war-of-men). When [Volgan](/wiki/zin/lore-volgan) destroyed [Parim](/wiki/zin/lore-parim), [King Edran](/wiki/zin/lore-edran)’s court sat here for nearly two centuries while the lake shore was cleared of the dead, and the Raising of Parim was ordered from its hall. Leimon’s crown-lords keep their lamp lit in the Houses’ chapel at Parim now, but Tavunel remembers that it was a capital once.\n\n### See also\n\n[The House of Edran](/wiki/zin/lore-house-of-edran)",
+    "related": [
+      "lore-leimon-crown",
+      "lore-house-of-edran"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-merezon",
+    "title": "Merezon",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The royal families of the south remember Merezon as the court where marriages joined their houses.",
+    "body": "### The southern court · Chronicle tradition\n\nMerezon is the marrying court of the south, at the head of Novez Bay, where the wheat of the Novez Fields comes down to the ships and the orchards run to the walls. Its house, Merez, held the throne of Aenor from 2A 1206 until [Elzon](/wiki/zin/lore-elzon) took it, and its daughters sit on half the thrones of the union. The queen of Aenor in 4A 1748 is a Merez. Its quays send grain south past Safeton, which taxes every ship.\n\n### See also\n\n[The House of Merez](/wiki/zin/lore-merez-kings) · [Cities of the Middle Lands](/wiki/zin/lore-cities-middle-lands)",
+    "related": [
+      "lore-merez-kings",
+      "lore-cities-middle-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-rodenel",
+    "title": "Rodenel",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Arcedor’s siege-town commands the upland approach. It belongs to a house that still remembers its own kings.",
+    "body": "### The fortified spur · Chronicle tradition\n\nRodenel is the siege-town of [Arcedor](/wiki/zin/lore-arcedor-crown) on the upland spur that commands the road from the Vale to the coast. It held out against [Aen](/wiki/zin/lore-aen) for years in the [War of Men](/wiki/zin/lore-war-of-men), and when it fell he hung its king’s crown back on the king’s own spear. The broken wall of the siege is kept as a monument, and the knights of Arcedor swear their Shield Law at its foot. [Prince Eronel](/wiki/zin/lore-eronel), the court’s named heir, holds his father’s hall there.",
+    "related": [
+      "lore-arcedor-crown",
+      "lore-eronel"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-tellaron",
+    "title": "Tellaron",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Travellers pass through Tellaron before taking the mountain road to the Wall Gates.",
+    "body": "### The last town before the climb · Chronicle tradition\n\nTellaron is the last town before the Wall Gates, where the road leaves the high meadows of [Torenor](/wiki/zin/lore-torenor-crown) and climbs. Its streets are full of smiths, drovers, dwarf factors and elven envoys, and its temples are still all of the twelve. The fortress of Paleron stands above it on the Aenoran side of the Gates.\n\n### See also\n\n[The Great Wall of Aenor](/wiki/zin/lore-great-wall) · [The Accord of the Passes](/wiki/zin/lore-accord-of-passes)",
+    "related": [
+      "lore-great-wall",
+      "lore-accord-of-passes"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-orsevel",
+    "title": "Orsevel and the Oath-Oak",
+    "category": "Places",
+    "summary": "A meeting place in Selen’s oldest clearing became a royal refuge and later a centre of learning.",
+    "body": "### The tree and the university · Chronicle tradition\n\nOrsevel is the moot-town of [Selen](/wiki/zin/lore-selen)’s Weald, in the oldest clearing of the forest, where the three broken bands of the [War of Men](/wiki/zin/lore-war-of-men) swore the Quiet Law and never knelt to [Aen](/wiki/zin/lore-aen). The Oath-Oak stands there. In 1A 1614, two years after [Parim](/wiki/zin/lore-parim) fell, a council of nobles, soldiers and refugees crowned [Edran](/wiki/zin/lore-edran) under it, in a ranger’s cloak dyed black and red for want of the lost Mantle.\n\nIn 4A 340 a university was founded at Orsevel beside the one at Parim, and its scholars keep the Chronicle with Parim’s. The rangers of the Weald still meet under the tree, and they say a king worth the Moot will one day stand there.\n\n### See also\n\n[The First Oath Moot](/wiki/zin/lore-concord-council)",
+    "related": [
+      "lore-selen",
+      "lore-edran",
+      "lore-concord-council"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-oslodon",
+    "title": "Oslodon",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The Crown Quay gives Aenor’s fleet a western harbour in a city whose consuls still keep the imperial claim under lock.",
+    "body": "### The last western anchorage · Chronicle tradition\n\nOslodon is Corogon’s city on its bay, about sixty thousand people, founded by Isaran I in 1A 640 on an empty peninsula as the crown’s own city, so that no native lord or western crown could claim it. Its consuls’ hall has two locks, one for each consul, and the chest of Aenor’s letter of claim has stood sealed in it since 1A 940.\n\nThe Crown Quay inside the city is where Aenor’s ships still moor, under the [Charter of the Two Keys](/wiki/zin/lore-two-keys) of 4A 1702. Through the [Third Age](/wiki/zin/lore-third-age), when there was no king in Aenor, Corogon’s council kept a seat empty for the king that did not exist.\n\n### Ledger Day · Campaign story\n\nThe townspeople of Corogon bring their own books to compare with the public accounts. One story recalls the year the figures agreed perfectly. The treasurer had to sit down.\n\n### See also\n\n[Cities of the West](/wiki/zin/lore-cities-west-lands)",
+    "related": [
+      "lore-two-keys",
+      "lore-cities-west-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-arligon",
+    "title": "Arligon and the Stone Line",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Girdon’s bridge anchors the line of stones that has brought rival neighbours back to war.",
+    "body": "### The bridge and the frontier · Chronicle tradition\n\nArligon is Girdon’s bridge-city at the head of the stone line, half fortress and half market, about thirty thousand people. In 1A 640 Isaran I planted captains at every ford of the Grey River, and each carried a stone from his own ford to Arligon and laid it in the river, making one line of stepping-stones. The line is the law of the fords, and a stone pulled from it means a ford no longer under one law. Gunwyn’s hostage of the truce lived here until he drowned below the ford.\n\n### See also\n\n[The War of the Pulled Stone](/wiki/zin/lore-pulled-stone-war) · [The Gunwyn–Girdon Wars](/wiki/zin/lore-western-wars)",
+    "related": [
+      "lore-pulled-stone-war",
+      "lore-western-wars"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-trowch-stenn",
+    "title": "Trowch-Stenn",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The timber halls of Gunwyn surround the place where a war chief could be acclaimed for life.",
+    "body": "### The Oath-Ring · Chronicle tradition\n\nTrowch-Stenn is the Oath-Ring of Gunwyn and the timber halls round it, more a gathering than a city: full in moot season, half empty in winter. There in 1A 880 the downs clans acclaimed Cadyn of the Rookwyn king for life, and there every king of Gunwyn has been acclaimed since. The Lawspeakers who remember every oath sit at the ring, and the clans’ trials are held at its stone.\n\n### See also\n\n[Founders of the West](/wiki/zin/lore-founders-of-west) · [The War of the Pulled Stone](/wiki/zin/lore-pulled-stone-war)",
+    "related": [
+      "lore-founders-of-west",
+      "lore-pulled-stone-war"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-fandanar",
+    "title": "Fandanar",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · At the meeting of the Neck Road and the Fandan valley stands the seat of the Winter Crown.",
+    "body": "### The court of the frozen interior · Chronicle tradition\n\nFandanar is the seat of the Winter Crown, where the Neck Road leaves the valley of the Fandan, and with some thirty thousand people the largest town of the north. The crown granaries stand beside the hall, and the Tally-Master’s house keeps the count of the Given in the holds.\n\n### A place at the fire · Campaign story\n\nHoridor already sits beside Coldor in the Kept Fire. Melkgard refuses to submit to the Winter Crown. The court at Fandanar can answer the challenge by gathering fighters on the march or by making room for the dissenting lord at the same fire.\n\n### See also\n\n[The Winter Crown and the Exile Compact](/wiki/zin/lore-winter-crown) · [The Cold Lands Through the Ages](/wiki/zin/lore-history-cold-lands)",
+    "related": [
+      "lore-winter-crown",
+      "lore-history-cold-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-vindklev",
+    "title": "Vindklev",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Melkgard’s fort rises beside the gulf beneath the cliff where its warlords place the origin of their gauntlet.",
+    "body": "### The black fort and the cliff · Chronicle tradition\n\nVindklev is Melkgard’s black fort-city on its gulf, under the cliff where Zorak bargained with the Black Wind in 2A 1779 and forged the Sworn Gauntlet that the march’s warlords still wear. The Black Gallery is cut beneath the cliff, and the march’s oath-companies muster in it. The runaway Given who reach the march are sworn into the gauntlet here, and a man sworn into it belongs to nobody but the oath.\n\n### See also\n\n[Zorak of the Gauntlet](/wiki/zin/lore-zorak) · [The War of the Runaways](/wiki/zin/lore-runaways-war)",
+    "related": [
+      "lore-zorak",
+      "lore-runaways-war"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-lorvik",
+    "title": "Lorvik",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The Leren River reaches the sea at the capital of a kingdom old enough to have modelled its first crown on Aenor’s.",
+    "body": "### The northern river mouth · Chronicle tradition\n\nLorvik is the capital of Lerendor at the mouth of the [Leren](/wiki/zin/lore-the-leren) River, under a white cape: the best natural harbour of the Narrow Strait, with some fifty-five thousand people. It was founded about 1A 200, when Leren and Aenoran ships first charted the strait together under the Ship-Bond. The Singing Quay, where the Leren sing to the twelve at every tide, the Speakers’ Hall, and on the cape the old toll-fort of Sonargur, where every ship through the strait pays its dues, all stand within sight of each other.\n\n### Two claims on a fleet · Campaign story\n\nThe court at Lorvik must find ships for an alliance with Aenor while still claiming the crown held by the White King at Eilpeel. To order another keel laid down leaves the hardest question unanswered. When the fleet puts to sea, whose coast will it defend?\n\n### See also\n\n[The Union of the Leren Crowns](/wiki/zin/lore-leren-union) · [The North Lands Through the Ages](/wiki/zin/lore-history-north-lands)",
+    "related": [
+      "lore-leren-union",
+      "lore-history-north-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-cocanoor",
+    "title": "Cocanoor",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Goldoroth’s court occupies a city whose black halls reach back to the First Age.",
+    "body": "### The seat of the Taken King · Chronicle tradition\n\nCocanoor is the black city of the [First Age](/wiki/zin/lore-first-age) at the foot of the Fire-Mountain, the seat of Goldoroth, about thirty thousand people. Its halls of black stone keep the carved lintels of the age of Kerath’s kingdom, which nobody has dared to change, and in the king’s hall his name is never spoken. The Volcano Clans’ fire burns on the mountain above it, and their fire-speakers do not say what lives there.\n\n### Salt pans and beacon towers · Campaign story\n\nThe Warking’s clansmen work the pans. When the price doubles, the question reaches the kitchen in the form of a proposal for thinner soup. In a second story a red moon prompts the watch to count the distant fires twice. The count holds steady. The captain orders more tallow anyway.\n\n### See also\n\n[Kerath, the Taken King](/wiki/zin/lore-kerath) · [The Rise of Goldoroth](/wiki/zin/lore-goldoroth-rises)",
+    "related": [
+      "lore-kerath",
+      "lore-goldoroth-rises"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-miherta",
+    "title": "Miherta",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · A suspended crown and a square once filled with burning rolls give Mirolon’s watch its two great landmarks.",
+    "body": "### The tower and the square · Chronicle tradition\n\nMiherta is [Mirolon](/wiki/zin/lore-mirolon)’s lake city on the lake’s north shore, about sixty thousand people, under the Crown Tower where Hadric hung the crown of Mirolon after [Dardan](/wiki/zin/lore-field-of-dardan), to be worn again when the watch is no longer needed. In its square, when [Elzon](/wiki/zin/lore-elzon) died at the end of the age, the High Warden burned the tithe-rolls of the [Bent Years](/wiki/zin/lore-bent-years), and the long watch began. Its tower is the first great beacon north of the coast on the line of the Long Fire.\n\n### Paying for a war nobody sees · Campaign story\n\nThe lake councils pay for the watch. Their ledgers show very little fighting for the money, which gives the treasurer a difficult case to make. At the university in [Parim](/wiki/zin/lore-parim), students from Mirolon finally secure a hearing for the same concern. The masters schedule it during the vacation.\n\n### See also\n\n[Hadric of Mirolon](/wiki/zin/lore-hadric) · [Ardellon and Fernal](/wiki/zin/lore-mirolon-wardens-turning)",
+    "related": [
+      "lore-hadric",
+      "lore-mirolon-wardens-turning"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-nafeher",
+    "title": "Nafeher",
+    "category": "Places",
+    "summary": "Volgan rules from a grey plateau on Dumoro. A girdle of storms separates his seat from the watchtowers on the opposite shore.",
+    "body": "### The island stronghold\n\nNafeher is [Volgan](/wiki/zin/lore-volgan)’s seat on the grey plateau of [Dumoro](/wiki/zin/lore-veil-of-storms), behind the storms and far from any shore a fleet could reach. It stands round the Gate of Nafeher and the ring of names, and it is a large city of the living and the bound, not a giant one. The dead of the Dominion and the necromantic orders that keep them hold their rite of Names and Gates there.\n\n### See also\n\n[Tarvenis](/wiki/zin/lore-tarvenis)",
+    "related": [
+      "lore-veil-of-storms",
+      "lore-tarvenis",
+      "lore-volgan"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-nethisar",
+    "title": "Nethisar",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The god-king of Ostoroth holds court where the waters of the Hot Lake sustain an empire of canals.",
+    "body": "### The lake capital · Chronicle tradition\n\nNethisar is the city of the god-king of Ostoroth, where the [Hot Lake](/wiki/zin/lore-hot-lake) pours into the Ithar: seven stepped temple-terraces on reed islands joined by causeways, above a plain cut with canals to the [Rift Sea](/wiki/zin/lore-rift-sea). The scribes’ college of Luin-eth keeps the canal rolls there, and the scribes are the engineers of every canal in the empire. The god-king, held to be the lake’s own son, is shown to the people once a year.\n\n### See also\n\n[The Saraun Builders](/wiki/zin/lore-saraun-builders)",
+    "related": [
+      "lore-saraun-builders",
+      "lore-hot-lake"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-plaventa",
+    "title": "Plaventa",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Castrova’s merchant families make their presence on a single hill visible in forty towers.",
+    "body": "### The merchant hill · Chronicle tradition\n\nPlaventa is forty towers on one hill, each a merchant house of Castrova’s league. The bronze Measure sits in the Hall of Scales on the summit and is weighed against itself every new year, and a false weight is the worst crime its courts know. In the plague year 3A 1140 a radiant stranger walked through its lazar-houses and the sick there lived. The league’s chronicles call him the White Physician, and the [Deliverer](/wiki/zin/lore-the-deliverer)’s faith later claimed him.\n\n### The business of a merchant house · Campaign story\n\nOnce a year the houses elect a Measure-Holder. He has barely a season to decide how much to put into foreign loans and how much into the landings that take the spring barges. A wedding story gives a sense of the scale of these firms. Two houses marry, the lower fountains flow with wine and the notaries must reconcile contracts in three languages.\n\n### See also\n\n[The Caravan Age](/wiki/zin/lore-caravan-age) · [The War of the Seven Wells](/wiki/zin/lore-seven-wells-war)",
+    "related": [
+      "lore-caravan-age",
+      "lore-seven-wells-war"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-ushqaar",
+    "title": "Ushqaar",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The well-lords of Noris govern from a city cut into rock, where the security of a water supply is a political question.",
+    "body": "### The seat of the well-lords · Chronicle tradition\n\nUshqaar is the city of the well-lords of Noris, cut into a red cliff over the highland basin’s deepest well-shaft, where the under-channels of the seven tribes meet. Its lords sit in a hall of running water and never in a closed room, as keepers and never owners of the water. The Noric tribes broke the Kalioth’s iron lids on their wells after [Dardan](/wiki/zin/lore-field-of-dardan) and swore at the Seven Wells that water would never belong to one man. Ushqaar keeps that oath.\n\n### What a camel carries · Campaign story\n\nA rider can pay a tithe in salt in the same realm where clerks write their accounts in three scripts. At the outset Noris must choose how to press its advantage on the Salt Road. Gathering the clans around a well and buying mounts before prices rise serve different needs.\n\n### See also\n\n[The War of the Seven Wells](/wiki/zin/lore-seven-wells-war) · [The Caravan Age](/wiki/zin/lore-caravan-age)",
+    "related": [
+      "lore-seven-wells-war",
+      "lore-caravan-age"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-porrenva",
+    "title": "Porrenva",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Generations of feet have worn a hollow into the first stair of Kethria’s sacred city above the flood.",
+    "body": "### The Eastern Stair · Chronicle tradition\n\nPorrenva is Kethria’s stair city above the flood-line, with the first stair at its heart, worn into a bowl by the feet of four thousand years. The Bridge Kingdom raised its stair-temples above the flood, and Kethria, which says it is the true heir of the Eastern Stair, keeps the oldest written law of the East here. Its kings climb the stair to the River and to the Kings Below, who send the flood. The twelve are honoured only as guests at its top step.\n\n### See also\n\n[The Bridge Kingdom and the Breaking](/wiki/zin/lore-bridge-kingdom) · [The East Lands Through the Ages](/wiki/zin/lore-history-east-lands)",
+    "related": [
+      "lore-bridge-kingdom",
+      "lore-history-east-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-tarvenis",
+    "title": "Tarvenis",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · The kings of Selmoth accept the crown under an open sky in a burned hall. Their fire-towers face Dumoro.",
+    "body": "### The watch on the cape · Chronicle tradition\n\nTarvenis is a grey city on a cape over the strait that faces [Volgan](/wiki/zin/lore-volgan)’s island, ringed by fire-towers, the seat of Selmoth on the Ember Shore. Its watch-kings are crowned in a burnt hall left roofless since the [First Age](/wiki/zin/lore-first-age), for the kingdom burned its own lords for serving Volgan and has kept its fire-towers facing his island ever since.\n\n### See also\n\n[Nafeher](/wiki/zin/lore-nafeher) · [The Veil of Storms](/wiki/zin/lore-veil-of-storms)",
+    "related": [
+      "lore-nafeher",
+      "lore-veil-of-storms"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-ommadu",
+    "title": "Ommadu",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Along the Iddun, floating streets meet the fixed quarters of a city whose kings return to the river in death.",
+    "body": "### The boat-city · Chronicle tradition\n\nOmmadu is the boat-city of Ombarat on the Iddun, where the drowned kings are given to the river so that the flood comes back. Half its streets float and are moored to the other half. The river kings first appear in the Kalioth’s tribute rolls as the drowned kings who paid in gold and never sent men, and in the [Third Age](/wiki/zin/lore-third-age) they built the Thorn Line of mud-brick forts across the north of the river lands against the Ember march.\n\n### See also\n\n[The South Lands Through the Ages](/wiki/zin/lore-history-south-lands) · [The Kalioth Crown](/wiki/zin/lore-kalioth-crown)",
+    "related": [
+      "lore-history-south-lands",
+      "lore-kalioth-crown"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-suyowan",
+    "title": "Suyowan",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Carved posts mark the chief’s house above the lagoon. Divers visit an older inscription beneath the channel.",
+    "body": "### The lagoon of Lanuyo · Chronicle tradition\n\nSuyowan is the lagoon city of Lanuyo on stilts round the channel mouth of the Great Isle, with the high chief’s men’s house of a hundred carved posts. Lanuyo dates itself from 3A 410, when the Great Isle’s chiefs united against the corsairs under the first high chief of the lagoon. Under the channel lies the drowned shrine with [Aen](/wiki/zin/lore-aen)’s name in its stone, which the divers touch once a year.\n\n### The name in the shrine · Campaign story\n\nAt low water the priests repeat the name carved above the entrance of a half-submerged shrine. The sound has passed from generation to generation. Ask them who Aen was, and the ritual supplies no answer.\n\n### See also\n\n[The Islands of the South](/wiki/zin/lore-islands-of-south) · [The Southern Seas Through the Ages](/wiki/zin/lore-history-isles-and-sun)",
+    "related": [
+      "lore-islands-of-south",
+      "lore-history-isles-and-sun"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-sodoli",
+    "title": "Sodoli and the Mirror",
+    "category": "Places",
+    "summary": "Lerion’s hall looks over a spring in Gala. The keepers of the Mirror distinguish a vision from a promise.",
+    "body": "### The white hall · Chronicle tradition\n\nSodoli is [Lerion](/wiki/zin/lore-lerion)’s hall of white stone in [Gala](/wiki/zin/lore-gala-elves), above the spring where, the Gala say, a white hind drank first at the First Rain. No Gala hunts a deer, and no vision is said plainly there. The spring is the [Mirror of First Rain](/wiki/zin/lore-mirror), which shows true traces of the past and uncertain futures to those brave enough to look without demanding certainty.\n\nThe Gala keep the Mirror, and they do not trust prophecy: a vision shown too plainly, they say, makes men do what it shows. The High Lord of the Gala, Lerion, holds his court at Sodoli, and from there he led the Gala to [King Edran](/wiki/zin/lore-edran)’s [Grand Alliance](/wiki/zin/lore-grand-alliance) and to [Dardan](/wiki/zin/lore-field-of-dardan).",
+    "related": [
+      "lore-lerion",
+      "lore-mirror"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-lusticos",
+    "title": "Lusticos and the Chart Hall",
+    "category": "Places",
+    "summary": "From the Chronicle of Aoaz · Adel’s chart houses gathered their work under one roof, preserving the first names of reefs for every pilot who followed.",
+    "body": "### The work of the chart houses · Chronicle tradition\n\nLusticos, about twenty-five thousand people on Adel’s sheltered shore, keeps the Chart Hall, where every chart of the isles is copied and every reef’s first name is recorded. In 4A 388 the chart-houses of Adel agreed to copy every chart in one house, and about 4A 900 Adel, Pollos and Raerby swore the Sealed Chart on dues, wreck-shares and the protection of pilots. A chart, the islanders say, is a gift to every sailor to come.\n\n### The price of a chart · Campaign story\n\nThree colours distinguish the currents of the outer islands on a new winter chart. A mainland buyer would soon have copies in circulation. Keeping it in the hall would leave its makers unpaid. The island stories also remember two mistaken charts in an early storm season, when the returning fishing fleet was one boat short.\n\n### See also\n\n[Maelwen’s Folk](/wiki/zin/lore-maelwens-folk) · [Maelwen’s Isles](/wiki/zin/lore-tritons-islands)",
+    "related": [
+      "lore-maelwens-folk",
+      "lore-tritons-islands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-cold-lands",
+    "title": "The Cold Lands Through the Ages",
+    "category": "History",
+    "summary": "The Fandan granaries and the wars on the ice explain how Coldor came to rule the interior.",
+    "body": "### From the Fandan valley to the Winter Crown · Chronicle tradition\n\nIn the [First Age](/wiki/zin/lore-first-age) Aenoran voyages gave the coast its chart name, Coldor, and trading posts stood at Arnhavn and the Fandan mouth. As Aenor lost the West, the posts fell to clan chiefs and Arnhavn became a free harbour. No [Cold Lands](/wiki/zin/lore-cold-lands) realm marched to [Dardan](/wiki/zin/lore-field-of-dardan), and the north remembers [Volgan](/wiki/zin/lore-volgan)’s war only as the southern burning. In the [Second Age](/wiki/zin/lore-second-age) the plagues of the Long Grief and three bitter winters in one generation broke the coastal clans, and the Fandan valley’s chief opened his stores to every clan: the founding of the crown’s bread-right. About 2A 600 the first Frost-Hall rose at [Fandanar](/wiki/zin/lore-fandanar), and goblins crossed the frozen [Long Ice](/wiki/zin/lore-long-ice) into the warm valleys.\n\n[Elzon’s Order](/wiki/zin/lore-elzons-order) never reached the Cold Lands. Raiders broken on the north coast in 3A 410 turned their last hulls keel-up as halls so that nobody could sail back, and their heirs are the sea orcs who raid over the ice and never by sea. In 3A 702 Poloto burned a necromancer’s ship, in 3A 710 the Fandan chiefs were crowned kings of Coldor, and about 3A 900 the [Red Ice](/wiki/zin/lore-red-ice) was fought and ended on the frozen river. In the Fourth Age the islanders sold their charts to every crown, Coldor’s kings made the Winter Crown in 4A 850, the Forty Winters’ Quarrel with Melkgard ran from 4A 851 to 1100, and about 4A 1200 the Exile Compact began to send the south’s condemned north.\n\nBetween 4A 1611 and 1700 southern scholars came to Arnhavn asking about a castle in the ice, and the clans sent them away. In the Long Dark of 4A 1747 the Given of three holds ran to Melkgard, the Frost Moot voided the march’s oath, and the first day of 4A 1748 finds the Winter Crown and Horidor at war with the march while the rest of the north watches.\n\n### See also\n\n[The Sunfields](/wiki/zin/lore-sunfields) · [The Winter Crown and the Exile Compact](/wiki/zin/lore-winter-crown)",
+    "related": [
+      "lore-sunfields",
+      "lore-red-ice",
+      "lore-winter-crown"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-north-lands",
+    "title": "The North Lands Through the Ages",
+    "category": "History",
+    "summary": "Maritime trade and defence across the strait shaped the northern kingdoms long before the wedding of their crowns.",
+    "body": "### The Leren across four ages · Chronicle tradition\n\nMen lived on the island for thousands of years before [Aen](/wiki/zin/lore-aen). Kingdoms of the Ainic tongues settled the strait coast, and the Orran names of the beaten Low Country peoples survive in the inland rivers. The dwarves already held the High Mountains, and their road ran under the Narrow Strait to the [Great Wall](/wiki/zin/lore-great-wall)’s range. The first [Leren](/wiki/zin/lore-the-leren) captains learned the shoaled strait by following the strait-whale.\n\nIn the [First Age](/wiki/zin/lore-first-age) the North was Aenor’s ally and never its subject. About 1A 200 Leren and Aenoran ships charted the strait together under the Ship-Bond and the capital rose at the Leren mouth, and Caelen I renewed the Bond. Mid-age, Lerendor’s crown rose in Aenor’s likeness. In [Volgan](/wiki/zin/lore-volgan)’s war the dwarves let the sea into their road under the strait, and its northern hold sealed its Sea-Door. In the [Second Age](/wiki/zin/lore-second-age), during the plagues of the Long Grief, a noble house on the Etonia ridge bought its people’s lives from a demon lord, pact by pact. In the Raiding Years orc and goblin bands crossed from the [Dark Lands](/wiki/zin/lore-dark-lands) and the free crowns built their hill-forts. The North’s help came too late when [Elzon](/wiki/zin/lore-elzon) took Aenor.\n\nIn the [Third Age](/wiki/zin/lore-third-age) the Narrow Strait was the border of Elzon’s Order: Leren fleets carried refugees north and raided the occupied coast, and in 3A 806 the three hill crowns of Heodwa and the dwarves swore the Hill Pact on one horn. In the Fourth Age Leren fishers began to winter on the black isles in 4A 230. The Leren crowns were one kingdom from 4A 411. The Treaty of the Narrow Strait bound the North to Aenor in 4A 512. The Arbitration Court of Vaagvik married the two coast crowns into Silgour in 4A 1344, and Mina’s king died in the gallery fall of 4A 1567 with his crown hung on his pick.\n\nA winter of storms wrecked a third of the strait fleets in 4A 1697, and the Sundering of 4A 1698 to 1700 broke the union. Since the toll quarrel of 4A 1716, when Lerendor’s envoys were humiliated in Parim, the Leren court has doubted the Treaty. In 4A 1748 the island is at peace, the White King and Lerendor are cold to each other, and the fishers tell of black hulls among the isles that nobody believes.\n\n### See also\n\n[The Union of the Leren Crowns](/wiki/zin/lore-leren-union) · [The Sundering of the North](/wiki/zin/lore-sundering-north) · [The North Lands](/wiki/zin/lore-north-lands)",
+    "related": [
+      "lore-leren-union",
+      "lore-sundering-north",
+      "lore-north-lands"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-dark-lands",
+    "title": "The Dark Lands Through the Ages",
+    "category": "History",
+    "summary": "Free holds emerged from struggles over roads and levies. Their victories and defeats still shape a country divided between rival powers.",
+    "body": "### The wars of the holds · Chronicle tradition\n\nOrcs and goblins held the hills and mountains of the [Dark Lands](/wiki/zin/lore-dark-lands) long before the chronicles, and the giants are older still. Men ruled the Dark Lands in the [First Age](/wiki/zin/lore-first-age) under their king, one of the [First Men](/wiki/zin/lore-first-men), with [Aen](/wiki/zin/lore-aen)’s heirs keeping soldiers on the Dondor plain and paying them in iron bars.\n\nAbout 1A 352 the ships from Aenor stopped, and the captains divided the last pay-chest among the hearths. In the second millennium [Volgan](/wiki/zin/lore-volgan) opened dealings with the land’s powers. At [Dardan](/wiki/zin/lore-field-of-dardan) its soldiers fought on both sides, the rowers chained to his clients’ galleys broke their shackles and took the isles of Belonton, and the hill-orcs of the south-east fled the Hollow behind the black boars. Early in the [Second Age](/wiki/zin/lore-second-age) the king came back taken from the Dark Sea, and Dondor and Goldoroth parted. The [War of the Black Roads](/wiki/zin/lore-black-roads-war), the Burning Gate and, in 2A 2110, the warrens’ unpaid service to the Necromancer followed.\n\nIn the [Third Age](/wiki/zin/lore-third-age) the Buried Wars of 3A 431 to 690 wore Elzon’s hosts down, and the free holds were born of them: Dreson in the fens in 3A 520, the Wild Lands in 3A 690, the Road-Peace of Bordon in 3A 700, the chain of the Dark Gate in 3A 880, Burnikit’s sulphur fires in 3A 1004, and Dulundur’s four valleys sworn on one hearthstone in 3A 1150. In the Fourth Age the great invasions ceased. Leren traders married into the beach-raiders’ families and the league of Blackton set up its empty seat. The Volcano Clans came under the king and the Iron Yoke from 4A 1100. A demon lord carried his pact-name out of the Nether to the Ash Fields in 4A 1180.\n\nAbout 4A 1600 Dondor and Belonton swore the Hearth-Iron, and Blackton joined it. In 4A 1746 the Fire-Mountain smoked black for the first time in a thousand years, and when the king’s heralds demanded the bars in 4A 1747 the moot refused. The War of the Hearth-Iron is the Dark Lands’ war on the first day of 4A 1748.\n\n### See also\n\n[The Buried Wars](/wiki/zin/lore-buried-wars) · [The War of the Hearth-Iron](/wiki/zin/lore-hearth-iron-war)",
+    "related": [
+      "lore-black-roads-war",
+      "lore-buried-wars",
+      "lore-hearth-iron-war"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-magical-lands",
+    "title": "The Magical Lands Through the Ages",
+    "category": "History",
+    "summary": "From the Chronicle of Aoaz · The history of the Magical Lands runs from the first encounters between peoples to a defence that left siege camps around the forest.",
+    "body": "### The forest in the age of occupation · Chronicle tradition\n\nThe elven houses came into the forest from many directions, and their songs disagree about whence. They met under the oldest Singing Grove meaning to fight and stayed to listen, the First Listening and the beginning of the council. In the same unrecorded age the eldest of them sang the Sung Ground into the forest’s heart, the hill hollows, the lake waters and the passes. The hill elves were saved in the White Winter and acclaimed their First Queen. Elves sheltering from a hard winter under [Dragon Mountain](/wiki/zin/lore-dragon-mountain) found a dragon’s shed scale by their fire. The shore-houses of the rift coast befriended the families of the Bridge Kingdom and sealed their orchard seed in jars when the land broke.\n\nIn the [First Age](/wiki/zin/lore-first-age) the grove of Dolanael drowned the children of another grove in 1A 476, the Year of the Broken Weirs, and the Weir Compact of 1A 480 sent it to the fens. [Aen](/wiki/zin/lore-aen)’s son kept a fire at the pass on Kingson’s plateau, and Aenor’s law ran over the plateau at the empire’s height. In 1A 1013 the prince Aurvel was given the dragons. Elven houses of the west withdrew over the Kingson pass as Aen’s farms spread, [Volgan](/wiki/zin/lore-volgan) invaded [Mirolon](/wiki/zin/lore-mirolon) in 1A 1150 while the Nolorim horn split, the elves fought at [Dardan](/wiki/zin/lore-field-of-dardan) beside [Lerion](/wiki/zin/lore-lerion), and [Edran](/wiki/zin/lore-edran)’s invasion of the [Ember Lands](/wiki/zin/lore-ember-lands) killed elves in thousands and broke their trust in men.\n\nIn the Second Age the elves sent healers, not armies, to Aenor’s wars, and the Elven Refusal hardened. In the Third Age refugees came over the Kingson pass in 3A 150 with seed-grain sewn into their hoods. Varner lit his lamp in 3A 212. The Order took the plateau from 3A 388 to 402 and banned fire on it. The Long Assault ran from 3A 691 to 781 and the Black Roots from 781 to 910. Elzon left his hosts as siege-camps after 3A 910. The War of Unbinding ran from the closing decades of the age, and when Elzon died the camps found themselves realms.\n\nIn the Fourth Age Kingson swore to the restored crown as its ally, and the Accord of the Passes of 4A 96 gave the elves the Gates road’s eastern forts. In 4A 610 the rift coast opened its sealed seed jars and planted the orchards. In the Great Hunt, from 4A 1182, the hunted came over the Wall, and some built the hill towns of Ondelor. In 4A 1263 the elves left the forts to Rikskrit’s goblins. About 4A 1520 a hermit of the Deliverer came to the Zilin valleys, and the Worshipdom grew round him. In 4A 1748 no elven realm is at war, and the council debates a petition of the believing house.\n\n### See also\n\n[The Unconquered Forest](/wiki/zin/lore-unconquered-forest) · [The Long Assault](/wiki/zin/lore-long-assault) · [The Camps of Elzon](/wiki/zin/lore-elzons-camps)",
+    "related": [
+      "lore-unconquered-forest",
+      "lore-long-assault",
+      "lore-elzons-camps"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-east-lands",
+    "title": "The East Lands Through the Ages",
+    "category": "History",
+    "summary": "The Breaking divided the ancient shores. Later rulers sought dominion through tribute, canals and control of the wells.",
+    "body": "### The eastern empires · Chronicle tradition\n\nThe Bridge Kingdom was the one Eastern people. It held the western [East Lands](/wiki/zin/lore-east-lands) and the isthmus between the shores, with the Bridge Road west into the [Middle Lands](/wiki/zin/lore-middle-lands). Its stair-temples stood above the flood-line, its scribes wrote the reed letters, it made the first written law of the East, dug canals and carried horses and cedar west. A great king left two heirs, the houses of the Eastern and the Western Stair, and in their war the isthmus broke. What broke it stays a mystery. The eastern house broke into river crowns, and the one tongue began to part.\n\nIn the [First Age](/wiki/zin/lore-first-age) Aenoran traders crossed the Rift and Aenor held its march of trading towns on the Narrows until 1A 968. The [Kalioth Crown](/wiki/zin/lore-kalioth-crown) rose about 1A 500 and held the whole south at its height. Kethria refused it the [Black Tribute](/wiki/zin/lore-black-tribute) in 1A 1214. Its host died with [Volgan](/wiki/zin/lore-volgan)’s at [Dardan](/wiki/zin/lore-field-of-dardan), and in 2A 12 the mine-lords founded Erco. The lake crown of Ostoroth dug the canal plain and sold grain to both sides of Volgan’s war, and the harbour-mothers of the north coast swore that no fleet would sail for a foreign lord.\n\nIn the [Second Age](/wiki/zin/lore-second-age) the Noric tribes broke the Kalioth’s iron lids on their wells and swore at the Seven Wells. The Kalioth’s slave-smiths broke their collars and became the forge-houses of Drak. The hill towns swore the Compact of the Measure in 2A 40. The [Hesmar](/wiki/zin/lore-hesmar) came down the Melty Pass about 2A 300. The Canal Saraunate held the lake from about 2A 600 to 1400 and lost the War of the Lids in 2A 1188. In the Third Age nobody in the East was conquered by Elzon. Exiles founded Kersian. Ostoroth’s lantern chose a canal scribe in 3A 515. Kethria burned the Order’s first fleet of dead-buyers in its harbour in 3A 702.\n\nIn the Fourth Age the caravan roads opened between 4A 600 and 780 and made Noris and Castrova rich and rivals. About 4A 1300 the Faith of the Deliverer began to court the eastern courts and met god-kings, oaths and temples older than itself. The Hot Lake boiled at its south shore in 4A 1655. The Red Lands rose in 4A 1719. In 4A 1748 Noris and Castrova are at war over the Seven Wells, and Ostoroth sells grain to both.\n\n### See also\n\n[The Bridge Kingdom and the Breaking](/wiki/zin/lore-bridge-kingdom) · [The War of the Lids](/wiki/zin/lore-war-of-lids)",
+    "related": [
+      "lore-bridge-kingdom",
+      "lore-kalioth-crown",
+      "lore-war-of-lids"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-south-lands",
+    "title": "The South Lands Through the Ages",
+    "category": "History",
+    "summary": "From the Chronicle of Aoaz · The south remembers the armies of the Kalioth and the river communities that defended their approaches with mud-brick forts.",
+    "body": "### The southern marches · Chronicle tradition\n\nIn the age of the Bridge Kingdom the South was savanna, and the Bridge Kingdom’s Sand Road ran into it for cattle and gold. The Long Drying began in that kingdom’s last centuries and ended the green South by the [First Age](/wiki/zin/lore-first-age). The gorge-houses found the paths of the Hardtmuth by following the black ibex, which they never hunt.\n\nIn the First Age the [Kalioth Crown](/wiki/zin/lore-kalioth-crown) held the Hardtmuth passes and the northern wells, and Miaed’s pass-lords sold water and guides to [Volgan](/wiki/zin/lore-volgan)’s eastern clients and to the Kalioth host going north and coming back. About 1A 1310 the queen of the richest oasis city bound the sandstorms against the Kalioth and buried its host in a night, and her city starved behind its own wind. The river kings of the Iddun first appear in the Kalioth’s tribute rolls as the drowned kings, who paid in gold and never sent men.\n\nIn the [Second Age](/wiki/zin/lore-second-age) the river kingdom grew along the whole Iddun and built its boat-cities. The dune clans and the gorge-houses fought over the Sand Road’s wells for centuries, until the custom of the guest’s water made a truce that no treaty had. Late in the age the raids of the Ember march and the [Nether](/wiki/zin/lore-nether)’s creatures came over the northern wells. In the [Third Age](/wiki/zin/lore-third-age) [Elzon](/wiki/zin/lore-elzon) held nothing in the South. Ombarat built the Thorn Line against the Ember march, and Shindor’s ships first sailed to the [Lands of the Sun](/wiki/zin/lore-lands-of-sun).\n\nIn the [Fourth Age](/wiki/zin/lore-fourth-age) the caravan age made the Sand Road rich again, the Well-Moot of 4A 1637 made the dune clans of Wahatud one realm, and the Faith of the Deliverer won one temple in Miaed’s market. In 4A 1748 the South is at peace, with Volgan’s march to its north and the red glow of the lands of eternal suffering to its south.\n\n### See also\n\n[Ommadu](/wiki/zin/lore-ommadu)",
+    "related": [
+      "lore-kalioth-crown",
+      "lore-ommadu"
+    ],
+    "updated": "2026-12-30"
+  },
+  {
+    "slug": "lore-history-isles-and-sun",
+    "title": "The Southern Seas Through the Ages",
+    "category": "History",
+    "summary": "The seaways brought corsairs, pilots and settlers into contact with the communities of the southern islands.",
+    "body": "### The long crossings · Chronicle tradition\n\nWhere the first canoes of the [Islands of the South](/wiki/zin/lore-islands-of-south) came from, nobody remembers. They counted their dead as waves on the reef, and on Kamu Lamo the first comers blew ochre over their hands on the deepest cave wall. Aenoran voyages reached the islands in the [First Age](/wiki/zin/lore-first-age), and the islanders supplied the [Grand Alliance](/wiki/zin/lore-grand-alliance): their voyaging canoes carried the [Gala](/wiki/zin/lore-gala-elves)’s messengers north, and island rowers brought [Edran](/wiki/zin/lore-edran)’s allies into the bay at [Dardan](/wiki/zin/lore-field-of-dardan). About 1A 800 the reef took the first canoes that fished it by night, and nobody has crossed the Night Reef after dark since.\n\nIn 2A 40 the Rising Tide drowned the shrine of [Aen](/wiki/zin/lore-aen)’s name. About 2A 880 to 940 the Fever Years emptied the southern arc, Maiyan’s house on the whale coast kept the guest-right alive, and some clans sailed south to the [Lands of the Sun](/wiki/zin/lore-lands-of-sun), where their descendants are the [Sunfolk](/wiki/zin/lore-sunfolk) of Goodin. In the Third Age corsairs sold captives to the dead lords’ ships, and in 3A 410 the Great Isle’s chiefs united against them under the first high chief of the lagoon.\n\nIn the telling of the Gala, in the Lands of the Sun the Gala came from Lao to serve the greater good, and the Sunhot built their first sanctuaries with the tall door facing noon. In the drought of 1A 840 the first Radiant Speaker was chosen to share the water. Lerion led the Gala to Dardan and opposed Edran’s invasion of the Ember Lands. In the Second Age the elven kingdoms refused to save Aenor from Elzon. In the Third, when the ash of Hol fell in 3A 66, seven canoes, one from each island of the group, fed them all. The Lands of the Sun are at peace in 4A 1748, as they have been longer than any land of Aoaz.\n\n### See also\n\n[Suyowan](/wiki/zin/lore-suyowan) · [The Long-Sea Islanders](/wiki/zin/lore-long-sea-islanders)",
+    "related": [
+      "lore-suyowan",
+      "lore-long-sea-islanders",
+      "lore-lands-of-sun"
+    ],
+    "updated": "2026-12-30"
+  }
+]

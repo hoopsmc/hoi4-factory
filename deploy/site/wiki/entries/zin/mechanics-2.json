@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "armies",
+    "title": "Armies, formations and counters",
+    "category": "Gameplay",
+    "summary": "Weapon reach, terrain and protection determine the effectiveness of a host.",
+    "aliases": [
+      "Hosts",
+      "Steel and magic",
+      "Battle formations",
+      "Pikemen",
+      "Mercenaries"
+    ],
+    "related": [
+      "sieges",
+      "towers",
+      "magic",
+      "economy"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/flight.mp4",
+    "alt": "A dragon with red wings flies above troops on a snowy ridge",
+    "caption": "A camera flight recorded in the game. A flying figure can cross ground that channels the soldiers below into a narrow approach.",
+    "status": "In development",
+    "body": "A host is a formation that moves and fights on the campaign map. Its weapons determine what it can hurt. The land determines how much of that force can fight at once. Its food and organisation determine how long it can keep going.\n\n### Can my weapons reach the threat?\n\nFoot soldiers can overrun engines left in the open. Archers are strong against foot soldiers. Riders can catch the archers. Pikes stop the charge. Each arm gives another a reason to be present. Against a flying enemy the useful answers narrow to missiles, engines, towers and spells. A large body of swordsmen can hold the land below and still have little to contribute against the figure overhead.\n\n### What gets through the armour?\n\nA troll needs a weapon with enough piercing and enough damage against hard targets. Crossbowmen with ballistae behind them answer both needs, at the price of slow shooting against ordinary troops. Protection against steel and protection against magic are distinct. Read the kind of hit a [strike](/wiki/zin/magic) delivers. A spell that drops a rock still deals a physical blow.\n\n### How many can fight?\n\nOpen plains allow 48 points of combat width with another 24 for each extra attacking direction. Width measures the room formations occupy. A second approach can bring more of an army into action. It also opens a second road to feed and protect. A large concentration in one land needs extra [rations](/wiki/zin/economy).\n\n### When can I buy help?\n\nA mercenary contract has a signing price and a wage every four weeks. Guard brings wardens to the seat of your realm and is available in peace. Fight sends troops and healers to a hostile border. Siege brings sappers who damage neighbouring forts every four weeks. Raid cuts a nearby road on the same interval and sends two of the four coins taken to your treasury.\n\nA short expedition under your own [raid](/wiki/zin/raids) order has its own party and recovery. Signing for a raiding company creates a recurring bill. Weigh both against the time the enemy can afford to wait."
+  },
+  {
+    "slug": "towers",
+    "title": "Towers, watches and gates",
+    "category": "Towers",
+    "summary": "Tower locations, construction costs and the conditions for closing a road determine control of a pass.",
+    "aliases": [
+      "Tower defence",
+      "Tower defense",
+      "Family Gate",
+      "Watch Family Gate",
+      "Castles",
+      "Black Towers of Yeldenne"
+    ],
+    "related": [
+      "sieges",
+      "armies",
+      "bosses",
+      "economy"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/ridge.mp4",
+    "alt": "The snowy crest of the Great Wall above a green valley",
+    "caption": "The Great Wall is a mountain range. The routes through it are where a gate and a relief force matter.",
+    "status": "In development",
+    "body": "Three questions determine what a tower can do. Is there a fortification here? Is a crew posted to it? Does this particular road have a crossing that can be barred? A yes to the first two is enough for a watch to fight. It takes all three and the Script Extender border feature to close an approach.\n\n### Which sites are already standing?\n\nKingson has a second-rank gate on its wheel road. At Yeldenne a third-rank watch keeps the Black Towers. Both start with crews under their opening rulers and begin paying wages thereafter. The Black Towers are a particular landmark. Building a third rank elsewhere cannot recreate them.\n\nAt Yeldenne the keepers use bows unless [Glo](/wiki/zin/lore-glo) is in the Hall. With that support they can send enchanted rooks against the approaches or protect the tower with Green Ward. If the towers are breached only their keepers can man them again. Deliberate demolition loses that right.\n\n### What does a new tower cost?\n\nOn the road to [Parim](/wiki/zin/lore-parim), Cornhurst and Clovervale begin without castles. Station a division in the chosen land and survey in Castles. Keep the troops there for the order. The first rank takes 50 Authority, two workshops for 120 days and 75 gold from the treasury. Staff it separately for 12 Authority and 250 people, then pay two coins per month.\n\nThe next rank takes 75 Authority, three workshops for 240 days and 150 gold. The final rank takes 100 Authority, five workshops for 360 days and 250 gold. Building all three in succession takes at least 720 days of construction. Keep the land under your control. An unfinished upgrade leaves the old walls in service.\n\n### What do I order at a family gate?\n\nIron doors give the watch seven extra days of bread. From rank two, choose an axe watch against the approaches or Dying Grip against the men at the doors. Changing orders takes a week. At three days of food or less, 50 replacements can bring another week of bread once before stores refill in peace. An enemy ram in the land costs two additional days of food per attack.\n\nAt rank three, Oil and Grate burns the first ranks through the doors. It refills in a week. Oath Shields add ten food days, taking the full store from 42 to 52. With a division of the controller present the watch can hold consumption to one a day even under mass attack. Allied troops alone do not qualify.\n\n### Can the attacker get through?\n\nThe two buildable sites above can fight but cannot close the road. At an eligible crossing a watch under attack renews a two-day closure. The opposing ruler can concentrate three divisions on one approach for 21 days. Peace, withdrawal or an open gate ends the attempt. A breach scatters the gatekeepers and leaves the gate broken for 180 days.\n\nThe watch resolves fighting daily. A [city siege](/wiki/zin/sieges) has a separate weekly loss of stores. Plan relief around the shorter deadline."
+  },
+  {
+    "slug": "sieges",
+    "title": "Besieging and relieving a city",
+    "category": "Gameplay",
+    "summary": "Encirclement cuts the garrison off from supplies. Relief and assault become more urgent as stores run low.",
+    "aliases": [
+      "Siege camp",
+      "Siege engines",
+      "Encirclement",
+      "Relief"
+    ],
+    "related": [
+      "towers",
+      "armies",
+      "raids",
+      "economy"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/coast.webp",
+    "alt": "Harbour piers below a walled city where a river runs inland",
+    "caption": "A coastal city in the game. An open harbour slows the loss of siege stores. A trading vessel still has to make the crossing.",
+    "status": "In development",
+    "body": "A major city or a land with a fort can come under siege. At least one neighbour must be in enemy hands. Every other way out by land must be hostile, uncontrolled wilderness or impassable. An open harbour slows the drain on food. It does not reopen a land route.\n\n### Who benefits from waiting?\n\nEach week the garrison eats into its stores and loses organisation, then strength. Once food runs low, townspeople die and stability falls. Giants and trolls eat through stores faster. Elves, ents and the dead hold out longer. Rationing stretches the food. Outside the walls, the camp also costs lives. Engines in the besieging force wear down the walls.\n\nThe attacker can wait, offer terms or plan an assault. The defender can ration, sally out, ask for help or open the gates. Reconsider the decision as the walls break or a relief army comes close. Computer rulers weigh their strength, remaining stores, walls and the needs of their people.\n\n### What is the defender expecting?\n\nLadders can go up at once and face their strongest answer in boiling pitch. A ram is especially effective against low walls, but a defender holding the gate can blunt it. Siege towers take 14 days to prepare and burn readily. They are mobile assault equipment. The [towers that guard a road](/wiki/zin/towers) stay where they were built.\n\nSappers or dwarves can spend 21 days tunnelling. The defenders normally hear a tunnel half the time. Dwarves always hear it. An unheard tunnel gives no chance for a counter-mine. Once the walls fall below half strength, an assault through the breach becomes possible. Giants and trolls excel there.\n\n### How can the city survive?\n\nOnce in a siege, falling back to the citadel prevents the current assault from taking the city. That sacrifice leaves the walls down. The attacker can try again after seven days. The value of that week depends on where relief already is.\n\nOpening a safe neighbouring route lifts the siege. Ending the war also lifts it. If neither happens, the attackers can win by arms, assault, empty stores or agreed terms. Saving a nearby crossing can therefore decide the city's fate without another storm of the walls."
+  },
+  {
+    "slug": "economy",
+    "title": "Coin, harvests and army supplies",
+    "category": "Gameplay",
+    "summary": "Army supply depends on wages, grain stores, wagon capacity and local forage.",
+    "aliases": [
+      "Treasury",
+      "Wages",
+      "Harvest",
+      "Grain",
+      "Food",
+      "Wagons",
+      "Winter quarters",
+      "Army supply"
+    ],
+    "related": [
+      "trade",
+      "people-and-faith",
+      "armies",
+      "towers"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/ledger.webp",
+    "alt": "Two men seated either side of a stack of ledgers in a candlelit hall",
+    "caption": "The Auditors’ Ledger, event art from Aenor. Its treasury has different opening terms from the ordinary purse.",
+    "status": "In development",
+    "body": "A realm keeps a treasury and a wagon train. Each land holds its own grain and forage. Capturing a land can give you access to what remains in the granary. It does not capture the defeated ruler's entire train.\n\n### How do I pay a host?\n\nAn ordinary purse opens with 36 coins. Courts with a separate treasury have different starting terms. Aenor begins with 400. War adds four coins to the wage bill. Unpaid wages carry forward. From the second missed pay, 150 people a month leave the reserves while the realm has troops. Paying the arrears restores the companies' morale.\n\nAn advance adds 30 now and creates a debt of 36. After wages the treasury pays up to three a month toward it. Even with enough cash every month that means twelve payments. An emergency levy instead raises 16 immediately for three points of stability. The court cannot call it again for 180 days.\n\n### How much food survives the harvest?\n\nA land begins with four grain and holds ten. A normal harvest adds six. Local sowing and reaping dates vary. Raising levies while the crop grows costs three grain and blight costs another three. Ash takes the whole crop. Household stores fall in the first, fourth, seventh and tenth months. Under siege the drain comes monthly.\n\nAn eight-coin cart adds three grain if there is room and no siege. Loading wagons takes two grain out of local stores. A train starts with two and holds eight, so three full loads fill the opening train. The transfer is also a decision about where to keep food safe.\n\n### Who eats first?\n\nEach ration comes from the train if it can reach the land, then local grain, then forage. Four or more divisions of the controller in a land add a ration. Cold adds another. All three needs can fall together. A siege can cut access to the wagons even while the train remains full.\n\nWinter quarters save the cold ration across cold lands for 30 days. The army gives up 30% speed and 15% attack. A shortage costs the controller's local army 30% organisation and 2% strength once at that check. Moving out gives warm, unburned land a chance to recover one forage a month, up to three.\n\n### What competes with the next cart?\n\nEight coins can instead buy a diplomatic gift. Two months of wages for two tower crews also cost eight. A forced choice between the three often begins months earlier, when the ruler calls up the people who would have brought in the crop."
+  }
+]

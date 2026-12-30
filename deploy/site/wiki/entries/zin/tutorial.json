@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "tutorial",
+    "title": "The Aenor tutorial",
+    "category": "Gameplay",
+    "summary": "The Aenor tutorial in development covers the guards, provisions and treasury needed to hold a mountain pass.",
+    "related": [
+      "tutorial-parim",
+      "how-zin-plays",
+      "economy"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/world.webp",
+    "alt": "Aenor and its neighbours around the sea, with mountain ridges to the east.",
+    "caption": "Aenor on the political map of Aoaz. The first exercise concerns a single road through a pass.",
+    "status": "In development",
+    "body": "This guide covers the Aenor tutorial in development. At Parim, the watch needs a company and four rations. You have enough gold to fix one shortage. Which order would you give?\n\n## Read the muster\n\nCheck how many companies can march. Then count the rations on the wagons. Grain in a barn can feed the watch only after you load it.\n\nIn the guided example, Sefan takes you to the treasury. Follow the food from the barn to the wagons. At the next muster, check both counts again before you spend the fresh purse. The guards themselves may be missing.\n\n## If the road falls\n\nOpen [One purse, two orders](/wiki/zin/tutorial-parim) for both musters and the steps to retry each one. The sign of success is a fire above the pass and the message **The watch holds**.\n\n## In a campaign\n\nThe exercise gives you 60 gold. Your campaign treasury depends on your court. See [the economy](/wiki/zin/economy) for what stays in a land and what travels with the army, or return to [the campaign guide](/wiki/zin/how-zin-plays)."
+  }
+]

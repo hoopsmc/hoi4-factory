@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "live-tools-linux",
+    "title": "Linux • Inspect a running game",
+    "category": "Linux MCP",
+    "summary": "Live Tools 1.6.0 exposes two session operations and eight game reads on Linux.",
+    "body": "[Live Tools](/wiki/tools/live-tools) · [Linux launch guide](https://github.com/hoopsmc/hoi4-live-tools/blob/1c16bcf1a032d0b8b19b60cab45293b21881eb13/docs/OWNED_LINUX_LAUNCHER.md) · [Results from build 9926](https://github.com/hoopsmc/hoi4-live-tools/blob/1c16bcf1a032d0b8b19b60cab45293b21881eb13/docs/dev/PORTING_STATUS.md#linux-build-9926)\n\n## Start a session\n\nUse the native Linux x86_64 Steam game **1.20.3.0.bb4c (9926)** and glibc 2.35 or newer. After installation, restart the coding client and close Steam. On your local X desktop run `hoi4-live start` in a terminal and keep it open. Load a single-player game. Live Tools must start the game itself. It cannot attach to a game you opened earlier.\n\nThe launcher keeps a private game folder and uses your enabled mods and disabled DLC. For a test session use `hoi4-live start --test` instead. Test mode expands the visible data. Neither mode can click, issue orders, advance time or answer events. You control the game. Quit from the game menu when finished.\n\n## hoi4_session\n\nCall `hoi4_session {}` to check the mode. If a flag query is refused, check that you started the game with the test option.\n\n## hoi4_capabilities\n\nCall `hoi4_capabilities {}` to check platform, build and session availability. Confirm the current list with `tools/list`. If a session is unavailable, check the launch terminal and game build before retrying.\n\n## hoi4_overview\n\nCall `hoi4_overview {}` to compare the player country, date, pause state, speed and research slots with the game. Internal speeds 0 through 4 correspond to speeds 1 through 5.\n\n## hoi4_economy\n\nCall `hoi4_economy {}` for your factory counts, political power, stability and war support. For the [Random War exercise](/wiki/tools/modding-workflow), record stability before and after choosing the second option yourself.\n\n## hoi4_army\n\nCall `hoi4_army {}` to check your division count, division IDs and province locations. Compare the province of a unit you moved with its location on the map.\n\n## hoi4_research\n\nCall `hoi4_research {}` to inspect research slots, active technology IDs and completed technologies by level. An empty slot has no current project.\n\n## hoi4_factories\n\nCall `hoi4_factories {}` for factory levels in owned states. Ordinary play shows your country. Test mode includes other countries. Ownership and factories available for projects can differ.\n\n## hoi4_events\n\nWith the popup open call `hoi4_events {}` for its text and options. Choose an option in the game and repeat the call. A closed event disappears from the result. Check its effect separately.\n\n## hoi4_flags\n\nIn test mode try `hoi4_flags {\"country\":\"GER\",\"query\":\"survey\"}` to check flags and variables. Replace the country and query with your mod’s values. If an event closed before you read it, look for a flag its effects set.\n\n## hoi4_focus_completed\n\nCall `hoi4_focus_completed {}` for the current focus and a page of completed focus IDs. Compare the list after an event completes a focus. A completed ID alone cannot tell you which effect granted it.",
+    "updated": "2026-12-30",
+    "aliases": [
+      "hoi4-live start",
+      "glibc",
+      "hoi4_session",
+      "hoi4_capabilities",
+      "hoi4_overview",
+      "hoi4_economy",
+      "hoi4_army",
+      "hoi4_research",
+      "hoi4_factories",
+      "hoi4_events",
+      "hoi4_flags",
+      "hoi4_focus_completed"
+    ],
+    "related": [
+      "live-tools",
+      "modding-workflow"
+    ]
+  }
+]

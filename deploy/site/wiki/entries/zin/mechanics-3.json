@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "trade",
+    "title": "Caravans, markets and piracy",
+    "category": "Gameplay",
+    "summary": "Traders depend on the duration of their stay, the safety of crossings and the availability of escorts.",
+    "aliases": [
+      "Piracy",
+      "Escorts",
+      "Caravans",
+      "Markets",
+      "Sea trade"
+    ],
+    "related": [
+      "economy",
+      "raids",
+      "diplomacy",
+      "lore-sea-roads"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/coast.webp",
+    "alt": "Harbour piers below a walled city where a river runs inland",
+    "caption": "A coastal city in the game. An open harbour slows the loss of siege stores. A trading vessel still has to make the crossing.",
+    "status": "In development",
+    "body": "The value of a road depends on the next visit as well as today's cargo. A merchant may be available only briefly, and a lost shipment can close the route just when an army needs replacing.\n\n### How long is a market open?\n\nA named visitor stays for two weekly bells. A purchase can close that place in the market for the rest of the visit. Check the visitor and the goods before spending. A trusted visit can bring rarer offers. Robbing a trader has a longer consequence than losing the current market. That particular trader stays away for another year after the other houses return.\n\n### When does an escort pay?\n\nA threatened sea route exposes the cargo to pirates. The escort costs three coins, paid now or on departure for a standing order. On a vulnerable crossing an unguarded loss takes the cargo and four coins and cuts the route for 21 days. An escort can see the cargo delivered.\n\nOn those terms an interception costs more in coin alone than protection. On a crossing without a threat, the three coins stay available for wages. Check the route itself. A harbour on the map or the size of the fleet alone does not tell you whether this caravan is protected.\n\n### Is this the same as a harbour raid?\n\nPiracy threatens a journey. A [harbour raid](/wiki/zin/raids) attacks the port and can damage it or take convoys and coin. A crew assigned to the crossing and a local watch address different losses. In a siege the continued use of a harbour also slows consumption of the city's stores. A port can matter to an army that never boards a ship."
+  },
+  {
+    "slug": "people-and-faith",
+    "title": "Bread, safety and worship",
+    "category": "Gameplay",
+    "summary": "Conquest can displace a population. Pilgrimages can draw a court into disputes over faith and land.",
+    "aliases": [
+      "Pilgrims",
+      "Faith",
+      "Unrest",
+      "Population"
+    ],
+    "related": [
+      "diplomacy",
+      "economy",
+      "lore-offices-of-faith"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/town.webp",
+    "alt": "A lit settlement in the woods with a road leading into the hills",
+    "caption": "A town in revolt in a game scene. The local decisions distinguish hunger, unsafe roads and limits on worship.",
+    "status": "In development",
+    "body": "The map changes colour when a new ruler takes control. The families who live there still need food, safe roads and a place to worship. Local opinion reflects conditions in the land. Spending money at court can leave the reason for discontent untouched.\n\n### Whose needs are being missed?\n\nFarmers, craftsmen, nobles and foreign residents judge conditions separately. Bread carries most weight for farmers, safety for craftsmen and freedom of worship for foreign residents. A judgement below 40 contributes to unrest. Displacement costs the fields workers and the army recruits.\n\nThe court can send bread carts, post a road watch or guarantee free worship. Each order covers four months. A siege stops the carts. Read the local grievance before paying. An escort can make a road safe without making grain appear in an empty storehouse.\n\n### How does faith cross a border?\n\nA capital or shrine can send pilgrims for 20 Authority. They travel up to three borders along the High Roads and stay 28 days at a stop. They share provisions. Ordinary settlements may take up their rites. Capitals and holy places keep their own.\n\nBarring the visitors costs 0.15 local supplies for 140 days. If you both own and control the holy place, the refusal can give the pilgrims' realm grounds for holy war under the War Table rules. A claim gives their ruler a choice. War still takes a decision.\n\n### What changes after conquest?\n\nA granary and a shrine both stay with the land. The grain can feed a new army straight away. Its presence says little about how the people will receive a new court's religion. [Sworn peace](/wiki/zin/diplomacy) gives a ruler time to address domestic grievances before another call for troops."
+  },
+  {
+    "slug": "diplomacy",
+    "title": "Diplomacy, oaths and leagues",
+    "category": "Gameplay",
+    "summary": "Gifts, peace agreements and votes carry costs and obligations for the rulers involved.",
+    "aliases": [
+      "Diplomatic gifts",
+      "Sworn peace",
+      "Council of Realms",
+      "Leagues"
+    ],
+    "related": [
+      "people-and-faith",
+      "trade",
+      "economy"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/court.webp",
+    "alt": "The Golden Court above branching paths marked with a crown, temple and scales",
+    "caption": "A national focus branch in Aenor. Relations between courts also depend on direct offers and council votes.",
+    "status": "In development",
+    "body": "A neighbour or a house joined to yours by marriage is a candidate for an oath. A gift can soften the negotiation. The other court still decides whether to accept the terms.\n\n### How much time can a gift buy?\n\nEight coins improve opinion by 15 for one year. The improvement expires. A sworn peace lasts three years, even after the gift has ceased to matter. The same eight coins could have bought three grain for a land with room and an open road. A ruler short of food is paying for the chance to avoid a call for levies.\n\nA ruler who declares war in breach of that peace loses five points of stability and carries the shame for five years. The public cost therefore lasts longer than the promise they broke.\n\n### Why does a league stay together?\n\nA starting league can bring courts of different faiths together. Computer rulers take the existing alliance into account while membership and leadership hold. A religious difference alone need not dissolve it. A member can still leave through a political decision.\n\n### What can the council ask for?\n\nThe Council of Realms considers one motion at a time. Seats and participating rulers have four weeks to vote. Guard the High Roads asks for 500 guards for a year, with 20% better escort efficiency and 10% lower supply use under its terms. Those people will be unavailable elsewhere.\n\nA particular [sea crossing](/wiki/zin/trade) has its own escort order. Check that order before assuming the council's commitment will protect a shipment."
+  },
+  {
+    "slug": "man-from-the-ice",
+    "title": "The Man from the Ice",
+    "category": "Gameplay",
+    "summary": "News of the journey reaches each court at a different time, changing its opportunities to intervene.",
+    "aliases": [
+      "Stranger's Road",
+      "Journey through Aoaz",
+      "Main story",
+      "The company"
+    ],
+    "related": [
+      "spies",
+      "comics",
+      "lore-cold-lands",
+      "heroes"
+    ],
+    "updated": "2026-12-30",
+    "image": "/blog/how-zin-is-built/ridge.mp4",
+    "alt": "The snowy crest of the Great Wall above a green valley",
+    "caption": "The Great Wall is a mountain range. The routes through it are where a gate and a relief force matter.",
+    "status": "In development",
+    "body": "A stranger walks out of the ice in the [Cold Lands](/wiki/zin/lore-cold-lands). People call him the Man from the Ice. His company moves through the same world as the armies, yet its members travel by story decisions and the conditions they find along the way. Drawing a front line cannot order them to turn back.\n\n### Why does my court know so little?\n\nAt the start only a few courts have direct contact. A ruler with the travellers under their roof knows who is there. A neighbour can have a report of a crossing after the company has already moved on. A distant ruler may have only a rumour. Contact can be lost. Other courts can set false trails.\n\nThe company's renown affects how widely news spreads. A widely reported incident still has one outcome shared across the campaign. Different rulers learn about it on different days. The [Court of Whispers](/wiki/zin/spies) gives a ruler a way to narrow that gap.\n\n### What does shelter accomplish?\n\nThe court receiving the traveller can spend 25 Authority and two points of Calm to add ten to Ward, the measure of protection on this stretch of the journey. Waiting preserves those resources. The company then depends on the protection it already has.\n\nA friendly court with a trail can lend an escort while another court hosts him. The price is 25 command power and ten army experience. Up to three escorts can contribute, each adding eight Ward. Forces sent to help in this way compete with the same resources used to improve your own army.\n\n### What carries over?\n\nAid such as escorts, shelter and ships belongs to a stretch of road. At the next departure the company needs support again. A court's record of giving aid can survive the journey to the next stop. A traveller whose court has moved may have a different destination by the time the company reaches them.\n\nThe full journey and its presentation are in development. Its premise leaves the ruler free to help, interfere or keep resources at home. No single realm owns every decision."
+  }
+]

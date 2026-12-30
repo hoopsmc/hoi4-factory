@@ -1,0 +1,131 @@
+/* Same typography, cards and reading measure as the blog. */
+.wiki { overflow-wrap: anywhere; padding-bottom: var(--section-pad-sm); }
+.wiki [hidden] { display: none !important; }
+.wiki .wsection, #results { padding: 0; }
+.wiki button { cursor: pointer; }
+.wiki .eyebrow { margin: 0; }
+.wbar, .wtrail, .wline, .wopen, .wquery, #search, .wletters { display: flex; align-items: center; gap: var(--space-2); }
+.wbar, .wline { justify-content: space-between; flex-wrap: wrap; }
+.wbar { padding-block: var(--space-5); gap: var(--space-3); }
+.wtrail { flex-wrap: wrap; color: var(--color-muted-strong); font-size: var(--fs-card); }
+.wtrail a, .wopen { text-decoration: none; font-weight: var(--fw-semibold); }
+.wtrail a:hover, .wopen:hover, .wgroup a:hover { text-decoration: underline; }
+#search { width: min(100%, 520px); }
+.wquery, #search select {
+  color: var(--color-text); border: 1px solid var(--color-line-strong);
+  background: var(--color-surface); border-radius: var(--radius-md);
+  min-height: 46px; padding-inline: var(--space-3); min-width: 0;
+}
+.wquery { flex: 1; }
+.wquery input, #search select { font: inherit; font-size: var(--fs-card); }
+.wquery input { flex: 1; min-width: 0; background: none; color: inherit; outline: none; border: 0; min-height: 44px; }
+.wquery input::placeholder { color: var(--color-muted-strong); }
+.wquery:focus-within, #search select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.wquery .icon, .wiki .icon { color: var(--color-violet); }
+#search select { max-width: 43%; cursor: pointer; }
+#results { width: min(var(--wrap-width), 100% - var(--wrap-gutter)); margin-inline: auto; }
+#more { margin-top: var(--space-4); }
+.wline h2 { margin: 0; }
+.wline { margin-bottom: var(--space-3); }
+.wbooks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-gap); margin-top: var(--space-4); }
+.wiki .bpic { aspect-ratio: 2 / 1; }
+.wbooks .bpic { aspect-ratio: 16 / 9; }
+.wfeature .bpic img[src^="/img/wiki/tools/"] { object-fit: contain; }
+.wiki .bpic.zin { --cover: url("/img/wiki/zin/cover.png"); }
+.wiki .bpic.chaos-redux { --cover: url("/img/wiki/chaos-redux/cover.png"); }
+.wiki .bpic:is(.zin,.chaos-redux) { position: relative; isolation: isolate; }
+.wiki .bpic:is(.zin,.chaos-redux)::before {
+  content: ""; position: absolute; inset: -18%; z-index: -1;
+  background: var(--cover) center / cover; filter: blur(20px) brightness(.65);
+}
+.wiki .bpic:is(.zin,.chaos-redux) img { object-fit: contain; object-position: center; }
+.wbooks .wline { margin: 0; }
+.wbooks .bbody { grid-template-rows: auto 1fr auto; }
+.wbooks .icon { width: 28px; height: 28px; }
+.wiki .bcard strong { font-size: var(--fs-h2); }
+.wmeta, .wrows time, .wrows small { font-size: var(--fs-sm); color: var(--color-muted-strong); }
+.wmeta, .wrows time { white-space: nowrap; }
+.wsection { margin: var(--space-6) 0 var(--space-4); }
+.wlead { max-width: 52rem; margin: var(--space-2) 0 var(--space-4); color: var(--color-text-soft); font-size: var(--fs-lead); }
+.wfeature { grid-template: auto / 1fr 1fr; }
+.wfeature .bpic { aspect-ratio: auto; position: relative; min-height: 280px; }
+.wfeature .bpic img { position: absolute; inset: 0; }
+.wfeature .bbody { align-content: center; padding: var(--space-5); }
+.wopen { color: var(--color-link); margin-top: var(--space-2); font-size: var(--fs-card); }
+.wpaths { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-top: var(--space-3); }
+.wpaths a { display: flex; align-items: center; gap: var(--space-1); text-decoration: none; font-size: var(--fs-card); padding-block: 4px; }
+.wpaths a:hover { text-decoration: underline; }
+.wpaths .icon { width: 16px; height: 16px; }
+.wtopics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(245px, 100%), 1fr)); gap: var(--space-2); }
+.wtopics a, .wrows a {
+  display: flex; gap: var(--space-3); align-items: center; justify-content: space-between;
+  text-decoration: none; color: var(--color-text); font-size: var(--fs-card);
+}
+.wtopics a {
+  border-radius: var(--radius-md); border: 1px solid var(--color-line);
+  background: var(--card-bg); padding: 14px var(--space-3); font-weight: var(--fw-semibold);
+}
+.wtopics span { color: var(--color-violet); font-variant-numeric: tabular-nums; }
+.wtopics a:is(:hover,:focus-visible,[aria-current]) { border-color: var(--color-line-accent); background: var(--card-bg-hover); }
+.wrows a { border-bottom: 1px solid var(--color-line); padding-block: var(--space-3); color: var(--color-text-soft); }
+.wrows a:first-child { border-top: 1px solid var(--color-line); }
+.wrows span { flex: 1; min-width: 0; max-width: 54rem; margin-right: auto; }
+.wrows strong { font-size: var(--fs-md); color: var(--color-text-strong); display: block; }
+.wrows a:hover strong, .wrows a:focus-visible strong { color: var(--color-link); }
+.wletters { flex-wrap: wrap; gap: var(--space-1); margin: var(--space-4) 0; }
+.wletters a { display: grid; place-items: center; min-width: 38px; min-height: 38px; background: var(--color-surface-strong); border-radius: var(--radius-sm); text-decoration: none; }
+.wletters a:hover { background: var(--color-surface-hover); }
+.wgroup { display: flex; gap: var(--space-4); padding-block: var(--space-4); border-top: 1px solid var(--color-line); }
+.wgroup h2 { width: 3rem; }
+.wgroup div { flex: 1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-2) var(--space-4); }
+.wgroup a { text-decoration: none; padding-block: 4px; font-size: var(--fs-card); }
+.wiki .phead { padding: 0 0 var(--space-5); }
+.wiki .phead h1 { margin-top: 0; }
+.wiki .bmeta { margin-top: var(--space-3); }
+.wiki .prosebody > :first-child { margin-top: 0; }
+.wiki .pgrid.notoc .prosebody { max-width: 54rem; }
+.wiki .toc summary { pointer-events: auto; cursor: pointer; }
+.wiki .toc a { padding-block: 8px; }
+.wiki .prosebody .fig.small { max-width: 480px; }
+.wiki .wfull { display: inline-block; padding-block: 4px; white-space: nowrap; }
+.wafter > .wline { border-top: 1px solid var(--color-line); padding-top: var(--space-3); font-size: var(--fs-card); }
+.wmore summary { cursor: pointer; color: var(--color-link); margin-bottom: var(--space-3); }
+.wiki button[data-gif] { display: block; position: relative; cursor: pointer; border: 0; padding: 0; background: none; }
+.wiki button[data-gif] span { position: absolute; bottom: var(--space-2); left: var(--space-2); border-radius: var(--radius-sm); background: var(--color-canvas); padding: var(--space-2) var(--space-3); color: var(--color-text-strong); font-size: var(--fs-card); }
+@media (max-width: 900px) {
+  .wbar { padding-block: var(--space-4); }
+  #search { width: 100%; }
+  .wgroup div { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .wbooks, .wfeature { grid-template-columns: minmax(0,1fr); }
+  .wbooks { gap: var(--space-3); }
+  .wbooks .bcard { grid-template: auto / 34% minmax(0, 1fr); }
+  .wbooks .bpic { aspect-ratio: auto; position: relative; }
+  .wbooks .bpic img { position: absolute; inset: 0; }
+  .wbooks .bbody { align-content: center; }
+  .wbooks .bcard strong { font-size: var(--fs-lg); }
+  .wbooks .icon { width: 18px; height: 18px; }
+  .wfeature .bpic { min-height: 0; aspect-ratio: 2 / 1; }
+  .wbooks .bbody, .wfeature .bbody { padding: var(--space-3); }
+  .wbar .eyebrow { display: none; }
+  .wbar { padding-block: var(--space-3) var(--space-4); }
+  .wrows a, .wline { gap: var(--space-2); }
+  .wrows time { font-size: var(--fs-xs); }
+  .wrows time + .icon { display: none; }
+  .wgroup { display: block; }
+  .wgroup div { grid-template-columns: 1fr; }
+  .wsection { margin-top: var(--space-5); }
+  .wquery, #search select { padding-inline: var(--space-2); }
+  .wquery { gap: var(--space-1); }
+  #search { flex-wrap: wrap; }
+  #search select { max-width: 38%; }
+  .wquery { min-width: 0; }
+  .wiki .phead { padding-bottom: var(--space-4); }
+}
+@media (max-width: 520px) {
+  .wbooks .bbody { gap: var(--space-1); padding: 14px; }
+  .wbooks .bshort { font-size: var(--fs-sm); line-height: 1.45; }
+  .wbooks .wmeta { font-size: var(--fs-xs); }
+  .wbooks .wline { flex-wrap: nowrap; gap: var(--space-1); }
+}
+.wiki .bpic.tools { background: #01102b; }
+.wiki .bpic.tools img { object-fit: contain; object-position: center; padding: 5%; }

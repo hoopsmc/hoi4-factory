@@ -5,6 +5,7 @@ import { readFile, writeFile, readdir, mkdir, rm, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { REPOS, releaseLabel, toolRelease } from '../tool-release.mjs';
+import { buildWiki } from './wiki/wiki.mjs';
 import { loadArticles, buildBlog, homeCard } from './blog/blog.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -397,6 +398,8 @@ for (const file of await readdir(srcDir)) {
 }
 
 await buildBlog(articles, distDir, (html) => render(html, '/', partials, 'blog'));
+
+await buildWiki(distDir, (html) => render(html, '/', partials, 'wiki'));
 
 // The header and footer of this very build, for the web edition at /setup/: it draws them in a shadow
 // root with the site's own style sheet, so its menu is always the site's menu of that day.
