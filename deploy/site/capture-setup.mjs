@@ -1,7 +1,8 @@
 // Refresh the desktop pictures from a clean Setup release checkout. In that checkout:
 // pnpm install --frozen-lockfile && node scripts/start_browser_fixture.mjs
 // Then run node deploy/site/capture-setup.mjs <setup-checkout> from Factory, with
-// FFmpeg and Playwright Chromium installed. Review the crops and HTML dimensions.
+// FFmpeg and Playwright Chromium installed. The web picture uses the public web
+// edition in a separate empty context. Review the crops and HTML dimensions.
 import { writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
@@ -30,15 +31,15 @@ try {
     await page.evaluate(() => document.fonts.ready);
     if (await page.locator('.brand-version').innerText() !== 'Version ' + version) throw Error('Wrong Setup build');
   }
-  async function save(file, selector, edge = 'bottom', fullWidth = false) {
-    const box = await page.locator(selector).first().boundingBox();
+  async function save(file, selector, edge = 'bottom', fullWidth = false, source = page) {
+    const box = await source.locator(selector).first().boundingBox();
     const x = fullWidth ? 0 : box.x - 18;
     const y = fullWidth ? 0 : 78;
-    const width = fullWidth ? page.viewportSize().width : box.width + 36;
+    const width = fullWidth ? source.viewportSize().width : box.width + 36;
     const height = Math.round(box.y + (edge === 'bottom' ? box.height + 16 : -9)) - y;
     const clip = { x, y, width, height };
     const jpg = file.endsWith('.jpg');
-    const data = await page.screenshot({ clip, type: jpg ? 'jpeg' : 'png', ...(jpg && { quality: 95 }) });
+    const data = await source.screenshot({ clip, type: jpg ? 'jpeg' : 'png', ...(jpg && { quality: 95 }) });
     const output = resolve(site, file);
     if (jpg) {
       await writeFile(output, data);
@@ -67,6 +68,19 @@ try {
   await save(blog + 'recovery.webp', '.recovery-banner');
   await scene('maintenance', 1140);
   await save(blog + 'maintain.webp', '.usage-settings', 'top');
+  await scene('components', 1280);
+  await save('../docs/assets/setup-parts.webp', '.component-list');
+
+  const web = await browser.newPage({ viewport: { width: 1280, height: 910 }, deviceScaleFactor: 2, reducedMotion: 'reduce', serviceWorkers: 'block' });
+  const app = 'https://hoi4factory.app/setup/';
+  await web.route('**/*', route => {
+    const request = route.request();
+    const url = request.url();
+    return request.method() === 'GET' && (url === app || url.startsWith(app + 'assets/')) ? route.continue() : route.abort();
+  });
+  await web.goto(app, { waitUntil: 'networkidle' });
+  await web.getByText('Start your first mod', { exact: true }).first().waitFor();
+  await save('../docs/assets/setup-web.webp', '.mods-learn', 'bottom', true, web);
 } finally {
   await browser.close();
 }

@@ -101,8 +101,11 @@ function prepare(repo, md) {
     s = s.replace(/ \(not verified, to be removed in [^)]*\)/g, "");
     s = s.replace(/\b(src)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `src="${abs(u, "img")}"` : m));
     s = s.replace(/\b(href)="([^"]*)"/g, (m, a, u) => (isRel(u) ? `href="${abs(u, "link")}"` : m));
-    // The Setup page's picture shows the app itself, not the old video poster.
-    if (repo === "HOI4-Mod-Setup") s = s.replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup Home with Create new mod, Import existing mod and three tutorial videos">');
+    // Keep the desktop and web pictures in step with their separate releases.
+    if (repo === "HOI4-Mod-Setup") s = s
+      .replace(/<a [^>]*>\s*<img [^>]*setup-app-demo-thumbnail[^>]*>\s*<\/a>/g, '<img src="/img/setup-home.webp" alt="HOI4 Agentic Setup Home with Create new mod, Import existing mod and three tutorial videos">')
+      .replace(/<img [^>]*\/docs\/screenshots\/04-components\.png[^>]*>/g, '<img src="/img/setup-parts.webp" width="720" alt="Choose what to install in the desktop app. The selected parts include instructions, skills and HOI4 Agent Tools.">')
+      .replace(/<img [^>]*\/docs\/screenshots\/18-web-edition\.png[^>]*>/g, '<img src="/img/setup-web.webp" width="720" alt="Home in the web edition with Create new mod and Import existing mod under Start your first mod">');
     if (repo === "hoi4-agent-tools") {
       s = s.replace(/<p>\s*<a href="([^"]+)">\s*<img [^>]*agent-tools-demo-thumbnail\.png[^>]*>\s*<\/a>\s*<\/p>/,
         (_, video) => gameClip("/img/world-map.gif", "/img/world-map-still.webp", 268, "A flight over snowy mountains, province borders, rivers and the coast",
@@ -669,7 +672,9 @@ copyFileSync(join(here, "brand-mark.png"), join(dist, "brand-mark.png"));
 copyFileSync(join(here, "..", "site", "src", "account-state.js"), join(dist, "account-state.js"));
 for (const f of ["chaosx-chat.js", "chaosx-chat.css"]) copyFileSync(join(here, "..", "site", "src", f), join(dist, f));
 mkdirSync(join(dist, "img"), { recursive: true });
-copyFileSync(join(here, "assets", "setup-home.webp"), join(dist, "img", "setup-home.webp"));
+for (const file of ["setup-home.webp", "setup-parts.webp", "setup-web.webp"]) {
+  copyFileSync(join(here, "assets", file), join(dist, "img", file));
+}
 for (const suffix of [".gif", "-still.webp"]) {
   copyFileSync(join(here, "..", "site", "src", "img", "workshop", "zin-map" + suffix), join(dist, "img", "world-map" + suffix));
 }
