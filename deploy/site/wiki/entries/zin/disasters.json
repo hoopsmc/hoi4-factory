@@ -1,0 +1,145 @@
+[
+ {
+  "slug": "great-disasters",
+  "title": "Great disasters",
+  "category": "Disasters",
+  "summary": "Great disasters are the sea storms, droughts, hard winters, earthquakes and avalanches that strike regions of ZIN.",
+  "body": "Great disasters are five kinds of natural blow that can strike a region of ZIN: a sea storm, a drought with grass fire, a hard winter, an earthquake and an avalanche. Each one is announced, strikes and then leaves a mark that heals. Two never run at once.\n\n## The five\n\n| Disaster | Places |\n| --- | --- |\n| [Sea storm](/wiki/zin/disaster-sea-storm) | the Safeton Coast, the Mora and Ernois Coast and the Gondolin Coast |\n| [Drought and grass fire](/wiki/zin/disaster-drought) | the Delbiz Grasslands and the Ronbo Water Valley |\n| [Hard winter](/wiki/zin/disaster-hard-winter) | the Fandanar country and Poloto |\n| [Earthquake](/wiki/zin/disaster-earthquake) | the Noris Rise and the Hardtmuth foothills |\n| [Avalanche](/wiki/zin/disaster-avalanche) | the Isengar Pass and the Nolorim passes |\n\n## The course\n\nThe first event is a sign some days ahead. The holder of the land chooses between bringing the people to safety for 35 political power, holding the old rites for 10 political power with 3% stability afterwards, and waiting. Safety lowers the damage. The rites and waiting leave the blow at full strength. After the blow the land carries a harmful state, then a healing one.\n\n## How often\n\nThe game rule Great Disasters sets the pace. Each month without a disaster and outside the rest period has a chance of a new sign.\n\n| Setting | Chance in a month | Rest after a disaster |\n| --- | --- | --- |\n| Now and Then (default) | 9% | 380 days |\n| Rare | 4% | 620 days |\n| A Wild Age | 25% | 210 days |\n| None | 0% | not used |\n\nThe mountain that burns follows its own rules under [Mount Ergo](/wiki/zin/volcano-mount-ergo).",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great disasters",
+  "related": [
+   "weather",
+   "volcano-mount-ergo"
+  ],
+  "image": "/img/wiki/zin/disasters/overview.png",
+  "alt": "Event picture of a mountain pass used by the avalanche",
+  "caption": "An event picture of the great disasters."
+ },
+ {
+  "slug": "disaster-sea-storm",
+  "title": "Sea storm",
+  "category": "Disasters",
+  "summary": "A sea storm is a great disaster in ZIN that floods a stretch of coast.",
+  "body": "A sea storm is a great disaster in ZIN that floods a stretch of coast. It can come from August to November. The places it can strike are the Safeton Coast, the Mora and Ernois Coast and the Gondolin Coast.\n\n## The warning\n\nThe realm that holds the land gets an event called \"The Sea Runs High\" about 10 days before the blow. It can open the stores and bring the people to safety for 35 political power, hold the old rites for 10 political power, or wait. The rites do not soften the blow and add 3% stability. See [great disasters](/wiki/zin/great-disasters) for the rules shared by all five.\n\n## The blow\n\nThe event \"The Storm Comes Ashore\" reports the strike.\n\n| Effect | Full blow | After bringing people to safety |\n| --- | --- | --- |\n| Damage to buildings | infrastructure 2, naval base 1 | infrastructure 1 |\n| Organisation lost by armies there | 30% | 10% |\n| Strength lost by armies there | 10% | 3% |\n\n## Flooded Land\n\nThe sea stands in the fields up to the door sills. Roads end in brown water and the granaries stink. The land carries this state for 90 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | -30% |\n| Army speed | -25% |\n| Local manpower | -15% |\n\n## River Silt\n\nThe water has gone and left a black skin over the fields. Old farmers rub it between their fingers and smile. The event \"The Water Draws Back\" marks the change, and the state lasts 180 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | +15% |\n| Local manpower | +5% |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great disasters",
+  "related": [
+   "great-disasters",
+   "weather"
+  ],
+  "image": "/img/wiki/zin/disasters/storm.png",
+  "alt": "Event picture used for the sea storm",
+  "caption": "The event picture the game shows for the sea storm."
+ },
+ {
+  "slug": "disaster-drought",
+  "title": "Drought and grass fire",
+  "category": "Disasters",
+  "summary": "A drought with grass fire is a great disaster in ZIN that burns open country.",
+  "body": "A drought with grass fire is a great disaster in ZIN that burns open country. It can come from June to September. The places it can strike are the Delbiz Grasslands and the Ronbo Water Valley.\n\n## The warning\n\nThe realm that holds the land gets an event called \"No Rain for Sixty Days\" about 14 days before the blow. It can open the stores and bring the people to safety for 35 political power, hold the old rites for 10 political power, or wait. The rites do not soften the blow and add 3% stability. See [great disasters](/wiki/zin/great-disasters) for the rules shared by all five.\n\n## The blow\n\nThe event \"The Grass Is Burning\" reports the strike.\n\n| Effect | Full blow | After bringing people to safety |\n| --- | --- | --- |\n| Damage to buildings | infrastructure 1 | none |\n| Organisation lost by armies there | 20% | 5% |\n| Strength lost by armies there | 8% | 2% |\n\n## Burnt Grass\n\nBlack stubble to the edge of sight. The wells are low, the herds are thin and every wind brings ash into the bread. The land carries this state for 120 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | -40% |\n| Local manpower | -25% |\n| Army speed | -10% |\n\n## Grass after Fire\n\nThe rains came and the burnt ground has answered with grass thicker than anyone remembers. The event \"Rain on the Ash\" marks the change, and the state lasts 180 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | +20% |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great disasters",
+  "related": [
+   "great-disasters",
+   "weather"
+  ],
+  "image": "/img/wiki/zin/disasters/drought.png",
+  "alt": "Event picture used for the drought and grass fire",
+  "caption": "The event picture the game shows for the drought and grass fire."
+ },
+ {
+  "slug": "disaster-hard-winter",
+  "title": "Hard winter",
+  "category": "Disasters",
+  "summary": "A hard winter is a great disaster in ZIN that shuts the roads of a cold country under snow.",
+  "body": "A hard winter is a great disaster in ZIN that shuts the roads of a cold country under snow. It can come from November to January. The places it can strike are the Fandanar country and Poloto.\n\n## The warning\n\nThe realm that holds the land gets an event called \"The Geese Left Early\" about 12 days before the blow. It can open the stores and bring the people to safety for 35 political power, hold the old rites for 10 political power, or wait. The rites do not soften the blow and add 3% stability. See [great disasters](/wiki/zin/great-disasters) for the rules shared by all five.\n\n## The blow\n\nThe event \"The White Month\" reports the strike.\n\n| Effect | Full blow | After bringing people to safety |\n| --- | --- | --- |\n| Damage to buildings | infrastructure 1 | none |\n| Organisation lost by armies there | 30% | 10% |\n| Strength lost by armies there | 10% | 2% |\n\n## The Hard Winter\n\nDoors are dug out each morning. Wood is counted stick by stick and no sledge goes further than it can see. The land carries this state for 90 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | -35% |\n| Army speed | -25% |\n| Attrition of enemy armies | +15% |\n\n## Lean Spring\n\nThe snow is going. The stores are empty and the seed corn is all that was not eaten. The event \"The Thaw\" marks the change, and the state lasts 90 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | -10% |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great disasters",
+  "related": [
+   "great-disasters",
+   "weather"
+  ],
+  "image": "/img/wiki/zin/disasters/winter.png",
+  "alt": "Event picture used for the hard winter",
+  "caption": "The event picture the game shows for the hard winter."
+ },
+ {
+  "slug": "disaster-earthquake",
+  "title": "Earthquake",
+  "category": "Disasters",
+  "summary": "An earthquake is a great disaster in ZIN that cracks roads and works.",
+  "body": "An earthquake is a great disaster in ZIN that cracks roads and works. It can come in any month. The places it can strike are the Noris Rise and the Hardtmuth foothills.\n\n## The warning\n\nThe realm that holds the land gets an event called \"The Wells Turn Bitter\" about 6 days before the blow. It can open the stores and bring the people to safety for 35 political power, hold the old rites for 10 political power, or wait. The rites do not soften the blow and add 3% stability. See [great disasters](/wiki/zin/great-disasters) for the rules shared by all five.\n\n## The blow\n\nThe event \"The Ground Opens\" reports the strike.\n\n| Effect | Full blow | After bringing people to safety |\n| --- | --- | --- |\n| Damage to buildings | infrastructure 3, civilian works 1, arms works 1 | infrastructure 1 |\n| Organisation lost by armies there | 20% | 5% |\n| Strength lost by armies there | 8% | 2% |\n\n## Cracked Land\n\nA crack you could lose a wagon in runs across the roads. People sleep in the fields and will not go under a roof. The land carries this state for 150 days.\n\n| Value | Change |\n| --- | --- |\n| Building speed | -30% |\n| Local supplies | -25% |\n| Army speed | -20% |\n\n## Building Again\n\nNew walls go up on old stones, and the masons of three valleys have come for the work. The event \"The Last Wall Stands\" marks the change, and the state lasts 180 days.\n\n| Value | Change |\n| --- | --- |\n| Building speed | +20% |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great disasters",
+  "related": [
+   "great-disasters",
+   "weather"
+  ],
+  "image": "/img/wiki/zin/disasters/quake.png",
+  "alt": "Event picture used for the earthquake",
+  "caption": "The event picture the game shows for the earthquake."
+ },
+ {
+  "slug": "disaster-avalanche",
+  "title": "Avalanche",
+  "category": "Disasters",
+  "summary": "An avalanche is a great disaster in ZIN that buries a mountain pass.",
+  "body": "An avalanche is a great disaster in ZIN that buries a mountain pass. It can come from January to April. The places it can strike are the Isengar Pass and the Nolorim passes.\n\n## The warning\n\nThe realm that holds the land gets an event called \"The Slopes Are Loaded\" about 6 days before the blow. It can open the stores and bring the people to safety for 35 political power, hold the old rites for 10 political power, or wait. The rites do not soften the blow and add 3% stability. See [great disasters](/wiki/zin/great-disasters) for the rules shared by all five.\n\n## The blow\n\nThe event \"The Mountain Comes Down\" reports the strike.\n\n| Effect | Full blow | After bringing people to safety |\n| --- | --- | --- |\n| Damage to buildings | infrastructure 2 | infrastructure 1 |\n| Organisation lost by armies there | 40% | 15% |\n| Strength lost by armies there | 12% | 3% |\n\n## Buried Road\n\nSnow, rock and whole trees lie across the road as high as a tower. Nothing on wheels gets through. The land carries this state for 45 days.\n\n| Value | Change |\n| --- | --- |\n| Army speed | -30% |\n| Local supplies | -30% |\n| Attrition of enemy armies | +15% |\n\n## Cleared Road\n\nA track is open again. The caravans pass it at a walk and do not speak. The event \"The Road Is Open\" marks the change, and the state lasts 90 days.\n\n| Value | Change |\n| --- | --- |\n| Local supplies | -10% |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great disasters",
+  "related": [
+   "great-disasters",
+   "weather"
+  ],
+  "image": "/img/wiki/zin/disasters/avalanche.png",
+  "alt": "Event picture used for the avalanche",
+  "caption": "The event picture the game shows for the avalanche."
+ },
+ {
+  "slug": "volcano-mount-ergo",
+  "title": "Mount Ergo",
+  "category": "Disasters",
+  "summary": "Mount Ergo is the living volcano of ZIN, in the Smoking Teeth.",
+  "body": "Mount Ergo is the living volcano of ZIN, in the Smoking Teeth. It moves through quiet, restless, erupting, cooling and rich stages. The game looks at it once a month for all players alike, without dice.\n\n## Stages\n\n| Stage | On the map | Lasts |\n| --- | --- | --- |\n| Quiet | thin smoke and a faint glow | until the heat reaches 30 |\n| Restless | thick smoke and glowing cracks | 5 months |\n| Eruption | a column of fire and lava down the flanks | 2 months |\n| Cooling | black flows with embers | 24 months |\n| Rich ground | green flanks | 60 months |\n\nThe heat starts at 14 and rises by 1 a month while the mountain is quiet, so the first restless stage comes after about 16 months.\n\n## Choices\n\n| Decision | Cost | Effect |\n| --- | --- | --- |\n| Send the Tithe up Mount Ergo | 35 political power | heat down by 12, stability +2% |\n| Dig the Glowing Slopes of Mount Ergo | 25 political power | resources from those lands +50% and manpower -10% for 365 days, heat up by 6 |\n| Empty the Villages under Mount Ergo | 40 political power | the villages are empty for 240 days, so the fire takes no lives there. Manpower -40% and building speed -20% meanwhile |\n\nThe villages can be emptied only while the mountain is restless. The tithe and the digging are decisions of realms that hold land near it.\n\n## The eruption\n\nArmies in the lands under the lava lose 45% of their strength and organisation. Infrastructure and air bases there take 2 damage and civilian works 1. The people of an emptied village survive, otherwise 4,000 are lost in each of those lands. In the ash lands armies lose a quarter of their organisation and 5% of their strength.\n\n## After the fire\n\n| Land | Local supplies | Local manpower | Other |\n| --- | --- | --- | --- |\n| Lava | -60% | -50% | building speed -30% |\n| Ash | -35% | -25% | none |\n| Rich ground | +25% | +15% | resources +25% |\n\n## Switching it off\n\nThe game rule for volcanoes sets them Awake or Sleeping for a whole campaign. The great disasters are described under [great disasters](/wiki/zin/great-disasters). The [Devil of Ergo](/wiki/zin/hero-devil-of-ergo) and the [fight at the mountain](/wiki/zin/boss-devil-of-mount-ergo) have their own pages.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Volcanoes",
+  "aliases": [
+   "The living volcano"
+  ],
+  "related": [
+   "great-disasters",
+   "boss-devil-of-mount-ergo",
+   "hero-devil-of-ergo"
+  ],
+  "image": "/img/wiki/zin/disasters/ergo.png",
+  "alt": "Event picture of a burning mountain",
+  "caption": "An event picture the game uses for the volcano. It is not a screenshot of Mount Ergo."
+ },
+ {
+  "slug": "weather",
+  "title": "Weather in Aoaz",
+  "category": "Disasters",
+  "summary": "Weather in ZIN is the rain, mud, snow and sandstorms of Aoaz, shaped by the climate of each region and by the ground.",
+  "body": "Weather in ZIN is the rain, mud, snow and sandstorms of Aoaz, shaped by the climate of each region and by the ground. The same storm front that leaves a plain in mud can cover the hills beside it in snow, and never brings snow to a desert or a jungle.\n\n## Ground\n\n| Ground | More likely | Less likely or never | Temperature |\n| --- | --- | --- | --- |\n| Mountains | snow and blizzards much more, heavy rain slightly | less mud, no sandstorms | 7 °C colder |\n| Hills | snow and blizzards | slightly less mud and fewer sandstorms | 3 °C colder |\n| Forest | mud, slightly more light rain and snow | slightly fewer blizzards, no sandstorms | 1 °C colder |\n| Plains | mud | | |\n| Marsh | mud more than anywhere else | no sandstorms | 1 °C colder |\n| Desert | sandstorms much more | less rain and mud, no snow or blizzards | |\n| Jungle | rain and mud | no snow, blizzards or sandstorms | 5 °C warmer |\n| Towns and cities | | fewer snow and blizzards | 2 °C warmer |\n\nThe climate of the region comes first, so hills in a warm land see no snow in summer.\n\n## In a campaign\n\nA winter attack over hills in a cold land is likely to meet snow, though less often than one over mountains. Plains, forests and marshes turn to mud after rain, while mountains and deserts drain and stay passable. Sandstorms stay in the deserts. The combat effects and the length of each spell of weather are those of the base game.\n\n## Weather and disasters\n\nThe [great disasters](/wiki/zin/great-disasters) are separate events with their own marks. Spells that call storms are listed with the [strikes](/wiki/zin/magic).",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Weather",
+  "aliases": [
+   "Weather"
+  ],
+  "related": [
+   "great-disasters",
+   "magic"
+  ],
+  "image": "/img/wiki/zin/disasters/weather.png",
+  "alt": "Event picture of a wreck in a storm",
+  "caption": "An event picture of a storm from the game. It is not a screenshot of the weather system."
+ }
+]
