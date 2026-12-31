@@ -10,21 +10,21 @@ const Z = '/img/wiki/zin/', P = '/img/wiki/zin/portal/', C = '/img/wiki/chaos-re
 // Each tile: title, pictures to try, one sentence, topic keys (counted and linked), chosen articles.
 export const portals = {
   zin: {
-    wide: [Z + 'comics-aenor-1748.png'],
+    wide: [P + 'parim.webp'],
     start: ['how-zin-plays', 'tutorial', 'lore-aoaz', 'lore-ages'],
     tiles: [
-      ['How it plays', [B + 'realm.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay', 'tutorial'], ['how-zin-plays', 'tutorial', 'economy']],
+      ['How it plays', [P + 'play.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay', 'tutorial'], ['how-zin-plays', 'tutorial', 'economy']],
       ['Heroes', [P + 'heroes.webp'], 'Named champions who lead hosts and hunt great enemies.', ['heroes'], ['heroes', 'hero-golden-king', 'hero-corin-aurar']],
       ['Magic', [P + 'magic.webp'], 'Schools, rune signs and battlefield strikes, each with its price.', ['spells'], ['magic', 'runes', 'strike-fireball']],
       ['Armies', [P + 'armies.webp'], 'What can be raised, what it costs and how it fights.', ['units'], ['units', 'unit-levy', 'armies']],
       ['Towers and sieges', [P + 'towers.webp'], 'Watch crews, named towers and the taking of walled places.', ['towers'], ['towers', 'sieges', 'tower-bowmen']],
-      ['Great enemies and hunts', [B + 'giant.webp'], 'Titans, dragons and beasts that no line of foot can hold.', ['encounters'], ['bosses', 'boss-roka', 'boss-dragon-of-the-mountain']],
+      ['Great enemies and hunts', [P + 'enemies.webp'], 'Titans, dragons and beasts that no line of foot can hold.', ['encounters'], ['bosses', 'boss-roka', 'boss-dragon-of-the-mountain']],
       ['Realms', [P + 'realms.webp'], 'Every country on the map, with its people, faith and overlord.', ['realms'], ['realm-aenor', 'realm-lerendor', 'realm-coldor']],
       ['Peoples', [P + 'peoples.webp'], 'Men, elves, dwarves, orcs and the great folk.', ['peoples-and-origins'], ['lore-men', 'lore-forest-elves', 'lore-dragons']],
       ['Places', [P + 'places.webp'], 'Lands, cities, mountains and seas of Aoaz.', ['places'], ['lore-aoaz', 'lore-parim', 'lore-great-wall']],
       ['History and legends', [P + 'history.webp'], 'Four ages of the continent, its tales and its gods.', ['history', 'legends', 'mythology'], ['lore-ages', 'lore-aen', 'lore-volgan']],
-      ['Comics', [Z + 'comics-coldor-1748.png'], 'The illustrated openings shown when a realm is chosen.', ['comics'], ['comics', 'comics-aenor-1748', 'comics-coldor-1748']],
-      ['Great disasters', [Z + 'disasters/quake.png'], 'Blows of land, sea and sky, announced before they fall.', ['disasters'], ['great-disasters', 'disaster-drought', 'disaster-hard-winter']]
+      ['Comics', [P + 'comics.webp'], 'The illustrated openings shown when a realm is chosen.', ['comics'], ['comics', 'comics-aenor-1748', 'comics-coldor-1748']],
+      ['Great disasters', [P + 'disasters.webp'], 'Blows of land, sea and sky, announced before they fall.', ['disasters'], ['great-disasters', 'disaster-drought', 'disaster-hard-winter']]
     ]
   },
   'chaos-redux': {
