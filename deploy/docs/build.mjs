@@ -386,7 +386,7 @@ ${FOOTER}${CODE_JS}${MENU_JS}${extra}${mermaid ? MERMAID_JS : ""}</body></html>`
 const staticPages = {
   "agentic-workflow": {
     lead: "How HOI4 Agentic Setup, the kit, the tools and ChaosX Bot work together, how the agent learns and remembers, and what you control.",
-    body: `<p>Agentic HOI4 modding is a partnership between you and a coding agent such as Claude Code or Codex. You describe what to build or fix. The agent reads your mod, follows the kit's instructions, calls the HOI4 tools and checks its own work. Everything it knows is kept in plain files, so a later session, another client or a teammate can pick up where the last one stopped.</p>
+    body: `<p>Agentic HOI4 modding is a partnership between you and a coding agent such as Claude Code or Codex. You describe what to build or fix. The agent reads your mod, follows the kit's instructions, calls the HOI4 tools and checks its own work. The plan is four files in <code>docs/mod/</code>: <code>brief.md</code> holds the design, <code>canon.md</code> what is established or only proposed, <code>decisions.md</code> each answer with its origin, and <code>ledger.json</code> one row per feature with its acceptance lines, dependencies and evidence. Lessons of the mod are in <code>docs/mod/lessons.md</code> and are committed with it. Your own preferences are in <code>~/.hoi4-agent/user.md</code>, outside the mod. In Claude Code a session start hook prints the lessons and preferences before the first task.</p>
 
 <h2 id="at-a-glance">The workflow at a glance</h2>
 <p>The workflow has one working folder, your mod, and a few parts around it:</p>

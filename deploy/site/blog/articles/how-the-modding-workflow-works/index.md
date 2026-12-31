@@ -2,6 +2,7 @@
 title: "How the HOI4 modding workflow works"
 short: "“Make me a Hy-Brasil mod.” Follow that request through the files, the tools and the running game, down to the check that now catches a missing army."
 date: 2026-12-28
+updated: 2026-12-31
 kind: article
 topic: Workflow
 order: 20
@@ -16,11 +17,14 @@ The instruction was “Make me a Hy-Brasil mod.” By the time the island had a 
 
 That warning makes a useful test of a modding system. Stop on every complaint and the country never gets built. Ignore warnings during construction and the island may still be unowned when the game starts. The way out is to give the missing work a name, make other work depend on it and come back with a different check once it exists.
 
-The [account of the two-hour run](/blog/agentic-modding-workflow) has the game pictures and the five loads. Here I follow the data. The example is from 24 December. I use the [public kit](https://github.com/hoopsmc/Agentic-HOI4-Modding/tree/3d6ed95e43a9d716921b77f87da09fd4252757dd) to explain how the work is organised today. Where the run took a different route, I say so.
+The [account of the two-hour run](/blog/agentic-modding-workflow) has the game pictures and the five loads. Here I follow the data. The example is from 24 December. I use release [package-2026-12-30 of the public kit](https://github.com/hoopsmc/Agentic-HOI4-Modding/tree/package-2026-12-30) to explain how that package organises the work. Where the run took a different route, I say so.
+
+> [!NOTE]
+> Updated for package-2026-12-30: the living design document, the mod wiki, the review of player enjoyment and the ready gate are now described. The island run came before them.
 
 ## The first answer sets the size
 
-::drawing name="scope" inside="how-agentic-setup-works how-the-modding-kit-works" part="Scope and setup" alt="The planning command creates a ledger. The user supplies the depth while helpers collect sources. The available art route is recorded in decisions.md." caption="The opening turn in the kit’s [planning round](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/3d6ed95e43a9d716921b77f87da09fd4252757dd/.claude/skills/hoi4-new-mod/references/planning-round.md)."
+::drawing name="scope" inside="how-agentic-setup-works how-the-modding-kit-works" part="Scope and setup" alt="The planning command creates a ledger. The user supplies the depth while helpers collect sources. The available art route is recorded in decisions.md." caption="The opening turn in the kit’s [planning round](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.claude/skills/hoi4-new-mod/references/planning-round.md)."
 
 An island could mean a flag and a few events for Ireland. It could also mean new land, a playable country and a rule about when the island disappears. Both fit the sentence. One of them changes the map for every country in the game.
 
@@ -45,11 +49,13 @@ That gap is where the designs diverge. In one, the island is a refuge. In anothe
 
 A promise like that tells the programmer what needs to meet. A monthly effect changes a number. The window explains the change. A choice has to reach the same number and exact a cost. A mock-up can show the bar in the right place while every one of those connections is missing.
 
+In package-2026-12-30 `docs/mod/brief.md` holds or links to a **living game design document**: what the player wants, what is scarce and how one system changes another. An expansion revises the same document. For gameplay, one example of a player’s choice also goes into the feature’s acceptance lines: what the player sees, what they can do and what they risk.
+
 The kit separates the size of the mod from how often to ask about it. The default `checkpoints` setting gives the user four stops, at the concept, the ledger, the playable result and release. A decision in `decisions.md` carries its origin. That lets a later session tell a suggestion the agent made from an answer the player gave.
 
 ## Names that let two writers start together
 
-::drawing name="writing" inside="how-agent-tools-works how-the-modding-kit-works" part="Map and parallel work" alt="The map needs a seventh name and an owner. Two writers then share a reserved event id, write separate files and check the joined focus, event and localisation." caption="The island map call followed by an example of two writers using the kit’s [shared names and file assignments](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/3d6ed95e43a9d716921b77f87da09fd4252757dd/.claude/skills/hoi4-new-mod/references/side-by-side.md)."
+::drawing name="writing" inside="how-agent-tools-works how-the-modding-kit-works" part="Map and parallel work" alt="The map needs a seventh name and an owner. Two writers share a reserved event id and write separate files. The mod wiki is updated, the joined files are checked and an auditor judges the player’s choice." caption="The island map call followed by an example of two writers using the kit’s [shared names and file assignments](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.claude/skills/hoi4-new-mod/references/side-by-side.md)."
 
 A **ledger** is a JSON file with a row for each piece that can be built and checked on its own. In `docs/mod/ledger.json`, a row names the features it needs in `depends_on`, the files its writer may change in `owns`, and the promises it serves in `vision`. It starts with `passes` set to `false`. A file can exist before a single one of the player’s wishes works.
 
@@ -83,6 +89,8 @@ The tool wrote seven states. One needed a name, which became Nisbet Reach. The o
 
 The kit puts the agreed names in `docs/mod/common-base.md`. A focus writer can call an event by its reserved id while another writer builds the event. They need separate files and a shared idea of what the event does. The command `python -B .tools/check.py gate --next` lists the features whose dependencies allow a start. When one finishes, the next eligible one can begin while the others are still working. Whoever joins the files has to check the references across that boundary.
 
+For gameplay, the builder and `hoi4-feature-completion-auditor` both get the player’s example, and the auditor traces the choice from its first cue to the outcome to judge whether it is worth playing. A passing ledger check cannot judge that. The skill `hoi4-mod-wiki` keeps an illustrated guide to the mod for its players. Each handoff names the pages it changes or says why none change, and the guide is reviewed before the release stop.
+
 ## The flag as a set of files
 
 ::drawing name="assets" inside="how-imagegen-works how-hoi4-portraits-works" part="Art and registration" alt="The writer requests a flag. Imagegen makes game sizes and a separate reader judges the emblem without the brief. The revision still leaves a design question open." caption="The flag review, condensed from the island run. The pixel dimensions come from [Imagegen’s flag variants](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.0.3/crates/imagegen-core/src/builtin.rs)."
@@ -109,13 +117,15 @@ The [Blender add-on](/blog/hoi4-blender-tools) has a Map Distance view for judgi
 
 ## An answer the file test has to leave open
 
-::drawing name="checks" inside="how-agent-tools-works" part="File checks" alt="A script check, a render and a number test answer different questions. An unresolved assertion goes to the running game with the original input and expected value." caption="The separate results of [Agent Tools](/blog/hoi4-agent-tools). The [mechanic service](https://github.com/hoopsmc/hoi4-agent-tools/blob/v4.25.0/src/hoi4_agent_tools/mechanic/service.ts) counts passed, failed and unresolved assertions separately."
+::drawing name="checks" inside="how-agent-tools-works how-the-modding-kit-works" part="File checks" alt="A script check, a render and a number test answer different questions. An unresolved assertion goes to the running game with the original input and expected value. Before a build is called ready, the ready gate checks the ledger and files." caption="The separate results of [Agent Tools](/blog/hoi4-agent-tools) and, in the last row, the kit’s [ready gate](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.tools/audits/mod_gate.py). The [mechanic service](https://github.com/hoopsmc/hoi4-agent-tools/blob/v4.25.0/src/hoi4_agent_tools/mechanic/service.ts) counts passed, failed and unresolved assertions separately."
 
 In HOI4 a **scope** is the object a line of script acts on, such as a country or a state. A real command can still be wrong for the current scope. Give the effect body to `hoi4.script_validate`. It checks the command against the available documentation and can return `valid: false` for a scope error. The file check `hoi4.script_guard` catches unknown names. A different operation, `hoi4.focus_render`, draws the focus positions and the lines between them. The picture can expose an unreadable crossing in perfectly legal script.
 
 The question about the Veil was narrower. Start with 80, run the monthly rule once and expect 82. The offline test returned `MECHANIC_TEST_UNRESOLVED` with zero passed and zero failed. If the caller reduces the result to “failed equals zero”, that case becomes a success.
 
 Keep the status with the counts. An assertion is a statement about the expected result. The service records the revision it read and returns a link to a report. A caller can keep the starting value, the step and the expected value together until a test can decide the assertion. That is a much smaller job to hand to the game than “try the mod”.
+
+Before anyone is told that a build is ready to play or review, `python -B .tools/check.py gate --ready` has to exit 0 on the current ledger and files. The stamp it leaves goes stale with the next edit. The plain `gate` command also fails without a current stamp.
 
 ## A game test with a known starting point
 
@@ -131,7 +141,7 @@ Some mods also need a new event from the game itself. A battle can feed an `on_a
 
 ## A check that knows where the line belongs
 
-::drawing name="learn" inside="how-the-modding-kit-works" part="A reusable check" alt="A parser walks country history blocks. The same oob field produces an error in a conditional and passes in a date block. The test expects exactly one finding." caption="The public kit’s [start rules](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/3d6ed95e43a9d716921b77f87da09fd4252757dd/.tools/audits/start_rules.py) and [regression cases](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/3d6ed95e43a9d716921b77f87da09fd4252757dd/.tools/tests/test_start_rules.py)."
+::drawing name="learn" inside="how-the-modding-kit-works" part="A reusable check" alt="A parser walks country history blocks. The same oob field produces an error in a conditional and passes in a date block. The test expects exactly one finding." caption="The public kit’s [start rules](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.tools/audits/start_rules.py) and [regression cases](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.tools/tests/test_start_rules.py)."
 
 The first load also had a country with no army. The log called `oob` an unknown effect. An order of battle is the file that supplies starting forces. In a country history file `oob` can name that file directly. Inside an `if`, the game expects an effect. The effect is called `set_oob`.
 
