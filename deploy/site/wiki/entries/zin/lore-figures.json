@@ -140,7 +140,10 @@
       "lore-lantern-chain",
       "lore-golbran"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/figures/lore-varner.webp",
+    "alt": "Portrait of Varner",
+    "caption": "Varner, as painted for ZIN."
   },
   {
     "slug": "lore-golbran",
@@ -245,7 +248,10 @@
     "aliases": [
       "Ulgoch",
       "The King of Demons"
-    ]
+    ],
+    "image": "/img/wiki/zin/figures/lore-ulgoch.webp",
+    "alt": "Portrait of Ulgoch, King of Demons",
+    "caption": "Ulgoch, King of Demons, as painted for ZIN."
   },
   {
     "slug": "lore-harion",

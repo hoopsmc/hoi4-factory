@@ -47,7 +47,7 @@ export const mods = [
   }
 ];
 const keyPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const fields = new Set('slug title category subtopic summary body aliases related image alt caption updated status titles connections'.split(' '));
+const fields = new Set('slug title category subtopic summary body aliases related image alt caption updated status titles connections facts media'.split(' '));
 const relationTypes = new Set(['requires','starts','follows','affects','prevents','unlocks','explains','mentions','related']);
 const label = (v) => typeof v === 'string' && v.trim() && v === v.trim();
 const clean = (s) => s.normalize('NFKD').replace(/\p{M}/gu, '');
@@ -65,7 +65,7 @@ function validate(row) {
   const {slug, updated, related = [], aliases = []} = row;
   for (const field of Object.keys(row)) {
     if (!fields.has(field)) throw Error(`Unknown field ${field}${slug ? ' on ' + slug : ''}`);
-    if (!['related', 'aliases','titles','connections'].includes(field) && !label(row[field])) throw Error(`Invalid ${field} on ${slug}`);
+    if (!['related','aliases','titles','connections','facts','media'].includes(field) && !label(row[field])) throw Error(`Invalid ${field} on ${slug}`);
   }
   for (const field of ['slug', 'title', 'category', 'summary', 'body']) {
     if (!label(row[field])) throw Error(`Missing ${field} on ${slug}`);

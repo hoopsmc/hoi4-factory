@@ -95,7 +95,10 @@
       "scenario-disasters",
       "clusters",
       "heat-wave"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/art/cluster-disasters.webp",
+    "alt": "Several tornadoes over a plain beside a column of vehicles",
+    "caption": "The mod art of a storm corridor, one of the natural disasters."
   },
   {
     "slug": "cluster-formables",
