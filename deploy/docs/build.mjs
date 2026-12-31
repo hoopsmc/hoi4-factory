@@ -111,6 +111,8 @@ function prepare(repo, md) {
         (_, video) => gameClip("/img/world-map.gif", "/img/world-map-still.webp", 268, "A flight over snowy mountains, province borders, rivers and the coast",
           "We used HOI4 Agent Tools to turn hand-drawn maps into a whole new world, with its own land, provinces, rivers and mountains.",
           video, "Watch the HOI4 Agent Tools demo on YouTube"));
+      // The docs leave out the README's clips of an unreleased mod, which the privacy gate guards.
+      s = s.replace(/<p>(?:(?!<\/p>)[\s\S])*?zin-map\.gif[\s\S]*?<\/p>\s*The \[[^\]]*article\][^\n]*\n/, "");
     }
     if (repo === "hoi4-script-extender") {
       s = s.replace(/<p>\s*<a [^>]*>\s*<img [^>]*\/docs\/images\/banner\.webp[^>]*>\s*<\/a>\s*<\/p>/,
