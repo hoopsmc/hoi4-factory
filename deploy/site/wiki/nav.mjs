@@ -4,6 +4,7 @@ import { letter } from './content.mjs';
 
 export const slugKey = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'other';
 const list = (items, render) => items.map(render).join('');
+const ages = ['Before Aen', 'The First Age', 'The Second Age', 'The Third Age', 'The Fourth Age'];
 const a = (e, current) => `<a href="${e.url}"${e === current ? ' aria-current="page"' : ''}>${esc(e.title)}</a>`;
 
 function ranges(entries) {
@@ -30,7 +31,9 @@ function byName(entries, name, small) {
     for (const [key, items] of groups) if (items.length < small || key === 'Other') { other.push(...items); groups.delete(key); }
     if (other.length) groups.set(groups.size ? 'Other realms' : 'Other', other.sort((x, y) => x.title.localeCompare(y.title, 'en')));
   }
-  return [...groups].map(([name, entries]) => ({name, entries}));
+  // Ages keep their order in time, everything else goes by name with the rest last.
+  const rank = k => ages.includes(k) ? ages.indexOf(k) : /^Other/.test(k) ? 1000 : /^Free/.test(k) ? -1 : 500;
+  return [...groups].sort(([x], [y]) => rank(x) - rank(y) || x.localeCompare(y, 'en')).map(([name, entries]) => ({name, entries}));
 }
 
 /** Gives every topic its groups and every entry its group. */

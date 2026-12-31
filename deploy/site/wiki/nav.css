@@ -4,6 +4,7 @@
 .wiki .wframe:not(.noside) { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--space-6); align-items: start; }
 .wmain { min-width: 0; }
 .wmain h1 { margin: 0 0 var(--space-2); }
+.wiki section { padding: 0; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .wside { position: sticky; top: 80px; min-width: 0; }
 .wnav { border: 1px solid var(--color-line); border-radius: var(--radius-md); background: var(--color-surface); }
