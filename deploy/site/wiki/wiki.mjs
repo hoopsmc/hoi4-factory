@@ -121,12 +121,14 @@ function home(mod, art) {
   const first = mod.entries.find(e => e.slug === mod.feature) || mod.entries.find(e => e.image) || mod.entries[0];
   const paths = mod.paths.filter(([slug]) => slug !== first.slug && mod.entries.some(e => e.slug === slug));
   const tutorial = mod.topics.find(t => ['tutorial','tutorials','lessons'].includes(t.key));
-  const src = mod.key === 'tools' ? mod.image : first.image || mod.image;
+  // A card picture made for this place replaces the article picture: one file and one line in content.mjs.
+  const src = mod.card?.image || (mod.key === 'tools' ? mod.image : first.image || mod.image);
+  const alt = mod.card?.alt || (src === mod.image ? mod.alt : first.alt);
   return `<div class="wrap">
     <div class="wline"><h1>${mod.name}</h1><span class="wmeta">${edition(mod)}</span></div>
     <p class="wlead">${esc(mod.text)}</p>
     <a class="bcard wfeature" href="${first.url}">
-      <span class="bpic${src === mod.image ? ' ' + mod.key : ''}">${art.img(src, src === mod.image ? mod.alt : first.alt, false)}</span>
+      <span class="bpic${src === mod.image ? ' ' + mod.key : ''}">${art.img(src, alt, false)}</span>
       <span class="bbody"><span class="eyebrow">${esc(first.category)}</span><strong>${esc(first.title)}</strong><span class="bshort">${esc(first.summary)}</span><span class="wopen">Full article ${arrow}</span></span>
     </a>
     ${paths.length || tutorial ? `<nav class="wpaths" aria-label="Selected subjects">${tutorial ? link(tutorial) : ''}${list(paths, ([slug, title]) => `<a href="${mod.url}/${slug}">${esc(title)} ${arrow}</a>`)}</nav>` : ''}
@@ -151,13 +153,24 @@ const routes = {
   events: ['random-war','aggressive-policies','political-power'],
   campaign: ['settings','event-log','countdown','chaos-meter','scenarios']
 };
+// Tiles take the middle shape of the topic's pictures and show each one whole.
+// Entries without a picture follow as an even list of names, never as an empty frame.
+function grid(entries, art) {
+  const shown = entries.filter(e => e.image), rest = entries.filter(e => !e.image);
+  const ratios = shown.map(e => { const [w,h] = art.dimensions(art.poster(e.image)); return w / h; }).sort((a,b) => a - b);
+  const ratio = ratios[Math.floor(ratios.length / 2)].toFixed(3);
+  return `<div class="wgrid" style="--tile:${ratio}">${list(shown, e => `<a href="${e.url}">${art.img(e.image, e.alt)}<strong>${esc(e.title)}</strong></a>`)}</div>${
+    rest.length ? `<nav class="wnames" aria-label="More entries">${list(rest, link)}</nav>` : ''}`;
+}
 function directory(mod, topic, art) {
   const picks = (routes[topic.key] || []).map(s => topic.entries.find(e => e.slug === s)).filter(Boolean);
   const feature = picks.find(e => e.image) || topic.entries.find(e => e.image) || picks[0] || topic.entries[0];
+  // A small picture (report card, flag) is not blown up to a feature: that card stands as text.
+  const small = feature.image && art.dimensions(art.poster(feature.image))[0] < 500;
   const src = feature.image || mod.image;
   const paths = picks.filter(e => e !== feature);
-  const intro = `<a class="bcard wfeature wintro" href="${feature.url}">
-    <span class="bpic${src === mod.image ? ' ' + mod.key : ''}">${art.img(src,feature.alt || mod.alt,false)}</span>
+  const intro = `<a class="bcard wfeature wintro${small ? ' wtext' : ''}" href="${feature.url}">
+    ${small ? '' : `<span class="bpic${src === mod.image ? ' ' + mod.key : ''}">${art.img(src,feature.alt || mod.alt,false)}</span>`}
     <span class="bbody"><span class="eyebrow">${mod.name} · ${esc(topic.title)}</span><strong>${esc(feature.title)}</strong><span class="bshort">${esc(feature.summary)}</span><span class="wopen">Full article ${arrow}</span></span>
     </a>${paths.length ? `<nav class="wpaths" aria-label="Suggested reading">${list(paths,e => link(e))}</nav>` : ''}`;
   const sections = Object.entries(Object.groupBy(topic.entries.filter(e => e.subtopic),e => e.subtopic));
@@ -170,7 +183,7 @@ function directory(mod, topic, art) {
   const cards = pictured && topic.entries.length > 3;
   const alpha = !cards && topic.entries.length > 24;
   const alphabet = Object.keys(groups);
-  const contents = cards ? `<div class="wgrid">${list(topic.entries, e => `<a href="${e.url}">${e.image ? art.img(e.image, e.alt) : '<span></span>'}<strong>${esc(e.title)}</strong></a>`)}</div>` : alpha ? `<nav aria-label="Jump to letter" class="wletters">${list(alphabet, a => `<a href="#letter-${a}">${a}</a>`)}</nav>
+  const contents = cards ? grid(topic.entries, art) : alpha ? `<nav aria-label="Jump to letter" class="wletters">${list(alphabet, a => `<a href="#letter-${a}">${a}</a>`)}</nav>
     ${list(alphabet, a => `<section id="letter-${a}" class="wgroup"><h2>${a}</h2><div>${list(groups[a], link)}</div></section>`)}`
     : `<div class="wrows">${list(topic.entries, e => `<a href="${e.url}"><span><strong>${esc(e.title)}</strong>${esc(e.summary)}</span>${arrow}</a>`)}</div>`;
   return `<div class="wrap"><div class="wline"><h1>${esc(topic.title)}</h1><span class="wmeta">${count(topic.entries.length)}</span></div>
@@ -208,7 +221,7 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
   const save = opts => write(opts.url + '.html', render(page({books, art, ...opts})));
   for (const file of ['wiki.css', 'wiki.js', 'search.mjs']) await copyFile(join(here, file), join(dist, file));
   await mkdir(join(dist,'wiki'), {recursive:true});
-  await save({url:'/wiki', title, description:'Reference articles on the Hearts of Iron IV mods ZIN and Chaos Redux and the HOI4 Factory development tools.', body:library(books, art)});
+  await save({url:'/wiki', title, description:'Reference articles on ZIN, a fantasy total conversion of Hearts of Iron IV, on Chaos Redux, a mod whose events change the whole world, and on the HOI4 Factory modding tools.', body:library(books, art)});
   const editions = [];
   for (const mod of books) {
     const {key,name,url,build,revision,source,entries} = mod;

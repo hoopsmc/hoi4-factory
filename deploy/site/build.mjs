@@ -5,6 +5,7 @@ import { readFile, writeFile, readdir, mkdir, rm, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { REPOS, releaseLabel, toolRelease } from '../tool-release.mjs';
+import { checkCards, checkStyle } from './whole.mjs';
 import { buildWiki } from './wiki/wiki.mjs';
 import { loadArticles, buildBlog, homeCard } from './blog/blog.mjs';
 
@@ -363,8 +364,11 @@ function render(html, root, partials, page) {
   out = out.replace(/<p>\s*<\/p>\n?/g, '');
   const left = out.match(/\{\{[^}]*\}\}/);
   if (left) throw new Error(`unfilled placeholder ${left[0]}`);
+  checkCards(out, page);
   return out;
 }
+
+checkStyle(await readFile(path.join(srcDir, 'style.css'), 'utf8'));
 
 // refuse to delete anything but a folder named dist
 if (path.basename(distDir) !== 'dist' || (!process.env.SITE_DIST && path.dirname(distDir) !== here)) throw new Error('unsafe dist path');
