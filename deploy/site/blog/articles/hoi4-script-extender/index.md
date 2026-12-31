@@ -14,7 +14,7 @@ Italy attacks into Tigray. Provinces change hands one by one, and your mod hears
 
 ::pair left="lazio-plain.webp" leftAlt="Central Italy on the game map, green hills around Ancona" leftLabel="The game's ground" right="lazio-ash-frost.webp" rightAlt="The same place covered in brown and black ash in the north and white frost in the south" rightLabel="With two flags" caption="Abruzzo burned, Lazio under frost. From a test run of version 0.1.0 before its release."
 
-I wrote the HOI4 Script Extender for this kind of gap. It is one DLL beside `hoi4.exe`, under the MIT license, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
+I wrote the HOI4 Script Extender for this kind of gap. It is one DLL beside `hoi4.exe`, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
 
 [How the Script Extender turns a battle into ash on the map](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
 

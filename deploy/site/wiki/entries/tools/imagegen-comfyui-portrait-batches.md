@@ -39,4 +39,4 @@ Before creating anything the tool saves the ids of your existing endpoints, temp
 
 ## Limits
 
-The default spend cap is USD 1.00 in total. A Pod bills by the second at the price RunPod lists. The portraits use FLUX.2 Klein under the FLUX Non-Commercial License, so check that it fits before publishing them.
+The default spend cap is USD 1.00 in total. A Pod bills by the second at the price RunPod lists. The portraits use FLUX.2 Klein.
