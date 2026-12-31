@@ -119,7 +119,10 @@
       "lore-zol",
       "lore-umbravel"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/chronicle/lore-stirring-of-zol.webp",
+    "alt": "Graves on a moonlit northern coast",
+    "caption": "Chronicle picture from ZIN."
   },
   {
     "slug": "lore-elven-refusal",
@@ -163,7 +166,10 @@
       "lore-elzons-order",
       "lore-arelon"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/chronicle/lore-fall-of-aenor.webp",
+    "alt": "Torn banners over the ruins of a fallen kingdom",
+    "caption": "Chronicle picture from ZIN."
   },
   {
     "slug": "lore-kin-oath",

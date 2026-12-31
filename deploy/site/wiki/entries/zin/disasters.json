@@ -25,7 +25,10 @@
   "related": [
    "great-disasters",
    "weather"
-  ]
+  ],
+  "image": "/img/wiki/zin/disasters/weather.png",
+  "alt": "A ship breaks up in the surf under a storm",
+  "caption": "Event picture from ZIN."
  },
  {
   "slug": "disaster-drought",
@@ -39,7 +42,10 @@
   "related": [
    "great-disasters",
    "weather"
-  ]
+  ],
+  "image": "/img/wiki/zin/near/disaster-drought.webp",
+  "alt": "Map of Delbiz Grasslands",
+  "caption": "Delbiz Grasslands on the map of Aoaz."
  },
  {
   "slug": "disaster-hard-winter",
@@ -53,7 +59,10 @@
   "related": [
    "great-disasters",
    "weather"
-  ]
+  ],
+  "image": "/img/wiki/zin/disasters/winter.png",
+  "alt": "A boat frozen fast on a snowed-in coast",
+  "caption": "Event picture from ZIN."
  },
  {
   "slug": "disaster-earthquake",

@@ -112,12 +112,13 @@
   },
   {
     "slug": "portraits",
-    "title": "HOI4 Portraits for ComfyUI",
+    "title": "HOI4 ComfyUI Portrait Workflow",
     "category": "Products",
-    "summary": "HOI4 Portraits for ComfyUI turns historical photographs and descriptions into leader portraits in the game's style, singly or in batches, and restores old images.",
+    "summary": "HOI4 ComfyUI Portrait Workflow turns historical photographs and descriptions into leader portraits in the game's style, singly or in batches, and restores old images.",
     "body": "**v1.0.4** · [Factory guide](https://docs.hoi4factory.app/comfyui-hoi4-portraits/) · [Edition notes](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/HEAD/README.md#four-workflows)\n\n## Choose the graph\n\n![Four steps: select the input, run a ComfyUI graph, pick a candidate, install the DDS](/img/wiki/tools/portraits.png \"Select the input → Install the DDS\")\n\nInstall the matching models and nodes first. The Windows installer recommends a model from the GPU. Manual installs need separate model files. Local ComfyUI, RunPod and Comfy Cloud can run the graphs. A hosted run sends inputs away from your machine and may incur costs.\n\n- `hoi4_portrait_source.json` prepares a face, restores it and offers three styled candidates. Start with Face zoom at 1.00 and check the hat and chin in the crop.\n- `hoi4_portrait_text_to_image.json` starts with a description for a fictional character.\n- `hoi4_portrait_batch.json` works through multiple photos. Check one before committing a folder to the same settings.\n- `hoi4_portrait_processing_only.json` stops after restoration without the style LoRA.\n\n## Check the result\n\nCompare the likeness before and after restoration. If it drifts, disable Adonis restoration and try the same source again. A missing model in a graph calls for a check against the [installation guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/HEAD/docs/local-install.md). Put the chosen 156 × 210 DDS in the right country folder and check the character’s portrait reference. Keep the previous DDS until the portrait appears correctly in the game.\n\n## Guides\n\n- [Install locally, on Windows, RunPod or Cloud](/wiki/tools/portraits-install)\n- [Source, text, batch and processing workflows](/wiki/tools/portraits-workflows)\n- [Output files, DDS and common problems](/wiki/tools/portraits-output-and-problems)",
     "updated": "2026-12-31",
     "aliases": [
+      "HOI4 Portraits for ComfyUI",
       "ComfyUI HOI4 Portraits",
       "LoRA"
     ],

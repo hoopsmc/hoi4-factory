@@ -18,7 +18,7 @@ Instructions, skills, tools and the offline reference are separate parts. Recomm
 |---|---|---|
 | [3D models](/wiki/tools/kit-3d-units) | Blender, [Blender Tools](/wiki/tools/blender), an optional humanoid motion library, Tripo and optionally Meshy | Windows, Apple silicon, Linux |
 | [Super Events](/wiki/tools/kit-super-events) | Popup, templates, example and guidance with your script prefix | All |
-| [ComfyUI portraits](/wiki/tools/portraits) | Local ComfyUI or RunPod | All |
+| [HOI4 ComfyUI Portrait Workflow](/wiki/tools/portraits) | Local ComfyUI or RunPod | All |
 | [Script Extender](/wiki/tools/script-extender) | `winmm.dll` beside `hoi4.exe` | Windows |
 | [Live testing](/wiki/tools/live-tools) | HOI4 Live Tools | Windows, macOS |
 

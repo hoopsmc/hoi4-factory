@@ -115,7 +115,7 @@ const catalog = [
   ['kit', 'agentic-hoi4-modding-kit', 'layers', 'Agentic HOI4 Modding kit', 'Teach your agent to plan, build and test a whole mod.'],
   ['tools', 'hoi4-agent-tools', 'cube', 'HOI4 Agent Tools', 'Check, edit and draw everything in the mod’s files.'],
   ['imagegen', 'hoi4-imagegen', 'image', 'HOI4 Imagegen', 'Make all the art of a mod, from icons to animated sprites.'],
-  ['portraits', 'comfyui-hoi4-portraits', 'portrait', 'HOI4 Portraits for ComfyUI', 'Make leader portraits from photos or descriptions.'],
+  ['portraits', 'comfyui-hoi4-portraits', 'portrait', 'HOI4 ComfyUI Portrait Workflow', 'Make leader portraits from photos or descriptions.'],
   ['blender', 'hoi4-blender-tools', 'mesh', 'HOI4 Blender Tools', 'Edit, check and export 3D models and animations.'],
   ['hse', 'hoi4-script-extender', 'plug', 'HOI4 Script Extender', 'Give mods new abilities for events, map, light, cameras, windows and rules.'],
   ['live', 'hoi4-live-tools', 'play-tri', 'HOI4 Live Tools', 'Let your agent test mods and play campaigns in the running game.'],
@@ -221,7 +221,7 @@ const VIDEOS = [
   { id: 'qdFbLO92dQI', title: 'One App, All HOI4 Tools', sub: 'HOI4 Agentic Setup', img: 'img/video-setup.webp', alt: 'Video thumbnail: One App, All HOI4 Tools, about HOI4 Agentic Setup' },
   { id: 'Dd36E_NK4rQ', title: 'HOI4 Agent Tools demo', sub: 'HOI4 Agent Tools', img: 'img/video-agent-tools.webp', alt: 'Video thumbnail: HOI4 Agent Tools demo' },
   { id: '4ko6f-icwDc', title: 'HOI4 Imagegen trailer', sub: 'HOI4 Imagegen', img: 'img/video-imagegen.webp', alt: 'Video thumbnail: HOI4 Imagegen trailer' },
-  { id: 't4cwY4u5UUU', title: 'Real photos into HOI4 portraits', sub: 'HOI4 Portraits for ComfyUI', img: 'img/video-comfy-portraits.webp', alt: 'Video thumbnail: turning real photos into HOI4 portraits with ComfyUI' },
+  { id: 't4cwY4u5UUU', title: 'Real photos into HOI4 portraits', sub: 'HOI4 ComfyUI Portrait Workflow', img: 'img/video-comfy-portraits.webp', alt: 'Video thumbnail: turning real photos into HOI4 portraits with ComfyUI' },
   { id: '9iUFX7QhcKs', title: 'Custom 3D units from one picture', sub: 'Agentic HOI4 Modding kit', img: 'img/video-3d-units.webp', alt: 'Video thumbnail: custom 3D units for a HOI4 mod from one picture' },
 ];
 const TUTORIAL = 'Zero-to-Hero tutorial';
@@ -388,7 +388,7 @@ if (imgNames.length) {
 }
 
 // The Steam Workshop pages show these pictures from their own site, which asks for them with CORS.
-await writeFile(path.join(distDir, '_headers'), '/img/workshop/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=600\n');
+await writeFile(path.join(distDir, '_headers'), '/img/*\n  Access-Control-Allow-Origin: *\n/img/workshop/*\n  Cache-Control: public, max-age=600\n');
 
 for (const file of await readdir(srcDir)) {
   if (file.startsWith('_') || file === 'img') continue;

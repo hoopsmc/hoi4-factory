@@ -77,7 +77,6 @@
   "lore-bent-years": ["Mirolon"],
   "lore-ash-houses": ["Dardan"],
   "lore-wars-of-remnants": ["Dark Lands"],
-  "lore-sunhot-elves": ["Gala"],
   "lore-god-forest-keepers": ["God Forest"],
   "lore-mycids-arcanists": ["Mushroom Forest"],
   "lore-abyss-folk": ["The Abyss"],
@@ -93,5 +92,6 @@
   "lore-long-sea-islanders": ["Islands of the South"],
   "lore-sunfolk": ["Lands of the Sun"],
   "lore-elven-houses": ["Magical Forest"],
-  "lore-saraun-builders": ["Hot Lake"]
+  "lore-saraun-builders": ["Hot Lake"],
+  "disaster-drought": ["Delbiz Grasslands"]
 }
