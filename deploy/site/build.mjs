@@ -110,16 +110,16 @@ function tagText(key) {
 }
 // The site and Setup share the same list. A hosted tool has no download tag.
 const catalog = [
-  ['setup', 'hoi4-agentic-setup', 'gear', 'HOI4 Agentic Setup', 'Create a mod or prepare an existing one for your agent.'],
-  ['kit', 'agentic-hoi4-modding-kit', 'layers', 'Agentic HOI4 Modding kit', 'Give the agent HOI4 guides, examples and checks.'],
-  ['tools', 'hoi4-agent-tools', 'cube', 'HOI4 Agent Tools', 'Build maps, edit focus trees and check events.'],
-  ['imagegen', 'hoi4-imagegen', 'image', 'HOI4 Imagegen', 'Make flags, icons and other art in game formats.'],
-  ['portraits', 'comfyui-hoi4-portraits', 'portrait', 'HOI4 Portraits for ComfyUI', 'Turn a photograph into a leader portrait.'],
-  ['blender', 'hoi4-blender-tools', 'mesh', 'HOI4 Blender Tools', 'Edit 3D units and check their animations in Blender.'],
-  ['hse', 'hoi4-script-extender', 'plug', 'HOI4 Script Extender', 'React to battles and change the map during play.'],
-  ['live', 'hoi4-live-tools', 'play-tri', 'HOI4 Live Tools', 'Let your agent test the mod in a running game.'],
-  ['accel', 'hoi4-engine-accelerator', 'gauge', 'HOI4 Engine Accelerator', 'Experiment with faster simulation for testing.'],
-  ['bot', 'chaosx-bot', 'discord', 'ChaosX Bot', 'Ask about the tools or Chaos Redux in chat.'],
+  ['setup', 'hoi4-agentic-setup', 'gear', 'HOI4 Agentic Setup', 'Prepare a new or existing mod and install the AI tools for it.'],
+  ['kit', 'agentic-hoi4-modding-kit', 'layers', 'Agentic HOI4 Modding kit', 'Teach your agent to plan, build and test a whole mod.'],
+  ['tools', 'hoi4-agent-tools', 'cube', 'HOI4 Agent Tools', 'Check, edit and draw everything in the mod’s files.'],
+  ['imagegen', 'hoi4-imagegen', 'image', 'HOI4 Imagegen', 'Make all the art of a mod, from icons to animated sprites.'],
+  ['portraits', 'comfyui-hoi4-portraits', 'portrait', 'HOI4 Portraits for ComfyUI', 'Make leader portraits from photos or descriptions.'],
+  ['blender', 'hoi4-blender-tools', 'mesh', 'HOI4 Blender Tools', 'Edit, check and export 3D models and animations.'],
+  ['hse', 'hoi4-script-extender', 'plug', 'HOI4 Script Extender', 'Give mods new abilities for events, map, light, cameras, windows and rules.'],
+  ['live', 'hoi4-live-tools', 'play-tri', 'HOI4 Live Tools', 'Let your agent test mods and play campaigns in the running game.'],
+  ['accel', 'hoi4-engine-accelerator', 'gauge', 'HOI4 Engine Accelerator', 'Experiment with a faster simulation for test campaigns.'],
+  ['bot', 'chaosx-bot', 'discord', 'ChaosX Bot', 'Get modding help on Discord, with script lookup and previews.'],
 ].map(([key, docs, icon, name, purpose]) => ({
   key, docs, icon, name, purpose,
   version: key === 'bot' ? 'Online' : releases[key]?.none ? 'Unreleased' : tagText(key),
