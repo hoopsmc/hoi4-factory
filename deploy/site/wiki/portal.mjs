@@ -58,9 +58,9 @@ export function makeHelpers(mod, art) {
 }
 
 function tile(art, {href, picture, title, meta, text, links}) {
-  return `<section class="tile">
-    <a class="tpic${picture ? '' : ' plain'}" href="${href}" tabindex="-1" aria-hidden="true">${picture ? art.img(art.small(picture), '') : `<span>${esc(title)}</span>`}</a>
-    <div class="tbody"><h3><a href="${href}">${esc(title)}</a>${meta ? `<span>${meta}</span>` : ''}</h3><p>${esc(text)}</p>
+  return `<section class="wtile">
+    <a class="wpic${picture ? '' : ' plain'}" href="${href}" tabindex="-1" aria-hidden="true">${picture ? art.img(art.small(picture), '') : `<span>${esc(title)}</span>`}</a>
+    <div class="wtbody"><h3><a href="${href}">${esc(title)}</a>${meta ? `<span>${meta}</span>` : ''}</h3><p>${esc(text)}</p>
     ${links.length ? `<ul>${list(links, e => `<li><a href="${e.url}">${esc(e.title)}</a></li>`)}</ul>` : ''}</div>
   </section>`;
 }
@@ -79,7 +79,7 @@ export function portal(mod, art, atlas, updates) {
   if (!p.tiles.length) tiles = mod.topics.map(t => tile(art, {href:t.url, picture:best(t.entries), title:t.title, meta:n(t.entries.length), text:t.entries[0].summary, links:t.entries.slice(0, 4)}));
   const banner = p.wide.find(s => art.has(s));
   const world = atlas?.[mod.key];
-  return `<header class="hero${mod.key === 'zin' ? '' : ' contain'}">${art.img(banner, '', false)}
+  return `<header class="whero${mod.key === 'zin' ? '' : ' contain'}">${art.img(banner, '', false)}
       <div><span class="eyebrow">${esc(mod.build)}</span><h1>${esc(mod.name)}</h1><p>${esc(mod.text)}</p></div></header>
     <nav class="starthere" aria-label="Start here"><strong>Start here</strong>${list(get(p.start), e => `<a href="${e.url}">${esc(e.title)} ${arrow}</a>`)}<a href="${mod.url}/all-articles">All ${n(mod.entries.length)} articles ${arrow}</a></nav>
     ${world && art.has(world.image) ? `<a class="world" href="${world.url}">${art.img(world.image, world.alt)}<span><strong>The world map</strong>Zoom into the lands and open any realm ${arrow}</span></a>` : ''}
@@ -103,7 +103,7 @@ export function start(books, art, updates) {
 
 export const card = (art, e, note = '') => {
   const src = e.image && wide(art, e.image) ? art.small(e.image) : e.icon;
-  return `<a class="card${/\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? art.img(src, '') : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.title)}</strong><em>${esc(e.summary)}</em></span></a>`;
+  return `<a class="wcard${/\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? art.img(src, '') : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.title)}</strong><em>${esc(e.summary)}</em></span></a>`;
 };
 
 export function topicPage(mod, topic, art) {

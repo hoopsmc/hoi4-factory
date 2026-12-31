@@ -20,7 +20,7 @@ function bodyFacts(html) {
 export function infobox(e, art, bySlug) {
   const media = e.media || {};
   // A value is plain text, or the slug of an entry, or a list of either.
-  const value = v => Array.isArray(v) ? v.map(value).join(', ') : bySlug.has(v) ? `<a href="${bySlug.get(v).url}">${esc(bySlug.get(v).title)}</a>` : esc(String(v));
+  const value = v => Array.isArray(v) ? v.map(value).join(', ') : bySlug.has(v) ? `<a href="${bySlug.get(v).url}">${esc(bySlug.get(v).title)}</a>` : esc(typeof v === 'number' ? v.toLocaleString('en') : String(v));
   const facts = [
     ...Object.entries(e.facts || {}).filter(([, v]) => v !== '' && v != null).map(([k, v]) => [labels[k] || esc(k[0].toUpperCase() + k.slice(1).replace(/_/g, ' ')), value(v)]),
     ...bodyFacts(e.html)
@@ -32,7 +32,7 @@ export function infobox(e, art, bySlug) {
   const picture = (src, alt) => src.endsWith('.svg') ? `<img src="${src}" alt="${esc(alt)}" width="320" height="220" loading="lazy">` : art.img(src, alt);
   const main = e.image && !wideOnly ? art.figure(e, false) : '';
   const portrait = media.portrait ? `<figure class="iportrait">${picture(media.portrait.image, media.portrait.alt || e.title)}<figcaption>${esc(media.portrait.caption || '')}</figcaption></figure>` : '';
-  const pictures = [['flag', 'Flag'], ['figure', 'On the field'], ['counter', 'Counter']].filter(([k]) => media[k]);
+  const pictures = [['flag', 'Flag'], ['figure', 'On the field'], ['counter', 'Counter']].filter(([k]) => media[k] && media[k] !== e.image);
   const locator = media.locator && art.has(media.locator) ? `<figure class="ilocator">${picture(media.locator, `Where ${e.title} lies`)}<figcaption>Where it lies</figcaption></figure>` : '';
   const box = main || portrait || rows.length || pictures.length || locator ? `<aside class="infobox" aria-label="Facts about ${esc(e.title)}">
     <p class="ititle">${esc(e.title)}</p>${main}${portrait}
