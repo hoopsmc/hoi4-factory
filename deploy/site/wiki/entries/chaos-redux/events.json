@@ -338,10 +338,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "random-war": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-059-aggressive-policies.png",
-    "alt": "Infantry advancing under fire",
-    "caption": "Event picture of Aggressive Policies in Chaos Redux."
+    }
   },
   {
     "slug": "research-failure",
@@ -527,10 +524,7 @@
       "settings": "mentions",
       "political-power": "mentions",
       "factory-conversions": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-082-mobilisation-law.png",
-    "alt": "Clerks at desks in an office",
-    "caption": "Event picture of Step Toward Mobilization in Chaos Redux."
+    }
   },
   {
     "slug": "agency-upgrade",
@@ -585,10 +579,7 @@
       "settings",
       "random-war",
       "world-claims"
-    ],
-    "image": "/img/wiki/chaos-redux/event-084-political-power.png",
-    "alt": "A crowd listening to speakers in a town square",
-    "caption": "Event picture of Political Power in Chaos Redux."
+    ]
   },
   {
     "slug": "experience",
@@ -614,10 +605,7 @@
       "template-lock": "mentions",
       "navy": "mentions",
       "cluster-breakthroughs": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-085-experience.png",
-    "alt": "A river port with a bridge",
-    "caption": "Event picture of Experience in Chaos Redux."
+    }
   },
   {
     "slug": "world-claims",
@@ -738,10 +726,7 @@
       "settings": "mentions",
       "factory-conversions": "mentions",
       "heat-wave": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-094-half-gone.png",
-    "alt": "A nearly empty city street with a tram",
-    "caption": "Event picture of Half Gone in Chaos Redux."
+    }
   },
   {
     "slug": "template-lock",
@@ -775,7 +760,7 @@
     "summary": "Every country gains a measure of collaboration in every other country.",
     "category": "Events",
     "body": "[Event 97](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nAs governments acknowledge the event, each gives all other countries 10 percentage points of collaboration towards itself. By the end, potential occupiers on both sides have gained the same advantage. No province changes hands during the exchange.\n\nA small country facing an invasion should check the enemy’s position as carefully as its own. If a partner turns hostile in [Allies Backstab](/wiki/chaos-redux/allies-backstab), the former ally shares in the gain.",
-    "updated": "2026-12-31",
+    "updated": "2026-12-30",
     "aliases": [
       "Event 97",
       "097"
@@ -789,10 +774,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "allies-backstab": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-097-collaboration.png",
-    "alt": "Soldiers walking up the steps of a government building",
-    "caption": "Event picture of Collaboration in Chaos Redux."
+    }
   },
   {
     "slug": "new-ore",
@@ -800,7 +782,7 @@
     "summary": "A discovered deposit can make its controller’s armoured formations far stronger.",
     "category": "Events",
     "body": "[Event 98](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe discovery marks a random state without the special ore and takes the camera there. The owner gets the report. News follows the next day. The national advantage gives armoured formations 100% bonuses to speed, defence and attack, plus a 100% armour value bonus to armour equipment.\n\nControl of the deposit matters after the discovery. Losing the state can pass the advantage to its new controller. Defend the approaches even if the state has little ordinary industry. [Border Fortifications](/wiki/chaos-redux/border-fortifications) may give the defenders time to react.",
-    "updated": "2026-12-31",
+    "updated": "2026-12-30",
     "aliases": [
       "Event 98",
       "098"
@@ -814,10 +796,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "border-fortifications": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-098-new-ore.png",
-    "alt": "Workers and officials examining ore",
-    "caption": "Event picture of New Ore in Chaos Redux."
+    }
   },
   {
     "slug": "communist-insurgency",
