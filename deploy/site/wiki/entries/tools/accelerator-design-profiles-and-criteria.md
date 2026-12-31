@@ -33,11 +33,11 @@ A target is verified only when C0, C1, C2 and C4 pass.
 
 ## Release form for Setup
 
-A tag `vX.Y.Z`, a zip with `version.dll`, the plugin files, licences and `accelerator.json` with a SHA-256 for every file, and a `SHA256SUMS` asset. Setup would extract it to a folder under `%LOCALAPPDATA%` and never touch the game folder. [Live Tools](/wiki/tools/live-tools) would copy the files in for one session and remove them.
+A tag `vX.Y.Z`, a zip with `version.dll`, the plugin files and `accelerator.json` with a SHA-256 for every file, and a `SHA256SUMS` asset. Setup would extract it to a folder under `%LOCALAPPDATA%` and never touch the game folder. [Live Tools](/wiki/tools/live-tools) would copy the files in for one session and remove them.
 
-## Licence
+## Risk
 
-The accelerator changes the running game in memory. The project has not assessed whether the game licence permits that, and each user decides.
+The accelerator changes the running game in memory. The project has not assessed whether the game's terms permit that, and each user decides.
 
 ## Comparison runs
 

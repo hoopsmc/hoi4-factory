@@ -6,11 +6,11 @@ The `hoi4_wiki/` folder holds 64 pages on engine syntax, such as effects, trigge
 
 Ask the agent about a rule, for example how a scripted trigger behaves, or search the folder yourself. [Agent Tools](/wiki/tools/agent-tools) can also search local references and the documentation of the installed game with `hoi4.reference_search` and `hoi4.reference_read`.
 
-## Sources and licence
+## Sources
 
-Most pages are adapted from the Hearts of Iron IV Wiki under CC BY-SA 3.0, with navigation removed and the kit own notes added. `SOURCES.json` lists the source page, revision and capture date of each. Kit pages use the same licence, and images in `media/` keep their own terms.
+Most pages are adapted from the Hearts of Iron IV Wiki, with navigation removed and the kit own notes added. `SOURCES.json` lists the source page, revision and capture date of each.
 
-`SOURCES.json` has `license`, `notice` and a `pages` list, each entry with `file`, `title`, `source`, `wiki_page`, `url`, `revision`, `revision_url` and `captured`. The pages include `effects.md`, `triggers.md`, `scopes.md`, `modifiers.md`, `defines.md`, `on_actions.md`, `scripted_gui_modding.md`, `map_modding.md`, `entity_modding.md`, `localisation.md` and `troubleshooting.md`.
+`SOURCES.json` has a `pages` list, each entry with `file`, `title`, `source`, `wiki_page`, `url`, `revision`, `revision_url` and `captured`. The pages include `effects.md`, `triggers.md`, `scopes.md`, `modifiers.md`, `defines.md`, `on_actions.md`, `scripted_gui_modding.md`, `map_modding.md`, `entity_modding.md`, `localisation.md` and `troubleshooting.md`.
 
 ## Limits
 
