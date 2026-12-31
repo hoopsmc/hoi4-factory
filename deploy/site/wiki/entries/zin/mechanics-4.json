@@ -75,7 +75,7 @@
     "slug": "comics",
     "title": "Comics and the Chronicle",
     "category": "Comics",
-    "summary": "The Chronicle records illustrated scenes from the opening of a campaign and the consequences of later decisions.",
+    "summary": "Comics in ZIN are painted panel stories that introduce a realm or record an event of a campaign.",
     "aliases": [
       "Comic settings",
       "Story pages",
@@ -87,11 +87,10 @@
       "man-from-the-ice",
       "lore-fourth-age"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/img/wiki/zin/comics.png",
     "alt": "A guard tends a beacon as a line of fires crosses the mountains under a full moon.",
     "caption": "Follow the fires across the ridge in the fourth panel of Aenor’s opening comic.",
-    "status": "In development",
-    "body": "A comic tells a piece of the world in painted panels. An opening introduces the realm you chose. A later tale can record something that happened during play. Read an opening for the situation the ruler inherits. Read a later scene as the record of that particular campaign.\n\n### How do I read a page?\n\nIn the panel view, click or press Space to bring in the next picture. After the last picture another step turns the page or closes the story. Whole-page presentation shows the composition together. The pace of the panels belongs to the reader.\n\n### Can I come back later?\n\nThe comic settings let you keep only the great stories or turn the interruptions off. A story your realm receives can still be kept for the Chronicle. Open the collection and use Another tale to move through the stories available to that realm. Reading a scene again leaves the original campaign decision in place.\n\n### Where should I start?\n\n[Aenor, 1748](/wiki/zin/comics-aenor-1748) moves from a prosperous lake to the people deciding how its wealth is spent. [Coldor, 1748](/wiki/zin/comics-coldor-1748) puts bread, winter and a frontier in the same picture. Both belong to the [Fourth Age](/wiki/zin/lore-fourth-age). The pages below describe what the panels mean. Campaign costs and decisions have separate guides."
+    "status": "In development"
   }
 ]

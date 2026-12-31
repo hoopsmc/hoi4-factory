@@ -152,7 +152,10 @@ function prose(entry, art) {
     const m = part.match(/^!\[([^\]]+)\]\((\S+?)(?: "([^"]*)")?\)$/);
     if (!m) throw Error(`Invalid figure on ${slug}`);
     return art.figure({alt:m[1], image:m[2], caption:m[3]});
-  }).join('\n');
+  }).join('\n')
+    // A renamed heading keeps its old address with a trailing {#old-id}.
+    .replace(/<h([23]) id="[^"]*">(.*?) \{#([a-z0-9-]+)\}<a class="hlink" href="#[^"]*"/g,
+      '<h$1 id="$3">$2<a class="hlink" href="#$3"');
   const ids = new Set(['main', 'search', 'results']);
   const headings = [];
   const blocks = html.split(/<h[23] id="[^"]*">.*?<\/h[23]>/g);
