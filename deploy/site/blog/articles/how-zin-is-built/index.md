@@ -1,7 +1,8 @@
 ---
-title: "How I build ZIN, a fantasy world in Hearts of Iron IV"
-short: "I started with the maps of my novel. Here is how a team of agents turned them into a mod, why a mountain pass needed a railway and what the game caught after the checks passed."
+title: "ZIN, a fantasy total conversion of Hearts of Iron IV built with agents"
+short: "A total conversion in development that turns the world of a novel into maps, realms, courts, armies, windows and creatures, built by coding agents and checked in the running game."
 date: 2026-12-28
+updated: 2026-12-31
 kind: article
 topic: Workflow
 order: 10
@@ -9,6 +10,16 @@ next: agentic-modding-workflow
 cover: cover.jpg
 coverAlt: "A giant with a club beside a walled city and its harbour, in a scene set up in Hearts of Iron IV for ZIN"
 ---
+
+ZIN is a total conversion of Hearts of Iron IV: a mod that replaces the world of the 1936 war with Aoaz, the fantasy setting of its author's novel. It is in development and not released.
+
+A conversion of this size has to redo nearly everything the game ships with, from the province map to the political windows, and the game offers no test that says whether a mountain stops an army or a panel still works. Here the author draws the original maps, decides what belongs in the world and plays it, and coding agents do the building.
+
+The mod consists of its own map with states and terrain, hundreds of realms with histories and focus trees, events, scripted windows for courts and council, unit types with 3D models and heroes, and generated art. One chat holds the plan and hands out bounded jobs. Agents write files, check them offline with [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools), load the mod and repair what the game shows.
+
+Passing checks have not been enough: the article includes faults that only the running game revealed. The counts and pictures describe development builds of December 2026, not a finished release.
+
+## A giant beside the road
 
 Look for the soldier with the spear behind the city. That is roughly the size of a man in Hearts of Iron IV. Now look at the fellow with the club. The scene was set up for a camera run in the game.
 
