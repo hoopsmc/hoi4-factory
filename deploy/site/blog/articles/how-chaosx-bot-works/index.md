@@ -1,7 +1,8 @@
 ---
-title: "How the ChaosX Discord bot works: a SQLite full-text index, deterministic gates and checked model answers"
-short: "ChaosX answers questions about a Hearts of Iron IV mod and its tools. It retrieves from a local index built out of Git checkouts, decides in code when to speak and draws focus trees through an MCP server."
+title: "ChaosX, a Discord bot that answers from a mod's own repositories"
+short: "A Discord bot for one mod's community: it answers questions about the mod, modding and the tools from a local index, draws focus trees and interfaces and turns bug reports into GitHub issues."
 date: 2026-12-31
+updated: 2026-12-31
 kind: article
 topic: ChaosX
 order: 12
@@ -9,11 +10,15 @@ cover: cover.jpg
 coverAlt: "The blocks of one prompt: boundary, members, talk, server, excerpts, web results and question, joined and sent to the model provider"
 ---
 
-::overview name="chaosx" alt="Repositories and docs feed a SQLite index, gates decide whether to answer, retrieval builds a prompt, a model without tools writes text and code checks it before it is posted" caption="The route of one question. The model is one step in it."
-
 [ChaosX](https://github.com/hoopsmc/chaosx-discord-bot) is a Discord bot for one mod's community server. It answers questions about the mod, about Hearts of Iron IV modding and about the [HOI4 Factory](https://hoi4factory.app/wiki/tools/chaosx) tools, draws pictures of a mod's focus trees and interfaces, and turns bug reports into GitHub issues. It is a Python program built on `discord.py`, keeps its state in SQLite and runs under its own bot account in a single server.
 
 Retrieval decides which facts the model sees. Code decides whether the bot speaks at all, when a project link may appear and what may be posted. The model writes sentences. On the normal answer path it is given no tools, and its text passes checks before it is posted.
+
+A community asks the same questions again and again, and a general chat model invents features of a mod it has never read. The bot therefore has an index built from Git checkouts and documentation, retrieval with a knowledge of what the tools can do, a prompt builder, gates that decide when to speak, checks on the answer, a renderer for pictures from the real files, a web version of the assistant, the path from a report to an issue and back, and owner controls over memory and data.
+
+Retrieval matches words, not meaning, so a question in unusual words can miss the right page, and the check on answers covers file names, not every number or rule. It is built for one server and one process, with word lists tuned to English.
+
+::overview name="chaosx" alt="Repositories and docs feed a SQLite index, gates decide whether to answer, retrieval builds a prompt, a model without tools writes text and code checks it before it is posted" caption="The route of one question. The model is one step in it."
 
 ## The parts
 

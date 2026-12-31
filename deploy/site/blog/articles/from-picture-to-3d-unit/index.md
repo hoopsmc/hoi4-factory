@@ -1,7 +1,8 @@
 ---
-title: "The HOI4 3D unit pipeline: rig, clips, PdxMeshAdvanced textures and entity files"
-short: "Reference picture, model generation, rig, clips, intake and scale, PdxMeshAdvanced textures, mesh and anim export, the checks and the entity files, stage by stage."
+title: "Building a HOI4 3D unit: rig, clips, PdxMeshAdvanced textures, entities"
+short: "The whole route from a reference picture to a unit on the map: model generation, rig, animation clips, scale, shader textures, export, checks, review and the script blocks."
 date: 2026-12-31
+updated: 2026-12-31
 kind: article
 topic: 3D units
 order: 11
@@ -11,6 +12,8 @@ coverAlt: "The nine stages of the 3D unit pipeline as a diagram"
 ---
 
 A unit on the Hearts of Iron IV map is a mesh, a set of skeletal animations, three textures and a few script blocks that name them. This pipeline builds those from a reference picture. The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) holds the route as the `hoi4-3d-model-pipeline` skill. A generator (Tripo by default, Meshy as the second provider) makes the model, Blender fits it to the game, and [HOI4 Blender Tools](/blog/hoi4-blender-tools) reads and writes the game's binary files. [From one picture to a moving unit](/blog/hoi4-blender-tools) covers the file formats, the credit prices and a tank example. This article goes through the rig, clip rules, textures, repairs, limits and script blocks.
+
+The difficulty is that a generated model is not a game unit. It has no skeleton the game's animations fit, the wrong size and textures whose channels mean something else to the shader, and many mistakes show only as a unit that slides, stands still or turns black. The route has limits too: tails and extra limbs have no rig step, a two-handed grip is not solved, thin parts of generated tanks stay soft in close-up and a passed check does not mean the unit looks good.
 
 ::overview name="pipeline" alt="Nine stages: picture, model, rig, clips, intake and scale, textures, export, checks and script files" caption="The route of one unit. Open a stage to follow it below. Gold marks a person's choice, violet the agent, blue a tool, grey a file, green the game and red a failed check."
 

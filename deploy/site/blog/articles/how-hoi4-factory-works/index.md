@@ -1,7 +1,8 @@
 ---
-title: "How the HOI4 Factory web app works: a Rust host, a supervised agent loop and Git worktrees"
-short: "HOI4 Factory keeps a Hearts of Iron IV mod as files in a Git repository on a server. A Rust host decides what a model may read and write, records each effect and turns the result into a reviewable commit."
+title: "HOI4 Factory: a web app where people and AI agents build a mod together"
+short: "A web application that keeps a Hearts of Iron IV mod as files in a Git repository, with accounts, workspaces, an agent that works on its own branch, a focus editor, checks, review and publishing."
 date: 2026-12-31
+updated: 2026-12-31
 kind: article
 topic: Factory
 order: 13
@@ -9,11 +10,13 @@ cover: cover.jpg
 coverAlt: "A tool call of the model passes a gate with schema, fence and grant before file tools, Agent Tools or the host run it"
 ---
 
-::overview name="factory" alt="The browser talks to a Rust server that holds accounts, workspaces, the agent host and the tool session, backed by PostgreSQL, a Git volume and a read-only game reference" caption="The whole system. Every arrow into a mod passes through the server."
-
 [HOI4 Factory](https://github.com/hoopsmc/hoi4-factory) is a web application for building Hearts of Iron IV mods. A project's mod lives on the server as ordinary game files in a Git repository. People edit it in a browser, an AI agent works on it in a branch of its own, and finished work leaves as a commit, a pull request or a ZIP. The server is written in Rust, the browser client in React and TypeScript, and state is kept in PostgreSQL. It runs today as a Docker Compose stack built from the repository. A public preview of the browser client has accounts and sign-in only. Workspaces, the agent and publishing are not hosted, so to use them each operator runs their own stack. The repository's Compose file is a development setup bound to 127.0.0.1.
 
 One rule shapes the design. A language model can propose an action, but only the host can perform one. The model sees a short list of tools. The host validates each call, checks that the run is still allowed to act, writes down what it is about to do, does it and records what happened. A lost response, a crashed process or a second writer then leaves a record that can be examined.
+
+Around that rule sit accounts that are isolated from each other, workspaces that bring a mod onto the server, setup of the modding kit there, tasks that grant an agent a limited right to act, the agent loop with its tools and budgets, a focus editor for people, a check, review and publish path and a read-only reference of the game's files. The server never runs Hearts of Iron IV, so whether an event fires stays a test in the running game. The focus editor is the only visual editor so far, and one attempt runs per task.
+
+::overview name="factory" alt="The browser talks to a Rust server that holds accounts, workspaces, the agent host and the tool session, backed by PostgreSQL, a Git volume and a read-only game reference" caption="The whole system. Every arrow into a mod passes through the server."
 
 ## The parts
 
