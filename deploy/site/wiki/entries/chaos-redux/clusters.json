@@ -21,7 +21,10 @@
       "clusters": "mentions",
       "evolutions": "related",
       "cluster-peace": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/clusters/wars.webp",
+    "alt": "Pictures of Fury and Random Civil War",
+    "caption": "Pictures of Fury and Random Civil War, members of this cluster."
   },
   {
     "slug": "cluster-liberations",
@@ -39,7 +42,10 @@
       "scenario-soviets": "mentions",
       "clusters": "mentions",
       "cluster-unrest": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/clusters/liberations.webp",
+    "alt": "Pictures of Soviet Collapse and Independence Wave",
+    "caption": "Pictures of Soviet Collapse and Independence Wave, members of this cluster."
   },
   {
     "slug": "cluster-diplomacy",
@@ -57,7 +63,10 @@
       "tensions-rising",
       "clusters",
       "scenario-coalition"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/clusters/diplomacy.webp",
+    "alt": "Pictures of A Faction Comes Calling and Chemical and Biological Weapons Convention",
+    "caption": "Pictures of A Faction Comes Calling and Chemical and Biological Weapons Convention, members of this cluster."
   },
   {
     "slug": "cluster-peace",
@@ -75,7 +84,10 @@
       "white-peace",
       "clusters",
       "cluster-wars"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/event/white-peace.webp",
+    "alt": "Soldiers leave a border road at an open gate",
+    "caption": "The event picture of White Peace, a member of this cluster."
   },
   {
     "slug": "cluster-disasters",
@@ -97,8 +109,8 @@
       "heat-wave"
     ],
     "image": "/img/wiki/chaos-redux/clusters/disasters.webp",
-    "alt": "Pictures of Natural Disasters, Acid Rain, Heat Wave",
-    "caption": "Events of the cluster: Natural Disasters, Acid Rain, Heat Wave."
+    "alt": "Pictures of Natural Disasters, Acid Rain and Heat Wave",
+    "caption": "Pictures of Natural Disasters, Acid Rain and Heat Wave, members of this cluster."
   },
   {
     "slug": "cluster-formables",
@@ -116,8 +128,8 @@
       "clusters": "mentions"
     },
     "image": "/img/wiki/chaos-redux/clusters/formables.webp",
-    "alt": "Pictures of Africa Is One, Malta Crusaders",
-    "caption": "Events of the cluster: Africa Is One, Malta Crusaders."
+    "alt": "Pictures of Africa Is One and Malta Crusaders",
+    "caption": "Pictures of Africa Is One and Malta Crusaders, members of this cluster."
   },
   {
     "slug": "cluster-positive-economy",
@@ -135,8 +147,8 @@
       "clusters": "mentions"
     },
     "image": "/img/wiki/chaos-redux/clusters/positive-economy.webp",
-    "alt": "Pictures of Resources Found, Industrial Boom",
-    "caption": "Events of the cluster: Resources Found, Industrial Boom."
+    "alt": "Pictures of Resources Found and Industrial Boom",
+    "caption": "Pictures of Resources Found and Industrial Boom, members of this cluster."
   },
   {
     "slug": "cluster-diseases",
@@ -156,8 +168,8 @@
       "clusters": "mentions"
     },
     "image": "/img/wiki/chaos-redux/clusters/diseases.webp",
-    "alt": "Pictures of Black Plague, Zombie Outbreak",
-    "caption": "Events of the cluster: Black Plague, Zombie Outbreak."
+    "alt": "Pictures of Black Plague and Zombie Outbreak",
+    "caption": "Pictures of Black Plague and Zombie Outbreak, members of this cluster."
   },
   {
     "slug": "cluster-breakthroughs",
@@ -177,7 +189,10 @@
       "clusters",
       "event-log",
       "experience"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/event/doctrine-research.webp",
+    "alt": "An instructor points out a tank and an aircraft to soldiers in training",
+    "caption": "The event picture of Doctrine Research, a member of this cluster."
   },
   {
     "slug": "cluster-negative-economy",
@@ -195,7 +210,10 @@
       "great-embargo",
       "clusters",
       "settings"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/clusters/negative-economy.webp",
+    "alt": "Pictures of Great Depression 2.0 and The Great Embargo",
+    "caption": "Pictures of Great Depression 2.0 and The Great Embargo, members of this cluster."
   },
   {
     "slug": "cluster-intelligence",
@@ -213,7 +231,10 @@
       "intelligence-leak",
       "scenario-assassins",
       "clusters"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/clusters/intelligence.webp",
+    "alt": "Pictures of Intelligence Leak and Murder Mystery",
+    "caption": "Pictures of Intelligence Leak and Murder Mystery, members of this cluster."
   },
   {
     "slug": "cluster-abundance",
@@ -229,7 +250,10 @@
     "connections": {
       "scenario-muster": "mentions",
       "clusters": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/event/mysterious-people.webp",
+    "alt": "A crowd of newcomers with bundles and carts in a town square",
+    "caption": "The event picture of Mysterious People, a member of this cluster."
   },
   {
     "slug": "cluster-unrest",
@@ -247,7 +271,10 @@
       "communist-insurgency",
       "clusters",
       "cluster-liberations"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/clusters/unrest.webp",
+    "alt": "Pictures of Random Terror, Independence Wave and Communist Insurgency",
+    "caption": "Pictures of Random Terror, Independence Wave and Communist Insurgency, members of this cluster."
   },
   {
     "slug": "cluster-anomalies",
@@ -263,7 +290,10 @@
     "connections": {
       "boom": "mentions",
       "clusters": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/clusters/anomalies.webp",
+    "alt": "Pictures of Equipment from Heavens and BOOM!",
+    "caption": "Pictures of Equipment from Heavens and BOOM!, members of this cluster."
   },
   {
     "slug": "cluster-random",

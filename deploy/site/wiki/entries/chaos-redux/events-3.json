@@ -19,7 +19,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/black-friday.webp",
+    "alt": "Shoppers crowd a store full of crates",
+    "caption": "The event picture of Black Friday."
   },
   {
     "slug": "acid-rain",
@@ -72,7 +75,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/art/great-depression.webp",
+    "alt": "Idle cranes and shipyards under a grey sky",
+    "caption": "Super event art of Great Depression 2.0."
   },
   {
     "slug": "disease-in-divisions",
@@ -91,7 +97,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/disease-in-divisions.webp",
+    "alt": "Sick soldiers fill a field hospital",
+    "caption": "The event picture of Disease in Divisions."
   },
   {
     "slug": "massive-flood",
@@ -130,7 +139,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/space-race.webp",
+    "alt": "A rocket rises above the edge of the Earth",
+    "caption": "The event picture of Space Race."
   },
   {
     "slug": "old-great-bulgaria",
@@ -293,7 +305,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/persian-empire.webp",
+    "alt": "A crowd before a palace balcony in Iran",
+    "caption": "The event picture of Persian Empire."
   },
   {
     "slug": "ireland-reclaims-the-north",
@@ -313,7 +328,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/ireland-reclaims-the-north.webp",
+    "alt": "Irish soldiers and a lorry cross a stone bridge",
+    "caption": "The event picture of Ireland Reclaims the North."
   },
   {
     "slug": "mongols-rise",
@@ -334,7 +352,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/mongols-rise.webp",
+    "alt": "A Mongol rider looks down on a restored capital",
+    "caption": "The event picture of Mongols Rise."
   },
   {
     "slug": "japanese-california",
@@ -354,7 +375,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/japanese-california.webp",
+    "alt": "A Japanese invasion fleet off the coast of California",
+    "caption": "The event picture of Japan California."
   },
   {
     "slug": "tannu-tuva-joins-a-faction",
@@ -434,7 +458,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/border-war.webp",
+    "alt": "Soldiers watch a border stone through field glasses",
+    "caption": "The event picture of Border War."
   },
   {
     "slug": "the-master",
@@ -562,7 +589,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/greenland-sale.webp",
+    "alt": "A boat in a Greenland harbour below snowy mountains",
+    "caption": "The event picture of Greenland Sale."
   },
   {
     "slug": "portugal-galicia",
@@ -581,7 +611,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/portugal-galicia.webp",
+    "alt": "An old map of Galicia",
+    "caption": "The event picture of Portugal Galicia."
   },
   {
     "slug": "occupation-revolt",
@@ -600,6 +633,9 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/occupation-revolt.webp",
+    "alt": "Armed citizens and a crowd fill the square of a freed city",
+    "caption": "The event picture of Occupation Revolt."
   }
 ]

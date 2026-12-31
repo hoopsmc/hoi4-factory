@@ -58,7 +58,10 @@
       "scenarios": "mentions",
       "scenario-clones": "related",
       "cluster-liberations": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/art/scenario-soviets.webp",
+    "alt": "Crowds around and on top of a train at the end of the Soviet Union",
+    "caption": "Super event art of Soviet Collapse."
   },
   {
     "slug": "scenario-africa",
@@ -102,9 +105,9 @@
       "world-endings": "related",
       "fury": "related"
     },
-    "image": "/img/wiki/chaos-redux/game/scenario-fury.webp",
-    "alt": "News report: A Minor State Enters Fury",
-    "caption": "The news when a minor state turns to Fury."
+    "image": "/img/wiki/chaos-redux/art/scenario-fury.webp",
+    "alt": "An armed crowd with a flag before burning buildings",
+    "caption": "Super event art of The World in Fury."
   },
   {
     "slug": "scenario-death",
@@ -123,9 +126,9 @@
       "scenarios",
       "world-endings"
     ],
-    "image": "/img/wiki/chaos-redux/game/scenario-death.webp",
-    "alt": "The diplomacy window of the country Death with its hooded figure",
-    "caption": "The diplomacy window of Death."
+    "image": "/img/wiki/chaos-redux/art/scenario-death.webp",
+    "alt": "A drowned and ruined coast under dark clouds",
+    "caption": "Super event art of Death."
   },
   {
     "slug": "scenario-disasters",
@@ -143,7 +146,10 @@
       "cluster-disasters": "mentions",
       "scenarios": "mentions",
       "disaster-evolutions": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/art/scenario-disasters.webp",
+    "alt": "Burning rocks fall on a city at night",
+    "caption": "Super event art of Disaster Barrage."
   },
   {
     "slug": "scenario-independence",
@@ -199,7 +205,10 @@
     "connections": {
       "world-endings": "mentions",
       "scenarios": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/art/scenario-hunger.webp",
+    "alt": "Soldiers and searchlights drive back the armed cannibals",
+    "caption": "Super event art of The Hunger Lines."
   },
   {
     "slug": "scenario-plague",
@@ -242,7 +251,10 @@
       "scenario-clones": "mentions",
       "scenarios": "mentions",
       "cluster-abundance": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/event/scenario-muster.webp",
+    "alt": "A row of transparent soldiers stands among real ones",
+    "caption": "An event picture of The Unbidden Muster."
   },
   {
     "slug": "scenario-missiles",
@@ -279,7 +291,10 @@
       "event-log": "mentions",
       "scenarios": "mentions",
       "world-endings": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/art/scenario-global-jihad.webp",
+    "alt": "A bright figure appears before a gathering in a great hall",
+    "caption": "Super event art of Global Jihad."
   },
   {
     "slug": "scenario-assassins",
@@ -299,7 +314,10 @@
       "cluster-intelligence": "mentions",
       "scenarios": "mentions",
       "world-endings": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/art/scenario-assassins.webp",
+    "alt": "A gloved hand beside an ornate box in a dark council chamber",
+    "caption": "Super event art of Assassin Network."
   },
   {
     "slug": "scenario-final-silence",
@@ -319,7 +337,10 @@
       "scenarios",
       "chaos-meter",
       "scenario-fallout"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/art/scenario-final-silence.webp",
+    "alt": "A golden Buddha with a finger on the lips",
+    "caption": "Super event art of Final Silence."
   },
   {
     "slug": "scenario-fallout",
@@ -341,6 +362,9 @@
       "scenario-missiles",
       "scenario-final-silence",
       "advanced-settings"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/event/scenario-fallout.webp",
+    "alt": "Salvagers in a dead city after the strike",
+    "caption": "An event picture of Fallout."
   }
 ]

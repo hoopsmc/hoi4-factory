@@ -76,7 +76,7 @@ export const portals = {
   }
 };
 
-const wide = (art, src) => { const [w] = art.dimensions(art.poster(src)); return w >= 200; };
+const wide = (art, src) => { const [w] = art.dimensions(art.poster(src)); return w >= 160; };
 
 export function makeHelpers(mod, art) {
   const bySlug = new Map(mod.entries.map(e => [e.slug, e]));
@@ -161,7 +161,10 @@ export function topicPage(mod, topic, art) {
   // Countries with flags read as a compact register, not as 579 boxes of text.
   const flags = entries => entries.filter(e => e.image && art.dimensions(art.poster(e.image))[0] < 100).length * 2 >= entries.length;
   const section = g => {
-    const pictured = g.entries.filter(e => e.image && wide(art, e.image));
+    const all = g.entries.filter(e => e.image && wide(art, e.image));
+    // Paintings lead a group of events, the small event pictures of the game follow.
+    const painted = e => e.image.includes('/art/');
+    const pictured = topic.key === 'events' ? [...all.filter(painted), ...all.filter(e => !painted(e))] : all;
     // A list with few pictures reads better as text than as a row with holes in it.
     const asCards = pictured.length * 2 >= g.entries.length;
     // Entries without a picture follow the cards as text, so no card stands empty beside a picture.
@@ -172,10 +175,7 @@ export function topicPage(mod, topic, art) {
     const body = (asCards ? `<div class="cards">${list(pictured, e => card(art, e))}</div>` : '') + rest;
     return g.name ? `<section class="lgroup" id="g-${g.key}"><h2>${esc(g.name)}<span>${g.entries.length}</span></h2>${body}</section>` : body;
   };
-  // The events open with their own paintings, not with the old photographs of the event pictures.
-  const painted = topic.key === 'events' ? topic.entries.filter(e => e.image?.includes('/art/')) : [];
   return `<h1>${esc(topic.title)}</h1><p class="wlead">${n(topic.entries.length)} ${topic.entries.length === 1 ? 'article' : 'articles'} in the ${esc(mod.name)} wiki${groups.length > 1 ? ` in ${groups.length} groups` : ''}.</p>
     ${groups.length > 1 ? `<nav class="chips" aria-label="Groups">${list(groups, g => `<a href="#g-${g.key}">${esc(g.name)}<span>${g.entries.length}</span></a>`)}</nav>` : ''}
-    ${painted.length ? `<div class="cards painted">${list(painted, e => card(art, e))}</div>` : ''}
     ${list(groups, section)}`;
 }
