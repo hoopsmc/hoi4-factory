@@ -2,7 +2,7 @@ Towers are fortifications in single lands of ZIN whose crews fight attackers. A 
 
 ## Standing sites {#which-sites-are-already-standing}
 
-Kingson begins with a second-rank gate on its wheel road, and Yeldenne with the third-rank Black Towers. Both start crewed and paying wages. The Black Towers are a landmark that cannot be rebuilt elsewhere. With [Glo](/wiki/zin/lore-glo) in the [Hall](/wiki/zin/heroes), their keepers can send enchanted rooks or raise a Green Ward.
+Kingson begins with a second-rank gate on its wheel road, and Yeldenne with the third-rank Black Towers. Both start crewed and paying wages. The Black Towers are a landmark that cannot be rebuilt elsewhere. With [the holy crystal](/wiki/zin/lore-holy-crystal) in the [Hall](/wiki/zin/heroes), their keepers can send enchanted rooks or raise a Green Ward.
 
 ## Construction {#what-does-a-new-tower-cost}
 

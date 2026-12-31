@@ -1,29 +1,29 @@
 [
   {
-    "slug": "lore-glo",
-    "title": "Glo",
+    "slug": "lore-holy-crystal",
+    "title": "The holy crystal",
     "category": "Legends",
     "summary": "The guardian of Yeldenne keeps a green crystal in the cold hall beyond the northern valleys.",
-    "body": "### The guarded crystal · Chronicle tradition\n\nGlo is the green crystal of old and holy power kept by [Horos](/wiki/zin/lore-horos) in the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne). Travellers describe a light in the hall before the throne and a guardian in yellow-green armour with a sword of blue.\n\nThe northern stories distinguish possession of the stronghold from possession of the jewel. In these tales the guardian turns away those who would use it for conquest. The accounts disagree on where the crystal came from and offer no measure of what it can do.\n\n### See also\n\n[The Blue Sword of Horos](/wiki/zin/lore-blue-sword)",
+    "body": "### The guarded crystal · Chronicle tradition\n\nThe holy crystal is a crystal of old and holy power kept by [Horos](/wiki/zin/lore-horos) in the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne). Travellers describe a light in the hall before the throne and a guardian in yellow-green armour with a sword of blue.\n\nThe northern stories distinguish possession of the stronghold from possession of the jewel. In these tales the guardian turns away those who would use it for conquest. The accounts disagree on where the crystal came from and offer no measure of what it can do.\n\n### See also\n\n[The Blue Sword of Horos](/wiki/zin/lore-blue-sword)",
     "related": [
       "lore-horos",
       "lore-castle-yeldenne",
       "lore-blue-sword"
     ],
     "updated": "2026-12-30",
-    "image": "/img/wiki/zin/lore-glo.png",
+    "image": "/img/wiki/zin/lore-holy-crystal.png",
     "alt": "A green crystal shines alone on a stone plinth at the foot of a stair.",
-    "caption": "Glo in the hall at Yeldenne."
+    "caption": "The crystal in the hall at Yeldenne."
   },
   {
     "slug": "lore-blue-sword",
     "title": "The Blue Sword of Horos",
     "category": "Legends",
     "summary": "The scale of the blue blade marks its bearer as a power beyond an ordinary knight. Northern tales place the sword in the hall of Yeldenne.",
-    "body": "### The weapon of the guardian · Chronicle tradition\n\n[Horos](/wiki/zin/lore-horos), the Great Spirit who keeps the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne) in the [Cold Lands](/wiki/zin/lore-cold-lands), carries a large blue magical sword. Those who have seen him describe an enormous knight in yellow-green armour holding a blade too great for any man to wield.\n\n### See also\n\n[Glo](/wiki/zin/lore-glo)",
+    "body": "### The weapon of the guardian · Chronicle tradition\n\n[Horos](/wiki/zin/lore-horos), the Great Spirit who keeps the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne) in the [Cold Lands](/wiki/zin/lore-cold-lands), carries a large blue magical sword. Those who have seen him describe an enormous knight in yellow-green armour holding a blade too great for any man to wield.\n\n### See also\n\n[The holy crystal](/wiki/zin/lore-holy-crystal)",
     "related": [
       "lore-horos",
-      "lore-glo"
+      "lore-holy-crystal"
     ],
     "updated": "2026-12-30",
     "aliases": [
