@@ -27,7 +27,7 @@ Start a national focus for the country I am playing. There are several ways a pr
 
 Only the last answer rules out a fairly ordinary case. I can select a focus, read what it does and close the tree without ever starting it. Even the right name at the top of the detail window tells me very little about what the country is doing.
 
-The [introduction to HOI4 Live Tools](/blog/hoi4-live-tools) shows the game and the reports. Here that order is followed through [version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0), then look at how the same observations serve a test and a campaign. The native action examples are for an Apple silicon Mac. The Windows server has a different way of working.
+The [introduction to HOI4 Live Tools](/blog/hoi4-live-tools) shows the game and the reports. This article follows that order through [version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0) and then looks at how the same observations serve a test and a campaign. The native action examples are for an Apple silicon Mac. The Windows server has a different way of working.
 
 ## The source of a fact determines what it can prove
 

@@ -27,7 +27,7 @@ I want to move a branch of a focus tree two places to the right. One of its icon
 
 There is a similar trap in the move. A focus can have `x = 0` in the file and sit a long way to the right of the centre of the tree. It matters where the game starts counting.
 
-The [introduction to Agent Tools](/blog/hoi4-agent-tools) shows what the previews look like. Here the subject is to follow the two questions an editor has to answer before changing anything. Which source did this part of the picture come from, and which other parts will move with it?
+The [introduction to Agent Tools](/blog/hoi4-agent-tools) shows what the previews look like. This article follows the two questions an editor has to answer before changing anything. Which source did this part of the picture come from, and which other parts will move with it?
 
 ## One path can have several owners
 
