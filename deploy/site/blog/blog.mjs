@@ -296,8 +296,8 @@ export async function loadArticles() {
     if (ctx.overview) a.map = drawing(ctx, ctx.overview, true);
     else if (ctx.parts.size) throw new Error(`${a.slug}: missing overview`);
     a.toc = ctx.toc;
-    // The short silent GIF from flight.mp4 has a stable address for repository guides.
-    if (a.slug === 'how-zin-is-built' && ctx.files.has('flight.mp4')) ctx.files.add('dragon-flight.gif');
+    // No page shows the dragon clip until there is a better recording. Its addresses stay for repository guides.
+    if (a.slug === 'how-zin-is-built') for (const name of ['flight.mp4', 'dragon-flight.gif']) ctx.files.add(name);
     a.files = ctx.files;
     a.coverSize = sizeOf(path.join(a.dir, a.cover));
     a.words = a.body.replace(/```[\s\S]*?```|^:.*$/gm, ' ').replace(/[#>*|`]/g, ' ').split(/\s+/).filter(Boolean).length;
