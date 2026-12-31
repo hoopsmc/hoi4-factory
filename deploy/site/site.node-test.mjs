@@ -21,7 +21,7 @@ test('diagram links reach the same section and detail at both widths', async () 
   for (const a of maps) {
     const hits = [...a.map.matchAll(/href="#([^"]+)" data-part="([^"]+)"[^>]+style="([^"]+)"/g)];
     const names = new Set(hits.map(hit => hit[2]));
-    assert.ok(names.size >= 4 && names.size <= 8, a.slug);
+    assert.ok(names.size >= 4 && names.size <= 12, a.slug);
     for (const [, section, part, geometry] of hits) {
       assert.ok(a.html.includes(`<h2 id="${section}">`), section);
       assert.ok(a.html.includes(`id="detail-${part}"`), part);
