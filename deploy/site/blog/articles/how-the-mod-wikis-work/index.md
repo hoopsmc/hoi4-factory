@@ -13,7 +13,7 @@ coverAlt: "A tool article of the wiki with its breadcrumb, collection search, to
 
 The [HOI4 Factory wiki](https://hoi4factory.app/wiki) is a static reference site for Hearts of Iron IV mods and for the tools used to build them. Its source is a folder of JSON and Markdown files. A Node program validates every entry, resolves every link between pages and writes plain HTML, one JSON index for each collection and a fingerprint of the edition. There is no database, content management system or server code. A browser needs JavaScript only for search and for playing GIFs.
 
-The library holds collections. Each collection is one mod or the [tool suite](https://hoi4factory.app/wiki/tools). In the public source of 31 December 2026 the three collections hold 524 entries. All of them go through the same generator, share one search function and can link to each other, so a tool command and an example of it can point at each other across collections.
+The library holds collections. Each collection is one mod or the [tool suite](https://hoi4factory.app/wiki/tools). In the public source at commit 920a884 of 31 December 2026 the three collections hold 1,305 entries. All of them go through the same generator, share one search function and can link to each other, so a tool command and an example of it can point at each other across collections.
 
 ## The parts
 
@@ -110,7 +110,7 @@ The **library** at `/wiki` shows one card for each collection with its entry and
 
 A **collection home** carries the edition label, one featured article, selected reading paths, a tutorial hub where the collection has a tutorial topic, all topics with counts and recent updates. The edition label says which rules the pages describe, either a dated state or a source revision with a link to that revision on GitHub.
 
-A **topic page** features one entry, offers suggested reading, groups entries by subtopic in folding sections and lists all of them by name. Above 24 entries the list is split by first letter with a jump bar. Up to 24, each row shows the summary. Titles sort with numeric collation, so item 2 precedes item 10.
+A **topic page** features one entry, offers suggested reading, groups entries by subtopic in folding sections and lists all of them by name. Where at least half of a topic's entries have a picture and it has more than three, the names form a grid of pictures. In other topics a list above 24 entries is split by first letter with a jump bar, and up to 24 each row shows the summary. Titles sort with numeric collation, so item 2 precedes item 10.
 
 An **article** has the title, the summary, the edition, the date of its last update as "Updated" unless the edition label ends with the same date, a reading time computed at 220 words a minute, an "On this page" list built from its headings, the body, the topic link and the two reference lists.
 

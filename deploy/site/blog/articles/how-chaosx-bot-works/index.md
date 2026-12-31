@@ -38,7 +38,7 @@ The bot does not send repositories to a model. It builds a local index and pulls
 
 The sources are the mod's repository, design notes cleared for answers, checkouts of the tool repositories and a copy of the public documentation. Each file becomes a row in `source_docs` with its path, a **source class** that says what kind of text it is, the commit it came from, a modification time, a content hash and the text. A virtual table built with SQLite's **FTS5** extension indexes path, class and text, and three triggers keep it in step with inserts, updates and deletes.
 
-Code files of the tool repositories are split into pieces of about 1,400 characters, preferably at function boundaries, so a match points at a part and not at a whole file. Files above 750,000 bytes are skipped, as are Git folders and virtual environments. In the design notes, archive and scratch folders are skipped too. Before the text is stored, two patterns are redacted: Discord bot tokens, and values written after a name such as `token`, `secret`, `password`, `api_key` or `authorization` with `=` or `:`. A secret in any other form stays in the text.
+Code files of the tool repositories are split into pieces of about 1,400 characters, preferably at function boundaries, so a match points at a part and not at a whole file. Files above 750,000 bytes are skipped, as are Git folders and virtual environments. In the design notes, archive and scratch folders are skipped too. Before the text is stored, two patterns are redacted: Discord bot tokens, and values written after a name such as `token`, `secret`, `password`, `api_key` or `authorization` with `=` or `:`. Redaction is pattern based and covers these two forms.
 
 Some knowledge is tabular. The mod keeps its catalog of events and features in a spreadsheet, which the indexer reads straight from the XLSX archive into catalog tables. Lookup commands answer from those rows, with fuzzy matching on names, and need no model at all.
 
@@ -106,7 +106,7 @@ The **help channel** needs no mention. Each member message is sorted into help, 
 
 **Auto-scan** watches ordinary messages. It is a local, deterministic classifier with no model call, and it stays silent unless a message is a question it can answer from exact catalog, status or server data or from indexed pages about a project it names, an explicit conversation about the bot or an obvious case for a rule reminder. It decides only whether to engage. The words come from the model.
 
-A casual reply in a banter channel, to the bot's name or from auto-scan passes further gates. The same text from the same member is answered once within three minutes. No second call starts while the same line is being answered. A minimum gap and a ratio of replies to member messages cap the channel. Real questions about the mod are not limited by the last gate.
+A casual reply in a banter channel, to the bot's name or from auto-scan passes further gates. The same text from the same member is answered once within three minutes. For a casual reply in a banter channel or to the bot's name, no second call starts while the same line is being answered. A minimum gap and a ratio of replies to member messages cap the channel. The last gate applies to casual replies.
 
 Under an answer to `/ask` or from auto-scan a private panel offers generated follow-up questions, a rating and per-member settings, including private delivery of answers and how long the bot may address a member unprompted.
 
@@ -132,7 +132,7 @@ A linked member can also opt in to sharing setup state. In Discord the bot reads
 
 ::drawing name="reports" part="Reports and follow-up" alt="A report is recognised, rewritten, scrubbed, compared with existing issues, filed, followed and announced when closed" caption="A member's problem keeps a thread until it is closed."
 
-A bug or idea can arrive as `/report`, as a form or as an ordinary message. An ordinary message outside the help and issue channels first passes a word gate. It needs a problem or idea word and also a project word. One model call then classifies it and chooses the project, and the bot may ask one follow-up question. In the help and issue channels that call runs after the support answer. The form skips both steps.
+A bug or idea can arrive as `/report`, as a form or as an ordinary message. An ordinary message outside the help and issue channels first passes a word gate. It needs a problem or idea word and also a project word. One model call then classifies it and chooses the project, and the bot may ask one follow-up question. In the help and issue channels that call runs after the support answer. The form has its own review in place of both steps.
 
 An issue from a message or from `/report` is written in the bot's own words, one from the form keeps the member's title and description. Home folder names, email addresses, mentions, Discord ids and token shaped strings are scrubbed, and a draft that still contains one is not filed. The target repository's open issues are searched first. A likely duplicate receives a comment instead of a new issue. A filing that fails waits for the owner.
 
