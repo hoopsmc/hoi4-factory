@@ -68,6 +68,24 @@
       li.prepend(button);
       if (open.has(idOf(li)) && !li.classList.contains('open')) await set(li, true, false).catch(() => {});
     }
+    // Typing replaces the tree with the articles whose title holds every word.
+    const find = nav.querySelector('.wfind input');
+    const found = nav.querySelector('.wfound');
+    const fold = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+    find.hidden = false;
+    find.addEventListener('input', async () => {
+      const words = fold(find.value).split(/\s+/).filter(Boolean);
+      found.hidden = !words.length;
+      nav.querySelector('.wtree').hidden = !!words.length;
+      if (!words.length) return found.replaceChildren();
+      let all;
+      try { all = await load(); } catch { location.href = `${nav.dataset.mod}/all-articles`; return; }
+      const hits = all.flatMap(t => t[2].flatMap(g => g[2])).filter(([, title]) => words.every(w => fold(title).includes(w)));
+      hits.sort((x, y) => x[1].localeCompare(y[1], 'en', {numeric:true}));
+      const shown = articles(hits.slice(0, 60)).children;
+      const note = el('li', {className:'wnote', textContent:!hits.length ? 'No article has this name.' : hits.length > 60 ? `${hits.length - 60} more. Type another word.` : ''});
+      found.replaceChildren(...shown, ...(note.textContent ? [note] : []));
+    });
     (async () => {
       for (const li of nav.querySelectorAll('li[data-topic], li[data-group]')) await decorate(li);
       // Bring the present place into view inside the column without moving the page.

@@ -48,9 +48,11 @@ const signs = {
   encounters:'M4 4c2 4 3 5 8 5s6-1 8-5c1 8-2 12-8 16C6 16 3 12 4 4zM9 12h1M14 12h1', disasters:'M13 2L5 14h6l-1 8 9-13h-6z',
   realms:'M5 21V3h13l-3 4 3 4H5', 'peoples-and-origins':'M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-4 3-6 6-6s6 2 6 6M16 11a3 3 0 100-6M18 14c2 1 3 3 3 6',
   places:'M3 20l6-11 4 6 3-4 5 9z', history:'M6 3h12M6 21h12M7 3c0 6 10 12 10 18M17 3c0 6-10 12-10 18', legends:'M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3zM9 9h5',
+  setup:'M12 3v10M8 9l4 4 4-4M4 17h16v4H4z', products:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', 'start-here':'M6 3v18M6 4h12l-3 4 3 4H6',
+  'windows-mcp':'M3 4h18v13H3zM8 21h8M12 17v4', 'native-mcp':'M3 4h18v13H3zM8 21h8M12 17v4', 'linux-mcp':'M3 4h18v13H3zM7 9l3 3-3 3M12 15h5',
   mythology:'M12 4v2M12 18v2M4 12h2M18 12h2M12 8a4 4 0 100 8 4 4 0 000-8z', comics:'M3 5h8v14H3zM13 5h8v6h-8zM13 13h8v6h-8z'
 };
-const sign = key => `<svg class="sign" viewBox="0 0 24 24" aria-hidden="true"><path d="${signs[key] || 'M5 4h14v16H5zM9 9h6M9 13h6'}"/></svg>`;
+export const sign = key => `<svg class="sign" viewBox="0 0 24 24" aria-hidden="true"><path d="${signs[key] || 'M5 4h14v16H5zM9 9h6M9 13h6'}"/></svg>`;
 
 /** Gives every topic its groups and every entry its group. */
 export function arrange(mod) {
@@ -99,6 +101,9 @@ export function sidebar(mod, topic, entry, here) {
       <nav aria-label="${esc(mod.name)} index">
         <p class="whome"><a href="${mod.url}"${here === mod.url ? ' aria-current="page"' : ''}>${esc(mod.name)}</a></p>
         <p class="wall"><a href="${mod.url}/all-articles"${here === mod.url + '/all-articles' ? ' aria-current="page"' : ''}>All ${mod.entries.length.toLocaleString('en')} articles, A to Z</a></p>
+        <p class="wletters" aria-label="Jump to a letter">${list([...new Set(mod.entries.map(e => letter(e.title)))].sort(), l => `<a href="${mod.url}/all-articles#az-${l}">${l}</a>`)}</p>
+        <p class="wfind"><input type="search" aria-label="Find an article in ${esc(mod.name)}" placeholder="Find an article" autocomplete="off" hidden></p>
+        <ul class="wfound" hidden></ul>
         <ul class="wtree">${topics}</ul>
       </nav>
     </details>

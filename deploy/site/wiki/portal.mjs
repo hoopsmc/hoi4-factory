@@ -1,6 +1,7 @@
 // The start page, one portal for each mod and the lists of each topic.
 import { esc } from '../blog/blog.mjs';
 import { whole } from '../whole.mjs';
+import { sign } from './nav.mjs';
 
 const list = (items, render) => items.map(render).join('');
 const n = x => x.toLocaleString('en');
@@ -28,22 +29,28 @@ export const portals = {
     ]
   },
   'chaos-redux': {
-    wide: [C + 'card.jpg', C + 'cover.png'],
+    wide: [C + 'cover.png'],
     start: ['how-chaos-redux-works', 'settings', 'event-log', 'chaos-meter'],
     tiles: [
-      ['How the chaos works', [], 'The meter, the countdown and the conditions that decide what happens next.', ['campaign'], ['how-chaos-redux-works', 'chaos-meter', 'countdown']],
-      ['Events', [], 'Every event, grouped by the cluster it belongs to.', ['events'], ['zombie-outbreak', 'holy-realm', 'soviet-collapse', 'independence-wave']],
-      ['Evolutions', [], 'How a running crisis turns into a worse one.', ['evolutions'], ['war-contagion', 'insurgency-evolutions', 'disaster-evolutions']],
-      ['Clusters', [], 'Families of events that are drawn together.', ['clusters'], ['cluster-wars', 'cluster-peace', 'cluster-disasters']],
-      ['World ends', [], 'The ways a campaign can end for everyone.', [], ['world-endings', 'super-events']],
-      ['Scenarios', [], 'Prepared starts that begin in the middle of a crisis.', ['scenarios'], ['scenario-zombies', 'scenario-clones', 'scenario-soviets']],
-      ['Settings', [], 'Which events can fire, and how often.', [], ['settings', 'advanced-settings', 'event-log']]
+      ['How the chaos works', [C + 'chaos_meter_history.jpg'], 'The meter, the countdown and the conditions that decide what happens next.', ['campaign'], ['how-chaos-redux-works', 'chaos-meter', 'countdown']],
+      ['Events', [C + 'event_logs_events_details.jpg'], 'Every event, grouped by the cluster it belongs to.', ['events'], ['zombie-outbreak', 'holy-realm', 'soviet-collapse', 'independence-wave']],
+      ['Evolutions', [C + 'abnormal_disaster_path.jpg'], 'How a running crisis turns into a worse one.', ['evolutions'], ['war-contagion', 'insurgency-evolutions', 'disaster-evolutions']],
+      ['Clusters', [C + 'cluster_details.jpg'], 'Families of events that are drawn together.', ['clusters'], ['cluster-wars', 'cluster-peace', 'cluster-disasters']],
+      ['World ends', [C + 'super_event_announcement.jpg'], 'The ways a campaign can end for everyone.', [], ['world-endings', 'super-events']],
+      ['Scenarios', [C + 'scenario_controls.jpg'], 'Prepared starts that begin in the middle of a crisis.', ['scenarios'], ['scenario-zombies', 'scenario-clones', 'scenario-soviets']],
+      ['Settings', [C + 'settings_advanced.jpg'], 'Which events can fire, and how often.', [], ['settings', 'advanced-settings', 'event-log']]
     ]
   },
   tools: {
     wide: [T + 'cover.png'],
     start: ['modding-workflow', 'setup', 'campaign-design'],
-    tiles: []
+    tiles: [],
+    // One picture for each topic that has one of exactly itself. The others get a plain tile with their name.
+    pictures: {
+      'setup':['/blog/hoi4-agentic-setup/cover.jpg'], 'portraits':[T + 'portraits-game-ready.png'], 'blender-tools':['/blog/hoi4-blender-tools/scout-edges.webp'],
+      'live-tools':['/blog/hoi4-live-tools/cover.jpg'], 'script-extender':['/blog/hoi4-script-extender/cover.jpg'], 'imagegen-mcp':['/blog/hoi4-imagegen/cover.jpg'],
+      'agent-tools-mcp':['/blog/hoi4-agent-tools/loop-check.jpg'], 'kit-reference':[T + 'modding-kit.png'], 'chaosx-bot':[T + 'chaosx.png'], 'engine-accelerator':[T + 'accelerator.png']
+    }
   }
 };
 
@@ -65,9 +72,9 @@ function tilePicture(art, src) {
   const img = art.img(art.small(src), '');
   return whole(src) || Math.abs(w / h / (16 / 9) - 1) > 0.08 ? marked(img) : img;
 }
-function tile(art, {href, picture, title, meta, text, links}) {
+function tile(art, {href, picture, title, meta, text, links, key}) {
   return `<section class="wtile">
-    <a class="wpic${picture ? '' : ' plain'}" href="${href}" tabindex="-1" aria-hidden="true">${picture ? tilePicture(art, picture) : `<span>${esc(title)}</span>`}</a>
+    <a class="wpic${picture ? '' : ' plain'}" href="${href}" tabindex="-1" aria-hidden="true">${picture ? tilePicture(art, picture) : sign(key)}</a>
     <div class="wtbody"><h3><a href="${href}">${esc(title)}</a>${meta ? `<span>${meta}</span>` : ''}</h3><p>${esc(text)}</p>
     ${links.length ? `<ul>${list(links, e => `<li><a href="${e.url}">${esc(e.title)}</a></li>`)}</ul>` : ''}</div>
   </section>`;
@@ -84,7 +91,7 @@ export function portal(mod, art, atlas, updates) {
     if (!entries.length && !chosen.length) return '';
     return tile(art, {href:topics[0]?.url || chosen[0].url, picture:best([...chosen, ...entries], wishes), title, meta:entries.length ? n(entries.length) : '', text, links:chosen});
   });
-  if (!p.tiles.length) tiles = mod.topics.map(t => tile(art, {href:t.url, picture:best(t.entries), title:t.title, meta:n(t.entries.length), text:t.entries[0].summary, links:t.entries.slice(0, 4)}));
+  if (!p.tiles.length) tiles = mod.topics.map(t => tile(art, {href:t.url, picture:p.pictures[t.key]?.find(s => art.has(s)), title:t.title, meta:n(t.entries.length), key:t.key, text:t.entries[0].summary, links:t.entries.slice(0, 4)}));
   const banner = p.wide.find(s => art.has(s));
   const world = atlas?.[mod.key];
   return `<header class="whero${mod.key === 'zin' ? '' : ' contain'}">${art.img(banner, '', false)}
@@ -97,31 +104,37 @@ export function portal(mod, art, atlas, updates) {
 
 export function start(books, art, updates) {
   const pictures = {zin:P + 'door.webp', 'chaos-redux':books.find(b => b.key === 'chaos-redux')?.card?.image || C + 'cover.png', tools:T + 'cover.png'};
-  const featured = [['zin', 'hero-golden-king'], ['zin', 'boss-roka'], ['zin', 'lore-aen'], ['chaos-redux', 'zombie-outbreak'], ['chaos-redux', 'soviet-collapse'], ['tools', 'modding-workflow']]
-    .map(([m, s]) => books.find(b => b.key === m)?.entries.find(e => e.slug === s)).filter(Boolean);
+  // Each selected article with a 16:9 picture of exactly its subject.
+  const featured = [['zin', 'magic', P + 'magic.webp'], ['zin', 'heroes', P + 'heroes.webp'], ['zin', 'sieges', P + 'towers.webp'],
+    ['chaos-redux', 'super-events', C + 'super_event_announcement.jpg'], ['chaos-redux', 'scenarios', C + 'scenario_launch.jpg'], ['tools', 'setup', T + 'setup.png']]
+    .map(([m, s, picture]) => [books.find(b => b.key === m)?.entries.find(e => e.slug === s), picture]).filter(([e]) => e);
   return `<div class="doors">${list(books, m => `<section class="door ${m.key}">
       <a class="dpic" href="${m.url}" tabindex="-1" aria-hidden="true">${art.img(pictures[m.key] || m.image, '', false)}</a>
       <div><h2><a href="${m.url}">${art.img(m.image, '', false)}${esc(m.name)}</a></h2><p>${esc(m.text)}</p>
       <ul>${list([...m.topics].sort((x, y) => y.entries.length - x.entries.length).slice(0, 6), t => `<li><a href="${t.url}">${esc(t.title)}<span>${t.entries.length}</span></a></li>`)}</ul>
       <p class="dgo"><a href="${m.url}">Enter ${arrow}</a><a href="${m.url}/all-articles">All ${n(m.entries.length)} articles</a></p></div>
     </section>`)}</div>
-    <section class="wsection"><h2>Selected articles</h2><div class="cards">${list(featured, e => card(art, e, e.mod.name))}</div></section>
+    <section class="wsection"><h2>Selected articles</h2><div class="cards featured">${list(featured, ([e, picture]) => card(art, e, e.mod.name, art.has(picture) ? picture : undefined))}</div></section>
     ${updates}`;
 }
 
-export const card = (art, e, note = '') => {
-  const src = e.image && wide(art, e.image) ? art.small(e.image) : e.icon;
+export const card = (art, e, note = '', picture) => {
+  const src = picture ? art.small(picture) : e.image && wide(art, e.image) ? art.small(e.image) : e.icon;
   return `<a class="wcard${/\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? marked(art.img(src, '')) : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.title)}</strong><em>${esc(e.summary)}</em></span></a>`;
 };
 
 export function topicPage(mod, topic, art) {
   const groups = topic.groups;
+  // Countries with flags read as a compact register, not as 579 boxes of text.
+  const flags = entries => entries.filter(e => e.image && !wide(art, e.image)).length * 2 >= entries.length;
   const section = g => {
     const pictured = g.entries.filter(e => e.image && wide(art, e.image));
     // A list with few pictures reads better as text than as a row with holes in it.
     const asCards = pictured.length * 2 >= g.entries.length;
     const body = asCards
       ? `<div class="cards">${list(g.entries, e => card(art, e))}</div>`
+      : flags(g.entries)
+      ? `<ul class="flaglist">${list(g.entries, e => `<li><a href="${e.url}">${e.image ? art.img(e.image, '') : ''}<span>${esc(e.title)}</span></a></li>`)}</ul>`
       : `<ul class="textlist">${list(g.entries, e => `<li><a href="${e.url}">${e.icon ? art.img(e.icon, '') : ''}<strong>${esc(e.title)}</strong><span>${esc(e.summary)}</span></a></li>`)}</ul>`;
     return g.name ? `<section class="lgroup" id="g-${g.key}"><h2>${esc(g.name)}<span>${g.entries.length}</span></h2>${body}</section>` : body;
   };

@@ -89,6 +89,18 @@
 .wcard > span { display: grid; gap: 4px; padding: var(--space-3); }
 .wcard small { color: var(--color-violet); text-transform: uppercase; letter-spacing: .1em; font-size: var(--fs-xs); }
 .wcard em { font-style: normal; font-size: var(--fs-sm); color: var(--color-muted-strong); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cards.featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.featured .wcard img { aspect-ratio: 16 / 9; }
+.featured .wcard { content-visibility: visible; }
+@media (max-width: 760px) { .cards.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .cards.featured { grid-template-columns: minmax(0, 1fr); } }
+.flaglist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); gap: 0 var(--space-3); list-style: none; padding: 0; margin: var(--space-3) 0 0; }
+.flaglist a { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; padding-block: 4px; border-bottom: 1px solid var(--color-line); text-decoration: none; font-size: var(--fs-card); color: var(--color-text); }
+.flaglist a:hover { color: var(--color-link); }
+.flaglist img { width: 41px; height: 26px; flex: none; }
+.iflag { margin: 0; padding: var(--space-3) var(--space-2) var(--space-2); text-align: center; }
+.iflag img { display: block; margin-inline: auto; }
+.wpic.plain .sign { width: 34%; height: 60%; fill: none; stroke: var(--color-violet); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }
 .textlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: var(--space-2); list-style: none; padding: 0; margin: 0; }
 .textlist li { display: grid; }
 .textlist a { display: grid; align-content: start; gap: 4px; border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-3); text-decoration: none; color: var(--color-text); background: var(--card-bg); }
@@ -189,6 +201,17 @@
   .ixbar { top: 56px; }
 }
 
+.wletters { display: flex; flex-wrap: wrap; gap: 2px; margin-top: var(--space-2) !important; }
+.wletters a { min-width: 22px; padding: 2px 3px; border-radius: 5px; text-align: center; font-size: var(--fs-xs); }
+.wletters a:hover { background: var(--color-surface-hover); }
+.wfind input { width: 100%; min-height: 40px; padding-inline: 10px; margin: 4px 0; font: inherit; font-size: 14px; color: var(--color-text); background: var(--color-canvas); border: 1px solid var(--color-line-strong); border-radius: var(--radius-md); }
+.wfound { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 1.35; }
+.wfound a { display: block; padding: 6px; border-radius: 6px; }
+.wfound a:hover { background: var(--color-surface-hover); }
+.wfound .wnote { padding: 6px; color: var(--color-muted-strong); font-size: var(--fs-sm); }
+.wtree[hidden], .wfound[hidden] { display: none; }
+@media (max-width: 1100px) { .wletters a { min-width: 34px; padding-block: 8px; font-size: var(--fs-card); } }
+
 /* The column stands the full height of the window and scrolls by itself. */
 .wtree .sign { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--color-violet); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; align-self: center; }
 .wtree .ttopic b { flex: 1; font-weight: inherit; }
@@ -200,3 +223,11 @@
 /* The header keeps the line of the wiki below it. */
 body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { width: min(1540px, 100% - var(--wrap-gutter)); }
 .wiki .wpic img[data-whole], .wiki .wcard img[data-whole] { object-fit: contain !important; }
+
+/* The round chat button stays off the text: in the right margin on wide screens, in the header on narrow ones. */
+@media (min-width: 1101px) { .wiki .wrap, .wiki .wframe { width: min(1540px, 100% - 160px); } }
+@media (max-width: 1100px) {
+  body:has(main.wiki) .cx-root { top: 9px; bottom: auto; right: 72px; }
+  body:has(main.wiki) .cx-launch { width: 44px; height: 44px; transform: none !important; }
+  body:has(main.wiki) .cx-panel { position: fixed; top: 62px; bottom: auto; right: 12px; width: min(380px, calc(100vw - 24px)); height: min(560px, calc(100vh - 80px)); }
+}
