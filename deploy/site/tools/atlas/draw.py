@@ -7,7 +7,7 @@ load = lambda n: json.load(open(os.path.join(HERE, n), encoding='utf-8'))
 D, M = load('data.json'), load('map.json')
 W, H = D['w'], D['h']
 PAPER, LAND, INK, WATER, DEEP = (236, 224, 196), (238, 227, 199), (64, 48, 34), (176, 196, 190), (138, 166, 170)
-SEAINK, RIVER, ROAD = (44, 74, 92), (62, 100, 122), (140, 62, 40)
+SEAINK, RIVER, ROAD = (44, 74, 92), (76, 116, 134), (140, 62, 40)
 PIGMENT = [(168, 74, 56), (196, 138, 44), (108, 130, 62), (62, 120, 118), (84, 98, 148), (138, 82, 128), (150, 108, 70)]
 FONT = {n: os.path.join(HERE, 'fonts', n + '.ttf') for n in ('name', 'text')}
 fonts = {}
@@ -73,12 +73,16 @@ class Sheet:
         for r in D['rivers']:
             pts = [(q[0], q[1]) for q in r]
             if not s.seen(bbox(pts)): continue
-            sm = chaikin(pts, 2, False); n = len(sm)
-            for i, (a, c) in enumerate(zip(s.P(sm), s.P(sm)[1:])):
-                wid = r[min(len(r) - 1, int(i * len(r) / n))][2] * min(k / ss, 3.6) * .95 * ss
-                wid = max(ss * 1.1, wid)
-                d.line([a, c], fill=RIVER, width=int(round(wid)))
-                if wid > 3: d.ellipse([c[0] - wid / 2, c[1] - wid / 2, c[0] + wid / 2, c[1] + wid / 2], fill=RIVER)
+            sm = s.P(chaikin(pts, 2, False)); n = len(sm)
+            left, right = [], []
+            for i, c in enumerate(sm):
+                t = i / max(n - 1, 1) * (len(r) - 1); a = int(t); b = min(a + 1, len(r) - 1)
+                half = (r[a][2] + (r[b][2] - r[a][2]) * (t - a)) * min(k / ss, 3.2) * .5 * ss
+                p, q = sm[max(i - 1, 0)], sm[min(i + 1, n - 1)]
+                dx, dy = q[0] - p[0], q[1] - p[1]; L = math.hypot(dx, dy) or 1
+                left.append((c[0] - dy / L * half, c[1] + dx / L * half)); right.append((c[0] + dy / L * half, c[1] - dx / L * half))
+            d.line(sm, fill=(104, 140, 150), width=1, joint='curve')
+            d.polygon(left + right[::-1], fill=RIVER)
         s.signs(d)
 
     def signs(s, d):
@@ -185,26 +189,27 @@ class Sheet:
                     t += step; run += step
                     if run >= dash - .01: run, on = 0, not on
 
-    def names(s, level, unit):
-        """unit: picture pixels per screen pixel of the level"""
-        ss = s.ss; K = M['k'][level]
+    def names(s, labels, level, unit=1.0, grow=1.0):
+        """unit: picture pixels per screen pixel of the level, grow: the type factor of the layout"""
+        ss = s.ss
         def vis(l): return l['z'] <= level <= l['m'] and s.seen((l['x'], l['y'], l['x'], l['y']))
         d = ImageDraw.Draw(s.im)
-        for l in M['labels']:
+        for l in labels:
             if not vis(l) or not l.get('sign'): continue
-            X, Y = s.P([(l['x'], l['y'])])[0]; u = unit * ss
+            X, Y = s.P([(l['x'], l['y'])])[0]; u = unit * ss * grow
             def dot(r, **kw): d.ellipse([X - r * u, Y - r * u, X + r * u, Y + r * u], **kw)
             if l['k'] in ('capital', 'seat'): dot(5, fill=(246, 238, 214), outline=INK, width=int(1.4 * u)); dot(2.2, fill=(150, 48, 34))
             elif l['k'] == 'famous':
                 d.polygon([(X, Y - 6 * u), (X + 6 * u, Y), (X, Y + 6 * u), (X - 6 * u, Y)], fill=(150, 48, 34), outline=INK)
             elif l['k'] == 'city': dot(3.4, fill=(246, 238, 214), outline=INK, width=int(1.3 * u)); dot(1, fill=INK)
             else: dot(2.4, fill=INK)
-        for l in M['labels']:
+        for l in labels:
             if not vis(l): continue
             fn, size, track, _ = M['style'][l['k']]
-            f = font(fn, int(size * unit * ss))
-            colour = SEAINK if l['k'] == 'sea' else (110, 46, 34) if l['k'] in ('realm', 'great', 'famous') else (92, 74, 56) if l['k'] in ('land', 'area') else INK
-            halo = None if l['k'] == 'sea' else (240, 231, 208)
+            f = font(fn, int(round(size * grow) * unit * ss))
+            colour = SEAINK if l['k'] == 'sea' else (110, 46, 34) if l['k'] in ('realm', 'great', 'famous') else (112, 88, 66) if soft else (92, 74, 56) if l['k'] == 'area' else INK
+            soft = l['k'] in ('land', 'wall')
+            halo = None if l['k'] == 'sea' or soft else (240, 231, 208)
             sw = 0 if halo is None else max(1, int((1.6 if l['k'] != 'land' else 1) * unit * ss))
             X, Y = s.P([(l['x'], l['y'])])[0]
             if 'dx' in l:
@@ -225,13 +230,17 @@ class Sheet:
                 rot = -math.degrees(l['a'] + slope)
                 pos = (int(X + ca * t - sa * lift - side / 2), int(Y + sa * t + ca * lift - side / 2))
                 if halo: s.im.paste(halo, pos, e.rotate(rot, Image.BICUBIC))
-                s.im.paste(colour, pos, g.rotate(rot, Image.BICUBIC))
+                ink = g.rotate(rot, Image.BICUBIC)
+                if soft:
+                    s.im.paste((244, 236, 214), pos, e.filter(ImageFilter.GaussianBlur(ss * 1.5)).rotate(rot, Image.BICUBIC).point(lambda v: v // 4))
+                    ink = ink.point(lambda v: v * 62 // 100)
+                s.im.paste(colour, pos, ink)
             d = ImageDraw.Draw(s.im)
 
 def view(x0, y0, w, h, k, level, unit=1.0, layers=True):
     s = Sheet(x0, y0, w, h, k)
     s.terrain()
-    if layers: s.realms(); s.roads(level); s.names(level, unit)
+    if layers: s.realms(); s.roads(level); s.names(M['labels'], level, unit)
     return s.finish()
 
 def furniture(im, u):
@@ -293,7 +302,7 @@ if __name__ == '__main__':
         for tx in range(8):
             for ty in range(4):
                 s = Sheet((tx * 1024 - 96) / 3.2, (ty * 1024 - 96) / 3.2, 1216, 1216, 3.2)
-                s.terrain(); s.realms(); s.roads(1); s.names(1, 1.6)
+                s.terrain(); s.realms(); s.roads(1); s.names(M['poster'], 0, 1.0, M['grow'])
                 full.paste(s.finish().crop((96, 96, 1120, 1120)), (tx * 1024, ty * 1024))
         full = furniture(full, 3.6)
         save(full, OUT + '/aoaz.webp', 84)

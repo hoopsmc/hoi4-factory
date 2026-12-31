@@ -1,7 +1,11 @@
-"""Lays out every name and sign once for all zoom levels and links names to the public wiki: data.json + wiki entries -> map.json.
-A name keeps its screen size at every zoom, so one that is free at the level it first appears stays free further in."""
+"""Lays out every name and sign and links names to the public wiki: data.json + wiki entries -> map.json.
+Two layouts from one rule set: the four zoom levels of the atlas and the still poster. A name keeps its screen size
+at every zoom, so one that is free at the level it first appears stays free further in. Names never touch each
+other, and realm, place and water names never lie on a border or a coast while there is room for them elsewhere."""
 import os, re, json, glob, math, collections
-from PIL import ImageFont
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+from scipy import ndimage as ndi
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
 entries = {}
@@ -13,26 +17,65 @@ titles = {}
 for s, e in entries.items():
     for n in [e['title'], *e.get('aliases', [])]:
         for k in (n, n.replace('The ', ''), n.split(',')[0], n.split(' and ')[0]): titles.setdefault(k.lower(), s)
-K = [1.0, 2.0, 4.0, 8.0]   # screen pixels per map unit at the four levels
 FONT = {n: os.path.join(HERE, 'fonts', n + '.ttf') for n in ('name', 'text')}
 cache = {}
 def width(font, size, text, track):
-    f = cache.get((font, size)) or cache.setdefault((font, size), ImageFont.truetype(FONT[font], size))
+    f = cache.get((font, size)) or cache.setdefault((font, size), ImageFont.truetype(FONT[font], int(size)))
     return f.getlength(text) + track * size * max(len(text) - 1, 0)
 # kind: font, size, tracking, capitals
-STYLE = dict(land=('name', 19, .42, 1), sea=('text', 17, .22, 0), wall=('name', 14, .2, 1), realm=('name', 13, .16, 1),
-             seat=('name', 21, .03, 0), great=('name', 19, .3, 1), capital=('name', 14, .02, 0), city=('text', 13, 0, 0), town=('text', 12, 0, 0), area=('text', 12, .08, 0), famous=('name', 14, .04, 0))
+STYLE = dict(land=('name', 19, .8, 1), sea=('text', 17, .22, 0), wall=('name', 13, .55, 1), realm=('name', 13, .16, 1),
+             seat=('name', 21, .03, 0), great=('name', 18, .24, 1), capital=('name', 14, .02, 0), city=('text', 13, 0, 0), town=('text', 12, 0, 0), area=('text', 12, .08, 0), famous=('name', 14, .04, 0))
 FAMOUS = ['Parim', 'Golden Court', "Volgan's Vez", 'Bloody Forest', 'Tornado Isles', 'Gala', 'Selen', 'Great Lake', 'Castle of Yeldenne', 'Dragon Mountain', 'Field of Dardan']
-boxes = [[] for _ in K]
-def free(lv, bs, pad=2):
-    return all(not (b[0] < o[2] + pad and b[2] > o[0] - pad and b[1] < o[3] + pad and b[3] > o[1] - pad) for b in bs for o in boxes[lv])
-def area_boxes(x, y, ang, w, size, k):
-    """a slanted word as a row of small boxes"""
-    n = max(1, int(w / size))
-    return [(x * k + math.cos(ang) * t - size * .55, y * k + math.sin(ang) * t - size * .55,
-             x * k + math.cos(ang) * t + size * .55, y * k + math.sin(ang) * t + size * .55)
-            for t in (-w / 2 + (i + .5) * w / n for i in range(n))]
-labels, dots = [], []
+
+class Grid:
+    """things by the cells they cover, so that a test only looks at its neighbours"""
+    def __init__(s, c): s.c, s.g = c, collections.defaultdict(list)
+    def cells(s, b):
+        for i in range(int(b[0] // s.c), int(b[2] // s.c) + 1):
+            for j in range(int(b[1] // s.c), int(b[3] // s.c) + 1): yield i, j
+    def add(s, b):
+        for c in s.cells(b): s.g[c].append(b)
+    def hit(s, b, pad):
+        return any(b[0] < o[2] + pad and b[2] > o[0] - pad and b[1] < o[3] + pad and b[3] > o[1] - pad
+                   for c in s.cells((b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad)) for o in s.g.get(c, ()))
+
+lines = Grid(6)          # every border and coast as points one map unit apart
+for ring in [p for _, p in D['coast']] + [p for r in D['realms'] for _, p in r['rings']]:
+    for (ax, ay), (bx, by) in zip(ring, ring[1:] + ring[:1]):
+        for i in range(max(1, int(math.hypot(bx - ax, by - ay)))):
+            t = i / max(1, int(math.hypot(bx - ax, by - ay)))
+            x, y = ax + (bx - ax) * t, ay + (by - ay) * t
+            lines.add((x, y, x, y))
+def on_line(bs, k, cut):
+    """does a box (screen pixels at k) cover a border; cut shrinks the box to the letters themselves"""
+    for b in bs:
+        w, h = b[2] - b[0], b[3] - b[1]
+        q = ((b[0] + w * cut) / k, (b[1] + h * cut) / k, (b[2] - w * cut) / k, (b[3] - h * cut) / k)
+        for c in lines.cells(q):
+            for p in lines.g.get(c, ()):
+                if q[0] <= p[0] <= q[2] and q[1] <= p[1] <= q[3]: return True
+    return False
+
+def inside(rings, centre, step):
+    """points well inside a shape, the roomiest and most central first"""
+    pts = [q for _, p in rings for q in p]
+    if not pts: return []
+    x0, y0 = int(min(p[0] for p in pts)) - 2, int(min(p[1] for p in pts)) - 2
+    w, h = int(max(p[0] for p in pts)) - x0 + 4, int(max(p[1] for p in pts)) - y0 + 4
+    im = Image.new('L', (w, h), 0); d = ImageDraw.Draw(im)
+    for e, p in rings: d.polygon([(x - x0, y - y0) for x, y in p], fill=1 if e else 0)
+    dist = ndi.distance_transform_edt(np.asarray(im))
+    ys, xs = np.mgrid[0:h:step, 0:w:step]; ys, xs = ys.ravel(), xs.ravel()
+    ok = dist[ys, xs] > 2; ys, xs = ys[ok], xs[ok]
+    far = np.hypot(xs + x0 - centre[0], ys + y0 - centre[1])
+    score = np.minimum(dist[ys, xs], 14) * 3 - far * .25
+    return [(int(xs[i] + x0), int(ys[i] + y0)) for i in np.argsort(-score)]
+
+realm_by = {r['key']: r for r in D['realms']}
+realm_rings = {r['key']: r['rings'] for r in D['realms']}
+region_rings = {}
+for r in D['realms']: region_rings.setdefault(r['region'], []).extend(r['rings'])
+
 def card(name, sentence='', slug=None):
     slug = slug or titles.get(name.lower())
     e = entries.get(slug)
@@ -40,81 +83,129 @@ def card(name, sentence='', slug=None):
     c = dict(u='/wiki/zin/' + slug, s=sentence or e['summary'])
     if e.get('image'): c['i'] = e['image']
     return c
-def area(kind, name, at, first, last, extra):
-    font, size, track, caps = STYLE[kind]
-    text = name.upper() if caps else name
-    x, y, ang, span = at[:4]
-    for lv in range(first, last + 1):
-        w = width(font, size, text, track)
-        for dy in (0, -1.4, 1.4, -2.8, 2.8):
-            yy = y + dy * size / K[lv]
-            bs = area_boxes(x, yy, ang, w, size, K[lv])
-            if free(lv, bs):
-                for up in range(lv, last + 1): boxes[up] += area_boxes(x, yy, ang, w, size, K[up])
-                labels.append(dict(t=text, n=name, k=kind, x=round(x, 1), y=round(yy, 1), a=ang, bend=round(.05 if kind == 'sea' else .03, 2), z=lv, m=last, **extra))
-                return True
-    labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=ang, z=9, m=9, **extra))
-    return False
-def point(kind, name, x, y, first, sign, extra):
-    font, size, track, caps = STYLE[kind]
-    r = dict(seat=6, capital=5, city=3.5, town=2.5, famous=4.5, area=0)[kind]
-    for lv in range(first, 4):
-        k = K[lv]; X, Y = x * k, y * k
-        w, h = width(font, size, name, track), size
-        dot = (X - r, Y - r, X + r, Y + r)
-        spots = dict(r=(X + r + 3, Y - h * .62), l=(X - r - 3 - w, Y - h * .62), t=(X - w / 2, Y - r - h - 2), b=(X - w / 2, Y + r + 1),
-                     rt=(X + r, Y - r - h), rb=(X + r, Y + r - 2), lt=(X - r - w, Y - r - h), lb=(X - r - w, Y + r - 2)) if sign else dict(c=(X - w / 2, Y - h / 2))
-        for side, (bx, by) in spots.items():
-            b = (bx, by, bx + w, by + h * 1.15)
-            if free(lv, [b] + ([dot] if sign else []), 1):
-                for up in range(lv, 4):
-                    f = K[up] / k
-                    if sign: boxes[up].append((X * f - r, Y * f - r, X * f + r, Y * f + r))
-                    ox, oy = bx - X, by - Y
-                    boxes[up].append((X * f + ox, Y * f + oy, X * f + ox + w, Y * f + oy + h * 1.15))
-                labels.append(dict(t=name, n=name, k=kind, x=x, y=y, z=lv, m=3, dx=round(bx - X, 1), dy=round(by - Y, 1), sign=sign, **extra))
-                return True
-    labels.append(dict(t=name, n=name, k=kind, x=x, y=y, z=9, m=9, sign=sign, **extra))
-    return False
 
-realm_by = {r['key']: r for r in D['realms']}
-pretty = lambda s: s.replace('_', ' ')
-def rank(p): return (p['name'] in FAMOUS, p.get('cap', False), p['v'])
-for r in D['regions']:
-    area('land', r['name'], r['at'], 0, 1, card(r['name'], 'One of the lands of Aoaz.'))
-for s in sorted(D['seas'], key=lambda s: -s['at'][4]):
-    area('sea', s['name'], s['at'], 0 if s['at'][4] > 9000 or s['name'] == 'Great Lake' else 1, 3, card(s['name'], 'A water of Aoaz.'))
-if D['wall']: area('wall', D['wall']['name'], D['wall']['at'], 0, 3, card('Great Wall of Aenor', slug='lore-great-wall'))
-places = sorted(D['places'], key=rank, reverse=True)
-seen = {l['n'] for l in labels}
-def place(p, first):
-    if p['name'] in seen: return
-    seen.add(p['name'])
-    x, y = p['at']; rl = realm_by.get(p.get('realm')); of = rl and rl['name']
-    if p.get('land'):
-        kind, sign, s = ('famous' if p['name'] in FAMOUS else 'area'), False, 'A land' + (f' of {of}.' if of else ' of Aoaz.')
-        if kind == 'famous': kind = 'area'
-    else:
-        kind = 'capital' if p.get('cap') else 'famous' if p['name'] in FAMOUS else 'city' if p['v'] >= 8 else 'town'
-        sign, s = True, (f'The capital of {of}.' if p.get('cap') and of else f'A {"city" if p["v"] >= 8 else "town"}' + (f' in {of}.' if of else ' of Aoaz.'))
-    point(kind, p['name'], x, y, first, sign, card(p['name'], '' if p['name'].lower() in titles else s))
-for p in places:
-    if p['name'] == 'Parim': seen.add('Parim'); point('seat', 'Parim', *p['at'], 0, True, card('Parim'))
-for r in sorted(D['realms'], key=lambda r: -r['at'][4]):
-    if not r['name']: continue
-    slug = 'realm-' + r['key'].replace('_', '-')
-    w = width('name', 13, r['name'].upper(), .16)
-    first = next((i for i in (1, 2, 3) if w < r['at'][3] * K[i] * 1.25), 3)
-    area('great' if r['at'][4] > 14000 else 'realm', r['name'], r['at'], first, 3, card(r['name'], slug=slug if slug in entries else None))
-for p in places:
-    if p['name'] in FAMOUS: place(p, 0 if p['name'] in ('Golden Court', 'Gala') else 1)
-for p in places:
-    if p.get('cap'): place(p, 1 if p['v'] >= 20 else 2)
-for p in places:
-    place(p, 1 if p['v'] >= 30 else 2 if p['v'] >= 8 else 3)
-roads = [r for r in D['roads']]
-M = dict(w=D['w'], h=D['h'], labels=labels, style=STYLE, k=K,
-         realms=[dict(c=r['c'], p=r['people'], key=r['key'], rings=r['rings']) for r in D['realms']], roads=roads)
-json.dump(M, open(os.path.join(HERE, 'map.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
-c = collections.Counter((l['k'], l['z']) for l in labels); print(sorted(c.items()))
-for n in FAMOUS: print(n, [(l['k'], l['z']) for l in labels if l['n'] == n], end='; ')
+def lay(K, grow=1.0, poster=False):
+    """K: screen pixels per map unit at each level; grow: factor on every type size"""
+    N = len(K); top = N - 1
+    taken = [Grid(64) for _ in K]
+    labels = []
+    lv_of = lambda v: 0 if poster else v
+    def free(lv, bs, pad): return not any(taken[lv].hit(b, pad) for b in bs)
+    def take(lv, bs_at):
+        for up in range(lv, N):
+            for b in bs_at(K[up]): taken[up].add(b)
+    def style(kind):
+        font, size, track, caps = STYLE[kind]
+        return font, round(size * grow), track, caps
+    def area(kind, name, spots, angles, first, last, extra, strict=True, pad=3):
+        font, size, track, caps = style(kind)
+        text = name.upper() if caps else name
+        bend = .05 if kind == 'sea' else .03
+        w = width(font, size, text, track)
+        n = max(2, int(w / (size * .7)))
+        def boxes(x, y, a, k):
+            out = []
+            for i in range(n):
+                t = -w / 2 + (i + .5) * w / n; u = t / (w / 2); lift = -bend * w * (1 - u * u)
+                cx, cy = x * k + math.cos(a) * t - math.sin(a) * lift, y * k + math.sin(a) * t + math.cos(a) * lift
+                r = max(w / n / 2, size * .42)
+                out.append((cx - r, cy - size * .45, cx + r, cy + size * .45))
+            return out
+        for lv in range(first, last + 1):
+            for x, y in spots:
+                for a in angles:
+                    bs = boxes(x, y, a, K[lv])
+                    if free(lv, bs, pad) and not (strict and on_line(bs, K[lv], .12)):
+                        take(lv, lambda k: boxes(x, y, a, k))
+                        labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=round(a, 2), bend=bend, z=lv, m=last, **extra))
+                        return True
+        return False
+    def point(kind, name, x, y, first, sign, extra, cross=True):
+        font, size, track, caps = style(kind)
+        r = dict(seat=6, capital=5, city=3.5, town=2.5, famous=4.5, area=0)[kind] * grow
+        w, h = width(font, size, name, track), size
+        for lv in range(first, N):
+            k = K[lv]; X, Y = x * k, y * k
+            spots = [(r + 3, -h * .62), (-r - 3 - w, -h * .62), (-w / 2, -r - h - 2), (-w / 2, r + 1),
+                     (r, -r - h), (r, r - 2), (-r - w, -r - h), (-r - w, r - 2)] if sign else \
+                    [(-w / 2, -h / 2), (-w / 2, -h * 1.9), (-w / 2, h * .9), (-w * .9, -h / 2), (-w * .1, -h / 2)]
+            for strict in (True, False):
+                if not strict and (lv < top or not cross): break
+                for ox, oy in spots:
+                    b = (X + ox, Y + oy + h * .08, X + ox + w, Y + oy + h * 1.08)
+                    if free(lv, [b], 2) and not (strict and on_line([b], k, .1)):
+                        take(lv, lambda kk: [(x * kk + ox, y * kk + oy + h * .08, x * kk + ox + w, y * kk + oy + h * 1.08)])
+                        labels.append(dict(t=name, n=name, k=kind, x=x, y=y, z=lv, m=top, dx=round(ox, 1), dy=round(oy, 1), sign=sign, **extra))
+                        return True
+        return False
+    pretty = lambda n: n.lower().replace(' ', '_')
+    places = sorted(D['places'], key=lambda p: (p['name'] in FAMOUS, p.get('cap', False), p['v']), reverse=True)
+    def first_of(p):
+        n = p['name']
+        if n == 'Parim': return 0
+        if n in FAMOUS: return lv_of(0 if n in ('Golden Court', 'Gala') else 1)
+        if p.get('cap'): return lv_of(1 if p['v'] >= 20 else 2)
+        return lv_of(1 if p['v'] >= 30 else 2 if p['v'] >= 8 else 3)
+    # the marks of the greater places are reserved first, so that no name is set on top of one
+    for p in places:
+        if not p.get('land') and (p.get('cap') or p['name'] in FAMOUS):
+            x, y = p['at']; r = 4 * grow
+            take(first_of(p), lambda k: [(x * k - r, y * k - r, x * k + r, y * k + r)])
+    for reg in D['regions']:
+        spots = inside(region_rings.get(pretty(reg['name']), []), reg['at'], 14) if pretty(reg['name']) in region_rings else []
+        area('land', reg['name'], spots[:160] or [reg['at'][:2]], [reg['at'][2], 0, reg['at'][2] / 2, -.3, .3], 0, 0 if poster else 1,
+             card(reg['name'], 'One of the lands of Aoaz.'), strict=False, pad=12 * grow)
+    for s in sorted(D['seas'], key=lambda s: -s['at'][4]):
+        x, y, a = s['at'][:3]
+        spots = [(x + dx, y + dy) for dy in (0, -14, 14, -30, 30) for dx in (0, -30, 30, -60, 60)]
+        first = lv_of(0 if s['at'][4] > 9000 or s['name'] == 'Great Lake' else 1)
+        if not area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.')):
+            area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.'), strict=False)
+    if D['wall']:
+        x, y, a = D['wall']['at'][:3]
+        spots = [(int(x + math.cos(a) * t), int(y + math.sin(a) * t)) for t in (0, -40, 40, -80, 80, -120, 120)]
+        area('wall', D['wall']['name'], spots, [a], 0, top, card('Great Wall of Aenor', slug='lore-great-wall'), strict=False, pad=6)
+    seen = {l['n'] for l in labels}
+    def place(p, first):
+        if p['name'] in seen: return
+        x, y = p['at']; rl = realm_by.get(p.get('realm')); of = rl and rl['name']
+        if p.get('land'):
+            kind, sign, s = 'area', False, 'A land' + (f' of {of}.' if of else ' of Aoaz.')
+        else:
+            kind = 'seat' if p['name'] == 'Parim' else 'capital' if p.get('cap') else 'famous' if p['name'] in FAMOUS else 'city' if p['v'] >= 8 else 'town'
+            sign, s = True, (f'The capital of {of}.' if p.get('cap') and of else f'A {"city" if p["v"] >= 8 else "town"}' + (f' in {of}.' if of else ' of Aoaz.'))
+        if point(kind, p['name'], x, y, first, sign, card(p['name'], '' if p['name'].lower() in titles else s),
+                 cross=not poster or kind in ('seat', 'capital', 'famous')): seen.add(p['name'])
+    for p in places:
+        if p['name'] in FAMOUS: place(p, first_of(p))
+    left = []
+    for r in sorted(D['realms'], key=lambda r: -r['at'][4]):
+        if not r['name']: continue
+        slug = 'realm-' + r['key'].replace('_', '-')
+        kind = 'great' if r['at'][4] > 14000 else 'realm'
+        font, size, track, _ = style(kind)
+        w = width(font, size, r['name'].upper(), track)
+        first = lv_of(next((i for i in (1, 2, 3) if i < N and w < r['at'][3] * K[i] * 1.2), 3))
+        spots = inside(r['rings'], r['at'], 3)[:60] or [r['at'][:2]]
+        angles = [r['at'][2], 0, r['at'][2] / 2, -.45, .45]
+        c = card(r['name'], slug=slug if slug in entries else None)
+        if not area(kind, r['name'], spots, angles, first, top, c):
+            # a narrow land: its name may then lie over its own border, but still over no other name
+            if not area(kind, r['name'], spots[:20], angles, top, top, c, strict=False, pad=2): left.append(r['name'])
+    for p in places:
+        if p.get('cap'): place(p, first_of(p))
+    for p in places: place(p, first_of(p))
+    return labels, left
+
+K = [1.0, 2.0, 4.0, 8.0]   # screen pixels per map unit at the four levels of the atlas
+POSTER_K, POSTER_GROW = 3.2, 1.3
+if __name__ == '__main__':
+    labels, left = lay(K)
+    poster, pleft = lay([POSTER_K], POSTER_GROW, True)
+    realms = [dict(n=r['name'], c=r['c'], p=r['people'], g=r['region'], key=r['key'], rings=r['rings']) for r in D['realms']]
+    M = dict(w=D['w'], h=D['h'], labels=labels, poster=poster, style=STYLE, k=K, grow=POSTER_GROW, realms=realms, roads=D['roads'])
+    json.dump(M, open(os.path.join(HERE, 'map.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
+    for name, ls, lf in (('atlas', labels, left), ('poster', poster, pleft)):
+        c = collections.Counter(l['k'] for l in ls)
+        print(name, len(ls), dict(sorted(c.items())), 'realms without room:', lf)
+    print({n: [(l['k'], l['z']) for l in labels if l['n'] == n] for n in FAMOUS})

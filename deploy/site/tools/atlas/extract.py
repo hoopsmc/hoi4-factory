@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
+from relief import mountains
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
 ENTRIES = os.path.join(HERE, '../../wiki/entries/zin')
@@ -110,14 +111,29 @@ for start in sorted(cells):
             up[p] = up.get(p, 0) + up[c]
             if p not in best or up[c] > up[best[p]]: best[p] = c
     heads = [c for c in order if par[c] is None or best.get(par[c]) != c]
+    # does the river reach water at all, and where
+    my, mx = mouth[0] // 2, mouth[1] // 2
+    y0, x0 = max(my - 6, 0), max(mx - 6, 0)
+    wy, wx = np.nonzero(sea_full[y0:my + 7, x0:mx + 7])
+    near = None
+    if len(wy) and near_sea(mouth):
+        k = int(np.argmin((wy + y0 - mouth[0] / 2) ** 2 + (wx + x0 - mouth[1] / 2) ** 2))
+        near = (float(wx[k] + x0), float(wy[k] + y0))
     for h in heads:
         path = [par[h]] if par[h] else []
         c = h
         while c: path.append(c); c = best.get(c)
         if len(path) < 8: continue
         keep = path[::5] + ([path[-1]] if (len(path) - 1) % 5 else [])
-        rivers.append([[round(p[1] / 2 + float(rng.normal(0, .35)), 1), round(p[0] / 2 + float(rng.normal(0, .35)), 1),
-                        round(min(3.2, .35 + math.sqrt(up[p]) * .075), 2)] for p in keep])
+        n = len(keep)
+        pts = []
+        for i, p in enumerate(keep):
+            wid = min(1.5, .22 + math.sqrt(up[p]) * .038)
+            wid *= min(1, .06 + (n - 1 - i) / max(1, .7 * (n - 1)))          # thin where it rises
+            if par[h] is None and near is None: wid *= min(1, .25 + i / max(1, .3 * n))   # and where it sinks away inland
+            pts.append([round(p[1] / 2 + float(rng.normal(0, .3)), 1), round(p[0] / 2 + float(rng.normal(0, .3)), 1), round(wid, 2)])
+        if par[h] is None and near: pts.insert(0, [near[0], near[1], pts[0][2]])
+        rivers.append(pts)
 
 print('signs')
 cold = np.zeros(NP, bool)
@@ -134,12 +150,9 @@ def scatter(mask, step, jit=.38):
     k = mask[ys, xs] & inner[ys, xs]
     return list(zip(xs[k].tolist(), ys[k].tolist()))
 blur = lambda m: ndi.gaussian_filter(m.astype(np.float32), 2.5) > .5
-hi = np.percentile(height[land], 99.3); base = np.percentile(height[land], 25)
 signs = []  # kind, x, y, size
 mount = blur(tmap == 2)
-for x, y in scatter(mount, 9):
-    t = min(1, max(0, (height[y, x] - base) / (hi - base)))
-    signs.append(['m', x, y, round(4 + 7 * t + float(rng.normal(0, .5)), 1)])
+signs += mountains(mount, height, inner, rng)
 for x, y in scatter(blur(tmap == 3) & ~mount, 9): signs.append(['h', x, y, round(3 + float(rng.random()) * 1.5, 1)])
 woods = blur((tmap == 1) | (tmap == 7) | ((trees > 0) & (trees < 16) & land)) & ~mount
 for x, y in scatter(woods, 5):
