@@ -3,7 +3,7 @@
     "slug": "spies",
     "title": "Spies and the Court of Whispers",
     "category": "Gameplay",
-    "summary": "The age of a sighting affects its value. Listeners gather reports and guards investigate intrusions.",
+    "summary": "The Court of Whispers is the ZIN office of spies and guards. Listeners gather reports and guards investigate intrusions, and the age of a sighting affects its value.",
     "aliases": [
       "Information",
       "Intelligence",
@@ -16,18 +16,18 @@
       "diplomacy",
       "raids"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/realm.webp",
     "alt": "The realm picker showing a ruler and the history of Aenor",
-    "caption": "Choose a court in the realm picker. Each ruler can have a different picture of the same journey.",
+    "caption": "The realm picker. Each ruler can have a different picture of the same journey.",
     "status": "In development",
-    "body": "The Court of Whispers has one assignment. Guard your own court or seek word of the Man from the Ice abroad. The cost of the second choice includes leaving your own court without that guard.\n\n### Can I send listeners anywhere?\n\nYou need a fresh sighting in foreign territory. Listeners go to the court controlling that place. The assignment costs 50 Authority and lasts up to 180 days. A report that the traveller was there once gives no guarantee that he remains there. The court must still be hosting him for that source to keep providing information.\n\nRecall the listeners to free the assignment. The fee stays spent. An immediate interception also costs the full price.\n\n### How fresh is the report?\n\nA border source takes fourteen days. Listeners take ten. After 30 days an established network can bring the delay down to seven. An envoy can cut it to three. A report dated today may therefore describe a crossing made days ago.\n\nThe strongest gain in knowledge and the shortest delay count. Extra sources do not repeatedly add their strength or subtract days. A second source can still be worth having if the first disappears when the company moves.\n\n### What does a guard catch?\n\nGuarding at home is free and lasts until recalled. When a guard catches a foreign spy, the defending ruler learns who sent them. The exposed spy is unavailable for 30 days. That delay can cost the sender an entire chance to intervene on [the road](/wiki/zin/man-from-the-ice).\n\nA guard at court deals with espionage. The ten-Authority watch against a [raid](/wiki/zin/raids) answers an armed party on the road. Posting one leaves the other problem to solve."
+    "body": "The Court of Whispers is the office through which a ruler gathers news and catches foreign spies. It has one assignment at a time, either guarding its own court or seeking word of the Man from the Ice abroad. The cost of the second choice includes leaving the home court without that guard.\n\n### Listeners abroad {#can-i-send-listeners-anywhere}\n\nListeners require a fresh sighting in foreign territory. They go to the court controlling that place. The assignment costs 50 Authority and lasts up to 180 days. A report that the traveller was there once gives no guarantee that he remains there. The court must still be hosting him for that source to keep providing information.\n\nRecalling the listeners frees the assignment. The fee stays spent. An immediate interception also costs the full price.\n\n### Age of a report {#how-fresh-is-the-report}\n\nA border source takes fourteen days. Listeners take ten. After 30 days an established network can bring the delay down to seven. An envoy can cut it to three. A report dated today may therefore describe a crossing made days ago.\n\nThe strongest gain in knowledge and the shortest delay count. Extra sources do not repeatedly add their strength or subtract days. A second source can still be worth having if the first disappears when the company moves.\n\n### Guarding the court {#what-does-a-guard-catch}\n\nGuarding at home is free and lasts until recalled. When a guard catches a foreign spy, the defending ruler learns who sent them. The exposed spy is unavailable for 30 days. That delay can cost the sender an entire chance to intervene on [the road](/wiki/zin/man-from-the-ice).\n\nA guard at court deals with espionage. The ten-Authority watch against a [raid](/wiki/zin/raids) answers an armed party on the road. Posting one leaves the other problem to solve."
   },
   {
     "slug": "minibosses",
     "title": "Minibosses and the Under-Ice",
     "category": "Gameplay",
-    "summary": "An iron sledge can draw a creature away from a crossing. The location of the fight affects the road it threatens.",
+    "summary": "Minibosses in ZIN are creatures that threaten a particular place, such as the hunter below the ice of the Cold Lands. The location of the fight affects which road it threatens.",
     "aliases": [
       "The Under-Ice",
       "Ice Picks",
@@ -40,18 +40,18 @@
       "magic",
       "lore-cold-lands"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/ridge.mp4",
     "alt": "The snowy crest of the Great Wall above a green valley",
     "caption": "Snow country on the ZIN map. This camera pass shows the Great Wall, south of the Under-Ice hunt.",
     "status": "In development",
-    "body": "A miniboss threatens a particular place. Its habits tell you how to bring it within reach. In the Cold Lands the first clue is the sound of iron runners on ice. The creature below follows the scrape. The same noise that makes a loaded crossing dangerous can draw it to an empty sledge.\n\n### Do I need the road intact?\n\nThe Under-Ice has 60 health. Dragging an iron sledge costs ten Authority and starts a fourteen-day warning. Clear troops from the crossing. If the creature breaks through under the empty sledge it takes 30 damage and breaks the road. That trade is costly if a relief column needs to cross.\n\nA field engine in the next land can interrupt the breach with one hit. This protects the crossing. The 30 damage belongs to the broken-ice tactic. The two plans have different benefits.\n\n### When do I attack?\n\nEither response exposes the jaw for twelve days. Hits then do double damage. A field engine, hero, watch or host can contribute to the shot. The shot takes three days to reload. Moving a suitable force into reach before the ice breaks leaves more of that short opening to use.\n\n### What if I leave?\n\nCutting the rope abandons the sledge and leaves a broken road. The creature keeps its wounds and can move to another free crossing. Read the next sighting before sending troops to the old one.\n\nThe first prize is a set of Ice Picks. Their benefit on the northern Ice Road goes with the bearer in the field. Leaving them in the Hall does little for the person at the crossing. The sighting and bait order have appeared in play. The complete hunt and return are still in development."
+    "body": "A miniboss is a creature that threatens a particular place and can be brought within reach through its habits. The Under-Ice hunt takes place in the Cold Lands, where the first clue is the sound of iron runners on ice. The creature below follows the scrape. The same noise that makes a loaded crossing dangerous can draw it to an empty sledge.\n\n### The sledge as bait {#do-i-need-the-road-intact}\n\nThe Under-Ice has 60 health. Dragging an iron sledge costs ten Authority and starts a fourteen-day warning, during which troops can be cleared from the crossing. If the creature breaks through under the empty sledge it takes 30 damage and breaks the road. That trade is costly if a relief column needs to cross.\n\nA field engine in the next land can interrupt the breach with one hit. This protects the crossing. The 30 damage belongs to the broken-ice tactic. The two plans have different benefits.\n\n### The attack window {#when-do-i-attack}\n\nEither response exposes the jaw for twelve days. Hits then do double damage. A field engine, hero, watch or host can contribute to the shot. The shot takes three days to reload. A suitable force moved into reach before the ice breaks has more of that short opening to use.\n\n### Abandoning the hunt {#what-if-i-leave}\n\nCutting the rope abandons the sledge and leaves a broken road. The creature keeps its wounds and can move to another free crossing. The next sighting shows where it has gone.\n\nThe first prize is a set of Ice Picks. Their benefit on the northern Ice Road goes with the bearer in the field. Picks left in the Hall do little for the person at the crossing. The sighting and bait order have appeared in play. The complete hunt and return are still in development."
   },
   {
     "slug": "bosses",
     "title": "Great enemies and their warnings",
     "category": "Gameplay",
-    "summary": "Volgan’s attacks threaten towers and escape routes. The warnings before each attack affect the defence.",
+    "summary": "Great enemies in ZIN are bosses that threaten a whole front, such as Volgan. Each attack is announced by a warning that shapes the defence.",
     "aliases": [
       "Bosses",
       "Great battles",
@@ -64,12 +64,12 @@
       "towers",
       "lore-volgan"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/storm.mp4",
     "alt": "Lightning by a river throws stones into the air near a city",
     "caption": "A demonstration of a ground effect in the game. The great battle design gives the player time to act before an impact.",
     "status": "In development",
-    "body": "A great enemy brings a threat across a front. The battle design gives a commander two jobs at once. Hold the approach long enough for allies to arrive and keep troops ready to leave the very ground they are defending. The full encounter described here is in development.\n\n### What do I prepare before contact?\n\n[Volgan](/wiki/zin/lore-volgan) is strongly protected against steel and has ordinary protection against magic. Light is a particular weakness. A staffed tower, a hero able to act and a protected place from which to strike serve different purposes. A tower can hold an approach. A ward shelters the land. A hero on a raid cannot answer a warning at home.\n\nDifficulty affects the interval between steps and the number of accompanying guards. The faster the advance, the less time a force on another front has to get back.\n\n### Which attack is coming?\n\nChains in the Dust threatens a lone standard. The warning allows eight days to cut the chain. Ignoring it leaves troops in the land vulnerable to a loss of organisation. Sending another unit into the same place is a risk while the chain remains.\n\nThe Raised Arm threatens massed troops. The warning gives fourteen days to leave the marked ground and shelter the tower. If a defending hero is present under a ward, the hero can strike at the raised arm to interrupt the blow. Both conditions must still hold when the order is given. A completed impact can leave a crater.\n\n### Why might I withdraw?\n\nIf the hero is absent or the ward is gone, the remaining answer is movement. A road crowded with slow troops or a closed crossing can make fourteen days very short. Keep an exit available before concentrating forces. A [gate](/wiki/zin/towers) that bought weeks of preparation can become a liability when it stands between the army and safety."
+    "body": "A great enemy is a ZIN boss that brings a threat across a front. The battle design gives a commander two jobs at once, which are to hold the approach long enough for allies to arrive and to keep troops ready to leave the very ground they are defending. The full encounter described here is in development.\n\n### Preparation before contact {#what-do-i-prepare-before-contact}\n\n[Volgan](/wiki/zin/lore-volgan) is strongly protected against steel and has ordinary protection against magic. Light is a particular weakness. A staffed tower, a hero able to act and a protected place from which to strike serve different purposes. A tower can hold an approach. A ward shelters the land. A hero on a raid cannot answer a warning at home.\n\nDifficulty affects the interval between steps and the number of accompanying guards. The faster the advance, the less time a force on another front has to get back.\n\n### Attacks and warnings {#which-attack-is-coming}\n\nChains in the Dust threatens a lone standard. The warning allows eight days to cut the chain. Ignoring it leaves troops in the land vulnerable to a loss of organisation. Sending another unit into the same place is a risk while the chain remains.\n\nThe Raised Arm threatens massed troops. The warning gives fourteen days to leave the marked ground and shelter the tower. If a defending hero is present under a ward, the hero can strike at the raised arm to interrupt the blow. Both conditions must still hold when the order is given. A completed impact can leave a crater.\n\n### Withdrawal {#why-might-i-withdraw}\n\nIf the hero is absent or the ward is gone, the remaining answer is movement. A road crowded with slow troops or a closed crossing can make fourteen days very short. An exit has to stay available when forces concentrate. A [gate](/wiki/zin/towers) that bought weeks of preparation can become a liability when it stands between the army and safety."
   },
   {
     "slug": "comics",
@@ -90,7 +90,7 @@
     "updated": "2026-12-31",
     "image": "/img/wiki/zin/comics.png",
     "alt": "A guard tends a beacon as a line of fires crosses the mountains under a full moon.",
-    "caption": "Follow the fires across the ridge in the fourth panel of Aenor’s opening comic.",
+    "caption": "The fourth panel of Aenor’s opening comic, with the fires crossing the ridge.",
     "status": "In development"
   }
 ]

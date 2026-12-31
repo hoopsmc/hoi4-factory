@@ -2,10 +2,10 @@
   {
     "slug": "cluster-wars",
     "title": "Wars",
-    "summary": "A random declaration can be accompanied by Fury and a civil war.",
+    "summary": "The Wars cluster is a group of events in which a random declaration can be accompanied by Fury and a civil war.",
     "category": "Clusters",
-    "body": "Gathering Storm at 200 Chaos opens this group. [Random War](/wiki/chaos-redux/random-war) anchors the burst. [Fury](/wiki/chaos-redux/fury) and Random Civil War can join when eligible. Each incident has its own target checks. Read the actual belligerents before assuming they all joined a single conflict.\n\n[War Contagion](/wiki/chaos-redux/war-contagion) can multiply the declarations inside one member. The group has a 120-day cooldown, while an ordinary aggressor or victim has its own 90-day restriction in that role.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "Gathering Storm at 200 Chaos opens the Wars cluster. [Random War](/wiki/chaos-redux/random-war) anchors the burst. [Fury](/wiki/chaos-redux/fury) and Random Civil War can join when eligible. Each incident has its own target checks, so the belligerents do not necessarily all join a single conflict.\n\n[War Contagion](/wiki/chaos-redux/war-contagion) can multiply the declarations inside one member. The group has a 120-day cooldown, while an ordinary aggressor or victim has its own 90-day restriction in that role.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "random-war",
       "fury",
@@ -26,10 +26,10 @@
   {
     "slug": "cluster-liberations",
     "title": "Liberations",
-    "summary": "One independence wave can grow through several rounds or coincide with Soviet collapse.",
+    "summary": "The Liberations cluster is a group of events in which one independence wave can grow through several rounds or coincide with Soviet collapse.",
     "category": "Clusters",
-    "body": "The opening wave and Soviet Collapse can enter from Calm World. At 200 Chaos an escalation can follow and at 400 a crisis round becomes available. The later rounds depend on the opening, so a missing movement can leave a shorter burst.\n\nThe group can return after 90 days. Check new alliances before declaring on a former subject. For a deliberate regional break-up, choose [Soviet Collapse](/wiki/chaos-redux/scenario-soviets).\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "In the Liberations cluster, the opening wave and Soviet Collapse can enter from Calm World. At 200 Chaos an escalation can follow and at 400 a crisis round becomes available. The later rounds depend on the opening, so a missing movement can leave a shorter burst.\n\nThe group can return after 90 days. New alliances can protect a former subject. [Soviet Collapse](/wiki/chaos-redux/scenario-soviets) is the deliberate regional break-up.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "clusters",
       "scenario-soviets",
@@ -44,10 +44,10 @@
   {
     "slug": "cluster-diplomacy",
     "title": "Diplomacy",
-    "summary": "Rising tensions can coincide with a change of faction and an international convention.",
+    "summary": "The Diplomacy cluster is a group of events in which rising tensions can coincide with a change of faction and an international convention.",
     "category": "Clusters",
-    "body": "[Tensions Rising](/wiki/chaos-redux/tensions-rising) anchors the group in Calm World. A country joining a faction can change which neighbours are safe to attack. At 400 Chaos the convention on chemical and biological weapons can join if eligible.\n\nCheck faction membership again before acting on an earlier border plan. This group has a 120-day cooldown. [Coalition Unmasked](/wiki/chaos-redux/scenario-coalition) offers a targeted diplomatic challenge.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "[Tensions Rising](/wiki/chaos-redux/tensions-rising) anchors the Diplomacy cluster in Calm World. A country joining a faction can change which neighbours are safe to attack. At 400 Chaos the convention on chemical and biological weapons can join if eligible.\n\nFaction membership can therefore differ from what an earlier border plan assumed. This group has a 120-day cooldown. [Coalition Unmasked](/wiki/chaos-redux/scenario-coalition) offers a targeted diplomatic challenge.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "tensions-rising": "requires",
       "scenario-coalition": "mentions",
@@ -62,10 +62,10 @@
   {
     "slug": "cluster-peace",
     "title": "Peace",
-    "summary": "A white peace can be followed by a second effort to settle another war.",
+    "summary": "The Peace cluster is a group of events in which a white peace can be followed by a second effort to settle another war.",
     "category": "Clusters",
-    "body": "The group is listed in Calm World, but [White Peace](/wiki/chaos-redux/white-peace) itself needs Gathering Storm at 200 Chaos. The opening settlement is required and a follow-up can join at the same threshold. If no eligible fighting remains there is nothing for the second attempt to settle.\n\nReview the map after each settlement. Other fronts can remain active. The group can return after 120 days, and another [Wars cluster](/wiki/chaos-redux/cluster-wars) can reopen fighting elsewhere.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The Peace cluster is listed in Calm World, but [White Peace](/wiki/chaos-redux/white-peace) itself needs Gathering Storm at 200 Chaos. The opening settlement is required and a follow-up can join at the same threshold. If no eligible fighting remains there is nothing for the second attempt to settle.\n\nOther fronts can remain active after each settlement. The group can return after 120 days, and another [Wars cluster](/wiki/chaos-redux/cluster-wars) can reopen fighting elsewhere.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "white-peace": "requires",
       "cluster-wars": "mentions",
@@ -80,10 +80,10 @@
   {
     "slug": "cluster-disasters",
     "title": "Natural Disasters",
-    "summary": "A local impact can be followed by new hazards, regional damage and abnormal disasters.",
+    "summary": "The Natural Disasters cluster is a group of events in which a local impact can be followed by new hazards, regional damage and abnormal disasters.",
     "category": "Clusters",
-    "body": "The [first disaster](/wiki/chaos-redux/natural-disasters) anchors the group. A second early impact can follow in Calm World. The varied round opens at 200 Chaos, the regional one at 400 and the abnormal one at 600. Acid Rain can join from 200 if enabled. [Heat Wave](/wiki/chaos-redux/heat-wave) can join from 400 and then lasts two years.\n\nThe 120-day group cooldown can therefore expire while the heat is still active. Check outstanding repairs before starting a [Disaster Barrage](/wiki/chaos-redux/scenario-disasters).\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The [first disaster](/wiki/chaos-redux/natural-disasters) anchors the Natural Disasters cluster. A second early impact can follow in Calm World. The varied round opens at 200 Chaos, the regional one at 400 and the abnormal one at 600. Acid Rain can join from 200 if enabled. [Heat Wave](/wiki/chaos-redux/heat-wave) can join from 400 and then lasts two years.\n\nThe 120-day group cooldown can therefore expire while the heat is still active. Repairs may still be outstanding when a [Disaster Barrage](/wiki/chaos-redux/scenario-disasters) is started.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "natural-disasters": "requires",
       "heat-wave": "mentions",
@@ -100,10 +100,10 @@
   {
     "slug": "cluster-formables",
     "title": "Formables",
-    "summary": "A continental union and a crusader state can emerge during the same burst.",
+    "summary": "The Formables cluster is a group of events in which a continental union and a crusader state can emerge during the same burst.",
     "category": "Clusters",
-    "body": "The group opens at 600 Chaos. Its required Africa member has a higher threshold of 800, so seeing the group in the list does not guarantee a legal opening. Malta Crusaders can join when its island and political conditions allow.\n\nInspect the Mediterranean after the new states appear. The group has a 120-day cooldown. For a campaign with the continental authority already formed, use [Africa Is One](/wiki/chaos-redux/scenario-africa).\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The Formables cluster opens at 600 Chaos. Its required Africa member has a higher threshold of 800, so a group shown in the list does not guarantee a legal opening. Malta Crusaders can join when its island and political conditions allow.\n\nThe new states can change the Mediterranean. The group has a 120-day cooldown. [Africa Is One](/wiki/chaos-redux/scenario-africa) starts a campaign with the continental authority already formed.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "clusters",
       "scenario-africa"
@@ -116,10 +116,10 @@
   {
     "slug": "cluster-positive-economy",
     "title": "Positive Economy",
-    "summary": "Resource discoveries can arrive alongside an industrial boom.",
+    "summary": "The Positive Economy cluster is a group of events in which resource discoveries can arrive alongside an industrial boom.",
     "category": "Clusters",
-    "body": "At 600 Chaos the group can start with Resources Found. Industrial Boom can accompany it if a suitable recipient exists. Check who owns the deposit and who received the factories before planning a production increase.\n\nThe group can return after 120 days. A resource abroad still needs a trade route, which can disappear under [The Great Embargo](/wiki/chaos-redux/great-embargo).\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "At 600 Chaos the Positive Economy cluster can start with Resources Found. Industrial Boom can accompany it if a suitable recipient exists. The owner of the deposit and the country that received the factories can differ.\n\nThe group can return after 120 days. A resource abroad still needs a trade route, which can disappear under [The Great Embargo](/wiki/chaos-redux/great-embargo).\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "clusters",
       "great-embargo"
@@ -132,10 +132,10 @@
   {
     "slug": "cluster-diseases",
     "title": "Diseases",
-    "summary": "Black Plague can spread in the same burst as a zombie outbreak.",
+    "summary": "The Diseases cluster is a group of events in which Black Plague can spread in the same burst as a zombie outbreak.",
     "category": "Clusters",
-    "body": "Black Plague is required and can enter from Calm World. The zombie opening becomes a possible companion at 400 Chaos. Each needs its own suitable territory. A spent plague event can prevent the required opening even when the group’s 120-day cooldown has elapsed.\n\nFind the Royal Basin before assuming all lost territory belongs to one enemy. Compare [Black Plague Unbound](/wiki/chaos-redux/scenario-plague) with [Zombie Apocalypse](/wiki/chaos-redux/scenario-zombies) for separate openings.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "Black Plague is required in the Diseases cluster and can enter from Calm World. The zombie opening becomes a possible companion at 400 Chaos. Each needs its own suitable territory. A spent plague event can prevent the required opening even when the group’s 120-day cooldown has elapsed.\n\nLost territory does not all belong to one enemy, since the plague also has the Royal Basin. [Black Plague Unbound](/wiki/chaos-redux/scenario-plague) and [Zombie Apocalypse](/wiki/chaos-redux/scenario-zombies) are the separate openings.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "scenario-plague",
       "clusters",
@@ -150,10 +150,10 @@
   {
     "slug": "cluster-breakthroughs",
     "title": "National Breakthroughs",
-    "summary": "Doctrine Research can enter the cluster draw from the start of a campaign.",
+    "summary": "The National Breakthroughs cluster is a group in which Doctrine Research can enter the cluster draw from the start of a campaign.",
     "category": "Clusters",
-    "body": "The group’s [Doctrine Research](/wiki/chaos-redux/doctrine-research) opportunity can enter in Calm World despite the worldwide scale of its effects. Its own availability still matters. The 120-day cooldown belongs to the group.\n\nUse [Event Details](/wiki/chaos-redux/event-log) to check what actually fired before spending service experience. The [Experience](/wiki/chaos-redux/experience) award has its own draw and is outside this group.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The [Doctrine Research](/wiki/chaos-redux/doctrine-research) opportunity of the National Breakthroughs cluster can enter in Calm World despite the worldwide scale of its effects. Its own availability still matters. The 120-day cooldown belongs to the group.\n\n[Event Details](/wiki/chaos-redux/event-log) shows what actually fired, which matters before service experience is spent. The [Experience](/wiki/chaos-redux/experience) award has its own draw and is outside this group.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "doctrine-research": "related",
       "event-log": "mentions",
@@ -170,10 +170,10 @@
   {
     "slug": "cluster-negative-economy",
     "title": "Negative Economy",
-    "summary": "A depression can shut down demand just as one country loses its trading partners.",
+    "summary": "The Negative Economy cluster is a group of events in which a depression can shut down demand just as one country loses its trading partners.",
     "category": "Clusters",
-    "body": "Great Depression is required. This one-time group opens in Calm World, with [The Great Embargo](/wiki/chaos-redux/great-embargo) able to join from 200 Chaos. Both events start disabled, so check the individual rows in [Settings](/wiki/chaos-redux/settings) before expecting an automatic burst.\n\nCompare the depression’s chosen country with the embargo target. Their selection rules differ. If both land on you, check domestic resources before assigning scarce factories to imports.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "Great Depression is required in the Negative Economy cluster. This one-time group opens in Calm World, with [The Great Embargo](/wiki/chaos-redux/great-embargo) able to join from 200 Chaos. Both events start disabled, so an automatic burst depends on their rows in [Settings](/wiki/chaos-redux/settings).\n\nThe depression’s chosen country and the embargo target follow different selection rules. A country hit by both has to weigh domestic resources before it assigns scarce factories to imports.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "great-embargo": "related",
       "settings": "mentions",
@@ -188,10 +188,10 @@
   {
     "slug": "cluster-intelligence",
     "title": "Intelligence",
-    "summary": "A leak can coincide with a political murder.",
+    "summary": "The Intelligence cluster is a group of events in which a leak can coincide with a political murder.",
     "category": "Clusters",
-    "body": "The required [Intelligence Leak](/wiki/chaos-redux/intelligence-leak) starts disabled. Enable it before expecting this one-time group in Calm World. Murder Mystery can join from 200 Chaos. A government exposed by the leak and the one investigating the killing can be different countries.\n\nCheck both names in History. To start directly with a succession shock, choose [Assassin Network](/wiki/chaos-redux/scenario-assassins).\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The Intelligence cluster requires [Intelligence Leak](/wiki/chaos-redux/intelligence-leak), which starts disabled and has to be enabled before this one-time group can appear in Calm World. Murder Mystery can join from 200 Chaos. A government exposed by the leak and the one investigating the killing can be different countries.\n\nHistory names both. [Assassin Network](/wiki/chaos-redux/scenario-assassins) starts directly with a succession shock.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "intelligence-leak": "requires",
       "scenario-assassins": "mentions",
@@ -206,10 +206,10 @@
   {
     "slug": "cluster-abundance",
     "title": "Sudden Abundance",
-    "summary": "Mysterious People is the required arrival in this group.",
+    "summary": "The Sudden Abundance cluster is a group in which Mysterious People is the required arrival.",
     "category": "Clusters",
-    "body": "The group is listed from Calm World, but the arrival is a medium-severity member. It needs Gathering Storm at 200 Chaos for ordinary participation. Check that the event can find a suitable recipient before expecting a result.\n\nThe group can return after 120 days. For a sudden increase in military formations instead, [The Unbidden Muster](/wiki/chaos-redux/scenario-muster) offers a separate challenge.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The Sudden Abundance cluster is listed from Calm World, but the arrival is a medium-severity member. It needs Gathering Storm at 200 Chaos for ordinary participation. A result also depends on the event finding a suitable recipient.\n\nThe group can return after 120 days. [The Unbidden Muster](/wiki/chaos-redux/scenario-muster) offers a separate challenge with a sudden increase in military formations.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "clusters",
       "scenario-muster"
@@ -222,10 +222,10 @@
   {
     "slug": "cluster-unrest",
     "title": "Domestic Unrest",
-    "summary": "Insurgency, breakaway governments and public emergencies can compete for attention at home.",
+    "summary": "The Domestic Unrest cluster is a group of events in which insurgency, breakaway governments and public emergencies can compete for attention at home.",
     "category": "Clusters",
-    "body": "The group appears from Calm World. [Communist insurgency](/wiki/chaos-redux/communist-insurgency) and Random Terror can join from 200 Chaos. Independence Wave enters from 400 and the camp crisis from 600. Each needs a suitable country. Check the separate reports before treating two simultaneous emergencies as one rebellion.\n\nThe cooldown lasts 120 days. An independence movement can also appear through [Liberations](/wiki/chaos-redux/cluster-liberations), which has a different schedule.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The Domestic Unrest cluster appears from Calm World. [Communist insurgency](/wiki/chaos-redux/communist-insurgency) and Random Terror can join from 200 Chaos. Independence Wave enters from 400 and the camp crisis from 600. Each needs a suitable country. Two simultaneous emergencies are reported separately and need not be one rebellion.\n\nThe cooldown lasts 120 days. An independence movement can also appear through [Liberations](/wiki/chaos-redux/cluster-liberations), which has a different schedule.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "connections": {
       "communist-insurgency": "related",
       "cluster-liberations": "mentions",
@@ -240,10 +240,10 @@
   {
     "slug": "cluster-anomalies",
     "title": "Various Anomalies",
-    "summary": "An unexpected equipment delivery and an unexplained explosion can occur in the same burst.",
+    "summary": "The Various Anomalies cluster is a group of events in which an unexpected equipment delivery and an unexplained explosion can occur in the same burst.",
     "category": "Clusters",
-    "body": "At 600 Chaos this one-time group can draw Equipment from Heavens or [BOOM!](/wiki/chaos-redux/boom). Both are optional. The explosion begins disabled. The equipment needs a suitable recipient and the blast chooses a country separately.\n\nInspect the equipment recipient before directing supplies to a damaged state. The country with the windfall may be across the world from the explosion.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "At 600 Chaos the one-time Various Anomalies cluster can draw Equipment from Heavens or [BOOM!](/wiki/chaos-redux/boom). Both are optional. The explosion begins disabled. The equipment needs a suitable recipient and the blast chooses a country separately.\n\nThe country with the windfall may be across the world from the explosion, so the equipment recipient and the damaged state can differ.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "clusters",
       "boom"
@@ -256,10 +256,10 @@
   {
     "slug": "cluster-random",
     "title": "Random Stuff",
-    "summary": "A minor event can open a bonus draw from the entire available pool.",
+    "summary": "The Random Stuff cluster is a bonus draw from the entire available pool that a minor event can open.",
     "category": "Clusters",
-    "body": "There is no fixed membership. At 600 Chaos the batch aims for three events, rising to four at 800 and five at 1,000. A run without success increases the opportunity for a later burst. The group has a 240-day cooldown.\n\nUse the [Events tab](/wiki/chaos-redux/event-log) to exclude unwanted crises before raising the tier. A narrow pool can change the mix dramatically. A minor draw can now be followed by several events that share no theme.\n\n[Read the cluster controls](/wiki/chaos-redux/clusters)",
-    "updated": "2026-12-30",
+    "body": "The Random Stuff cluster has no fixed membership. At 600 Chaos the batch aims for three events, rising to four at 800 and five at 1,000. A run without success increases the opportunity for a later burst. The group has a 240-day cooldown.\n\nThe [Events tab](/wiki/chaos-redux/event-log) can exclude unwanted crises before the tier rises. A narrow pool can change the mix dramatically. A minor draw can be followed by several events that share no theme.\n\n[Cluster controls](/wiki/chaos-redux/clusters)",
+    "updated": "2026-12-31",
     "related": [
       "clusters",
       "event-log"
