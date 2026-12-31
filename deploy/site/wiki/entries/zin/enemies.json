@@ -423,6 +423,9 @@
       "magic",
       "towers",
       "heroes"
-    ]
+    ],
+    "image": "/img/wiki/zin/enemies/mini-kraken-of-the-pupor-sea.webp",
+    "alt": "A dark red kraken with thick arms",
+    "caption": "The kraken as it looks in ZIN."
   }
 ]

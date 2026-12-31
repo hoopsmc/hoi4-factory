@@ -153,7 +153,7 @@ export function start(books, art, updates) {
 
 export const card = (art, e, note = '', picture) => {
   const src = picture ? art.small(picture) : e.image && wide(art, e.image) ? art.small(e.image) : e.icon;
-  return `<a class="wcard${/\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? marked(art.img(src, '')) : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.name)}</strong><em>${esc(e.summary)}</em></span></a>`;
+  return `<a class="wcard${e.category === 'Heroes' && /\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? marked(art.img(src, '')) : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.name)}</strong><em>${esc(e.summary)}</em></span></a>`;
 };
 
 export function topicPage(mod, topic, art) {
