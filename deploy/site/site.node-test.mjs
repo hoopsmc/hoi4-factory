@@ -363,6 +363,7 @@ function checkWiki(dist) {
     }
     assert.ok(entries.length && entries.length === mod.count);
     urls.add(`${mod.url}/all-articles`);
+    if (mod.key === 'zin') urls.add(`${mod.url}/map`);
     // The tree holds every article once, and each article page marks its own place in it.
     const tree = JSON.parse(read(`${mod.url}/tree.json`));
     const inTree = tree.flatMap(([,,groups]) => groups.flatMap(([,,items]) => items.map(([slug]) => `${mod.url}/${slug}`)));

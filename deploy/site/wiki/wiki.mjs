@@ -1,3 +1,4 @@
+import { atlasBlock, writeAtlas, mapText } from './atlas.mjs';
 import { copyFile, mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { esc, headTags } from '../blog/blog.mjs';
@@ -38,8 +39,9 @@ function search(books, mod, topic) {
   </section>`;
 }
 
-function page({books, art, mod, topic, entry, url, title, description, body}) {
-  const side = mod ? sidebar(mod, entry?.topic || topic, entry, url) : '';
+function page({books, art, mod, topic, entry, url, title, description, body, wide}) {
+  const atlas = body.includes('data-atlas');
+  const side = mod && !wide ? sidebar(mod, entry?.topic || topic, entry, url) : '';
   const trail = [wiki, mod, topic].filter(item => item && item.url !== url);
   const image = art.poster(entry?.image || mod?.image || books[0].image);
   const meta = headTags({title:mod ? `${title} | ${entry ? mod.name + ' Wiki' : 'HOI4 Factory'}` : title, text:description, url, image, size:art.dimensions(image)});
@@ -66,22 +68,22 @@ ${meta}
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/blog.css">
 <link rel="stylesheet" href="/wiki.css">
-<link rel="stylesheet" href="/nav.css">
+<link rel="stylesheet" href="/nav.css">${atlas ? '\n<link rel="stylesheet" href="/atlas.css">' : ''}
 </head>
 <body>
 {{>icons}}
 {{>header}}
 <main id="main" class="wiki">
-  <div class="wrap wbar">
+  ${wide ? '' : `<div class="wrap wbar">
     ${trail.length ? `<nav class="wtrail" aria-label="Breadcrumb">${trail.map(link).join('<span aria-hidden="true">/</span>')}</nav>` : '<span class="eyebrow">Hearts of Iron IV</span>'}
     ${search(books, mod, entry ? undefined : topic)}
-  </div>
+  </div>`}
   <div class="wframe${side ? '' : ' noside'}">${side}<div class="wmain"><div id="browse">${body}</div></div></div>
 </main>
 {{>footer}}
 <script src="/site.js"></script>
 ${entry ? '<script src="/blog.js"></script>' : ''}
-<script type="module" src="/wiki.js"></script>
+${wide ? '' : '<script type="module" src="/wiki.js"></script>'}${atlas ? '\n<script type="module" src="/atlas.js"></script>' : ''}
 <script src="/nav.js" defer></script>
 </body>
 </html>`;
@@ -122,7 +124,7 @@ function article(e, {box, lead, html, gallery}) {
       <div class="bmeta">${status}<span>${edition(e.mod)}</span>${reviewed ? `<span>Updated ${time(e.updated)}</span>` : ''}<span>${Math.ceil(e.body.split(/\s+/).length / 220)} min read</span></div>
     </header>
     <div class="agrid${box ? '' : ' nobox'}">${box}
-      <div class="atext">${toc}<div class="prosebody">${lead}${html}${gallery}</div></div>
+      <div class="atext">${toc}<div class="prosebody">${e.slug === 'lore-aoaz' && e.mod.key === 'zin' ? atlasBlock(true) : ''}${lead}${html}${gallery}</div></div>
     </div>
     <div class="wafter">
       ${rows('Related entries',e.near,false,e)}${rows('Links here',back.slice(0,5),false,e,true)}${more}
@@ -153,6 +155,8 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
     const bySlug = new Map(mod.entries.map(e => [e.slug, e]));
     await write(`${mod.url}/tree.json`, JSON.stringify(tree(mod)));
     // A part that moved into the info box leaves the contents and the search index too.
+    // A place shows where it lies, if the atlas has drawn it.
+    for (const e of entries) if (key === 'zin' && art.has(`/img/wiki/zin/locator/${e.slug}.svg`)) e.media = {...e.media, locator:`/img/wiki/zin/locator/${e.slug}.svg`};
     const boxes = new Map(entries.map(e => [e, infobox(e, art, bySlug)]));
     for (const [e, {html}] of boxes) e.headings = e.headings.filter(h => html.includes(`id="${h.id}"`));
     await save({url:`${mod.url}/all-articles`, mod, title:`All articles | ${mod.name} Wiki`, description:`Every article of the ${mod.name} wiki by topic and from A to Z.`, body:fullIndex(mod)});
@@ -164,6 +168,10 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
     }
     for (const entry of mod.entries) {
       await save({url:entry.url, mod, topic:entry.topic, entry, title:entry.title, description:entry.summary, body:article(entry, boxes.get(entry))});
+    }
+    if (key === 'zin') {
+      await writeAtlas(dist);
+      await save({url:`${mod.url}/map`, mod, wide:true, title:'Map of Aoaz, the world of ZIN', description:mapText, body:`<div class="wrap atlaspage">${atlasBlock(false)}</div>`});
     }
     console.log(`wrote ${mod.url}, ${mod.topics.length} topics, ${count(mod.entries.length)}`);
   }
