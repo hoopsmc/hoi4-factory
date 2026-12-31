@@ -102,6 +102,9 @@ function media(ctx, src, alt) {
 }
 const caption = (t, ctx) => (t ? `<figcaption>${inline(t, ctx)}</figcaption>` : '');
 
+// A long name in a table cell breaks after _ or /, never inside a word.
+const breakNames = (html) => html.replace(/<code>([^<]*)<\/code>/g, (_, c) => `<code>${c.replace(/([_/])(?=[^_/])/g, '$1<wbr>')}</code>`);
+
 // Marks the place of the overview in the text until the page is put together.
 const OVERVIEW = '<!--overview-->';
 
@@ -264,7 +267,7 @@ export function markdown(src, ctx) {
       for (; i < lines.length && lines[i].startsWith('|'); i++) rows.push(lines[i].replace(/^\||\|\s*$/g, '').split('|').map((c) => inline(c.trim(), ctx)));
       const plainHead = rows[0].map((c) => c.replace(/<[^>]+>/g, '').replace(/"/g, '&quot;')); // names the value when a row is stacked on a phone
       const row = (r, tag) => `<tr>${r.map((c, k) => `<${tag}${tag === 'td' && k ? ` data-label="${plainHead[k]}"` : ''}>${c}</${tag}>`).join('')}</tr>`;
-      out.push(`<div class="fig wide ptable${rows[0].length > 2 ? ' many' : ''}"><table><thead>${row(rows[0], 'th')}</thead><tbody>${rows.slice(2).map((r) => row(r, 'td')).join('')}</tbody></table></div>`);
+      out.push(`<div class="fig wide ptable${rows[0].length > 2 ? ' many' : ''}"><table><thead>${row(rows[0], 'th')}</thead><tbody>${rows.slice(2).map((r) => breakNames(row(r, 'td'))).join('')}</tbody></table></div>`);
     } else if (ITEM.test(line)) {
       const [html, next] = list(i);
       out.push(html);

@@ -73,6 +73,7 @@
 .door.chaos-redux .dpic img { position: absolute; }
 /* Words in a table column are not broken apart. */
 .wiki .prosebody th, .wiki .prosebody td { overflow-wrap: normal; }
+.wiki .prosebody td code { overflow-wrap: break-word; }
 .door > div { display: flex; flex-direction: column; flex: 1; padding: var(--space-4); }
 .door h2 { margin: 0 0 var(--space-2); }
 .door h2 img { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; vertical-align: -10px; margin-right: var(--space-2); }

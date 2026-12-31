@@ -1,4 +1,4 @@
-[HOI4 Agentic Setup](/wiki/tools/setup) · v1.0.6 · [User guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.0.6/docs/USER_GUIDE.md#update-repair-or-add-workflows-later)
+[HOI4 Agentic Setup](/wiki/tools/setup) · v1.1.0 · [User guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.1.0/docs/USER_GUIDE.md#update-repair-or-add-workflows-later)
 
 Open **Manage an existing project**, select the mod folder and choose **Update and repair**.
 
@@ -17,7 +17,11 @@ Unchanged setup files are replaced. Files you edited are never overwritten silen
 - Git. Commit before setup or update, then use `git status`, `git diff` and `git restore`. New files show as untracked, so delete the ones you do not want.
 - **Remove components**. It deletes the files setup added that you have not edited, and keeps edited files and your mod content. It does not bring back an earlier version of a file that an update changed.
 
-Programs installed outside the mod folder, such as Node.js or HOI4 Agent Tools, stay on the computer.
+Programs installed outside the mod folder stay on the computer. Agent Tools, Live Tools, Imagegen and the Script Extender can be updated, repaired and removed under [**Install tools**](/wiki/tools/setup-components-and-clients#tools-without-a-mod) on Home, unless they were there before Setup. Programs such as Node.js are not removed.
+
+## Stalled download
+
+A GitHub download that receives no data for 30 seconds is stopped and then retried or reported.
 
 ## Interrupted installation
 

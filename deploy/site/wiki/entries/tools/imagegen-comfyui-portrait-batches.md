@@ -1,4 +1,4 @@
-[HOI4 Imagegen](/wiki/tools/imagegen) · v1.0.3 · [ComfyUI how-to](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.0.3/docs/how-to.md#8-comfyui-on-runpod-or-on-your-own-computer)
+[HOI4 Imagegen](/wiki/tools/imagegen) · v1.1.0 · [ComfyUI how-to](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.1.0/docs/how-to.md#8-comfyui-on-runpod-or-on-your-own-computer)
 
 ## RunPod list
 
@@ -33,10 +33,10 @@ hoi4-imagegen comfy batch run portraits.json --max-usd 1.00 --max-minutes 60
 
 ![A list is priced against the cap, rendered on one Pod that is recorded and terminated, and written as PNG, DDS and a contact sheet](/img/wiki/tools/flow-imagegen-comfy.png "The life of one portrait batch.")
 
-The spend cap counts earlier runs: the worst case of the new run is added to what was spent, and `spend_cap_reached` is returned before any request. Other error codes include `missing_key`, `key_scope_missing`, `pod_create_failed`, `pod_boot_timeout`, `max_minutes_reached`, `workflow_pin_mismatch`, `render_failed` and per item `source_too_small`, `prompt_missing`, `bad_out` and `duplicate_id`. The key needs pods read and write, catalogue read, templates read and serverless read, and is sent only to `api.runpod.io`.
+Two limits are checked before any request. `--max-usd` caps this run alone. The saved spend cap, set with `hoi4-imagegen comfy cap <usd>`, covers this run and everything spent before, and `--max-usd` does not raise it. A run whose worst case passes either is refused with `spend_cap_reached`. Other error codes include `missing_key`, `key_scope_missing`, `pod_create_failed`, `pod_boot_timeout`, `max_minutes_reached`, `workflow_pin_mismatch`, `render_failed` and per item `source_too_small`, `prompt_missing`, `bad_out` and `duplicate_id`. The key needs pods read and write, catalogue read, templates read and serverless read, and is sent only to `api.runpod.io`.
 
 Before creating anything the tool saves the ids of your existing endpoints, templates and Pods to `baseline.json`. `cancel`, `stop` and `remove` act only on ids it recorded, never on a name or prefix. With `--candidates 2` or `3`, extra files are `.hoi4-imagegen/batch/<name>_candidate<N>.png` and candidate 1 becomes the PNG and DDS.
 
 ## Limits
 
-The default spend cap is USD 1.00 in total. A Pod bills by the second at the price RunPod lists. The portraits use FLUX.2 Klein.
+The saved spend cap is USD 1.00 in total by default. A Pod bills by the second at the price RunPod lists. The portraits use FLUX.2 Klein.

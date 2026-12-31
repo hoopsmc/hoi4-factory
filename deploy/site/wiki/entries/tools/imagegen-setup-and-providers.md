@@ -1,4 +1,4 @@
-[HOI4 Imagegen](/wiki/tools/imagegen) · v1.0.3 · [Quick start](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.0.3/README.md#quick-start)
+[HOI4 Imagegen](/wiki/tools/imagegen) · v1.1.0 · [Quick start](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.1.0/README.md#quick-start)
 
 ## Install
 
@@ -59,4 +59,4 @@ On macOS a quarantined download ends with `killed` (exit code 137) until you run
 
 ## Limits
 
-The ChatGPT route calls a backend that OpenAI does not document for other tools, so it can change or be blocked without notice. Images count against your plan. The route starts at 3 requests at once and 24 per 10 minutes and halves on a rate limit. `hoi4-imagegen login-status` shows the account and `logout` removes the tokens. The tokens go to the Windows Credential Manager, a private file on macOS or the Linux Secret Service. See [ChatGPT login](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.0.3/docs/chatgpt-login.md).
+The ChatGPT route calls a backend that OpenAI does not document for other tools, so it can change or be blocked without notice. Images count against your plan. The route starts at 3 requests at once and 24 per 10 minutes and halves on a rate limit. `hoi4-imagegen login-status` shows the account and `logout` removes the tokens. The tokens go to the Windows Credential Manager, a private file on macOS or the Linux Secret Service. See [ChatGPT login](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.1.0/docs/chatgpt-login.md).

@@ -1,4 +1,4 @@
-[HOI4 Imagegen](/wiki/tools/imagegen) · v1.0.3 · [Style packs](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.0.3/docs/reference.md#style-packs)
+[HOI4 Imagegen](/wiki/tools/imagegen) · v1.1.0 · [Style packs](https://github.com/hoopsmc/hoi4-imagegen-mcp/blob/v1.1.0/docs/reference.md#style-packs)
 
 A plan picks style references from your own pinned styles and assets first, then the kit shelf, then vanilla art.
 
@@ -18,11 +18,11 @@ hoi4-imagegen --project-root path/to/your-mod pack derive tfr --from-mod "path/t
 
 ## A whole focus tree
 
-`hoi4.image_set` takes a `focus_tree` file and makes one asset per distinct sprite in one shared style, with briefs from the focus names. It plans first and generates only when asked.
+`hoi4.image_set` takes a `focus_tree` file and makes one asset per distinct sprite in one shared style, with briefs from the focus names. It plans first and generates only when asked, and generating needs `made_by`.
 
 ## Batch review
 
-Give every call of a round the same `batch` name. The tool keeps `.hoi4-imagegen/batches/<name>.json`, a review page writes picks, and `hoi4-imagegen batch <name> --apply-picks` applies them. A pick approves nothing, so run the review for the picked file. `hoi4.image_regenerate` makes a candidate again with a stated reason.
+Give every call of a round the same `batch` name. The tool keeps `.hoi4-imagegen/batches/<name>.json`, a review page writes picks, and `hoi4-imagegen batch <name> --apply-picks --made-by "your name"` applies them. The name is needed when a pick asks for a new candidate. A pick approves nothing, so run the review for the picked file. `hoi4.image_regenerate` makes a candidate again with a stated reason and `made_by`.
 
 ## Window reskin
 
