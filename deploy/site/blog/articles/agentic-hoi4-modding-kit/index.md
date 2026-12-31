@@ -186,4 +186,6 @@ The [Setup article](/blog/hoi4-agentic-setup) walks through the app. To do it by
 
 ## Next: the tools the agent works with
 
+[How the HOI4 modding kit works inside](/blog/how-the-modding-kit-works) goes through the manifest, the skills, the specialists, the gate and the memory with a drawing for each.
+
 The kit says how to work. It cannot draw a focus tree, add land to the map or validate a script file by itself. That is the job of [HOI4 Agent Tools](/blog/hoi4-agent-tools), the server behind the search, the plan pictures and the writes in this run. For the whole route from sentence to playable country, read [the workflow article](/blog/agentic-modding-workflow).
