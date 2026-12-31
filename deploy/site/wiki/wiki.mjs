@@ -77,7 +77,7 @@ ${meta}
 {{>footer}}
 <script src="/site.js"></script>
 ${entry ? '<script src="/blog.js"></script>' : ''}
-<script type="module" src="/wiki.js"></script>${atlas ? '\n<script type="module" src="/atlas.js"></script>' : ''}
+${wide ? '' : '<script type="module" src="/wiki.js"></script>'}${atlas ? '\n<script type="module" src="/atlas.js"></script>' : ''}
 </body>
 </html>`;
 }

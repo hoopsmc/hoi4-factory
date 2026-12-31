@@ -6,7 +6,7 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
-from relief import mountains
+from relief import mountains, spine, TALLER
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
 ENTRIES = os.path.join(HERE, '../../wiki/entries/zin')
@@ -152,7 +152,24 @@ def scatter(mask, step, jit=.38):
 blur = lambda m: ndi.gaussian_filter(m.astype(np.float32), 2.5) > .5
 signs = []  # kind, x, y, size
 mount = blur(tmap == 2)
-signs += mountains(mount, height, inner, rng)
+tall = np.ones(NP, np.float32); side = np.zeros(NP, np.uint8)
+for s in states.values():
+    r = bytag.get(s['owner'])
+    if r:
+        tall[s['provs']] = TALLER.get(r['region'], 1)
+        side[s['provs']] = {'middle_lands': 1, 'magical_lands': 2}.get(r['region'], 0)
+great_wall = spine(side[pid] == 1, side[pid] == 2)
+# the passes: where the Wall's two named passes lie, and where the greatest roads cross it
+def state_at(name):
+    return next((np.array([[float(np.mean(np.nonzero(pid == p)[1])), float(np.mean(np.nonzero(pid == p)[0]))] for p in s['provs'][:3]]).mean(0)
+                 for i, s in states.items() if loc.get(f'STATE_{i}') == name), None)
+passes = []
+for name, shown in (('The Kingson Pass Wood', 'Kingson Pass'), ('The Tolling Pass', 'The Tolling Pass')):
+    at = state_at(name)
+    if at is None: continue
+    cross = great_wall[np.argmin(((great_wall - at) ** 2).sum(1))]
+    passes.append((shown, [int(cross[0]), int(cross[1])]))
+signs += mountains(mount, height, inner, rng, tall[pid], great_wall, [p for _, p in passes])
 for x, y in scatter(blur(tmap == 3) & ~mount, 9): signs.append(['h', x, y, round(3 + float(rng.random()) * 1.5, 1)])
 woods = blur((tmap == 1) | (tmap == 7) | ((trees > 0) & (trees < 16) & land)) & ~mount
 for x, y in scatter(woods, 5):
@@ -274,16 +291,21 @@ for l in read(z('map/railways.txt')).splitlines():
     if len(n) < 4: continue
     pts = [pt(p) for p in n[2:]]
     roads.append([n[0], [[x + int(rng.integers(-1, 2)), y + int(rng.integers(-1, 2))] for x, y in pts]])
+for shown, at in passes:          # a pass the wiki names, marked in its gap
+    if shown.lower() in pages.lower(): places.append(dict(name=shown, at=at, v=9, realm=None))
+    else: left.add(shown)
+# the name of the Wall runs beside its chain, on the Aenor side, over ground kept calm
 wall = None
-reg = np.zeros(NP, np.uint8)
-for s in states.values():
-    r = bytag.get(s['owner'])
-    if r: reg[s['provs']] = {'middle_lands': 1, 'magical_lands': 2}.get(r['region'], 0)
-rm = reg[pid]
-edge = (ndi.binary_dilation(rm == 1, iterations=14) & ndi.binary_dilation(rm == 2, iterations=14)) & mount
-if edge.any() and public('Great Wall of Aenor'):
-    b = boxed(edge); wall = dict(name='Great Wall of Aenor', at=centre(b[0], b[1]))
-    ys, xs = np.nonzero(edge); A = np.cov(np.stack([xs, ys])); wall['at'][2] = round(.5 * math.atan2(2 * A[0, 1], A[0, 0] - A[1, 1]), 2)
+if public('Great Wall of Aenor'):
+    m = len(great_wall) // 2
+    v = great_wall[min(m + 40, len(great_wall) - 1)] - great_wall[max(m - 40, 0)]; v /= np.hypot(*v)
+    nrm = np.array([-v[1], v[0]]); nrm = nrm if nrm[0] < 0 else -nrm
+    c = great_wall[m] + nrm * 36
+    ang = math.atan2(v[1], v[0]); ang += math.pi if ang > math.pi / 2 else -math.pi if ang < -math.pi / 2 else 0
+    wall = dict(name='Great Wall of Aenor', at=[int(c[0]), int(c[1]), round(ang, 2), 200, 9999])
+    calm = lambda x, y: abs((x - c[0]) * math.cos(ang) + (y - c[1]) * math.sin(ang)) < 80 and abs(-(x - c[0]) * math.sin(ang) + (y - c[1]) * math.cos(ang)) < 10
+    signs = [s for s in signs if s[0] == 'M' or not calm(s[1], s[2])]
+signs.sort(key=lambda s: s[2])
 
 json.dump(dict(w=W, h=H, coast=coast, depth=depth, rivers=rivers, signs=signs, wash=wash, realms=realms,
                regions=regions, seas=seas, places=places, roads=roads, wall=wall, provinces=[pt(p) for p in range(NP)]),

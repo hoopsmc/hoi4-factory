@@ -116,8 +116,8 @@ async function start(root) {
       if (X < -250 || X > W + 250 || Y < -100 || Y > H + 100) continue;
       const [font, base, track] = M.style[l.k], size = base * grow;
       g.font = `${size}px 'Atlas ${font === 'name' ? 'Name' : 'Text'}'`;
-      const soft = l.k === 'land' || l.k === 'wall';
-      const colour = l.k === 'sea' ? '#2c4a5c' : soft ? 'rgba(96,68,50,.66)' : ['realm', 'great', 'famous'].includes(l.k) ? '#6e2e22' : l.k === 'area' ? '#5c4a38' : INK;
+      const soft = l.k === 'land';
+      const colour = l.k === 'sea' ? '#2c4a5c' : soft ? 'rgba(96,68,50,.66)' : ['realm', 'great', 'famous', 'wall'].includes(l.k) ? '#6e2e22' : l.k === 'area' ? '#5c4a38' : INK;
       g.strokeStyle = PAPER; g.lineWidth = 3; g.fillStyle = colour;
       const letters = [...l.t], adv = letters.map(ch => span(g, ch) + track * size), total = adv.reduce((a, b) => a + b, 0) - track * size;
       if (point) {

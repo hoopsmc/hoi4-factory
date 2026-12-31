@@ -23,7 +23,7 @@ def width(font, size, text, track):
     f = cache.get((font, size)) or cache.setdefault((font, size), ImageFont.truetype(FONT[font], int(size)))
     return f.getlength(text) + track * size * max(len(text) - 1, 0)
 # kind: font, size, tracking, capitals
-STYLE = dict(land=('name', 19, .8, 1), sea=('text', 17, .22, 0), wall=('name', 13, .55, 1), realm=('name', 13, .16, 1),
+STYLE = dict(land=('name', 19, .8, 1), sea=('text', 17, .22, 0), wall=('name', 19, .5, 1), realm=('name', 13, .16, 1),
              seat=('name', 21, .03, 0), great=('name', 18, .24, 1), capital=('name', 14, .02, 0), city=('text', 13, 0, 0), town=('text', 12, 0, 0), area=('text', 12, .08, 0), famous=('name', 14, .04, 0))
 FAMOUS = ['Parim', 'Golden Court', "Volgan's Vez", 'Bloody Forest', 'Tornado Isles', 'Gala', 'Selen', 'Great Lake', 'Castle of Yeldenne', 'Dragon Mountain', 'Dardan']
 
@@ -46,6 +46,9 @@ for ring in [p for _, p in D['coast']] + [p for r in D['realms'] for _, p in r['
             t = i / max(1, int(math.hypot(bx - ax, by - ay)))
             x, y = ax + (bx - ax) * t, ay + (by - ay) * t
             lines.add((x, y, x, y))
+for kind, x, y, h in D['signs']:           # the great peaks stay free of names too
+    if kind == 'M':
+        for dx, dy in ((0, -.8), (-.4, -.2), (.4, -.2)): lines.add((x + dx * h, y + dy * h, x + dx * h, y + dy * h))
 def on_line(bs, k, cut):
     """does a box (screen pixels at k) cover a border; cut shrinks the box to the letters themselves"""
     for b in bs:

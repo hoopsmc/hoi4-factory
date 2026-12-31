@@ -41,3 +41,4 @@
   .alayers button { white-space: nowrap; font-size: 14px; }
   .atlas.on .aview { height: calc(100svh - 190px); min-height: 440px; }
 }
+.wiki:has(> #browse > .atlaspage) { padding-top: 0; }

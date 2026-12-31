@@ -96,7 +96,16 @@ class Sheet:
             F = lambda pts, c: d.polygon([(X + a * u, Y + b * u) for a, b in pts], fill=c)
             E = lambda a, b, rx, ry, **kw: d.ellipse([X + (a - rx) * u, Y + (b - ry) * u, X + (a + rx) * u, Y + (b + ry) * u], **kw)
             j = lambda v=.08: r.uniform(-v, v)
-            if kind == 'm':
+            if kind == 'M':       # a great peak: steep, snowed, its shadow thrown long to the south-east
+                top = (j(.1), -1.12 + j(.1)); l = (-.7 + j(), .2); rr = (.72 + j(), .22)
+                ml = (-.3 + j(), -.46 + j()); mr = (.3 + j(), -.5 + j())
+                F([rr, (1.5, .34), (1.05, .06), mr], (188, 172, 142))
+                F([l, ml, top, mr, rr], (236, 227, 206))
+                F([top, mr, rr, (.12, .2), (.2, -.4), (-.02, -.7)], (150, 126, 100))
+                F([top, (top[0] - .22, -.72), (top[0] - .06, -.78), (top[0] + .02, -.6), (top[0] + .14, -.76), (top[0] + .24, -.68)], (253, 251, 244))
+                L([l, ml, top, mr, rr], w=max(ss, int(pen * 1.3)))
+                L([top, (-.02 + j(), -.68), (.2 + j(), -.4), (.08, .08)], w=max(1, pen * 2 // 3))
+            elif kind == 'm':
                 top = (j(.14), -.78 + j(.1)); l = (-.72 + j(), .16); rr = (.74 + j(), .18)
                 ml = (-.34 + j(), -.26 + j()); mr = (.36 + j(), -.28 + j())
                 F([l, ml, top, mr, rr], (241, 232, 210))
@@ -207,8 +216,8 @@ class Sheet:
             if not vis(l): continue
             fn, size, track, _ = M['style'][l['k']]
             f = font(fn, int(round(size * grow) * unit * ss))
-            colour = SEAINK if l['k'] == 'sea' else (110, 46, 34) if l['k'] in ('realm', 'great', 'famous') else (112, 88, 66) if soft else (92, 74, 56) if l['k'] == 'area' else INK
-            soft = l['k'] in ('land', 'wall')
+            soft = l['k'] == 'land'
+            colour = SEAINK if l['k'] == 'sea' else (110, 46, 34) if l['k'] in ('realm', 'great', 'famous', 'wall') else (112, 88, 66) if soft else (92, 74, 56) if l['k'] == 'area' else INK
             halo = None if l['k'] == 'sea' or soft else (240, 231, 208)
             sw = 0 if halo is None else max(1, int((1.6 if l['k'] != 'land' else 1) * unit * ss))
             X, Y = s.P([(l['x'], l['y'])])[0]
@@ -306,4 +315,4 @@ if __name__ == '__main__':
                 full.paste(s.finish().crop((96, 96, 1120, 1120)), (tx * 1024, ty * 1024))
         full = furniture(full, 3.6)
         save(full, OUT + '/aoaz.webp', 84)
-        save(full.resize((2400, 1200), Image.LANCZOS), OUT + '/aoaz-web.webp', 82)
+        save(full.resize((2000, 1000), Image.LANCZOS), OUT + '/aoaz-web.webp', 82)
