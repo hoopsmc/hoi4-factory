@@ -24,12 +24,12 @@ def build(phone):
         ("e", "tool", "Evaluate the plan", "features, locked lines, faults,\nchecks, game test, stamp", ("No problem", "stop")),
         ("h", "agent", "Helpers still working?", "their files are theirs", ("One reminder", "then rest")),
         ("c", "tool", "Cap reached?", "3 blocks without a change\nor 30 in the session", ("Stop, and", "say what is open")),
-        ("b", "bad", "Block the stop", "list the problems\nand name the next feature", None),
+        ("b", "bad", "Block the stop", "list the problems\nand say keep building", None),
     ]
     prev = None
     for key, kind, title, body, exit_ in steps:
         if phone:
-            body = body.replace("check.py gate --hook stop", "check.py gate").replace("a question the kit never asks,\nor unchecked work called ready?", "a forbidden\nquestion, or an\nunchecked claim?").replace("features, locked lines, faults,\nchecks, game test, stamp", "features, locked lines,\nfaults, checks,\ngame test, stamp").replace("docs/mod/ledger.json", "docs/mod/\nledger.json").replace("3 blocks without a change\nor 30 in the session", "3 idle blocks\nor 30 in all").replace("list the problems\nand name the next feature", "list problems,\nname next feature")
+            body = body.replace("check.py gate --hook stop", "check.py gate").replace("a question the kit never asks,\nor unchecked work called ready?", "a forbidden\nquestion, or an\nunchecked claim?").replace("features, locked lines, faults,\nchecks, game test, stamp", "features, locked lines,\nfaults, checks,\ngame test, stamp").replace("docs/mod/ledger.json", "docs/mod/\nledger.json").replace("3 blocks without a change\nor 30 in the session", "3 idle blocks\nor 30 in all").replace("list the problems\nand say keep building", "list problems,\nkeep building")
         lines = body.count("\n") + 1
         hh = h + max(0, lines - 1) * (z - 1)
         d.box(key, x, y, w, hh, title, body, kind, z=z, bz=15 if phone else 17)

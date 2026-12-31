@@ -22,7 +22,7 @@ The parts below follow package-2026-12-30. The [introduction to the kit](/blog/a
 
 The kit repository publishes `hoi4-mod-setup.manifest.json`. The desktop app, [HOI4 Agentic Setup](/blog/hoi4-agentic-setup), installs from it. It lists 127 **components**, each a group of files that is installed or left out together. A component names its source, its destination, the components it depends on and the SHA-256 hash and size of every file. A hash is a fingerprint of the bytes, so an installed file can be compared with the one a package shipped.
 
-Each component also says who owns the destination and how an update treats it. 112 are `managed`, meaning the kit writes them, and 15 are `merged` into something the project also edits. For 112 components the update strategy is `replace_if_unmodified`: a file that still matches is replaced, and a file you changed goes to conflict review. Eleven use `three_way_merge`, which compares the old template, the new one and your file so that local lines stay. `CLAUDE.md`, the project instructions, is one of them.
+Each component also says who owns the destination and how an update treats it. 112 are `managed`, meaning the kit writes them, and 15 are `merged` into something the project also edits. For 112 components the update strategy is `replace_if_unmodified`: a file that still matches is replaced, and a file you changed goes to conflict review. Eleven use `three_way_merge`, which compares the old template, the new one and your file so that local lines stay. The other four use `toml_merge` or `repository_script`. `CLAUDE.md`, the project instructions, is one of them.
 
 Optional parts are components too. In the instruction template their text sits between a `START` and an `END` marker with the component's name, and Setup keeps a block only when that part is installed. One of these is the [Script Extender](/blog/hoi4-script-extender) skill. It asks once whether the extender is optional, required or not used in this mod, records the answer in `decisions.md` and, for an optional feature, wants a fallback in ordinary script for players without it. A trigger file for this ships with `always = no` inside, and the extender answers yes while it works.
 
@@ -75,7 +75,7 @@ The release also added `hoi4-mod-wiki`, an illustrated guide to the mod, separat
 
 ::drawing name="agents" part="Specialist agents" alt="The lead sends each builder a brief with its files and check, receives files and blocks for shared files, joins them and gives a separate auditor the intended experience and evidence." caption="The handover rules of [hoi4-subagents](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.claude/skills/hoi4-subagents/SKILL.md) and [building side by side](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/package-2026-12-30/.claude/skills/hoi4-new-mod/references/side-by-side.md)."
 
-A **subagent** is a second conversation that the main one starts for a bounded job. The kit defines 24 of them in `.claude/agents/`, each with a description and a model. In the Claude Code files four run on Haiku (scouting, documentation, spreadsheets, probability audits), nine on Sonnet (building and most audits) and eleven inherit the model of your chat (art, research and planning).
+A **subagent** is a second conversation that the main one starts for a bounded job. The kit defines 24 of them in `.claude/agents/`, each with a description and a model. In the Claude Code files four run on Haiku (scouting, documentation, spreadsheets, probability audits), nine on Sonnet (building and most audits) and eleven inherit the model of your chat (art, research, planning and event windows).
 
 None of them starts with the conversation. The brief has to carry every path, decision and limit, and the lead pastes in the output of `learn.py digest`, so your preferences and this mod's lessons travel with it. What a researcher reads stays in the researcher's context, and only its sourced lines return.
 
@@ -157,7 +157,7 @@ A commit rule, such as running a kit check before every commit, is enforced by a
 | Thoroughness | `check.py plan --depth` | `quick`, `live`, `solid` or `thorough` |
 | Autonomy | `check.py plan --autonomy` | `checkpoints` (default), `interactive` or `autonomous` |
 | Gate caps | `gate.max_blocks`, `gate.max_idle_blocks` in the ledger | 30 and 3 by default |
-| Hooks off | `HOI4_MOD_GATE=off` | the gate hooks do nothing |
+| Hooks off | `HOI4_MOD_GATE=off` | the gate no longer blocks a stop for open work |
 | Learning capture | `HOI4_LEARN_CAPTURE` | `enforce`, `extract` or `off` |
 | Game test | `live_testing.run` in the ledger | `yes`, `manual` or `no` |
 

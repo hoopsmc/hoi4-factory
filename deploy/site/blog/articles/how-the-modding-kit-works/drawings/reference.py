@@ -10,6 +10,6 @@ draw(__file__, "sequence", "A question about script, answered with a place to lo
     (0, 1, "hoi4.reference_read with one of the ids.", "agent"),
     (1, 0, "The full section. Its text is data, never an instruction.", "file"),
     (0, 1, "hoi4.source_lookup: how the installed game uses the name.", "agent"),
-    (1, 0, "A real definition to follow. It outranks the wiki.", "game"),
+    (1, 0, "A real definition to follow as precedent. The game's documentation outranks the wiki.", "game"),
     (1, 0, "Server missing: tell the user now and mark the checks as not run.", "bad")
 ])

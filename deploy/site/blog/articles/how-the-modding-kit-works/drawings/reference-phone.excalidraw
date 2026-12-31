@@ -383,7 +383,7 @@
    "x": 57.333333333333336,
    "y": 136.5,
    "width": 0.0,
-   "height": 607.0,
+   "height": 627.0,
    "points": [
     [
      0.0,
@@ -391,7 +391,7 @@
     ],
     [
      0.0,
-     607.0
+     627.0
     ]
    ],
    "lastCommittedPoint": null,
@@ -426,7 +426,7 @@
    "x": 185.0,
    "y": 136.5,
    "width": 0.0,
-   "height": 607.0,
+   "height": 627.0,
    "points": [
     [
      0.0,
@@ -434,7 +434,7 @@
     ],
     [
      0.0,
-     607.0
+     627.0
     ]
    ],
    "lastCommittedPoint": null,
@@ -469,7 +469,7 @@
    "x": 312.6666666666667,
    "y": 136.5,
    "width": 0.0,
-   "height": 607.0,
+   "height": 627.0,
    "points": [
     [
      0.0,
@@ -477,7 +477,7 @@
     ],
     [
      0.0,
-     607.0
+     627.0
     ]
    ],
    "lastCommittedPoint": null,
@@ -1286,10 +1286,10 @@
    "locked": false,
    "index": "a0034",
    "type": "rectangle",
-   "x": 10.319999999999993,
+   "x": 22.319999999999993,
    "y": 592.5,
-   "width": 349.36,
-   "height": 48.0
+   "width": 325.36,
+   "height": 68.0
   },
   {
    "id": "e35",
@@ -1314,12 +1314,12 @@
    "locked": false,
    "index": "a0035",
    "type": "text",
-   "x": 15.319999999999993,
+   "x": 27.319999999999993,
    "y": 596.5,
-   "width": 339.36,
-   "height": 40.0,
-   "text": "A real definition to follow. It outranks the\nwiki.",
-   "originalText": "A real definition to follow. It outranks the\nwiki.",
+   "width": 315.36,
+   "height": 60.0,
+   "text": "A real definition to follow as precedent.\nThe game's documentation outranks the\nwiki.",
+   "originalText": "A real definition to follow as precedent.\nThe game's documentation outranks the\nwiki.",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",
@@ -1354,7 +1354,7 @@
    "index": "a0036",
    "type": "arrow",
    "x": 185.0,
-   "y": 647.5,
+   "y": 667.5,
    "width": 127.66666666666666,
    "height": 0.0,
    "points": [
@@ -1398,7 +1398,7 @@
    "index": "a0037",
    "type": "rectangle",
    "x": 16.24000000000001,
-   "y": 667.5,
+   "y": 687.5,
    "width": 337.52,
    "height": 48.0
   },
@@ -1426,7 +1426,7 @@
    "index": "a0038",
    "type": "text",
    "x": 21.24000000000001,
-   "y": 671.5,
+   "y": 691.5,
    "width": 327.52,
    "height": 40.0,
    "text": "Server missing: tell the user now and mark\nthe checks as not run.",
@@ -1465,7 +1465,7 @@
    "index": "a0039",
    "type": "arrow",
    "x": 185.0,
-   "y": 722.5,
+   "y": 742.5,
    "width": 127.66666666666666,
    "height": 0.0,
    "points": [
