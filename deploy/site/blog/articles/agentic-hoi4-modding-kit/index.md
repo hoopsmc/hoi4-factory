@@ -2,13 +2,13 @@
 title: "What a coding agent has to read before it writes HOI4 script"
 short: "Skills, specialist agents, an offline wiki, plan files and checks. How the Agentic HOI4 Modding kit keeps an agent from guessing, and where it still guesses."
 date: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-31
 kind: article
 topic: Modding kit
 order: 6
 next: hoi4-agent-tools
 cover: cover.jpg
-coverAlt: "A drawing of one agent with 40 skills, 23 specialists, 64 wiki pages and checks around it"
+coverAlt: "A drawing of one agent with 42 skills, 24 specialists, 64 wiki pages and checks around it"
 ---
 
 An agent got one sentence: "Make me a Hy-Brasil mod." A few turns later it had an island, a country, a start army and a passing check. The first game start put 20 lines about the mod into `error.log`. These are two of them, beside the script they point at:
@@ -38,7 +38,7 @@ A coding agent knows how programs work. It has seen a little Paradox script and 
 
 ## A skill is a folder with a Markdown file
 
-The package of 19 December has 40 skills. Each is a folder under `.claude/skills/` with a `SKILL.md`, and that file starts with a name and a description:
+Release package-2026-12-30 has 42 skills. Each is a folder under `.claude/skills/` with a `SKILL.md`, and that file starts with a name and a description:
 
 ```text .claude/skills/hoi4-events/SKILL.md
 ---
@@ -49,7 +49,7 @@ description: Use when implementing, updating, auditing or documenting
 ---
 ```
 
-Only those two fields are in the agent's context from the start, about 7,700 characters for all 40. The body is loaded when the agent decides that the skill fits the work. `hoi4-events` goes one step further and keeps its details in 14 reference files, one for each phase, so a fix to an event option does not load the rules for super event pictures.
+Only those two fields are in the agent's context from the start, about 8,000 characters for all 42. The body is loaded when the agent decides that the skill fits the work. `hoi4-events` goes one step further and keeps its details in 14 reference files, one for each phase, so a fix to an event option does not load the rules for super event pictures.
 
 This matters because all skill text together is about 2 MB of Markdown. An agent that loaded it whole would have no room left for your mod.
 
@@ -57,13 +57,13 @@ This matters because all skill text together is about 2 MB of Markdown. An agent
 
 ## Specialists get their own context
 
-The same package has 23 specialist agents under `.claude/agents/`. Each is one file with a description, a model and a narrow job: focus tree auditor, portrait creator, icon artist, localisation auditor. Small chores run on a small model, most audits and scripts on a middle one, and creative roles on the model of your chat.
+The same release has 24 specialist agents under `.claude/agents/`. Each is one file with a description, a model and a narrow job: focus tree auditor, portrait creator, icon artist, localisation auditor. Small chores run on a small model, most audits and scripts on a middle one, and creative roles on the model of your chat.
 
 A helper starts with an empty context. It gets a written brief with every path and constraint, does its work and returns a handoff. The lead chat keeps your words and decisions, and it stays responsible for the result. The pages a researcher reads stay in the researcher's context, and only its short sourced lines reach the lead.
 
 ::drawing name="helpers" alt="The lead chat sends written briefs to a research helper, a builder and a judge, each with its own context" caption="One lead, several helpers. A helper never asks you anything. Its open questions go back to the lead."
 
-An empty context also gives you a judge who was not there. The Hy-Brasil run used the kit's public main branch of 24 December, which is newer than the package. There the lead started 30 helpers, and some of them only had to answer whether the art could belong to any other country. The judge saw the pictures with the country's name replaced by "X".
+An empty context also gives you a judge who was not there. The Hy-Brasil run used the kit's public main branch of 24 December, which is newer than the package of 19 December. There the lead started 30 helpers, and some of them only had to answer whether the art could belong to any other country. The judge saw the pictures with the country's name replaced by "X".
 
 ::row src="flag-1.webp, flag-3.webp, flag-4.webp" alt="First flag: an orange disc split by a line on green | Third flag: a bronze neck ring over bands of mist | Fourth flag: a neck ring around the split disc over waves" caption="Three flag generations from the run. A fresh judge each time: the first read as closest to Bangladesh, the other two as a generic Celtic or Irish island. The style round stayed open for the user."
 
@@ -185,5 +185,7 @@ The two errors from my opening went the same first step: found by the game, fixe
 The [Setup article](/blog/hoi4-agentic-setup) walks through the app. To do it by hand, follow the manual setup in the [repository](https://github.com/hoopsmc/Agentic-HOI4-Modding) and finish with `python -B .tools/check.py setup` in your mod.
 
 ## Next: the tools the agent works with
+
+[How the HOI4 modding kit works inside](/blog/how-the-modding-kit-works) goes through the manifest, the skills, the specialists, the gate and the memory with a drawing for each.
 
 The kit says how to work. It cannot draw a focus tree, add land to the map or validate a script file by itself. That is the job of [HOI4 Agent Tools](/blog/hoi4-agent-tools), the server behind the search, the plan pictures and the writes in this run. For the whole route from sentence to playable country, read [the workflow article](/blog/agentic-modding-workflow).

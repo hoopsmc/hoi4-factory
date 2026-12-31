@@ -28,7 +28,7 @@
     "slug": "towers",
     "title": "Towers, watches and gates",
     "category": "Towers",
-    "summary": "Tower locations, construction costs and the conditions for closing a road determine control of a pass.",
+    "summary": "Towers are fortifications in single lands of ZIN whose crews fight attackers and, at some crossings, close the road.",
     "aliases": [
       "Tower defence",
       "Tower defense",
@@ -43,12 +43,11 @@
       "bosses",
       "economy"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/ridge.mp4",
     "alt": "The snowy crest of the Great Wall above a green valley",
     "caption": "The Great Wall is a mountain range. The routes through it are where a gate and a relief force matter.",
-    "status": "In development",
-    "body": "Three questions determine what a tower can do. Is there a fortification here? Is a crew posted to it? Does this particular road have a crossing that can be barred? A yes to the first two is enough for a watch to fight. It takes all three and the Script Extender border feature to close an approach.\n\n### Which sites are already standing?\n\nKingson has a second-rank gate on its wheel road. At Yeldenne a third-rank watch keeps the Black Towers. Both start with crews under their opening rulers and begin paying wages thereafter. The Black Towers are a particular landmark. Building a third rank elsewhere cannot recreate them.\n\nAt Yeldenne the keepers use bows unless [Glo](/wiki/zin/lore-glo) is in the Hall. With that support they can send enchanted rooks against the approaches or protect the tower with Green Ward. If the towers are breached only their keepers can man them again. Deliberate demolition loses that right.\n\n### What does a new tower cost?\n\nOn the road to [Parim](/wiki/zin/lore-parim), Cornhurst and Clovervale begin without castles. Station a division in the chosen land and survey in Castles. Keep the troops there for the order. The first rank takes 50 Authority, two workshops for 120 days and 75 gold from the treasury. Staff it separately for 12 Authority and 250 people, then pay two coins per month.\n\nThe next rank takes 75 Authority, three workshops for 240 days and 150 gold. The final rank takes 100 Authority, five workshops for 360 days and 250 gold. Building all three in succession takes at least 720 days of construction. Keep the land under your control. An unfinished upgrade leaves the old walls in service.\n\n### What do I order at a family gate?\n\nIron doors give the watch seven extra days of bread. From rank two, choose an axe watch against the approaches or Dying Grip against the men at the doors. Changing orders takes a week. At three days of food or less, 50 replacements can bring another week of bread once before stores refill in peace. An enemy ram in the land costs two additional days of food per attack.\n\nAt rank three, Oil and Grate burns the first ranks through the doors. It refills in a week. Oath Shields add ten food days, taking the full store from 42 to 52. With a division of the controller present the watch can hold consumption to one a day even under mass attack. Allied troops alone do not qualify.\n\n### Can the attacker get through?\n\nThe two buildable sites above can fight but cannot close the road. At an eligible crossing a watch under attack renews a two-day closure. The opposing ruler can concentrate three divisions on one approach for 21 days. Peace, withdrawal or an open gate ends the attempt. A breach scatters the gatekeepers and leaves the gate broken for 180 days.\n\nThe watch resolves fighting daily. A [city siege](/wiki/zin/sieges) has a separate weekly loss of stores. Plan relief around the shorter deadline."
+    "status": "In development"
   },
   {
     "slug": "sieges",
