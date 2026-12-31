@@ -1,7 +1,8 @@
 ---
-title: "How the Script Extender turns a battle into ash on the map"
-short: "Follow a battle through the end of the game hour, into a mod’s script and back to the ground under the units. Then let two mods change the same window and load an earlier save."
+title: "Loader, battle hooks and ground painting in the HOI4 Script Extender"
+short: "The internals of the Script Extender DLL: how it admits a game build, carries a battle into mod script, colours the ground from state flags, shares windows between mods and behaves after a load."
 date: 2026-12-29
+updated: 2026-12-31
 kind: article
 topic: Script Extender
 order: 17
@@ -10,13 +11,23 @@ cover: cover.jpg
 coverAlt: "A battle report carries the two countries and the state into a mod’s script"
 ---
 
+This article explains the internals of the [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender), a DLL beside `hoi4.exe` that adds on_actions, flags and triggers to Hearts of Iron IV modding. The [introduction to the extender](/blog/hoi4-script-extender) lists what a mod can do with it.
+
+A library inside a running game has to solve several problems that a script mod never meets. It must not touch a build it does not know, it has to report an event at a moment when script can safely react, and what it changes has to make sense again after a save is loaded.
+
+The path runs through the Windows loader that admits a known build, modules that report which abilities they have, the battle report that is delivered to script at the end of the game hour, the return trip in which a state flag changes the drawn ground, insertions that let two mods share a window, and the rules for loading saves and joining shared games.
+
+The example is [version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) on Windows x64 with the Steam open beta 1.20.3.0.bb4c. The extender reports where something happened and the mod decides what follows. Script receives the state of a province, not its number.
+
 ::overview name="overview" alt="The Windows loader admits a known game build. Modules report what they can do. A battle supplies a state to script, a flag changes the picture and two mods share a window. Loading a save or joining a shared game changes what can run." caption="The paths through [HOI4 Script Extender 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0). The example uses its Windows x64 release for the Steam open beta 1.20.3.0.bb4c, build 9926."
+
+## Who decides what a victory does
 
 In the [battle recording](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/README.md) a state in Ethiopia lights up red as fighting starts. When the battle is won, the ground turns to ash. There is a decision hidden in that picture. The extender knows where the battle took place. The mod decides what a victory should do to the land.
 
-I want to keep those decisions separate. Another mod might count victories, give a country a medal or do nothing until it has won three battles in the same state. None of that should require a new version of the program that reports the battle.
+The design keeps those decisions separate. Another mod might count victories, give a country a medal or do nothing until it has won three battles in the same state. None of that should require a new version of the program that reports the battle.
 
-The [introduction to the Script Extender](/blog/hoi4-script-extender) shows the results in the game. Here is how the information gets from the fighting to the mod and from the mod to the map.
+The [introduction to the Script Extender](/blog/hoi4-script-extender) shows the results in the game. The sections below follow how the information gets from the fighting to the mod and from the mod to the map.
 
 ## The first decision belongs to the loader
 

@@ -1,7 +1,8 @@
 ---
-title: "How Agent Tools finds the right file and redraws a focus tree"
-short: "Three copies of one sprite file, two positions for a focus and an edit that arrives while the source is changing. Follow each decision from the first scan to the saved result."
+title: "Symbol resolution, tree rendering and checked edits in HOI4 Agent Tools"
+short: "The internals of the Agent Tools MCP server: how it layers game and mod, names definitions, draws focus trees, guards edits, keeps long jobs and reports what it cannot resolve."
 date: 2026-12-28
+updated: 2026-12-31
 kind: article
 topic: Agent Tools
 order: 18
@@ -10,13 +11,23 @@ cover: cover.jpg
 coverAlt: "How a focus plan and the current file are compared before a rewrite"
 ---
 
+This article describes the internals of [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools), the MCP server through which a coding agent reads, draws and edits a Hearts of Iron IV mod. Where the [introduction](/blog/hoi4-agent-tools) covers what the whole server offers, this one follows how it decides which source it is looking at and what an edit will move.
+
+A mod is layered over the installed game, so one path can exist several times and one name can be defined in several places. A preview built from the wrong copy misleads, and so does an edit computed from a file that has changed since it was read.
+
+The parts are followed in order: the layered file view that picks an owner for each path, the symbol index that records kind and location of each definition, the focus graph with its prerequisites and relative positions, the renderer that draws plaques from the game's sprites and font, the rewrite that compares a plan with the current file before saving, jobs that keep a long result when the client goes away, and mechanic tests.
+
+The description follows [version 4.25.0](https://github.com/hoopsmc/hoi4-agent-tools/releases/tag/v4.25.0), which works offline. What depends on the running engine stays unresolved, and only a game test settles it.
+
 ::overview name="overview" alt="The route from a layered game and mod folder through the symbol index to inspection, drawing and checked edits. A worker can keep a long job alive. A mechanic test can leave a claim unresolved." caption="The working parts of [HOI4 Agent Tools 4.25.0](https://github.com/hoopsmc/hoi4-agent-tools/releases/tag/v4.25.0). Open a group to follow the files and messages through it."
+
+## An icon with three owners
 
 I want to move a branch of a focus tree two places to the right. One of its icons is wrong as well. A search turns up the icon in three files, each called `interface/shared.gfx`. The country can see only one version of that file. Changing either of the others could leave me looking at exactly the same tree after a restart. The three files come from a small test installation in the repository.
 
 There is a similar trap in the move. A focus can have `x = 0` in the file and sit a long way to the right of the centre of the tree. It matters where the game starts counting.
 
-The [introduction to Agent Tools](/blog/hoi4-agent-tools) shows what the previews look like. Here I want to follow the two questions an editor has to answer before changing anything. Which source did this part of the picture come from, and which other parts will move with it?
+The [introduction to Agent Tools](/blog/hoi4-agent-tools) shows what the previews look like. This article follows the two questions an editor has to answer before changing anything. Which source did this part of the picture come from, and which other parts will move with it?
 
 ## One path can have several owners
 

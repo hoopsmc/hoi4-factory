@@ -52,7 +52,7 @@ Colours say who acts, the same everywhere: `you` gold, `agent` violet, `tool` bl
 
 ## Opening a part of a drawing
 
-Start a technical article with one overview. It takes the place of the cover in the article. The list and the share card still use the cover. Put each detail under the heading that explains it.
+Start an article with its introduction: what the subject is, the problem it solves, how the whole works, its parts and its limits. The date and the picture follow it. A technical article puts one overview after the introduction. It takes the place of the cover in the article. The list and the share card still use the cover. Put each detail under the heading that explains it.
 
 ```md
 ::overview name="workflow" alt="The route from a request to a game test" caption="Open a box to see the work inside it."

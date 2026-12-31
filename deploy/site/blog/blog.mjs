@@ -102,6 +102,9 @@ function media(ctx, src, alt) {
 }
 const caption = (t, ctx) => (t ? `<figcaption>${inline(t, ctx)}</figcaption>` : '');
 
+// Marks the place of the overview in the text until the page is put together.
+const OVERVIEW = '<!--overview-->';
+
 function drawing(ctx, a, overview = false) {
   const base = `drawings/${a.name}`;
   const file = (n) => path.join(ctx.dir, n);
@@ -193,7 +196,7 @@ const BLOCKS = {
   overview: (a, ctx) => {
     if (ctx.overview) throw new Error(`${ctx.slug}: duplicate overview`);
     ctx.overview = a;
-    return '';
+    return OVERVIEW;
   },
   drawing: (a, ctx) => drawing(ctx, a),
   youtube: (a, ctx) => `<figure class="fig wide"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${esc(a.id)}" title="${esc(a.title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>${caption(a.caption, ctx)}</figure>`,
@@ -362,21 +365,33 @@ ${main}
 </html>
 `;
 
+// These two open with their picture. Every other article opens with its introduction, and the
+// date and the picture follow it: at the overview, else before the first heading.
+const PICTURE_FIRST = new Set(['how-the-modding-workflow-works', 'agentic-modding-workflow']);
+
 function articlePage(a, all) {
+  const introFirst = !PICTURE_FIRST.has(a.slug);
+  const picture = a.map || `<img class="pcover" src="${coverUrl(a)}" width="${a.coverSize[0]}" height="${a.coverSize[1]}" alt="${esc(a.coverAlt)}">`;
+  const byline = `<p class="byline">By ${AUTHOR}${a.updated && a.updated !== a.date ? `, updated ${longDate(a.updated)}` : ''}</p>`;
+  let html = a.html.replace(OVERVIEW, introFirst ? OVERVIEW : '');
+  if (introFirst) {
+    const end = html.includes(OVERVIEW) ? html.indexOf(OVERVIEW) : html.indexOf('<h2');
+    if (end < 1 || !html.slice(0, end).includes('<p>')) throw new Error(`${a.slug}: write the introduction before the overview and the first heading`);
+    html = `${html.slice(0, end)}<div class="pmarks"><p class="bmeta">${meta(a)}</p>${byline}</div>\n<div class="plead">${picture}</div>\n${html.slice(end).replace(OVERVIEW, '')}`;
+  }
   const near = all.filter((x) => x !== a).sort((x, y) => Number(y.slug === a.next) - Number(x.slug === a.next));
   const toc = a.toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join('');
   return page(headTags({ title: `${a.title} | HOI4 Factory`, text: a.short, url: `/blog/${a.slug}`, image: coverUrl(a), size: a.coverSize, article: a }), `<article class="post">
 <header class="phead"><div class="wrap">
-  <p class="bmeta">${meta(a)}</p>
+  ${introFirst ? '' : `<p class="bmeta">${meta(a)}</p>`}
   <h1>${esc(a.title)}</h1>
   <p class="lead">${esc(a.short)}</p>
-  <p class="byline">By ${AUTHOR}${a.updated && a.updated !== a.date ? `, updated ${longDate(a.updated)}` : ''}</p>
-  ${a.map || `<img class="pcover" src="${coverUrl(a)}" width="${a.coverSize[0]}" height="${a.coverSize[1]}" alt="${esc(a.coverAlt)}">`}
+  ${introFirst ? '' : `${byline}\n  ${picture}`}
 </div></header>
 <div class="wrap pgrid${toc ? '' : ' notoc'}">
 ${toc ? `<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol>${toc}</ol></details></nav>` : ''}
 <div class="prosebody">
-${a.html}
+${html}
 </div>
 </div>
 </article>

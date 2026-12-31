@@ -1,13 +1,24 @@
 ---
-title: "HOI4 Agent Tools: how an agent sees a focus tree without starting the game"
-short: "An MCP server that reads your mod the way the game layers it, draws focus trees and windows offline, writes map files and says so when it cannot tell."
+title: "HOI4 Agent Tools, an MCP server for reading, drawing and editing a mod"
+short: "An MCP server that lets a coding agent search game documentation and source, check script and localisation, preview focus trees, maps and windows and edit them in the mod files."
 date: 2026-12-26
+updated: 2026-12-31
 kind: article
 topic: "Agent Tools"
 next: hoi4-imagegen
 cover: cover.jpg
 coverAlt: "The written island of Hy-Brasil close up: forest, grass and mountain ridges around a channel from the sea"
 ---
+
+[HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) is an MCP server, a program a coding agent starts and calls, that lets the agent read, check, preview and edit a Hearts of Iron IV mod from its files. Claude Code, Codex, Cursor and other MCP clients can use it. This article covers what the server offers and how to start, and [a second one on its internals](/blog/how-agent-tools-works) follows how it picks the right file, draws a tree and guards an edit.
+
+An agent that only has a text editor sees coordinates, sprite names and province colours. It cannot tell which of several files the game loads, whether two focus branches collide or what a window looks like, and a game start to find out takes minutes. The server resolves the mod over the installed game the way the game layers them and answers from that.
+
+Its parts fall into a few groups. Reference tools search documentation and source definitions. Checks cover script, localisation, the error log and the health of the whole mod. Preview tools draw focus trees, events, technology trees, scripted interfaces and maps as pictures. Write tools change focus trees, events, decisions, ideas, technologies, characters, countries, interfaces and map bitmaps. Scenario, mechanic and probability tools model what script would do in a given state. A client lists a small core set by default and switches the editor and map profiles on in its configuration.
+
+It needs Node.js 22.19 or later, or 24, and an installed game for vanilla files and fonts. It never runs the game: a preview or a model is an offline reading of the source, and what it cannot resolve it reports as unresolved.
+
+## Why an agent cannot see a focus tree
 
 An agent that writes a focus tree cannot see it. A position is two numbers in a text file. Whether two branches collide, or an icon is missing, only shows on the focus screen, and the game takes minutes to get there. In the run I take the examples from, the four test loads took between 262 and 454 seconds on a busy PC.
 
@@ -21,7 +32,7 @@ HOI4 Agent Tools is an MCP server. MCP (Model Context Protocol) is a standard wa
 
 The functions look things up, check script, render focus trees, technology folders and windows, and edit focus trees, events, decisions and maps. The run used version 4.24.0. What I describe here is release 4.25.0.
 
-[How Agent Tools finds the right file and redraws a focus tree](/blog/how-agent-tools-works) follows one edit through the file index, the renderer and the checks that can undo the write.
+[Symbol resolution, tree rendering and checked edits in HOI4 Agent Tools](/blog/how-agent-tools-works) follows one edit through the file index, the renderer and the checks that can undo the write.
 
 ## Reading the mod the way the game does
 

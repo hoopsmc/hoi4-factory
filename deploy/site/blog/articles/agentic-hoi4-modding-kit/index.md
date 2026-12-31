@@ -1,6 +1,6 @@
 ---
-title: "What a coding agent has to read before it writes HOI4 script"
-short: "Skills, specialist agents, an offline wiki, plan files and checks. How the Agentic HOI4 Modding kit keeps an agent from guessing, and where it still guesses."
+title: "Agentic HOI4 Modding: instructions, skills and checks for coding agents"
+short: "A set of files inside a Hearts of Iron IV mod that gives a coding agent the project rules, specialist workflows, an offline game wiki, checks and a memory of corrections."
 date: 2026-12-26
 updated: 2026-12-31
 kind: article
@@ -10,6 +10,16 @@ next: hoi4-agent-tools
 cover: cover.jpg
 coverAlt: "A drawing of one agent with 42 skills, 24 specialists, 64 wiki pages and checks around it"
 ---
+
+[Agentic HOI4 Modding](https://github.com/hoopsmc/Agentic-HOI4-Modding) is a set of files that goes into a Hearts of Iron IV mod and teaches a coding agent such as Claude Code, Codex or Cursor how to work on that mod. It gives the agent the instructions, the reference pages and the checks it needs to build countries, focus trees, events, maps, interfaces, art and units as native mod files. This article says what the kit does for a modder, and [its internals](/blog/how-the-modding-kit-works) follow what each part reads, writes and refuses.
+
+The problem is that a language model knows programming and only some Paradox script. It does not know this mod's prefix and folders, which block the game accepts where, or what was corrected last week, and the game has no test runner that would tell it. The kit puts those facts where the client reads them. Project instructions are loaded at the start. Skills are loaded when a task needs them. Specialist agents take bounded jobs with their own context. An offline copy of the modding wiki answers syntax questions, plan files state what finished means, a design document holds the campaign choices, Python checks find missing localisation keys and broken sprite or texture references, and a memory keeps corrections for the next session.
+
+Its companions are separate programs: [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) installs and updates the files, [HOI4 Agent Tools](/blog/hoi4-agent-tools) previews and edits the source, and [HOI4 Live Tools](/blog/hoi4-live-tools) reaches the running game.
+
+The limits follow from what the files are. A check finds the mistakes it was written for, so only a game load shows whether the game accepts the mod and only play shows whether it is any fun. The automatic stop hook is written for Claude Code.
+
+## A first game start without the right line
 
 An agent got one sentence: "Make me a Hy-Brasil mod." A few turns later it had an island, a country, a start army and a passing check. The first game start put 20 lines about the mod into `error.log`. These are two of them, beside the script they point at:
 
@@ -34,7 +44,7 @@ Unknown History Command ==>'oob'<==
 
 ::figure src="load-first.webp" alt="The first game start of Hy-Brasil: the island west of Ireland and a national focus completed window, with 37 errors in the corner" caption="The first game start of the mod. The island, the focus and its icon work. The army lines in the history file were thrown away, and the error counter in the corner includes the mod's own lines."
 
-A coding agent knows how programs work. It has seen a little Paradox script and fills the gaps with what looks right. The kit is what I built to shrink those gaps: instructions, skills, specialist agents, an offline wiki and checks that lie inside your mod's folder, where Claude Code, Codex, Cursor and other coding clients read them.
+A coding agent knows how programs work. It has seen a little Paradox script and fills the gaps with what looks right. The kit shrinks those gaps with instructions, skills, specialist agents, an offline wiki and checks that lie inside your mod's folder, where Claude Code, Codex, Cursor and other coding clients read them.
 
 ## A skill is a folder with a Markdown file
 
@@ -186,6 +196,6 @@ The [Setup article](/blog/hoi4-agentic-setup) walks through the app. To do it by
 
 ## Next: the tools the agent works with
 
-[How the HOI4 modding kit works inside](/blog/how-the-modding-kit-works) goes through the manifest, the skills, the specialists, the gate and the memory with a drawing for each.
+[Inside the modding kit: manifest, skill loading, specialists and the gate](/blog/how-the-modding-kit-works) goes through the manifest, the skills, the specialists, the gate and the memory with a drawing for each.
 
 The kit says how to work. It cannot draw a focus tree, add land to the map or validate a script file by itself. That is the job of [HOI4 Agent Tools](/blog/hoi4-agent-tools), the server behind the search, the plan pictures and the writes in this run. For the whole route from sentence to playable country, read [the workflow article](/blog/agentic-modding-workflow).

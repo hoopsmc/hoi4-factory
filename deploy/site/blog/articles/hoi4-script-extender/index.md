@@ -1,8 +1,8 @@
 ---
-title: "HOI4 Script Extender: battles your script can hear, ground your mod can burn"
-short: "Script is told when a state changes hands and hears nothing about a single province. No script can burn the ground. A DLL beside hoi4.exe adds both and more for your mod."
+title: "HOI4 Script Extender, a DLL that adds abilities to mod script"
+short: "A DLL beside hoi4.exe that gives Hearts of Iron IV mods new events to react to, a map that changes, light and weather, camera scenes, windows and rules of their own."
 date: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 kind: article
 topic: Script Extender
 next: hoi4-live-tools
@@ -10,13 +10,23 @@ cover: cover.jpg
 coverAlt: "A red glow over Brandenburg and a blue glow over Saxony on the game map"
 ---
 
+The [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) is a library that sits beside `hoi4.exe` and gives a Hearts of Iron IV mod abilities the game's own script does not have. The mod stays ordinary script: it handles new on_actions, sets flags and asks new triggers. This article covers what a mod gets and how to start, and [a second one on its internals](/blog/how-the-script-extender-works) follows the loader, a battle report, the ground painting and loading a save.
+
+Script has fixed limits that no amount of files gets around. Some moments, such as a single battle or a province changing hands, have no hook, and nothing in script burns the ground under a front or turns a camera. The extender watches the running game, fires the mod's on_actions and applies what the mod's flags ask for.
+
+Its abilities cover five areas. Moments report battles, captured provinces, sunk ships, chosen focuses and decisions and trade orders. On the map, mods add glow, ash, frost and darkness, close states and change terrain and borders. Rules and screen lock the speed, pause, hide the date or messages and put the mod's text in the top bar. Camera scenes play films over the map. Insertions add lines to a game window without replacing its file, so several mods can change the same one. A startup trigger tells a mod whether the extender is there, so it can fall back.
+
+[Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta, and other builds leave the extensions off. Every player of a shared game needs the same extender and mods, shared games disable rules and films, and ground colours change looks, not terrain or combat.
+
+## What script cannot hear or show
+
 Italy attacks into Tigray. Provinces change hands one by one, and your mod hears nothing about it. Script is told when a whole state changes hands, and a single province passes in silence. And if your story says the retreating army burned the fields, you can write that into an event text, but the map stays as green as before. No script can burn the ground.
 
 ::pair left="lazio-plain.webp" leftAlt="Central Italy on the game map, green hills around Ancona" leftLabel="The game's ground" right="lazio-ash-frost.webp" rightAlt="The same place covered in brown and black ash in the north and white frost in the south" rightLabel="With two flags" caption="Abruzzo burned, Lazio under frost. From a test run of version 0.1.0 before its release."
 
-I wrote the HOI4 Script Extender for this kind of gap. It is one DLL beside `hoi4.exe`, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
+The HOI4 Script Extender is made for this kind of gap. It is one DLL beside `hoi4.exe`, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
 
-[How the Script Extender turns a battle into ash on the map](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
+[Loader, battle hooks and ground painting in the HOI4 Script Extender](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
 
 ## When the clock is part of the event
 

@@ -1,6 +1,6 @@
 ---
-title: "From one picture to a moving unit in Hearts of Iron IV"
-short: "How the kit's 3D workflow turns a picture into a unit, what the game's mesh and animation files hold, and why I wrote HOI4 Blender Tools to open and check them."
+title: "HOI4 Blender Tools: the game's mesh and animation files in Blender"
+short: "A Blender add-on that opens, edits, checks and exports Hearts of Iron IV models and animations, with the same checks available from Python and the command line."
 date: 2026-12-26
 updated: 2026-12-31
 kind: article
@@ -10,6 +10,16 @@ cover: cover.jpg
 coverAlt: "A blue and grey propeller aircraft rendered in Blender beside the title HOI4 Blender Tools"
 ---
 
+[HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) is a Blender add-on that opens, edits, checks and exports the model and animation files of Hearts of Iron IV. It works in Blender 5.1, 5.2 and 5.3, and [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) can install it. On the way from a picture to a unit it handles the files: it brings them into Blender, checks them and writes them back. This article covers the add-on and the formats, and [Building a HOI4 3D unit](/blog/from-picture-to-3d-unit) covers the whole route from reference picture and rig to entity files.
+
+The game stores units in binary `.mesh` and `.anim` files. Blender does not read them by itself, and a model that looks right there can still fail in the game: a material passes the vertex limit, weights point at a missing bone, a clip carries the wrong frame rate or a texture cannot be found.
+
+The add-on covers the whole round trip. Import brings in materials, UVs, bones, weights, collision shapes and locators, and animation clips keep their timing. Blender's own tools change the model, and a HOI4 panel sets shaders and textures, renames parts and locators and shows the unit at map distance. A check reports faults before the game starts. Export writes a copy for the mod. The same checks and round trips run from Python or the command line without Blender and print JSON.
+
+It does not generate or rig a model. You can rename the parts and locators of an imported model and cannot add new ones, and a passed check means the file is sound, not that the unit looks good.
+
+## Three numbers that go wrong
+
 Take a soldier who completes a step in one second. Keep all 31 poses but change the file's frame rate from 30 to 24 and the step takes a quarter of a second longer. The foot lands after the sound. You can spend a long time adjusting the animation when the only wrong number is the frame rate.
 
 That is one of three things I check when a model comes back from Blender.
@@ -18,7 +28,7 @@ That is one of three things I check when a model comes back from Blender.
 - **Speed.** An animation carries its own frame rate. A new Blender scene usually starts at 24 frames per second. Most of the game's soldiers move at about 30.
 - **Length.** A clip that starts on frame 11 and ends on frame 40 should contain 30 samples. Exporting the whole scene can leave the unit standing still before and after the movement.
 
-I wrote [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) so I could open the exported files, check those numbers and see how a unit moves on its own skeleton.
+The add-on opens the exported files, checks those numbers and shows how a unit moves on its own skeleton.
 
 ::drawing name="split" alt="Two triangles share two vertices when smooth, 4 in total. Split apart they need 6. One material holds at most 65,535 vertices" caption="Why a flat face costs vertices. Each vertex has one normal, so two faces that shade differently cannot share a corner. The 24 vertices of a sharp box are noted in the kit's repair script."
 
@@ -92,7 +102,7 @@ A model that is lovely up close can be a blob on the map. **Map Distance** turns
 
 ## How a picture becomes a unit
 
-The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). HOI4 Blender Tools handles the game's mesh and animation files. For example, I can put a rider and horse in the same scene and check the frame where a boot leaves the stirrup. The kit runs these checks through its Blender adapter. Kit maintainers can also install Blender Lab MCP 1.0.3 to let an agent work in an open scene. Rig, clip rules, textures and the script blocks are described stage by stage in [The HOI4 3D unit pipeline](/blog/from-picture-to-3d-unit).
+The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). HOI4 Blender Tools handles the game's mesh and animation files. For example, I can put a rider and horse in the same scene and check the frame where a boot leaves the stirrup. The kit runs these checks through its Blender adapter. Kit maintainers can also install Blender Lab MCP 1.0.3 to let an agent work in an open scene. Rig, clip rules, textures and the script blocks are described stage by stage in [Building a HOI4 3D unit: rig, clips, PdxMeshAdvanced textures, entities](/blog/from-picture-to-3d-unit).
 
 ::drawing name="route" alt="Nine steps from reference picture to unit on the map, with who does each and what costs credits" caption="The route as the kit's 3D unit skill and guide describe it, for the Tripo generator."
 

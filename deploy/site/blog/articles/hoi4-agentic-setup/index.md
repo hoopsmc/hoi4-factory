@@ -1,8 +1,8 @@
 ---
-title: "HOI4 Agentic Setup: from an empty folder to a mod your agent can work on"
-short: "How one app finds the game, writes the kit into your mod, registers the tools with your coding client, and takes it all back if something goes wrong."
+title: "HOI4 Agentic Setup, the app that prepares a mod for a coding agent"
+short: "A desktop app and web edition that creates or imports a Hearts of Iron IV mod, adds the modding kit and tools, connects them to your coding client and keeps them updated."
 date: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 kind: article
 topic: Agentic Setup
 order: 8
@@ -10,6 +10,16 @@ next: agentic-hoi4-modding-kit
 cover: cover.jpg
 coverAlt: "Setup complete for the example mod Atlantis Rising, with Open in Codex and a suggested first message"
 ---
+
+[HOI4 Agentic Setup](https://github.com/hoopsmc/HOI4-Mod-Setup) is an installer that turns a new or existing Hearts of Iron IV mod into a project a coding agent can work on. The desktop app runs on Windows, macOS and x86_64 Linux, installs what is missing and later updates, repairs or removes it.
+
+Without it, a modder creates the mod folder, copies the instructions, skills and offline wiki of the [modding kit](/blog/agentic-hoi4-modding-kit), installs tool servers and writes an entry for each into the configuration file of the coding client. The app does this in order: it finds the game and the mod, asks which client and which workflows you want, can let a setup assistant suggest project details, shows every change for review and then writes it. Importing only reads the folder, and a later update asks about files that both you and the new version changed.
+
+It connects [Agent Tools](/blog/hoi4-agent-tools), [Imagegen](/blog/hoi4-imagegen), [Live Tools](/blog/hoi4-live-tools), the [Script Extender](/blog/hoi4-script-extender) and the 3D models workflow. Since [version 1.1.0](https://github.com/hoopsmc/HOI4-Mod-Setup/releases/tag/v1.1.0), **Install tools** on the Home screen also installs Agent Tools, Imagegen, Live Tools and the Script Extender without a mod, an assistant or a sign-in, and updates and removes them. A web edition prepares a ZIP in the browser and installs nothing. It has no Git setup, 3D workflow or Live Tools.
+
+Setup does not write the mod and cannot sign you in to the client, most of which need a paid plan or API credit. The builds are not code-signed, so Windows and macOS warn on first start. A finished install has no undo button, and on Intel Macs Agent Tools and the 3D workflow are left out.
+
+## The steps done by hand
 
 You want to ask a coding agent for a focus tree. Before the first useful answer it needs a mod folder the launcher can see, instructions that name your mod and your game folder, the skills of the kit, an offline wiki, a tool server that reads HOI4 script, a second one if it should draw, and an entry for each of them in the file your AI client reads.
 

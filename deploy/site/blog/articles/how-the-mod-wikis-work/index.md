@@ -1,7 +1,8 @@
 ---
-title: "How the HOI4 Factory wiki works: a static generator, a checked link graph and a public search index"
-short: "Wiki pages for Hearts of Iron IV mods and modding tools are JSON and Markdown in Git. One build turns them into HTML, backlinks and a search index for people and agents, and an export command copies a collection out."
+title: "The HOI4 Factory wiki: a static reference for mods and modding tools"
+short: "A wiki for Hearts of Iron IV mods and tools whose pages are JSON and Markdown in Git, built into HTML with checked links, backlinks, search, an index for agents and an export."
 date: 2026-12-31
+updated: 2026-12-31
 kind: article
 topic: Wiki
 order: 14
@@ -9,11 +10,15 @@ cover: cover.jpg
 coverAlt: "A tool article of the wiki with its breadcrumb, collection search, topic filter and contents list"
 ---
 
-::overview name="wiki" alt="Author files pass through loading, validation and a link pass, then become HTML pages, JSON indexes and an export" caption="The route from an entry file to a reader, a script and another host."
-
 The [HOI4 Factory wiki](https://hoi4factory.app/wiki) is a static reference site for Hearts of Iron IV mods and for the tools used to build them. Its source is a folder of JSON and Markdown files. A Node program validates every entry, resolves every link between pages and writes plain HTML, one JSON index for each collection and a fingerprint of the edition. There is no database, content management system or server code. A browser needs JavaScript only for search and for playing GIFs.
 
 The library holds collections. Each collection is one mod or the [tool suite](https://hoi4factory.app/wiki/tools). In the public source at commit 920a884 of 31 December 2026 the three collections hold 1,305 entries. All of them go through the same generator, share one search function and can link to each other, so a tool command and an example of it can point at each other across collections.
+
+A mod's facts are spread over script, localisation and release notes, and a wiki edited by hand drifts and collects dead links. Here a page change is a commit that the build validates: an entry with a missing field or a link to nothing stops it. The parts are the entry format, prose with anchors and media, the link graph, the written pages, search, the index that agents and bots read, fingerprinted editions with export, and tests.
+
+The checks cover links and fields, so a page that passes them can still describe a rule that has since been removed. The build does not know which events or units of a mod still lack a page, and search matches substrings without correcting spelling or finding synonyms.
+
+::overview name="wiki" alt="Author files pass through loading, validation and a link pass, then become HTML pages, JSON indexes and an export" caption="The route from an entry file to a reader, a script and another host."
 
 ## The parts
 
