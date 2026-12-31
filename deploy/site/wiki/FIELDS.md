@@ -12,34 +12,25 @@ All fields are optional and sit in the entry's JSON object. Types: `picture` = s
 | `icon` | picture, square, for index, lists and search | `"/img/wiki/zin/spells/strike-fireball-icon.png"` |
 | `art` | picture, wide scene of 1200 px or more, for portals and tiles | `"/img/wiki/zin/scenes/siege.jpg"` |
 | `gallery` | array of `{"image": picture, "alt": text, "caption": text}` | |
-| `info` | object, the fields below | `{"flag": "/img/wiki/zin/flags/aenor.png"}` |
+| `facts` | object, key to text, wiki slug or array of either | `{"capital": "Parim", "ruler": "hero-golden-king"}` |
+| `media` | object, below | |
 
-## `info` by category (category = the entry's `category`)
+`image` is large WebP. A small one beside it, same name ending `-s.webp`, is used in lists and tiles.
 
-| Category | Field | Type | Example |
-| --- | --- | --- | --- |
-| Realms | `flag` | picture | `"/img/wiki/zin/flags/realm-aenor.png"` |
-| Realms | `ruler` | text | `"King Edranel the Golden"` |
-| Realms | `ruler_image` | picture | `"/img/wiki/zin/rulers/realm-aenor.png"` |
-| Realms | `capital` | text | `"Parim"` |
-| Realms | `locator` | picture (atlas) | `"/img/wiki/zin/locator/realm-aenor.png"` |
-| Realms | `overlord` | ref | `"realm-aenor"` |
-| Realms | `heroes` | refs | `["hero-golden-king"]` |
-| Heroes | `realm` | ref | `"realm-aenor"` |
-| Heroes | `figure` | picture, the figure on the field | `"/img/wiki/zin/figures/hero-golden-king.png"` |
-| Heroes | `powers` | array of `{"name": text, "image": picture}` | `[{"name": "Rally", "image": "/img/wiki/zin/powers/rally.png"}]` |
-| Units | `counter` | picture | `"/img/wiki/zin/units/zin_men_archers-counter.png"` |
-| Units | `model` | picture, the figure on the map | `"/img/wiki/zin/units/zin_men_archers-model.png"` |
-| Spells | `school` | ref | `"school-fire-and-blood"` |
-| Towers | `ranks` | array of `{"name": text, "image": picture}` | |
-| Encounters | `lair` | text | `"Roka's Hall"` |
-| Places, History, Legends, Mythology, Peoples and origins | `locator` | picture (atlas) | `"/img/wiki/zin/locator/lore-parim.png"` |
-| Places, History, Legends | `when` | text | `"4A 96"` |
-| Events (Chaos Redux) | `year` | text | `"1936"` |
-| Events (Chaos Redux) | `kind` | text | `"War"` |
-| any | `facts` | array of `[label text, value text]` | `[["Seat", "Parim"]]` |
+## `facts`
 
-Facts already in an article's first table (people, population, unit values, hero health) are read from the body and are not repeated in `info`.
+Labelled keys: `kind`, `realm`, `ruler`, `capital`, `people`, `school`, `when`, `lair`, `year`, `overlord`. Any other key is shown as a row under its own name. Missing keys show nothing. Facts already in an article's first table are read from the body.
+
+## `media`
+
+| Key | Type |
+| --- | --- |
+| `flag` | picture |
+| `portrait` | `{"image": picture, "alt": text, "caption": text}` |
+| `figure` | picture |
+| `abilities` | array of `{"name": text, "image": picture}` |
+| `counter` | picture |
+| `locator` | `/img/wiki/zin/locator/<slug>.svg` |
 
 ## Per mod (atlas)
 
