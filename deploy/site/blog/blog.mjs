@@ -102,8 +102,8 @@ function media(ctx, src, alt) {
 }
 const caption = (t, ctx) => (t ? `<figcaption>${inline(t, ctx)}</figcaption>` : '');
 
-// A long name in a table cell breaks after _ or /, never inside a word.
-const breakNames = (html) => html.replace(/<code>([^<]*)<\/code>/g, (_, c) => `<code>${c.replace(/([_/])(?=[^_/])/g, '$1<wbr>')}</code>`);
+// A long name in a table cell breaks after _, / or a dot, never inside a word.
+const breakNames = (html) => html.replace(/<code>([^<]*)<\/code>/g, (_, c) => `<code>${c.replace(/([_/]|\w\.(?=[a-z]{5}))(?=[^_/])/g, '$1<wbr>')}</code>`);
 
 // Marks the place of the overview in the text until the page is put together.
 const OVERVIEW = '<!--overview-->';
