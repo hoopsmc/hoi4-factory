@@ -99,6 +99,7 @@ if __name__ == '__main__':
     for r in D['realms']:
         want['realm-' + r['key'].replace('_', '-')] = r['key']
     named = [l for l in M['labels'] if l.get('u') and l['k'] not in ('realm', 'great')]
+    want.update(json.load(open(os.path.join(HERE, 'lairs.json'), encoding='utf-8')))  # great enemies: slug -> where they appear
     for l in sorted(named, key=lambda l: l['n'].lower().replace(' ', '-') not in l['u']):
         want.setdefault(l['u'].rsplit('/', 1)[1], l['n'])
     entries = os.path.join(HERE, '../../wiki/entries/zin')

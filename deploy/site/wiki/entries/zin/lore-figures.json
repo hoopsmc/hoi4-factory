@@ -127,7 +127,10 @@
     "updated": "2026-12-30",
     "aliases": [
       "Horos"
-    ]
+    ],
+    "image": "/img/wiki/zin/chronicle/lore-horos.webp",
+    "alt": "Horos on a mountain top with the blue sword",
+    "caption": "Chronicle picture from ZIN."
   },
   {
     "slug": "lore-varner",
@@ -155,7 +158,10 @@
       "lore-varner",
       "lore-magic-of-aoaz"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/chronicle/lore-golbran.webp",
+    "alt": "Golbran beside his master among old stones at dusk",
+    "caption": "Chronicle picture from ZIN."
   },
   {
     "slug": "lore-luisa",
@@ -207,7 +213,10 @@
     "aliases": [
       "Elzon",
       "Great Necromancer"
-    ]
+    ],
+    "image": "/img/wiki/zin/chronicle/lore-elzon.webp",
+    "alt": "A hooded necromancer raises the dead from a field of graves",
+    "caption": "Chronicle picture from ZIN."
   },
   {
     "slug": "lore-roka",
@@ -219,7 +228,10 @@
       "lore-abyss-folk",
       "lore-necklace"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/heroes/hero-roka.png",
+    "alt": "Painted portrait of Roka",
+    "caption": "Portrait of Roka in ZIN."
   },
   {
     "slug": "lore-agon",
@@ -479,7 +491,10 @@
       "lore-varner",
       "lore-magic-in-aenor"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/heroes/hero-bastian.png",
+    "alt": "Painted portrait of Bastian",
+    "caption": "Portrait of Bastian in ZIN."
   },
   {
     "slug": "lore-hadric",
@@ -503,7 +518,10 @@
       "lore-cocanoor",
       "lore-goldoroth-rises"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/heroes/lore-kerath.webp",
+    "alt": "Kerath in heavy dark armour with a great sword",
+    "caption": "Kerath as he looks in ZIN."
   },
   {
     "slug": "lore-first-teachers",

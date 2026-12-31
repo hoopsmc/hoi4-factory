@@ -222,7 +222,10 @@
       "lore-offices-of-faith",
       "lore-divisions-of-faith"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/chronicle/lore-faith-of-deliverer.webp",
+    "alt": "A ring of small lamps is lit one by one",
+    "caption": "Chronicle picture from ZIN."
   },
   {
     "slug": "lore-great-coming",
