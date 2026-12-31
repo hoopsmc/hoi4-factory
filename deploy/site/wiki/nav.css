@@ -236,6 +236,9 @@ body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { widt
 }
 @media (max-width: 760px) {
   .wiki .wbar > :first-child:not(#search) { flex-basis: 100%; }
-  .wiki .wbar #search { flex-basis: 0; }
-  .wiki .wbar #search select { flex: none; max-width: none; }
+  .wiki .wbar #search { flex: 1 1 0; min-width: 0; }
+  .wiki .wbar #search select { max-width: 44%; padding-inline-end: 4px; }
+  .wiki .wbar .wquery { flex: 1; min-width: 0; }
+  .wiki .wbar .wquery input { min-width: 0; width: 100%; }
+  .wiki .wbar .cx-root { margin-left: 0; }
 }

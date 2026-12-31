@@ -37,7 +37,7 @@ export const portals = {
       ['Evolutions', [C + 'abnormal_disaster_path.jpg'], 'How a running crisis turns into a worse one.', ['evolutions'], ['war-contagion', 'insurgency-evolutions', 'disaster-evolutions']],
       ['Clusters', [C + 'cluster_details.jpg'], 'Families of events that are drawn together.', ['clusters'], ['cluster-wars', 'cluster-peace', 'cluster-disasters']],
       ['Super events', [C + 'super_event_announcement.jpg'], 'Full screen announcements that mark turning points of the world.', [], ['super-events']],
-      ['World ends', [C + 'event_world_end_details.jpg'], 'The ways a campaign can end for everyone.', [], ['world-endings']],
+      ['World ends', [], 'The ways a campaign can end for everyone.', [], ['world-endings']],
       ['Scenarios', [C + 'scenario_controls.jpg'], 'Prepared starts that begin in the middle of a crisis.', ['scenarios'], ['scenario-zombies', 'scenario-clones', 'scenario-soviets']],
       ['Settings', [C + 'settings_advanced.jpg'], 'Which events can fire, and how often.', [], ['settings', 'advanced-settings', 'event-log']],
       ['Chaos warfare', [C + 'chaos_warfare_doctrine.jpg'], 'A military doctrine branch for the wars the mod brings.', [], ['doctrine-research']]
@@ -109,7 +109,7 @@ export function portal(mod, art, atlas, updates) {
     const entries = topics.flatMap(t => t.entries);
     const chosen = get(picks);
     if (!entries.length && !chosen.length) return '';
-    return tile(art, {href:topics[0]?.url || chosen[0].url, picture:best([...chosen, ...entries], wishes), title, meta:entries.length ? n(entries.length) : '', text, links:chosen});
+    return tile(art, {href:topics[0]?.url || chosen[0].url, picture:wishes.length ? best([...chosen, ...entries], wishes) : undefined, key:title === 'World ends' ? 'disasters' : undefined, title, meta:entries.length ? n(entries.length) : '', text, links:chosen});
   });
   if (!p.tiles.length) tiles = mod.topics.map(t => tile(art, {href:t.url, picture:p.pictures[t.key]?.find(s => art.has(s)), title:t.title, meta:n(t.entries.length), key:t.key, text:p.texts[t.key] || t.entries[0].summary, links:t.entries.slice(0, 4)}));
   const banner = p.wide.find(s => art.has(s));
@@ -126,7 +126,7 @@ export function start(books, art, updates) {
   const pictures = {zin:P + 'door.webp', 'chaos-redux':C + 'cover.png', tools:T + 'cover.png'};
   // Each selected article with a 16:9 picture of exactly its subject.
   const featured = [['zin', 'magic', P + 'magic.webp'], ['zin', 'heroes', P + 'heroes.webp'], ['zin', 'sieges', P + 'towers.webp'],
-    ['chaos-redux', 'super-events', C + 'super_event_announcement.jpg'], ['chaos-redux', 'scenarios', C + 'scenario_launch.jpg'], ['tools', 'setup', T + 'setup.png']]
+    ['chaos-redux', 'super-events', C + 'super_event_announcement.jpg'], ['chaos-redux', 'scenarios', C + 'scenario_controls.jpg'], ['tools', 'setup', T + 'setup.png']]
     .map(([m, s, picture]) => [books.find(b => b.key === m)?.entries.find(e => e.slug === s), picture]).filter(([e]) => e);
   return `<div class="doors">${list(books, m => `<section class="door ${m.key}">
       <a class="dpic" href="${m.url}" tabindex="-1" aria-hidden="true">${art.img(pictures[m.key] || m.image, '', false)}</a>
