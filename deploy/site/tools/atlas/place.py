@@ -25,7 +25,7 @@ def width(font, size, text, track):
 # kind: font, size, tracking, capitals
 STYLE = dict(land=('name', 19, .8, 1), sea=('text', 17, .22, 0), wall=('name', 13, .55, 1), realm=('name', 13, .16, 1),
              seat=('name', 21, .03, 0), great=('name', 18, .24, 1), capital=('name', 14, .02, 0), city=('text', 13, 0, 0), town=('text', 12, 0, 0), area=('text', 12, .08, 0), famous=('name', 14, .04, 0))
-FAMOUS = ['Parim', 'Golden Court', "Volgan's Vez", 'Bloody Forest', 'Tornado Isles', 'Gala', 'Selen', 'Great Lake', 'Castle of Yeldenne', 'Dragon Mountain', 'Field of Dardan']
+FAMOUS = ['Parim', 'Golden Court', "Volgan's Vez", 'Bloody Forest', 'Tornado Isles', 'Gala', 'Selen', 'Great Lake', 'Castle of Yeldenne', 'Dragon Mountain', 'Dardan']
 
 class Grid:
     """things by the cells they cover, so that a test only looks at its neighbours"""
@@ -76,8 +76,9 @@ realm_rings = {r['key']: r['rings'] for r in D['realms']}
 region_rings = {}
 for r in D['realms']: region_rings.setdefault(r['region'], []).extend(r['rings'])
 
+SLUGS = {'Dardan': 'lore-field-of-dardan'}
 def card(name, sentence='', slug=None):
-    slug = slug or titles.get(name.lower())
+    slug = slug or SLUGS.get(name) or titles.get(name.lower())
     e = entries.get(slug)
     if not e: return dict(s=sentence) if sentence else {}
     c = dict(u='/wiki/zin/' + slug, s=sentence or e['summary'])
@@ -143,7 +144,8 @@ def lay(K, grow=1.0, poster=False):
     def first_of(p):
         n = p['name']
         if n == 'Parim': return 0
-        if n in FAMOUS: return lv_of(0 if n in ('Golden Court', 'Gala') else 1)
+        if n == 'Golden Court': return lv_of(2)
+        if n in FAMOUS: return lv_of(0 if n == 'Gala' else 1)
         if p.get('cap'): return lv_of(1 if p['v'] >= 20 else 2)
         return lv_of(1 if p['v'] >= 30 else 2 if p['v'] >= 8 else 3)
     # the marks of the greater places are reserved first, so that no name is set on top of one

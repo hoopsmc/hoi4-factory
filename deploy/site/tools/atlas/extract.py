@@ -257,6 +257,17 @@ for i, s in states.items():
         places.append(dict(name=sn, at=[int(xy[0]), int(xy[1])], v=0, land=True, realm=owner and owner['key']))
     for m in s['marks']:
         if m == 'castle_yeldenne' and public('Castle of Yeldenne'): places.append(dict(name='Castle of Yeldenne', at=pt(s['provs'][0]), v=25, mark='castle', realm=owner and owner['key']))
+# places which the mod map does not name, set by hand from what the wiki says of them
+def add(name, at, v):
+    if public(name) and name not in have: have.add(name); places.append(dict(name=name, at=[int(at[0]), int(at[1])], v=v, realm=None))
+byname = {p['name']: p['at'] for p in places}
+add('Golden Court', (byname['Parim'][0] + 6, byname['Parim'][1] + 5), 25)          # the palace district of Parim
+yav = next((i for i, k in inv.items() if bytag.get(k, {}).get('name') == 'Yavieth'), None)
+if yav:                                                                              # the highest ground of Yavieth
+    my, mx = np.unravel_index(np.argmax(np.where(omap == yav, height, -1)), height.shape)
+    add('Dragon Mountain', (mx, my), 25)
+    signs = sorted([s for s in signs if not (s[0] == 'm' and abs(s[1] - mx) < 16 and abs(s[2] - my) < 12)] + [['m', int(mx), int(my) + 4, 19.0]], key=lambda s: s[2])
+
 roads = []
 for l in read(z('map/railways.txt')).splitlines():
     n = [int(x) for x in l.split()]
