@@ -69,7 +69,10 @@
       "lore-gala-elves",
       "lore-lands-of-sun"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-sunhot-elves.webp",
+    "alt": "Map of Gala",
+    "caption": "Gala on the map of Aoaz."
   },
   {
     "slug": "lore-gala-elves",
@@ -97,7 +100,10 @@
       "lore-forest-elves",
       "lore-elven-houses"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-god-forest-keepers.webp",
+    "alt": "Map of the God Forest",
+    "caption": "The God Forest on the map of Aoaz."
   },
   {
     "slug": "lore-angels-demons",
@@ -186,7 +192,10 @@
       "lore-cities-magical-lands",
       "lore-great-wall"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-mycids-arcanists.webp",
+    "alt": "Map of the Mushroom Forest",
+    "caption": "The Mushroom Forest on the map of Aoaz."
   },
   {
     "slug": "lore-orcs-goblins",
@@ -260,7 +269,10 @@
       "lore-roka",
       "lore-abyss"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-abyss-folk.webp",
+    "alt": "Map of The Abyss",
+    "caption": "The Abyss on the map of Aoaz."
   },
   {
     "slug": "lore-folk-of-middle-lands",
@@ -273,7 +285,10 @@
       "lore-union-of-crowns",
       "lore-low-country"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-folk-of-middle-lands.webp",
+    "alt": "Map of the Middle Lands",
+    "caption": "The Middle Lands on the map of Aoaz."
   },
   {
     "slug": "lore-settlers-and-natives",
@@ -285,7 +300,10 @@
       "lore-western-settlements",
       "lore-founders-of-west"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-settlers-and-natives.webp",
+    "alt": "Map of the West Lands",
+    "caption": "The West Lands on the map of Aoaz."
   },
   {
     "slug": "lore-folk-of-cold-lands",
@@ -298,7 +316,10 @@
       "lore-history-cold-lands",
       "lore-runaways-war"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-folk-of-cold-lands.webp",
+    "alt": "Map of the Cold Lands",
+    "caption": "The Cold Lands on the map of Aoaz."
   },
   {
     "slug": "lore-the-leren",
@@ -311,7 +332,10 @@
       "lore-sundering-north",
       "lore-lorvik"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-the-leren.webp",
+    "alt": "Map of the North Lands",
+    "caption": "The North Lands on the map of Aoaz."
   },
   {
     "slug": "lore-men-of-dark-lands",
@@ -323,7 +347,10 @@
       "lore-history-dark-lands",
       "lore-cities-dark-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-men-of-dark-lands.webp",
+    "alt": "Map of the Dark Lands",
+    "caption": "The Dark Lands on the map of Aoaz."
   },
   {
     "slug": "lore-wardens-of-mirolon",
@@ -335,7 +362,10 @@
       "lore-watch-charter",
       "lore-miherta"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-wardens-of-mirolon.webp",
+    "alt": "Map of Mirolon",
+    "caption": "Mirolon on the map of Aoaz."
   },
   {
     "slug": "lore-peoples-of-the-east",
@@ -348,7 +378,10 @@
       "lore-history-east-lands",
       "lore-hot-lake"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-peoples-of-the-east.webp",
+    "alt": "Map of the East Lands",
+    "caption": "The East Lands on the map of Aoaz."
   },
   {
     "slug": "lore-hesmar",
@@ -360,7 +393,10 @@
       "lore-peoples-of-the-east",
       "lore-east-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-hesmar.webp",
+    "alt": "Map of Hesmar",
+    "caption": "Hesmar on the map of Aoaz."
   },
   {
     "slug": "lore-well-peoples",
@@ -372,7 +408,10 @@
       "lore-south-lands",
       "lore-history-south-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-well-peoples.webp",
+    "alt": "Map of the South Lands",
+    "caption": "The South Lands on the map of Aoaz."
   },
   {
     "slug": "lore-maelwens-folk",
@@ -396,7 +435,10 @@
       "lore-fishing-of-the-isles",
       "lore-islands-of-south"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-long-sea-islanders.webp",
+    "alt": "Map of the Islands of the South",
+    "caption": "The Islands of the South on the map of Aoaz."
   },
   {
     "slug": "lore-sunfolk",
@@ -408,7 +450,10 @@
       "lore-lands-of-sun",
       "lore-sunhot-elves"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-sunfolk.webp",
+    "alt": "Map of the Lands of the Sun",
+    "caption": "The Lands of the Sun on the map of Aoaz."
   },
   {
     "slug": "lore-elven-houses",
@@ -420,7 +465,10 @@
       "lore-forest-elves",
       "lore-dark-elves"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-elven-houses.webp",
+    "alt": "Map of the Magical Forest",
+    "caption": "The Magical Forest on the map of Aoaz."
   },
   {
     "slug": "lore-dark-elves",

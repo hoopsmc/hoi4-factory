@@ -161,7 +161,10 @@
       "lore-the-dead",
       "lore-furviatlon"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-umbravel.webp",
+    "alt": "Map of Umbravel",
+    "caption": "Umbravel on the map of Aoaz."
   },
   {
     "slug": "lore-east-lands",
@@ -356,7 +359,10 @@
       "lore-abyss-folk",
       "lore-necklace"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-abyss.webp",
+    "alt": "Map of The Abyss",
+    "caption": "The Abyss on the map of Aoaz."
   },
   {
     "slug": "lore-furviatlon",
@@ -368,7 +374,10 @@
       "lore-umbravel",
       "lore-north-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-furviatlon.webp",
+    "alt": "Map of Furviatlon and Šodolôro",
+    "caption": "Furviatlon and Šodolôro on the map of Aoaz."
   },
   {
     "slug": "lore-dragon-mountain",
@@ -396,7 +405,10 @@
       "lore-saudrin",
       "lore-ash-houses"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-field-of-dardan.webp",
+    "alt": "Map of Dardan",
+    "caption": "Dardan on the map of Aoaz."
   },
   {
     "slug": "lore-castle-yeldenne",
@@ -446,7 +458,10 @@
       "lore-arligon",
       "lore-trowch-stenn"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-west-lands.webp",
+    "alt": "Map of Arligon and Merzo",
+    "caption": "Arligon and Merzo on the map of Aoaz."
   },
   {
     "slug": "lore-cities-north",
@@ -459,7 +474,10 @@
       "lore-vindklev",
       "lore-lorvik"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-north.webp",
+    "alt": "Map of Fandanar, Vaagvik and Lorvik",
+    "caption": "Fandanar, Vaagvik and Lorvik on the map of Aoaz."
   },
   {
     "slug": "lore-cities-dark-lands",
@@ -471,7 +489,10 @@
       "lore-cocanoor",
       "lore-buried-wars"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-dark-lands.webp",
+    "alt": "Map of the Dark Lands",
+    "caption": "The Dark Lands on the map of Aoaz."
   },
   {
     "slug": "lore-cities-magical-lands",
@@ -484,7 +505,10 @@
       "lore-magic-in-aenor",
       "lore-elzons-camps"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-magical-lands.webp",
+    "alt": "Map of the Magical Lands",
+    "caption": "The Magical Lands on the map of Aoaz."
   },
   {
     "slug": "lore-cities-ember-lands",
@@ -497,7 +521,10 @@
       "lore-nafeher",
       "lore-tarvenis"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-ember-lands.webp",
+    "alt": "Map of the Ember Lands",
+    "caption": "The Ember Lands on the map of Aoaz."
   },
   {
     "slug": "lore-cities-east-lands",
@@ -511,7 +538,10 @@
       "lore-ushqaar",
       "lore-porrenva"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-east-lands.webp",
+    "alt": "Map of the East Lands",
+    "caption": "The East Lands on the map of Aoaz."
   },
   {
     "slug": "lore-cities-south-isles-sun",
@@ -524,7 +554,10 @@
       "lore-suyowan",
       "lore-sodoli"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cities-south-isles-sun.webp",
+    "alt": "Map of the Islands of the South",
+    "caption": "The Islands of the South on the map of Aoaz."
   },
   {
     "slug": "lore-long-ice",
@@ -536,7 +569,10 @@
       "lore-red-ice",
       "lore-cold-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-long-ice.webp",
+    "alt": "Map of the Cold Lands",
+    "caption": "The Cold Lands on the map of Aoaz."
   },
   {
     "slug": "lore-rift-sea",
@@ -548,7 +584,10 @@
       "lore-bridge-kingdom",
       "lore-kersian"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-rift-sea.webp",
+    "alt": "Map of The Rift Sea",
+    "caption": "The Rift Sea on the map of Aoaz."
   },
   {
     "slug": "lore-veil-of-storms",
@@ -560,7 +599,10 @@
       "lore-black-years",
       "lore-nafeher"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-veil-of-storms.webp",
+    "alt": "Map of Nafeher and Mirolon",
+    "caption": "Nafeher and Mirolon on the map of Aoaz."
   },
   {
     "slug": "lore-hot-lake",
@@ -573,7 +615,10 @@
       "lore-saraun-builders",
       "lore-nethisar"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-hot-lake.webp",
+    "alt": "Map of the Hot Lake",
+    "caption": "The Hot Lake on the map of Aoaz."
   },
   {
     "slug": "lore-calaron",
@@ -609,7 +654,10 @@
       "lore-leimon-crown",
       "lore-house-of-edran"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-tavunel.webp",
+    "alt": "Map of Tavunel",
+    "caption": "Tavunel on the map of Aoaz."
   },
   {
     "slug": "lore-merezon",
@@ -633,7 +681,10 @@
       "lore-arcedor-crown",
       "lore-eronel"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-rodenel.webp",
+    "alt": "Map of Rodenel",
+    "caption": "Rodenel on the map of Aoaz."
   },
   {
     "slug": "lore-tellaron",
@@ -645,7 +696,10 @@
       "lore-great-wall",
       "lore-accord-of-passes"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-tellaron.webp",
+    "alt": "Map of Tellaron",
+    "caption": "Tellaron on the map of Aoaz."
   },
   {
     "slug": "lore-orsevel",
@@ -658,7 +712,10 @@
       "lore-edran",
       "lore-concord-council"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-orsevel.webp",
+    "alt": "Map of Orsevel",
+    "caption": "Orsevel on the map of Aoaz."
   },
   {
     "slug": "lore-oslodon",
@@ -670,7 +727,10 @@
       "lore-two-keys",
       "lore-cities-west-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-oslodon.webp",
+    "alt": "Map of Oslodon",
+    "caption": "Oslodon on the map of Aoaz."
   },
   {
     "slug": "lore-arligon",
@@ -682,7 +742,10 @@
       "lore-pulled-stone-war",
       "lore-western-wars"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-arligon.webp",
+    "alt": "Map of Arligon",
+    "caption": "Arligon on the map of Aoaz."
   },
   {
     "slug": "lore-trowch-stenn",
@@ -694,7 +757,10 @@
       "lore-founders-of-west",
       "lore-pulled-stone-war"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-trowch-stenn.webp",
+    "alt": "Map of Trowch-Stenn",
+    "caption": "Trowch-Stenn on the map of Aoaz."
   },
   {
     "slug": "lore-fandanar",
@@ -706,7 +772,10 @@
       "lore-winter-crown",
       "lore-history-cold-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-fandanar.webp",
+    "alt": "Map of Fandanar",
+    "caption": "Fandanar on the map of Aoaz."
   },
   {
     "slug": "lore-vindklev",
@@ -718,7 +787,10 @@
       "lore-zorak",
       "lore-runaways-war"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-vindklev.webp",
+    "alt": "Map of Vindklev",
+    "caption": "Vindklev on the map of Aoaz."
   },
   {
     "slug": "lore-lorvik",
@@ -730,7 +802,10 @@
       "lore-leren-union",
       "lore-history-north-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-lorvik.webp",
+    "alt": "Map of Lorvik",
+    "caption": "Lorvik on the map of Aoaz."
   },
   {
     "slug": "lore-cocanoor",
@@ -742,7 +817,10 @@
       "lore-kerath",
       "lore-goldoroth-rises"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-cocanoor.webp",
+    "alt": "Map of Cocanoor",
+    "caption": "Cocanoor on the map of Aoaz."
   },
   {
     "slug": "lore-miherta",
@@ -754,7 +832,10 @@
       "lore-hadric",
       "lore-mirolon-wardens-turning"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-miherta.webp",
+    "alt": "Map of Miherta",
+    "caption": "Miherta on the map of Aoaz."
   },
   {
     "slug": "lore-nafeher",
@@ -767,7 +848,10 @@
       "lore-tarvenis",
       "lore-volgan"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-nafeher.webp",
+    "alt": "Map of Nafeher",
+    "caption": "Nafeher on the map of Aoaz."
   },
   {
     "slug": "lore-nethisar",
@@ -779,7 +863,10 @@
       "lore-saraun-builders",
       "lore-hot-lake"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-nethisar.webp",
+    "alt": "Map of Nethisar",
+    "caption": "Nethisar on the map of Aoaz."
   },
   {
     "slug": "lore-plaventa",
@@ -791,7 +878,10 @@
       "lore-caravan-age",
       "lore-seven-wells-war"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-plaventa.webp",
+    "alt": "Map of Plaventa",
+    "caption": "Plaventa on the map of Aoaz."
   },
   {
     "slug": "lore-ushqaar",
@@ -803,7 +893,10 @@
       "lore-seven-wells-war",
       "lore-caravan-age"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-ushqaar.webp",
+    "alt": "Map of Ushqaar",
+    "caption": "Ushqaar on the map of Aoaz."
   },
   {
     "slug": "lore-porrenva",
@@ -815,7 +908,10 @@
       "lore-bridge-kingdom",
       "lore-history-east-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-porrenva.webp",
+    "alt": "Map of Porrenva",
+    "caption": "Porrenva on the map of Aoaz."
   },
   {
     "slug": "lore-tarvenis",
@@ -827,7 +923,10 @@
       "lore-nafeher",
       "lore-veil-of-storms"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-tarvenis.webp",
+    "alt": "Map of Tarvenis",
+    "caption": "Tarvenis on the map of Aoaz."
   },
   {
     "slug": "lore-ommadu",
@@ -839,7 +938,10 @@
       "lore-history-south-lands",
       "lore-kalioth-crown"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-ommadu.webp",
+    "alt": "Map of Ommadu",
+    "caption": "Ommadu on the map of Aoaz."
   },
   {
     "slug": "lore-suyowan",
@@ -851,7 +953,10 @@
       "lore-islands-of-south",
       "lore-history-isles-and-sun"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-suyowan.webp",
+    "alt": "Map of Suyowan",
+    "caption": "Suyowan on the map of Aoaz."
   },
   {
     "slug": "lore-sodoli",
@@ -863,7 +968,10 @@
       "lore-lerion",
       "lore-mirror"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-sodoli.webp",
+    "alt": "Map of Sodoli",
+    "caption": "Sodoli on the map of Aoaz."
   },
   {
     "slug": "lore-lusticos",
@@ -875,7 +983,10 @@
       "lore-maelwens-folk",
       "lore-tritons-islands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-lusticos.webp",
+    "alt": "Map of Lusticos",
+    "caption": "Lusticos on the map of Aoaz."
   },
   {
     "slug": "lore-history-cold-lands",
@@ -888,7 +999,10 @@
       "lore-red-ice",
       "lore-winter-crown"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-cold-lands.webp",
+    "alt": "Map of the Cold Lands",
+    "caption": "The Cold Lands on the map of Aoaz."
   },
   {
     "slug": "lore-history-north-lands",
@@ -901,7 +1015,10 @@
       "lore-sundering-north",
       "lore-north-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-north-lands.webp",
+    "alt": "Map of the North Lands",
+    "caption": "The North Lands on the map of Aoaz."
   },
   {
     "slug": "lore-history-dark-lands",
@@ -914,7 +1031,10 @@
       "lore-buried-wars",
       "lore-hearth-iron-war"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-dark-lands.webp",
+    "alt": "Map of the Dark Lands",
+    "caption": "The Dark Lands on the map of Aoaz."
   },
   {
     "slug": "lore-history-magical-lands",
@@ -927,7 +1047,10 @@
       "lore-long-assault",
       "lore-elzons-camps"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-magical-lands.webp",
+    "alt": "Map of the Magical Lands",
+    "caption": "The Magical Lands on the map of Aoaz."
   },
   {
     "slug": "lore-history-east-lands",
@@ -940,7 +1063,10 @@
       "lore-kalioth-crown",
       "lore-war-of-lids"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-east-lands.webp",
+    "alt": "Map of the East Lands",
+    "caption": "The East Lands on the map of Aoaz."
   },
   {
     "slug": "lore-history-south-lands",
@@ -952,7 +1078,10 @@
       "lore-kalioth-crown",
       "lore-ommadu"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-south-lands.webp",
+    "alt": "Map of the South Lands",
+    "caption": "The South Lands on the map of Aoaz."
   },
   {
     "slug": "lore-history-isles-and-sun",
@@ -965,6 +1094,9 @@
       "lore-long-sea-islanders",
       "lore-lands-of-sun"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-history-isles-and-sun.webp",
+    "alt": "Map of the Lands of the Sun and the Islands of the South",
+    "caption": "The Lands of the Sun and the Islands of the South on the map of Aoaz."
   }
 ]

@@ -191,7 +191,10 @@
       "lore-western-rising",
       "lore-west-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-western-settlements.webp",
+    "alt": "Map of the West Lands",
+    "caption": "The West Lands on the map of Aoaz."
   },
   {
     "slug": "lore-empire-at-height",
@@ -216,7 +219,10 @@
       "lore-edran",
       "lore-house-of-edran"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-fall-of-parim.webp",
+    "alt": "Map of Parim",
+    "caption": "Parim on the map of Aoaz."
   },
   {
     "slug": "lore-western-rising",
@@ -229,7 +235,10 @@
       "lore-founders-of-west",
       "lore-western-settlements"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-western-rising.webp",
+    "alt": "Map of Gunwyn and Bolbin",
+    "caption": "Gunwyn and Bolbin on the map of Aoaz."
   },
   {
     "slug": "lore-aurvel-dragons",
@@ -241,7 +250,10 @@
       "lore-dragons",
       "lore-four-branches"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-aurvel-dragons.webp",
+    "alt": "Map of Irukir",
+    "caption": "Irukir on the map of Aoaz."
   },
   {
     "slug": "lore-black-tribute",
@@ -253,6 +265,9 @@
       "lore-kalioth-crown",
       "lore-east-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-black-tribute.webp",
+    "alt": "Map of the Smoking Teeth and Noleksun",
+    "caption": "The Smoking Teeth and Noleksun on the map of Aoaz."
   }
 ]

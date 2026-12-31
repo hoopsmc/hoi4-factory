@@ -122,7 +122,10 @@
       "lore-toll-quarrel",
       "lore-north-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-narrow-strait.webp",
+    "alt": "Map of Lorvik",
+    "caption": "Lorvik on the map of Aoaz."
   },
   {
     "slug": "lore-red-wake",
@@ -134,7 +137,10 @@
       "lore-elzon",
       "lore-the-dead"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-red-wake.webp",
+    "alt": "Map of Nafeher",
+    "caption": "Nafeher on the map of Aoaz."
   },
   {
     "slug": "lore-union-of-crowns",
@@ -151,7 +157,10 @@
       "lore-avenora-crown",
       "lore-torenor-crown"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-union-of-crowns.webp",
+    "alt": "Map of Parim",
+    "caption": "Parim on the map of Aoaz."
   },
   {
     "slug": "lore-crown-ring",
@@ -262,7 +271,10 @@
       "lore-saudrin",
       "lore-calaron"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-ash-houses.webp",
+    "alt": "Map of Dardan",
+    "caption": "Dardan on the map of Aoaz."
   },
   {
     "slug": "lore-sworn-orders",

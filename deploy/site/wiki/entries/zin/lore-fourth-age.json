@@ -44,7 +44,10 @@
       "lore-concord-council",
       "lore-giants"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-charters-of-parim.webp",
+    "alt": "Map of Parim",
+    "caption": "Parim on the map of Aoaz."
   },
   {
     "slug": "lore-varners-unbinding",
@@ -72,7 +75,10 @@
       "lore-accord-of-passes",
       "lore-great-wall"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-wall-accord.webp",
+    "alt": "Map of the Great Wall of Aenor",
+    "caption": "The Great Wall of Aenor on the map of Aoaz."
   },
   {
     "slug": "lore-concord-council",
@@ -100,7 +106,10 @@
       "lore-lorvik",
       "lore-sundering-north"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-leren-union.webp",
+    "alt": "Map of Lerendor and Eekedor",
+    "caption": "Lerendor and Eekedor on the map of Aoaz."
   },
   {
     "slug": "lore-far-crowns",
@@ -263,7 +272,10 @@
       "lore-miherta",
       "lore-mirolon-wardens-turning"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-watch-charter.webp",
+    "alt": "Map of Mirolon and Luminor",
+    "caption": "Mirolon and Luminor on the map of Aoaz."
   },
   {
     "slug": "lore-winter-crown",
@@ -276,7 +288,10 @@
       "lore-history-cold-lands",
       "lore-runaways-war"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-winter-crown.webp",
+    "alt": "Map of Coldor and Melkgard",
+    "caption": "Coldor and Melkgard on the map of Aoaz."
   },
   {
     "slug": "lore-sundering-north",
@@ -288,7 +303,10 @@
       "lore-leren-union",
       "lore-history-north-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-sundering-north.webp",
+    "alt": "Map of Lorvik and Vaagvik",
+    "caption": "Lorvik and Vaagvik on the map of Aoaz."
   },
   {
     "slug": "lore-caravan-age",
@@ -301,7 +319,10 @@
       "lore-plaventa",
       "lore-ushqaar"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-caravan-age.webp",
+    "alt": "Map of Noris, the Hot Lake and Castrova",
+    "caption": "Noris, the Hot Lake and Castrova on the map of Aoaz."
   },
   {
     "slug": "lore-four-wars",
@@ -327,7 +348,10 @@
       "lore-western-wars",
       "lore-west-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-pulled-stone-war.webp",
+    "alt": "Map of Gunwyn and Girdon",
+    "caption": "Gunwyn and Girdon on the map of Aoaz."
   },
   {
     "slug": "lore-runaways-war",
@@ -339,7 +363,10 @@
       "lore-winter-crown",
       "lore-history-cold-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-runaways-war.webp",
+    "alt": "Map of Melkgard and Horidor",
+    "caption": "Melkgard and Horidor on the map of Aoaz."
   },
   {
     "slug": "lore-hearth-iron-war",
@@ -351,7 +378,10 @@
       "lore-goldoroth-rises",
       "lore-history-dark-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-hearth-iron-war.webp",
+    "alt": "Map of Dondor and Goldoroth",
+    "caption": "Dondor and Goldoroth on the map of Aoaz."
   },
   {
     "slug": "lore-seven-wells-war",
@@ -364,7 +394,10 @@
       "lore-well-peoples",
       "lore-ushqaar"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-seven-wells-war.webp",
+    "alt": "Map of Castrova and Noris",
+    "caption": "Castrova and Noris on the map of Aoaz."
   },
   {
     "slug": "lore-accord-of-passes",
@@ -377,7 +410,10 @@
       "lore-great-hunt",
       "lore-great-wall"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-accord-of-passes.webp",
+    "alt": "Map of Kingson and Rikskrit",
+    "caption": "Kingson and Rikskrit on the map of Aoaz."
   },
   {
     "slug": "lore-seals-dispute",
@@ -402,7 +438,10 @@
       "lore-oslodon",
       "lore-western-settlements"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-two-keys.webp",
+    "alt": "Map of Corogon and Oslodon",
+    "caption": "Corogon and Oslodon on the map of Aoaz."
   },
   {
     "slug": "lore-rhachia-rising",

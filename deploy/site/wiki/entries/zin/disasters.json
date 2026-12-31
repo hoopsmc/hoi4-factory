@@ -99,7 +99,10 @@
    "great-disasters",
    "boss-devil-of-mount-ergo",
    "hero-devil-of-ergo"
-  ]
+  ],
+  "image": "/img/wiki/zin/near/volcano-mount-ergo.webp",
+  "alt": "Map of the Smoking Teeth",
+  "caption": "The Smoking Teeth on the map of Aoaz."
  },
  {
   "slug": "weather",

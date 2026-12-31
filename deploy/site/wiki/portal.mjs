@@ -172,7 +172,7 @@ export function topicPage(mod, topic, art) {
       ? `<ul class="flaglist">${list(rows, e => `<li><a href="${e.url}">${e.image ? art.img(e.image, '') : ''}<span>${esc(e.name)}</span></a></li>`)}</ul>`
       : `<ul class="textlist">${list(rows, e => `<li><a href="${e.url}">${e.icon ? art.img(e.icon, '') : ''}<strong>${esc(e.name)}</strong><span>${esc(e.summary)}</span></a></li>`)}</ul>`;
     const body = (asCards ? `<div class="cards">${list(pictured, e => card(art, e))}</div>` : '') + rest;
-    return g.name ? `<section class="lgroup" id="g-${g.key}"><h2>${esc(g.name)}<span>${g.entries.length}</span></h2>${body}</section>` : body;
+    return g.name && groups.length > 1 ? `<section class="lgroup" id="g-${g.key}"><h2>${esc(g.name)}<span>${g.entries.length}</span></h2>${body}</section>` : body;
   };
   return `<h1>${esc(topic.title)}</h1><p class="wlead">${n(topic.entries.length)} ${topic.entries.length === 1 ? 'article' : 'articles'} in the ${esc(mod.name)} wiki${groups.length > 1 ? ` in ${groups.length} groups` : ''}.</p>
     ${groups.length > 1 ? `<nav class="chips" aria-label="Groups">${list(groups, g => `<a href="#g-${g.key}">${esc(g.name)}<span>${g.entries.length}</span></a>`)}</nav>` : ''}
