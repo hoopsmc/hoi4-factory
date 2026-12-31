@@ -96,9 +96,9 @@
       "clusters",
       "heat-wave"
     ],
-    "image": "/img/wiki/chaos-redux/art/cluster-disasters.webp",
-    "alt": "Several tornadoes over a plain beside a column of vehicles",
-    "caption": "The mod art of a storm corridor, one of the natural disasters."
+    "image": "/img/wiki/chaos-redux/clusters/disasters.webp",
+    "alt": "Pictures of Natural Disasters, Acid Rain, Heat Wave",
+    "caption": "Events of the cluster: Natural Disasters, Acid Rain, Heat Wave."
   },
   {
     "slug": "cluster-formables",
@@ -114,7 +114,10 @@
     "connections": {
       "scenario-africa": "mentions",
       "clusters": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/clusters/formables.webp",
+    "alt": "Pictures of Africa Is One, Malta Crusaders",
+    "caption": "Events of the cluster: Africa Is One, Malta Crusaders."
   },
   {
     "slug": "cluster-positive-economy",
@@ -130,7 +133,10 @@
     "connections": {
       "great-embargo": "mentions",
       "clusters": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/clusters/positive-economy.webp",
+    "alt": "Pictures of Resources Found, Industrial Boom",
+    "caption": "Events of the cluster: Resources Found, Industrial Boom."
   },
   {
     "slug": "cluster-diseases",
@@ -148,7 +154,10 @@
       "scenario-plague": "mentions",
       "scenario-zombies": "mentions",
       "clusters": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/clusters/diseases.webp",
+    "alt": "Pictures of Black Plague, Zombie Outbreak",
+    "caption": "Events of the cluster: Black Plague, Zombie Outbreak."
   },
   {
     "slug": "cluster-breakthroughs",
