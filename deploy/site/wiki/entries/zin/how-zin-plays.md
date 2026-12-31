@@ -1,4 +1,4 @@
-ZIN gameplay is the campaign of one realm on the continent of [Aoaz](/wiki/zin/lore-aoaz) in ZIN, a fantasy total conversion of Hearts of Iron IV. The player governs a court, raises and supplies armies, assigns heroes, builds defences and answers events that other realms also face. This article explains the systems and how each one feeds the others.
+ZIN is a fantasy total conversion of Hearts of Iron IV set in the world of Aoaz. It replaces the map, the peoples, the armies and the history, and adds heroes, magic, dragons and other great creatures, towers and sieges, hunts, trade, faith and a story that runs through the whole campaign. ZIN gameplay is the campaign of one realm on the continent of [Aoaz](/wiki/zin/lore-aoaz) in ZIN, a fantasy total conversion of Hearts of Iron IV. The player governs a court, raises and supplies armies, assigns heroes, builds defences and answers events that other realms also face. This article explains the systems and how each one feeds the others.
 
 ZIN is in development. Rules and numbers describe the December 2026 build and may change. Parts marked as in development are designs that have not yet run in a full campaign.
 

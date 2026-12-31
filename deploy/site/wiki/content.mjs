@@ -2,6 +2,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { existsSync, readFileSync } from 'node:fs';
 import { esc, markdown, sizeOf } from '../blog/blog.mjs';
+import { whole } from '../whole.mjs';
 
 export const mods = [
   {
@@ -15,7 +16,7 @@ export const mods = [
       ['lore-ages', 'Chronology'],
       ['lore-volgan', 'Volgan']
     ],
-    text: 'ZIN is a fantasy total conversion of Hearts of Iron IV set on the continent of Aoaz. Its realms, peoples and history shape the campaign.',
+    text: 'ZIN is a fantasy total conversion of Hearts of Iron IV set in the world of Aoaz. It replaces the map, the peoples, the armies and the history, and adds heroes, magic, dragons and other great creatures, towers and sieges, hunts, trade, faith and a story that runs through the whole campaign.',
     image: '/img/wiki/zin/cover.png', alt: 'The ZIN rune, a silver square crossed by two diagonals and a vertical stroke on black'
   },
   {
@@ -29,8 +30,9 @@ export const mods = [
       ['countdown', 'Event timing'],
       ['chaos-meter', 'Chaos Meter']
     ],
-    text: 'Chaos Redux is a Hearts of Iron IV mod in which random events and linked crises alter wars, diplomacy and domestic politics.',
-    image: '/img/wiki/chaos-redux/cover.png', alt: 'A third eye on a red and gold Chaos Redux poster'
+    text: 'Chaos Redux is an event mod for Hearts of Iron IV that can change the entire world of a campaign. Disasters, plagues, uprisings, strange weapons and stranger creatures strike anywhere on the map and leave lasting marks on countries, peoples, the land and the war itself. A global Chaos Meter rises with wars and deaths. With it events evolve into larger ones, join into clusters and can end in world endings that destroy the world.',
+    image: '/img/wiki/chaos-redux/cover.png', alt: 'A third eye on a red and gold Chaos Redux poster',
+    card: {image: '/img/wiki/chaos-redux/card.jpg', alt: 'The super event Death in Chaos Redux, a full screen announcement over the world map'}
   },
   {
     key: 'tools', name: 'Modding tools', build: 'Tool guides · 30 December 2026',
@@ -40,7 +42,7 @@ export const mods = [
       ['agent-tools', 'Event previews'],
       ['live-tools', 'In-game testing']
     ],
-    text: 'HOI4 Factory is a suite of tools for Hearts of Iron IV mod development. It covers project setup, scripting, artwork and in-game testing.',
+    text: 'HOI4 Factory is a suite of tools with which AI coding agents and modders build Hearts of Iron IV mods from the first idea to the running game. It covers project setup, skills and checks for agents, maps, focus trees, events and windows, icons, portraits and 3D models, new abilities for mods, and testing in the running game.',
     image: '/img/wiki/tools/cover.png', alt: 'The HOI4 Factory mark, a blue gear with a white checkmark'
   }
 ];
@@ -95,7 +97,8 @@ export function pictures(dist) {
   function img(src, alt, lazy = true) {
     src = poster(src);
     const [w, h] = dimensions(src);
-    return `<img src="${src}" width="${w}" height="${h}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
+    const keep = whole(src) || w < h * 1.3 ? ' data-whole' : '';
+    return `<img src="${src}" width="${w}" height="${h}" alt="${esc(alt)}"${keep}${lazy ? ' loading="lazy"' : ''} decoding="async">`;
   }
   function figure({image, alt, caption}, lazy = true) {
     const [w,h] = dimensions(poster(image));

@@ -1348,6 +1348,13 @@ body[data-state="ready"] [data-for="ready"] { display: grid; }
   .providers .pbtn.big { font-size: var(--fs-card); }
 }
 .shot picture { display: contents; }
+/* A picture with text, a window, a face or a thing that must not be cut (whole.mjs). The build checks the mark. */
+img[data-whole] { object-fit: contain !important; object-position: center !important; transform: none !important; }
+.shot.tile img[data-whole] { inset: 0 0 5rem; height: calc(100% - 5rem); padding: var(--space-2); }
+.shot.pic:has(img[data-whole]) { display: flex; flex-direction: column; aspect-ratio: auto; background: var(--color-surface); }
+.shot.pic img[data-whole] { position: static; width: 100%; height: auto; aspect-ratio: 1.3; flex: none; }
+.shot.pic:has(img[data-whole]) .cap { position: static; flex: 1; align-items: center; padding: var(--space-4) var(--space-5); background: none; }
+@media (max-width: 600px) { .shot.tile img[data-whole] { bottom: 4.5rem; height: calc(100% - 4.5rem); } }
 
 /* Tools directory */
 .colrows .tool-row { align-items: center; }
