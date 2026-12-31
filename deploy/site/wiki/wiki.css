@@ -129,3 +129,7 @@
 }
 .wiki .bpic.tools { background: #01102b; }
 .wiki .bpic.tools img { object-fit: contain; object-position: center; padding: 5%; }
+.wgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--space-4) var(--space-3); }
+.wgrid a { display: grid; gap: var(--space-2); align-content: start; text-decoration: none; color: var(--color-text-strong); font-size: var(--fs-card); }
+.wgrid img, .wgrid span { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: top; border: 1px solid var(--color-line); border-radius: 8px; }
+.wfeature .bpic img[src*="/heroes/"] { object-position: top; }
