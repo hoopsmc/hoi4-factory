@@ -1,4 +1,4 @@
-[HOI4 Agentic Setup](/wiki/tools/setup) · v1.0.6 · [User guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.0.6/docs/USER_GUIDE.md#choose-your-coding-clients-and-components)
+[HOI4 Agentic Setup](/wiki/tools/setup) · v1.1.0 · [User guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.1.0/docs/USER_GUIDE.md#choose-your-coding-clients-and-components)
 
 ## Coding clients
 
@@ -23,6 +23,22 @@ Instructions, skills, tools and the offline reference are separate parts. Recomm
 | [Live testing](/wiki/tools/live-tools) | HOI4 Live Tools | Windows, macOS |
 
 An item your computer cannot run says why and does not block the rest of the setup.
+
+## Tools without a mod
+
+**Install tools** on Home in the desktop app installs the tools alone. It needs no mod, setup assistant or sign-in.
+
+| Tool | Systems |
+|---|---|
+| [HOI4 Agent Tools](/wiki/tools/agent-tools), [HOI4 Imagegen](/wiki/tools/imagegen) | Every system the tool supports |
+| [HOI4 Live Tools](/wiki/tools/live-tools) | Windows, macOS |
+| [HOI4 Script Extender](/wiki/tools/script-extender) | Windows with the game |
+
+Tick the tools and choose **Review**. It lists the version, the folder, the downloads and any program that is installed first, such as Python. Nothing changes before **Install**, and **Cancel** removes what was not there before.
+
+The same page offers **Update**, **Repair** and **Remove**, also after a restart. Removing warns you when a mod on Home uses the tool. A tool marked **Already on this computer** is never removed from here.
+
+Instructions, skills, the offline wiki, the connection to your coding client, 3D models, portraits and Super Events belong to a mod. **Connect a mod** sets those up and uses the tools you already installed.
 
 ## Git
 

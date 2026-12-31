@@ -1,4 +1,4 @@
-[HOI4 Agentic Setup](/wiki/tools/setup) · v1.0.6 · [User guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.0.6/docs/USER_GUIDE.md#using-the-desktop-app-recommended)
+[HOI4 Agentic Setup](/wiki/tools/setup) · v1.1.0 · [User guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.1.0/docs/USER_GUIDE.md#using-the-desktop-app-recommended)
 
 ## Requirements
 
@@ -39,4 +39,4 @@ After a plan that keeps `.tools/check.py`, the desktop app runs `python -B .tool
 
 ## Limits
 
-The setup assistant sends your description to the provider you pick. For an existing mod it also sends a scan summary with short excerpts and any documents you attach. The free model goes through a relay to Cloudflare or OpenRouter, may keep what you send and has one daily limit shared by all users. Choose **Local model** to keep everything on your computer. The Windows and macOS builds warn about an unknown publisher on first launch. The [Run anyway guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.0.6/docs/RUN_ANYWAY.md) shows the steps.
+The setup assistant sends your description to the provider you pick. For an existing mod it also sends a scan summary with short excerpts and any documents you attach. The free model goes through a relay to Cloudflare or OpenRouter, may keep what you send and has one daily limit shared by all users. Choose **Local model** to keep everything on your computer. The Windows and macOS builds warn about an unknown publisher on first launch. The [Run anyway guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.1.0/docs/RUN_ANYWAY.md) shows the steps.
