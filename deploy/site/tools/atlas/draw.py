@@ -83,10 +83,22 @@ class Sheet:
                 left.append((c[0] - dy / L * half, c[1] + dx / L * half)); right.append((c[0] + dy / L * half, c[1] - dx / L * half))
             d.line(sm, fill=(104, 140, 150), width=1, joint='curve')
             d.polygon(left + right[::-1], fill=RIVER)
-        s.signs(d)
 
-    def signs(s, d):
-        k, ss = s.k, s.ss
+    def massifs(s):
+        """the ground of a named range: it covers borders and roads, so that nothing crosses its name"""
+        for line, w in D.get('massifs', []):
+            if not s.seen(bbox(line)): continue
+            q = s.P([line[0]] + line[1:])
+            m = Image.new('L', (s.im.size[0] // 4 + 1, s.im.size[1] // 4 + 1), 0); d = ImageDraw.Draw(m)
+            n = len(q)
+            for i, (x, y) in enumerate(q):
+                r = w * s.k * min(1, .35 + min(i, n - 1 - i) / n * 6) / 4
+                d.ellipse([x / 4 - r, y / 4 - r, x / 4 + r, y / 4 + r], fill=255)
+            m = m.filter(ImageFilter.GaussianBlur(w * s.k / 22)).resize(s.im.size)
+            s.im.paste((221, 208, 180), (0, 0), m)
+
+    def signs(s):
+        d = ImageDraw.Draw(s.im); k, ss = s.k, s.ss
         pen = max(ss, int(min(.3 * k, 1.5 * ss)))
         for kind, x, y, h in D['signs']:
             if not s.seen((x, y, x, y)): continue
@@ -96,25 +108,17 @@ class Sheet:
             F = lambda pts, c: d.polygon([(X + a * u, Y + b * u) for a, b in pts], fill=c)
             E = lambda a, b, rx, ry, **kw: d.ellipse([X + (a - rx) * u, Y + (b - ry) * u, X + (a + rx) * u, Y + (b + ry) * u], **kw)
             j = lambda v=.08: r.uniform(-v, v)
-            if kind == 'M':       # a great peak: steep, snowed, its shadow thrown long to the south-east
-                top = (j(.1), -1.12 + j(.1)); l = (-.7 + j(), .2); rr = (.72 + j(), .22)
-                ml = (-.3 + j(), -.46 + j()); mr = (.3 + j(), -.5 + j())
-                F([rr, (1.5, .34), (1.05, .06), mr], (188, 172, 142))
-                F([l, ml, top, mr, rr], (236, 227, 206))
-                F([top, mr, rr, (.12, .2), (.2, -.4), (-.02, -.7)], (150, 126, 100))
-                F([top, (top[0] - .22, -.72), (top[0] - .06, -.78), (top[0] + .02, -.6), (top[0] + .14, -.76), (top[0] + .24, -.68)], (253, 251, 244))
-                L([l, ml, top, mr, rr], w=max(ss, int(pen * 1.3)))
-                L([top, (-.02 + j(), -.68), (.2 + j(), -.4), (.08, .08)], w=max(1, pen * 2 // 3))
-            elif kind == 'm':
-                top = (j(.14), -.78 + j(.1)); l = (-.72 + j(), .16); rr = (.74 + j(), .18)
-                ml = (-.34 + j(), -.26 + j()); mr = (.36 + j(), -.28 + j())
-                F([l, ml, top, mr, rr], (241, 232, 210))
-                F([top, mr, rr, (.14, .17), (.2, -.22)], (178, 156, 124))
-                L([l, ml, top, mr, rr])
-                L([top, (.06 + j(), -.44), (-.04 + j(), -.2), (.02, .02)], w=max(ss, pen * 2 // 3))
+            if kind in 'Mm':      # a peak: opaque, lit from the west, its shaded side to the east
+                top = (j(.1), -1.08 + j(.08)); l = (-.72 + j(), .14); rr = (.72 + j(), .14)
+                ml = (-.34 + j(), -.46 + j()); mr = (.33 + j(), -.48 + j())
+                F([l, ml, top, mr, rr, (.1, .24)], (243, 235, 214))
+                F([top, mr, rr, (.1, .24), (.2, -.24), (-.02, -.66)], (146, 122, 97))
+                if kind == 'M':
+                    F([top, (top[0] - .2, -.72), (top[0] - .05, -.78), (top[0] + .03, -.62), (top[0] + .14, -.76), (top[0] + .22, -.7)], (254, 253, 248))
+                L([l, ml, top, mr, rr], w=max(ss, int(pen * (1.3 if kind == 'M' else 1))))
+                L([top, (-.02 + j(), -.66), (.2 + j(), -.34), (.1, .2)], w=max(1, pen * 2 // 3))
                 if k / ss >= 2:
-                    for i in range(3): L([(.3 + i * .12, -.2 + i * .11), (.2 + i * .12, .02 + i * .05)], w=max(1, pen // 2))
-                if h >= 9: F([top, (top[0] - .17, -.55), (top[0] - .02, -.6), (top[0] + .08, -.5), (top[0] + .19, -.56)], (250, 247, 236))
+                    for i in range(3): L([(-.42 + i * .1, -.2 + i * .09), (-.52 + i * .1, .04 + i * .03)], (120, 100, 76), max(1, pen // 2))
             elif kind == 'h':
                 arc = [(-.8, .1), (-.45, -.28), (-.05, -.42 + j()), (.35, -.3), (.8, .1)]
                 F(arc, (232, 218, 184)); L(arc, (112, 90, 62)); L([(.25, -.25), (.45, .03)], (112, 90, 62), max(1, pen // 2))
@@ -213,6 +217,7 @@ class Sheet:
             elif l['k'] == 'city': dot(3.4, fill=(246, 238, 214), outline=INK, width=int(1.3 * u)); dot(1, fill=INK)
             else: dot(2.4, fill=INK)
         for l in labels:
+            if 'on' in l: s.letters(l, unit); continue
             if not vis(l): continue
             fn, size, track, _ = M['style'][l['k']]
             f = font(fn, int(round(size * grow) * unit * ss))
@@ -246,10 +251,28 @@ class Sheet:
                 s.im.paste(colour, pos, ink)
             d = ImageDraw.Draw(s.im)
 
+def _letters(s, l, unit):
+    px = l['size'] * s.k
+    f = font('name', max(int(round(px)), 8))
+    sw = max(2, int(px * .16))
+    side = int(px * 2.4) + sw * 2
+    for c, x, y, a in l['on']:
+        if not s.seen((x - l['size'], y - l['size'], x + l['size'], y + l['size'])): continue
+        X, Y = s.P([(x, y)])[0]
+        halo = Image.new('L', (side, side), 0); ink = Image.new('L', (side, side), 0)
+        ImageDraw.Draw(halo).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=sw, stroke_fill=255)
+        ImageDraw.Draw(ink).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=max(0, int(px * .012)), stroke_fill=255)
+        rot, pos = -math.degrees(a), (int(X - side / 2), int(Y - side / 2))
+        s.im.paste((248, 241, 221), pos, halo.rotate(rot, Image.BICUBIC))
+        s.im.paste(tuple(l.get('ink', (92, 30, 22))), pos, ink.rotate(rot, Image.BICUBIC))
+Sheet.letters = _letters
+
 def view(x0, y0, w, h, k, level, unit=1.0, layers=True):
     s = Sheet(x0, y0, w, h, k)
     s.terrain()
-    if layers: s.realms(); s.roads(level); s.names(M['labels'], level, unit)
+    if layers: s.realms(); s.roads(level)
+    s.massifs(); s.signs()
+    if layers: s.names(M['labels'], level, unit)
     return s.finish()
 
 def furniture(im, u):
@@ -311,7 +334,7 @@ if __name__ == '__main__':
         for tx in range(8):
             for ty in range(4):
                 s = Sheet((tx * 1024 - 96) / 3.2, (ty * 1024 - 96) / 3.2, 1216, 1216, 3.2)
-                s.terrain(); s.realms(); s.roads(1); s.names(M['poster'], 0, 1.0, M['grow'])
+                s.terrain(); s.realms(); s.roads(1); s.massifs(); s.signs(); s.names(M['poster'], 0, 1.0, M['grow'])
                 full.paste(s.finish().crop((96, 96, 1120, 1120)), (tx * 1024, ty * 1024))
         full = furniture(full, 3.6)
         save(full, OUT + '/aoaz.webp', 84)
