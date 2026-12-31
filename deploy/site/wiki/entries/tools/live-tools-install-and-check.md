@@ -1,6 +1,6 @@
 [HOI4 Live Tools](/wiki/tools/live-tools) · v1.6.0 · [Install guide](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.6.0/docs/INSTALL.md)
 
-Windows 10 or 11, or an Apple silicon Mac with about 16 GB of memory, HOI4 **1.20.3.0.bb4c (9926)** from Steam and Python 3.9 or newer. Linux has its own [reader](/wiki/tools/live-tools-linux), and the 1.6.0 reader for Linux still waits for verification on this build.
+Windows 10 or 11, or an Apple silicon Mac with about 16 GB of memory, HOI4 **1.20.3.0.bb4c (9926)** from Steam and Python 3.9 or newer. Linux has its own [reader](/wiki/tools/live-tools-linux) with two session operations and eight game reads.
 
 ## Install
 

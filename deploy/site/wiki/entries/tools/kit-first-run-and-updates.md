@@ -22,10 +22,10 @@ Setup, the kit and the HOI4 tools are free. The coding client needs its own acco
 - HOI4 Live Tools 1.6.0 is experimental and reads one game build. Treat its results as a second opinion and check the error log. The kit does not install it on Linux.
 - Intel Macs are not supported by the kit bootstrap or the 3D workflow.
 - Unit sounds are wired from base-game effects and have not been listened to in the game.
-- A mod built in one go has untuned balance, placeholder art without an image route and may not have been run in the game. The agent writes an in-game checklist for you.
+- The benchmark proof mod, built from one prompt on Sonnet, had untuned balance, placeholder art without an image route and no run in the game by the agent, which writes an in-game checklist for you.
 
 The full list is in [known limits](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/known-limits.md).
 
 ## Requirements and checks
 
-Windows and macOS use Python 3.13 (recommended) and Node.js 22.19 or later in 22, or Node.js 24. `python -B .tools/check.py setup` installs the check dependencies, `python -B .tools/check.py doctor` starts the MCP server and compares the version it answers with the version the kit pins. A `SessionStart` hook in Claude Code prints one line when the installed tools are older than the pin.
+Windows and macOS use Python 3.13. macOS needs no Node.js, and on Windows the HOI4 Agent Tools bootstrap installs Node.js 24 when it is missing. Linux needs Node.js 22.19 or later in 22, or Node.js 24, from the package manager. `python -B .tools/check.py setup` installs the check dependencies, `python -B .tools/check.py doctor` starts the MCP server and compares the version it answers with the version the kit pins. A `SessionStart` hook in Claude Code prints one line when the installed tools are older than the pin.

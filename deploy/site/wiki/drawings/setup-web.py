@@ -2,7 +2,7 @@ from _flow import flow
 
 flow("setup-web", [
     [("you", "Description", "or a dropped mod folder,", "read into browser memory")],
-    "scan in a Web Worker",
+    "folder: scanned in a Worker",
     [("tool", "Setup assistant", "gets the description or", "a scan summary")],
     "one exact commit",
     [("file", "GitHub", "hoi4-mod-setup.manifest.json,", "selected files, SHA-256 checked")],

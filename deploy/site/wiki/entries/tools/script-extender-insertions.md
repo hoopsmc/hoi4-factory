@@ -32,7 +32,7 @@ move 4 3
 | `move x y` | Moves it from where it is now |
 | `add` to `end` | Puts new elements inside |
 
-`move` takes whole numbers. When two mods set the same property, the first change stays.
+The `of` lines apply to one change. Repeat them before each `move`, `set` or `add`. `move` takes whole numbers. When two mods set the same property, the first change stays.
 
 ## Grouping and missing pieces
 

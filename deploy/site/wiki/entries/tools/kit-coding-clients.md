@@ -24,6 +24,19 @@ Setup does this for you and can repair it later. Without it, follow [manual setu
 5. Run `python -I .tools/mcp/bootstrap_hoi4_agent_tools.py`, approve the server and check that it connects.
 6. Run `python -B .tools/check.py setup`, then commit.
 
+## Other clients by hand
+
+For Codex copy `.codex/` into the mod. For any other client copy its files from `.tools/clients/` to the same paths, for example `.tools/clients/.cursor/` to `.cursor/` and `.tools/clients/opencode.json` to `opencode.json`. Gemini CLI also needs `GEMINI_template.md` as `GEMINI.md`. Then generate the files from the Claude sources, here for Gemini CLI.
+
+```sh
+python .tools/sync/sync_instructions.py
+python .tools/sync/sync_agents.py --runtime gemini
+python .tools/sync/sync_skills.py --target agents
+python -B .tools/check.py setup
+```
+
+The `--runtime` keys are `codex`, `cursor`, `qoder`, `opencode`, `gemini`, `antigravity`, `kilo`, `kiro`, `qwen`, `devin` and `augment`. The `--target` values are `agents` (Codex, Gemini CLI, Antigravity, Kilo Code, Devin Desktop), `qoder`, `grok`, `kiro` and `qwen`. A client without a skills target reads `.claude/skills/`.
+
 The shipped `.mcp.json` starts a Windows command. On Linux and macOS write the registration from the [Linux](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/linux.md) or [macOS](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/macos.md) guide.
 
 ## Generation

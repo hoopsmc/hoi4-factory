@@ -43,7 +43,7 @@ A state that is to sink needs its designated owner and full control. Capitals, p
 }]}
 ```
 
-Coordinates are map positions with z increasing to the north, and `bounds` is left, bottom, right, top. `quiet` hides map names and borders at every stage. `anchor` lies inside the first state that can rise. `states` is the rising order. `"permanent": true` keeps individual province markers dry at stage zero. The open sea under the island has height 89, the example coast and hills use 96 to 108.
+Coordinates are map positions with z increasing to the north, and `bounds` is left, bottom, right, top. `quiet` hides map names and borders at every stage. `anchor` lies inside the first state that can rise. `states` is the rising order. `"permanent": true` makes flooding follow the individual province markers even at stage zero, so other land inside the bounds stays dry. The open sea under the island has height 89, the example coast and hills use 96 to 108.
 
 A daily request is `set_global_flag = hse_land_rise_<name>` or `hse_land_sink_<name>`. Repeated requests in one direction count once and opposite requests cancel. The log line `land: all four shaders delivered` confirms the start, or `land: terrain and water shaders delivered` without quiet rectangles.
 

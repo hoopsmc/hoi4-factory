@@ -11,7 +11,7 @@ The commands work in the Chaos Redux Discord server.
 | `/docs query:add_political_power` | Script documentation |
 | `/event`, `/cluster`, `/scenario` | Chaos Redux catalogue entries. `/event` adds focus tree, event chain and window previews when found |
 | `/preview` | A focus tree, event chain, technology tree or window drawn from the source |
-| `/status` | The latest release of each tool, cached for an hour |
+| `/status` | Chaos Redux catalog totals, plus each modding tool's latest release |
 
 ## Ideas and reports
 
@@ -19,12 +19,9 @@ The commands work in the Chaos Redux Discord server.
 
 | Command | Options |
 |---|---|
-| `/preview` | type, such as focus tree, event chain, technology or interface window, and the source to draw |
-| `/status` | none, release data is cached for one hour |
+| `/preview` | `type` (Focus tree, Event chain, Tech tree, Scripted GUI, Interface window), `query`, optional `view` for the tech tree |
 | `/report` | `kind`, `description` |
 | `/playtest` | `queue`, `report`, `summary` |
-
-`/report` searches open issues before filing.
 
 ## Limits
 

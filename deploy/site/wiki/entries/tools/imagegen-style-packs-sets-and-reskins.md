@@ -8,7 +8,13 @@ A plan picks style references from your own pinned styles and assets first, then
 hoi4-imagegen --project-root path/to/your-mod pack derive tfr --from-mod "path/to/The Fire Rises"
 ```
 
-It finds the mod canvas, drops copies of vanilla, picks 8 references per family and writes contact sheets. Look at them and swap bad picks with `--replace --swap focus:3=a2` or `--drop leader_portrait:4`. Then run `hoi4-imagegen pack validate tfr` and name the pack with `"style_pack": "tfr"`. References from another mod stay in your working folder, and that mod terms decide what you may publish.
+It finds the mod canvas, drops copies of vanilla, picks 8 references per family and writes contact sheets. Look at them and swap bad picks by running the command again with the change.
+
+```sh
+hoi4-imagegen --project-root path/to/your-mod pack derive tfr --from-mod "path/to/The Fire Rises" --replace --swap focus:3=a2
+```
+
+`--drop leader_portrait:4` removes one instead. Then run `hoi4-imagegen pack validate tfr` and name the pack with `"style_pack": "tfr"`. References from another mod stay in your working folder, and that mod terms decide what you may publish.
 
 ## A whole focus tree
 

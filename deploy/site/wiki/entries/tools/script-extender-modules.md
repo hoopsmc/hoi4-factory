@@ -4,7 +4,7 @@ A changed window needs only [insertions](/wiki/tools/script-extender-insertions)
 
 ## Add a module
 
-1. Copy `examples/module.rs` to `src/<name>.rs`, name it in `src/lib.rs` and add it to `MODULES` in `src/modules.rs`. Its trigger is `hse_feature_<name>`.
+1. Copy `examples/module.rs` to `src/<name>.rs`, name it in `src/lib.rs` and add it to `MODULES` in `src/modules.rs`. Its trigger is `hse_feature_<name>`. Write `crate::` in place of `winmm::`, make `install` and `uninstall` `pub`, and leave out `BELL` and `main`.
 2. Add the stub trigger to a demo mod. It answers no.
 3. Write a test that works on a small stand-in of the game data.
 4. Add the ability to `docs/abilities.json` and run `python scripts/abilities.py`.
@@ -18,6 +18,7 @@ On Windows with Rust, the Visual Studio build tools and Python 3, run from a che
 ```powershell
 cargo build --release --locked --examples
 cargo build --release --locked --features scene
+cargo build --release --locked --manifest-path setup/Cargo.toml
 python scripts/package.py
 ```
 
