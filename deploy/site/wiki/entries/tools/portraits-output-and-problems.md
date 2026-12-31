@@ -1,4 +1,4 @@
-[HOI4 Portraits for ComfyUI](/wiki/tools/portraits) · v1.0.4 · [Output layout](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/output-layout.md)
+[HOI4 ComfyUI Portrait Workflow](/wiki/tools/portraits) · v1.0.4 · [Output layout](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/output-layout.md)
 
 Every workflow writes a 1024x1365 master PNG, a 156x210 game PNG and an uncompressed 32-bit BGRA DDS. Manual and Cloud installs write under `ComfyUI/output/hoi4_portraits/`. The Windows installer uses the folders you chose, by default under `Documents\hoi4-portraits`.
 

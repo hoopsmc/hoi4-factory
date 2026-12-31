@@ -1,4 +1,4 @@
-[HOI4 Portraits for ComfyUI](/wiki/tools/portraits) · v1.0.4 · [Installation guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/HEAD/docs/local-install.md)
+[HOI4 ComfyUI Portrait Workflow](/wiki/tools/portraits) · v1.0.4 · [Installation guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/HEAD/docs/local-install.md)
 
 You need ComfyUI with FLUX.2 Klein support and Python 3.10 or newer. The full and FP8 models need a Hugging Face account that has accepted the FLUX.2 Klein agreement and a read token in `HF_TOKEN`. The GGUF files are not gated.
 
