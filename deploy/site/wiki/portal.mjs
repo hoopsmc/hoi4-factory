@@ -165,8 +165,7 @@ export function topicPage(mod, topic, art) {
     // Paintings lead a group of events, the small event pictures of the game follow.
     const painted = e => e.image.includes('/art/');
     const pictured = topic.key === 'events' ? [...all.filter(painted), ...all.filter(e => !painted(e))] : all;
-    // A list with few pictures reads better as text than as a row with holes in it.
-    const asCards = pictured.length * 2 >= g.entries.length;
+    const asCards = pictured.length > 0;
     // Entries without a picture follow the cards as text, so no card stands empty beside a picture.
     const rows = asCards ? g.entries.filter(e => !pictured.includes(e)) : g.entries;
     const rest = !rows.length ? '' : flags(rows)
