@@ -51,13 +51,13 @@ crag = Image.new('L', (D['w'], D['h']), 0); _c = ImageDraw.Draw(crag)
 for kind, x, y, h in D['signs']:           # no name lies on a mountain
     if kind in 'Mm': _c.polygon([(x - h * .65, y), (x, y - h), (x + h * .75, y)], fill=1)
 crag = np.asarray(crag).astype(np.int32).cumsum(0).cumsum(1)
-def on_crag(bs, k):
+def on_crag(bs, k, most=.04):
     H, W = crag.shape
     for b in bs:
         x0, x1 = (int(min(max(v / k, 0), W - 1)) for v in (b[0], b[2]))
         y0, y1 = (int(min(max(v / k, 0), H - 1)) for v in (b[1], b[3]))
         n = crag[y1, x1] - crag[y0, x1] - crag[y1, x0] + crag[y0, x0]
-        if n > .04 * max((x1 - x0) * (y1 - y0), 1): return True
+        if n > most * max((x1 - x0) * (y1 - y0), 1): return True
     return False
 def raster(rings):
     im = Image.new('L', (D['w'], D['h']), 0); d = ImageDraw.Draw(im)
@@ -147,7 +147,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
             for x, y in spots:
                 for a in angles:
                     bs = boxes(x, y, a, K[lv])
-                    if free(lv, bs, pad) and not on_crag(bs, K[lv]) and (own is None or clear_ground(bs, K[lv], own)) and not (strict and on_line(bs, K[lv], .12)):
+                    if free(lv, bs, pad) and not on_crag(bs, K[lv], .005 if kind == 'land' else .04) and (own is None or clear_ground(bs, K[lv], own)) and not (strict and on_line(bs, K[lv], .12)):
                         take(lv, lambda k: boxes(x, y, a, k))
                         labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=round(a, 2), bend=bend, z=lv, m=last, **extra, **(dict(f=size_at) if size_at != 1 else {})))
                         return True
@@ -197,9 +197,9 @@ def lay(K, grow=1.0, poster=False, wide=False):
         length = sum(math.dist(a, b) for a, b in zip(line, line[1:]))
         z = 0
         # a name is never longer than the thing: it grows smaller, then waits for a closer level or is left out
-        fit = (length + size) / (width('name', 100, name.upper(), .1) / 100)
+        fit = length * .92 / (width('name', 100, name.upper(), .06) / 100)
         if fit < size:
-            if (wide or poster) and fit * K[0] < 9.5: return
+            if (wide or poster) and fit * K[0] < (11 if ink else 9.5): return
             size = round(fit, 1)
             z = next((i for i in range(N) if size * K[i] >= 9.5), top)
         lets = letters(line, name.upper(), size, fill=.62 if len(name) < 14 else .7, lo=.03, hi=.97)
@@ -230,7 +230,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
         near = [(x + dx, y + dy) for dx in range(-260, 261, 20) for dy in range(-200, 201, 16)]
         if len(xs): near.sort(key=lambda q: float(np.hypot(xs * 8 - q[0], ys * 8 - q[1]).min()) + math.dist(q, (x, y)) * .15)
         for size_at in (1.0, .85, .72):
-            if area('land', reg['name'], spots[:500] + near, [reg['at'][2], 0, reg['at'][2] / 2, -.3, .3, -.6, .6], 0, 0 if poster else 1,
+            if area('land', reg['name'], spots[:500] + near, [0, reg['at'][2] / 2, -.3, .3, reg['at'][2], -.6, .6], 0, 0 if poster else 1,
                     card(reg['name'], 'One of the lands of Aoaz.'), strict=False, pad=6 if wide else 12, own=own, size_at=size_at): break
         else: print('land without room:', reg['name'], 'wide' if wide else 'poster' if poster else 'atlas')
     for s in sorted(D['seas'], key=lambda s: -s['at'][4]):
