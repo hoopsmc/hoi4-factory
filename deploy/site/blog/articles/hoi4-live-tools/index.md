@@ -1,8 +1,8 @@
 ---
-title: "HOI4 Live Tools: an agent that tests your mod in the running game"
-short: "Files can pass every check and the game still refuses them. How an agent reads Hearts of Iron IV, presses the keys, checks what happened and reports back."
+title: "HOI4 Live Tools: letting an agent test and play in the running game"
+short: "An MCP server through which a coding agent reads the running game, acts with ordinary player input, tests a mod against a plan and plays campaigns."
 date: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 kind: article
 topic: Live Tools
 order: 4
@@ -10,6 +10,16 @@ next: agentic-hoi4-modding-kit
 cover: cover.jpg
 coverAlt: "A German offensive in the west in the running game, with battle plan arrows and divisions, May 1940"
 ---
+
+[HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) is an MCP server that lets a coding agent work with a running game of Hearts of Iron IV, to test a mod or to play a campaign. Claude Code, Codex, Cursor and other MCP clients can use it.
+
+Offline checks read files. They cannot show whether the game loads them, whether an event fires or whether a button does what its tooltip says. Live Tools closes that gap with a loop of reading the game's state, acting and reading again.
+
+Reads cover the clock, economy, research, focus, production, construction, armies, fleets, air, diplomacy and the interface, without pausing the game. Actions use ordinary player input and return a receipt after checking the game. Testing runs a plan with the console, effects, events, screenshots and `error.log` and reports a verdict for each claim, and the tester never edits the mod. Campaign play follows standing plans and records metrics. For a mod's own content it can list what the mod adds, try its windows and save what worked as a skill.
+
+The server starts in play mode, which refuses the console and the other test tools until test mode is switched on. It installs on Windows and macOS through [HOI4 Agentic Setup](/blog/hoi4-agentic-setup). On x86_64 Linux a separate reader inspects the game while you play. The platforms do not offer the same checks, the native reader depends on the game build, and a passed claim says nothing about whether a mod is fun.
+
+## A file that passed the check and failed the load
 
 An agent got one sentence, "Make me a Hy-Brasil mod." At one point the offline checks passed with 0 errors. Then the game loaded the mod. It reached the map, the country's own window opened with its bar at 80 of 100, and `error.log` held a row of these, here without the timestamps:
 
@@ -23,7 +33,7 @@ Lines 54, 57 and 60 are the three weights of a `random_list`, written as `@` con
 
 ::figure src="load8-veil.webp" alt="The mod's Veil window in the game on 1 January 1936, bar at 80 of 100, with 59 errors shown in the corner" caption="That load. The window looks finished, and the corner says 59 errors. This run loaded the game with a script in a Linux copy, not with Live Tools."
 
-Somebody has to start the game, look, and read the log after every change. I wrote HOI4 Live Tools so the agent can do that part.
+Somebody has to start the game, look, and read the log after every change. Live Tools lets the agent do that part.
 
 ## What it does
 

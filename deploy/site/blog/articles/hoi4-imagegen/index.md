@@ -1,13 +1,24 @@
 ---
-title: "From one large picture to a flag, a portrait and a focus icon the game can load"
-short: "A picture model draws big. Hearts of Iron IV wants exact sizes, its own file formats and a sprite entry. HOI4 Imagegen does the part in between."
+title: "HOI4 Imagegen: generated art in the sizes and formats the game reads"
+short: "A command line tool and MCP server that makes portraits, flags, icons, event pictures, interface skins and animated sprites for a Hearts of Iron IV mod and installs them as game files."
 date: 2026-12-26
+updated: 2026-12-31
 kind: article
 topic: Imagegen
 next: hoi4-agent-tools
 cover: cover.jpg
 coverAlt: "A leader portrait, a flag and a focus icon for Hy-Brasil, each enlarged from its game size"
 ---
+
+[HOI4 Imagegen](https://github.com/hoopsmc/hoi4-imagegen-mcp) makes the art of a Hearts of Iron IV mod with an image model and installs it as files the game can load. It runs as the command line tool `hoi4-imagegen` and as an MCP server for a coding agent.
+
+A picture model returns a large PNG. The game expects exact canvases, TGA or DDS files, fixed names and a sprite entry, and every asset type looks different. Imagegen therefore sorts assets into families: focus, decision and idea icons, flags, leader portraits, event and news pictures, interface textures, animated sprites and more. The family decides the canvas, the naming, the style references, the processing and the checks.
+
+One request passes through a plan with its cost, generation by a provider, fitting to the canvas, the family's processing, validation, approval by a reviewer and installation with a sprite snippet and a provenance record. Style references come from your mod first. The default provider is a ChatGPT sign-in, and OpenAI, Gemini and fal API keys are alternatives. [Version 1.1.0](https://github.com/hoopsmc/hoi4-imagegen-mcp/releases/tag/v1.1.0) states for every family what its art is and what it never is, so a company icon is asked for as a logo and a national spirit as the emblem the game shows.
+
+It never starts the game. Checks and a reviewer can pass a dull picture, and it writes only the art: a technology still needs its place in the tree.
+
+## From the model's picture to the game's file
 
 Ask a picture model for a flag of Hy-Brasil and you get a fine drawing, 1575 by 999 pixels, as a PNG. The game wants three TGA files of 82x52, 41x26 and 10x7 pixels, each in its own folder under a name built from the country tag.
 
