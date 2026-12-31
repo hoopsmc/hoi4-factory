@@ -140,10 +140,7 @@
       "chaos-meter": "mentions",
       "scenario-independence": "related"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-006-independence-wave.webp",
-    "alt": "A crowd gathered before the steps of a public building",
-    "caption": "Event picture of Independence Wave in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "secret-alliance",
@@ -171,10 +168,7 @@
       "faction-comes-calling": "related",
       "chaos-meter": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-011-secret-alliance.webp",
-    "alt": "Three people sorting cards and letters at a table",
-    "caption": "Event picture of Secret Alliance in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "africa-is-one",
@@ -242,10 +236,7 @@
       "world-endings": "mentions",
       "scenario-hunger": "related"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-014-cannibalism.webp",
-    "alt": "Soldiers looking into a dugout",
-    "caption": "Event picture of Cannibalism in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "utopia-manifesto",
@@ -271,9 +262,9 @@
       "settings",
       "chaos-meter"
     ],
-    "image": "/img/wiki/chaos-redux/event-015-utopia-manifesto.webp",
-    "alt": "A group of people reading a large book in a library",
-    "caption": "Event picture of Utopia Manifesto in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/flags/utopia-manifesto.webp",
+    "alt": "Flag of the Closed Island, one of the states of the manifesto",
+    "caption": "Flag of the Closed Island, one of the states of the manifesto"
   },
   {
     "slug": "brilliant-scientist",
@@ -342,10 +333,7 @@
       "tensions-rising": "related",
       "chaos-meter": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-017-faction-comes-calling.webp",
-    "alt": "A cabinet meeting around a long table",
-    "caption": "Event picture of A Faction Comes Calling in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "resources-found",
@@ -380,9 +368,9 @@
       "world-endings": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-018-resources-found.webp",
-    "alt": "Engineers beside a drilling tower",
-    "caption": "Event picture of Resources Found in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/resources-found.webp",
+    "alt": "The find as it opens in the game: The Ground Gives an Answer",
+    "caption": "The find as it opens in the game: The Ground Gives an Answer"
   },
   {
     "slug": "soldiers-from-nowhere",
@@ -413,10 +401,7 @@
       "chaos-meter": "mentions",
       "scenario-muster": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-019-soldiers-from-nowhere.webp",
-    "alt": "Troops and vehicles assembled at a railway station",
-    "caption": "Event picture of Soldiers from Nowhere in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "black-plague",
@@ -450,9 +435,9 @@
       "chemical-biological-weapons-convention": "related"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-020-black-plague.webp",
-    "alt": "A rat-covered yard beside a ruined street",
-    "caption": "Event picture of Black Plague in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/black-plague.webp",
+    "alt": "The news of the Black Plague as the game shows it",
+    "caption": "The news of the Black Plague as the game shows it"
   },
   {
     "slug": "random-civil-war",
@@ -480,10 +465,7 @@
       "chaos-meter": "mentions",
       "cluster-wars": "related"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-021-random-civil-war.webp",
-    "alt": "Soldiers and civilians beside a railway line",
-    "caption": "Event picture of Random Civil War in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "concentration-camps",
@@ -541,10 +523,7 @@
       "chaos-meter": "mentions",
       "evolutions": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-023-soviet-nuclear-bombs.webp",
-    "alt": "People in coats around a large spherical device",
-    "caption": "Event picture of Soviet Nuclear Bombs in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "video-game-in-sweden",
@@ -571,10 +550,7 @@
       "chaos-meter": "mentions",
       "evolutions": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-024-video-game-in-sweden.webp",
-    "alt": "Men around a plotting table with relay equipment",
-    "caption": "Event picture of Video Game in Sweden in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "antarctic-alien-technology",
@@ -664,10 +640,7 @@
       "chaos-meter": "mentions",
       "resources-found": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-029-riches-found.webp",
-    "alt": "A crowded mining camp with carts",
-    "caption": "Event picture of Riches Found in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "time-traveler",
@@ -732,10 +705,7 @@
       "scenario-global-jihad": "mentions",
       "world-endings": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-031-random-terror.webp",
-    "alt": "A guarded city street with sandbags",
-    "caption": "Event picture of Random Terror in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "missiles",
@@ -834,10 +804,7 @@
       "black-plague": "related",
       "zombie-outbreak": "related"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-036-chemical-biological-weapons-convention.webp",
-    "alt": "Delegates examining gas masks at a conference table",
-    "caption": "Event picture of Chemical and Biological Weapons Convention in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "mysterious-people",
@@ -864,10 +831,7 @@
       "cluster-abundance": "related",
       "chaos-meter": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-037-mysterious-people.webp",
-    "alt": "A crowded village street",
-    "caption": "Event picture of Mysterious People in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "malta-crusaders",
@@ -931,10 +895,7 @@
       "chaos-meter": "mentions",
       "world-endings": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-039-murder-mystery.webp",
-    "alt": "An office desk with a sealed envelope",
-    "caption": "Event picture of Murder Mystery in Chaos Redux."
+    "updated": "2026-12-31"
   },
   {
     "slug": "lawrence-of-arabia",
@@ -962,9 +923,9 @@
       "chaos-meter": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-040-lawrence-of-arabia.webp",
-    "alt": "Delegates in Arab and European dress at a table",
-    "caption": "Event picture of Lawrence of Arabia in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/flags/lawrence-of-arabia.webp",
+    "alt": "Flag of the Arab Federation",
+    "caption": "Flag of the Arab Federation"
   },
   {
     "slug": "equipment-from-heavens",
@@ -993,9 +954,6 @@
       "cluster-anomalies": "related",
       "boom": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-042-equipment-from-heavens.webp",
-    "alt": "A field covered in crates and equipment",
-    "caption": "Event picture of Equipment from Heavens in Chaos Redux."
+    "updated": "2026-12-31"
   }
 ]

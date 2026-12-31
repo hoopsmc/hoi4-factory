@@ -36,10 +36,7 @@
       "aggressive-policies",
       "political-power",
       "scenario-fury"
-    ],
-    "image": "/img/wiki/chaos-redux/event-004-random-war.webp",
-    "alt": "Two gloved hands holding a red and a blue light",
-    "caption": "Event picture of Random War in Chaos Redux."
+    ]
   },
   {
     "slug": "third-balkan-war",
@@ -61,10 +58,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "border-fortifications": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-045-third-balkan-war.webp",
-    "alt": "A map of the Balkan peninsula",
-    "caption": "Event picture of Third Balkan War in Chaos Redux."
+    }
   },
   {
     "slug": "boom",
@@ -117,10 +111,7 @@
       "industrial-complexes": "mentions",
       "cluster-negative-economy": "related",
       "cluster-positive-economy": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-050-great-embargo.webp",
-    "alt": "An officer reading a paper on a quay",
-    "caption": "Event picture of The Great Embargo in Chaos Redux."
+    }
   },
   {
     "slug": "heat-wave",
@@ -173,10 +164,7 @@
       "radar": "mentions",
       "cluster-intelligence": "related",
       "agency-upgrade": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-052-intelligence-leak.webp",
-    "alt": "A woman operating a large codebreaking machine",
-    "caption": "Event picture of Intelligence Leak in Chaos Redux."
+    }
   },
   {
     "slug": "mysterious-man",
@@ -227,10 +215,7 @@
       "settings": "mentions",
       "industrial-complexes": "mentions",
       "factory-conversions": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-055-infrastructure-project.webp",
-    "alt": "A ship on a slipway between scaffolding",
-    "caption": "Event picture of The Great Infrastructure Project in Chaos Redux."
+    }
   },
   {
     "slug": "navy",
@@ -313,10 +298,7 @@
       "great-embargo": "related",
       "infrastructure-project": "related",
       "construction-capacity": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-058-industrial-complexes.webp",
-    "alt": "Workers laying track beside cranes and a mast",
-    "caption": "Event picture of Industrial Complexes in Chaos Redux."
+    }
   },
   {
     "slug": "aggressive-policies",
@@ -360,10 +342,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "political-power": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-060-research-failure.webp",
-    "alt": "A wrecked locomotive",
-    "caption": "Event picture of Research Failure in Chaos Redux."
+    }
   },
   {
     "slug": "factory-conversions",
@@ -391,10 +370,7 @@
       "industrial-complexes": "related",
       "mobilisation-law": "related",
       "half-gone": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-061-factory-conversions.webp",
-    "alt": "A shop rack of tyres with a sign reading rationed",
-    "caption": "Event picture of Conversions of Arms Factories in Chaos Redux."
+    }
   },
   {
     "slug": "allies-backstab",
@@ -497,10 +473,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "industrial-complexes": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-066-construction-capacity.webp",
-    "alt": "Stacks of crates and goods in a yard",
-    "caption": "Event picture of Construction Industrial Capacity in Chaos Redux."
+    }
   },
   {
     "slug": "mobilisation-law",
@@ -546,10 +519,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "intelligence-leak": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-083-agency-upgrade.webp",
-    "alt": "Two people working with radio equipment",
-    "caption": "Event picture of Agency Upgrade in Chaos Redux."
+    }
   },
   {
     "slug": "political-power",
@@ -674,10 +644,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "navy": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-088-mines.webp",
-    "alt": "Sailors handling a naval mine",
-    "caption": "Event picture of Mines in Chaos Redux."
+    }
   },
   {
     "slug": "suicide-craft",
@@ -699,10 +666,7 @@
       "event-log": "mentions",
       "settings": "mentions",
       "navy": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-090-suicide-craft.webp",
-    "alt": "An explosion on a warship",
-    "caption": "Event picture of Suicide Craft in Chaos Redux."
+    }
   },
   {
     "slug": "half-gone",
@@ -749,10 +713,7 @@
       "experience",
       "event-log",
       "settings"
-    ],
-    "image": "/img/wiki/chaos-redux/event-096-template-lock.webp",
-    "alt": "A clerk opening a filing cabinet",
-    "caption": "Event picture of Division Templates Locked in Chaos Redux."
+    ]
   },
   {
     "slug": "collaboration",
@@ -863,10 +824,7 @@
     "connections": {
       "countdown": "mentions",
       "cluster-diplomacy": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-008-tensions-rising.webp",
-    "alt": "Officials working at desks piled with papers",
-    "caption": "Event picture of Tensions Rising in Chaos Redux."
+    }
   },
   {
     "slug": "white-peace",
@@ -884,10 +842,7 @@
     ],
     "connections": {
       "cluster-peace": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-009-white-peace.webp",
-    "alt": "A dim office with papers spread on a table",
-    "caption": "Event picture of White Peace in Chaos Redux."
+    }
   },
   {
     "slug": "death",

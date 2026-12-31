@@ -44,7 +44,7 @@ export function infobox(e, art, bySlug) {
   const wideOnly = e.image && !rows.length && !e.media && w / h > 1.4;
   const picture = (src, alt) => src.endsWith('.svg') ? `<img src="${src}" alt="${esc(alt)}" width="320" height="220" loading="lazy">` : art.img(src, alt);
   // A small flag is shown at one and a half times its size. Stretched to the box it would blur.
-  const main = !e.image || wideOnly ? '' : w < 200 ? `<figure class="iflag"><img src="${e.image}" alt="${esc(e.alt)}" width="${Math.round(w * 1.5)}" height="${Math.round(h * 1.5)}" decoding="async">${e.caption ? `<figcaption>${esc(e.caption)}</figcaption>` : ''}</figure>` : art.figure(e, false);
+  const main = !e.image || wideOnly ? '' : w < 200 ? `<figure class="iflag"><img src="${e.image}" alt="${esc(e.alt)}" width="${Math.round(w * (w < 100 ? 1.5 : 1))}" height="${Math.round(h * (w < 100 ? 1.5 : 1))}" decoding="async">${e.caption ? `<figcaption>${esc(e.caption)}</figcaption>` : ''}</figure>` : art.figure(e, false);
   const portrait = media.portrait ? `<figure class="iportrait">${picture(media.portrait.image, media.portrait.alt || e.title)}<figcaption>${esc(media.portrait.caption || '')}</figcaption></figure>` : '';
   const pictures = [['flag', 'Flag'], ['figure', 'On the field'], ['counter', 'Counter']].filter(([k]) => media[k] && media[k] !== e.image);
   const locator = media.locator && art.has(media.locator) ? `<figure class="ilocator">${picture(media.locator, `Where ${e.title} lies`)}<figcaption>Where it lies</figcaption></figure>` : '';

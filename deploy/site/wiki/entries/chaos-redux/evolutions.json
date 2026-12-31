@@ -17,10 +17,7 @@
       "chaos-meter": "requires",
       "evolutions": "mentions",
       "cluster-wars": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/event-004-random-war.webp",
-    "alt": "Two gloved hands holding a red and a blue light",
-    "caption": "Event picture from the Random War event."
+    }
   },
   {
     "slug": "insurgency-evolutions",
@@ -39,9 +36,9 @@
       "chaos-meter": "mentions",
       "event-log": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-insurgency-evolutions.webp",
-    "alt": "A crowd of strikers holding placards",
-    "caption": "Event picture from the Communist Insurgency event."
+    "image": "/img/wiki/chaos-redux/art/insurgency-evolutions.webp",
+    "alt": "A coordinated strike wave, as the game reports it",
+    "caption": "A coordinated strike wave, as the game reports it"
   },
   {
     "slug": "disaster-evolutions",

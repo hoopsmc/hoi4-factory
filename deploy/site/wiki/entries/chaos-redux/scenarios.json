@@ -166,9 +166,9 @@
       "scenario-soviets": "mentions",
       "scenarios": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-independence.webp",
-    "alt": "People gathered at the door of a building",
-    "caption": "Event picture from the Independence Wave event."
+    "image": "/img/wiki/chaos-redux/art/scenario-independence.webp",
+    "alt": "New states on the map of the Caucasus",
+    "caption": "New states on the map of the Caucasus"
   },
   {
     "slug": "scenario-coalition",
@@ -205,10 +205,7 @@
     "connections": {
       "world-endings": "mentions",
       "scenarios": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-hunger.webp",
-    "alt": "A man on a truck addressing soldiers in a ruined street",
-    "caption": "Event picture from the Cannibalism event."
+    }
   },
   {
     "slug": "scenario-plague",
@@ -251,10 +248,7 @@
       "scenario-clones": "mentions",
       "scenarios": "mentions",
       "cluster-abundance": "related"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-muster.webp",
-    "alt": "A yard filled with vehicles and troops",
-    "caption": "Event picture from the Soldiers from Nowhere event."
+    }
   },
   {
     "slug": "scenario-missiles",
@@ -337,10 +331,7 @@
       "scenarios",
       "chaos-meter",
       "scenario-fallout"
-    ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-final-silence.webp",
-    "alt": "A large explosion cloud",
-    "caption": "Event picture from the Holy Realm event."
+    ]
   },
   {
     "slug": "scenario-fallout",
@@ -363,8 +354,8 @@
       "scenario-final-silence",
       "advanced-settings"
     ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-fallout.webp",
-    "alt": "People at work on a ruined waterfront",
-    "caption": "Event picture from the Fallout aftermath."
+    "image": "/img/wiki/chaos-redux/art/scenario-fallout.webp",
+    "alt": "The map after the strike",
+    "caption": "The map after the strike"
   }
 ]
