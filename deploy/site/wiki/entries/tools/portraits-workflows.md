@@ -1,4 +1,4 @@
-[HOI4 Portraits for ComfyUI](/wiki/tools/portraits) · v1.0.4 · [Workflow guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/workflows.md)
+[HOI4 ComfyUI Portrait Workflow](/wiki/tools/portraits) · v1.0.4 · [Workflow guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/workflows.md)
 
 | Workflow | Input | What comes out |
 |---|---|---|
