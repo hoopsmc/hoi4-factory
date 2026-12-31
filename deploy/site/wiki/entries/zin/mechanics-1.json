@@ -3,7 +3,7 @@
     "slug": "heroes",
     "title": "Heroes and the Hall",
     "category": "Heroes",
-    "summary": "Heroes in ZIN are named persons who serve a court, fight or command, and gain abilities from battle experience.",
+    "summary": "Heroes are unique named persons who serve a court, fight on the map or command armies, grow through battle and can change sides.",
     "aliases": [
       "Hall of Heroes",
       "Hero upgrades",
@@ -26,7 +26,7 @@
     "slug": "magic",
     "title": "Spells and battlefield strikes",
     "category": "Spells",
-    "summary": "Battlefield strikes are spells and siege attacks that a court orders against one land, each with a price and a recovery period.",
+    "summary": "Battlefield strikes are spells and siege engine attacks that a court orders against a land, each with a price, physical and magical damage and a recovery period.",
     "aliases": [
       "Magic",
       "Spellbook",
