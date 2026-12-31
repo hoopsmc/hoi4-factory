@@ -47,7 +47,7 @@ A host is effective only if its weapons can reach and harm the enemy. Pikes stop
 
 Protection against steel and protection against magic are separate values, so the choice of attack depends on the target. Width limits how many formations can fight at once, and a second approach admits more of an army while opening a second supply route. Snow, sand and fog change the value of particular troops. Computer rulers read neighbouring formations and pick counters.
 
-![A dragon with red wings flies above troops on a snowy ridge](/blog/how-zin-is-built/flight.mp4 "A camera flight recorded in the game.")
+![A giant with a fish club stands beside a walled town on the shore](/blog/how-zin-is-built/giant.webp "A giant on the campaign map, recorded in the game.")
 
 Mercenary companies can be hired to fill a gap. Each has a signing price and a wage every four weeks, so they trade treasury for training time.
 

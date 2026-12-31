@@ -131,7 +131,7 @@ Scripts gave the dragon a skeleton with 35 joints and wrote eight animation clip
 
 The replay read back 578 frames from the exported clips. That lets an agent measure how close the feet come to the floor on landing. It says little about how the dragon will look against snow with a flag, a road and a soldier under it.
 
-::figure src="flight.mp4" alt="A dark dragon with red wings flies across a snowy ridge above soldiers on the map" caption="A camera pass in the running game. Watch the red of the wing as the dragon turns across the white ground. This shot shows the flight."
+::figure src="giant.webp" alt="A giant with a fish club stands beside a walled town on the shore, far taller than its towers" caption="The same question for another creature, in the running game. Beside a walled town you see at once how large the giant is, and whether its colours hold against the forest."
 
 ZIN used its own scripts for this work. We are moving the 3D work over to [HOI4 Blender Tools](/blog/hoi4-blender-tools). For a new unit, that article shows how to open the files and inspect what the game gets. For the pictures that go with a unit, including its little sign in a menu, see [HOI4 Imagegen](/blog/hoi4-imagegen).
 
@@ -169,7 +169,7 @@ This is called **scope**. A line of HOI4 script always has a subject. Put the wa
 
 ## The same mistake 106 times
 
-::figure src="battle.webp" alt="A test campaign with a front near Aenor, a debug tooltip, a slow interface warning and a counter showing 524 errors" caption="A troubled test on 26 December. The counter at bottom right already reads 524. Several commanders still have the same portrait. This is a picture to send back with a bug."
+::figure src="ents.webp" alt="Four tree people with bark skin and branches for crowns walk through a misty forest beside a river" caption="The walking woods as a painting from ZIN's chronicle. In the campaign a wood stands in a state, and the decision asks who owns that state."
 
 In the log of that run one message appeared 106 times. In Kilinti, a land of walking woods, a decision needed to know who owned the place where the wood stood. The game said that `is_owned_by` expected a state and had been given a country.
 
