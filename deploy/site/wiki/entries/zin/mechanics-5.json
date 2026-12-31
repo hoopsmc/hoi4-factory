@@ -3,7 +3,7 @@
     "slug": "comics-aenor-1748",
     "title": "Aenor, 1748",
     "category": "Comics",
-    "summary": "Five panels introduce a wealthy kingdom and a king who sells offices.",
+    "summary": "Aenor, 1748 is the five-panel opening comic of Aenor, set in a wealthy kingdom whose king sells offices.",
     "aliases": [
       "Aenor opening"
     ],
@@ -13,18 +13,17 @@
       "lore-golden-king",
       "lore-golden-court"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/img/wiki/zin/comics-aenor-1748.png",
     "alt": "Two bridges link a walled island city to the shores of a lake dotted with sails.",
     "caption": "Aenor’s opening panel takes in the harbour and the fields across the Great Lake before the story moves indoors.",
-    "status": "In development",
-    "body": "The opening looks down on a city at the Great Lake. The harbour, bridges and fields give the Middle Kingdom a history before a single ruler appears. A thousand years of growth are visible together. The next picture narrows that view to a hand accepting payment.\n\n### Who decides at court?\n\nThe [Golden King](/wiki/zin/lore-golden-king) has the throne. People waiting with purses have his attention. In the third panel, letters change hands in the court. The petitioners have come to buy the offices that the king can grant.\n\n### What changes in the last two panels?\n\nThe view widens again. Trouble is already reaching the edges of the world while Aenor itself still stands whole. That is the point at which the realm passes to the player. The page leaves open what the court will do with the strength it has inherited.\n\nFor the people around the throne, see the [Golden Court](/wiki/zin/lore-golden-court). For the king as an active figure in an army, see [heroes and the Hall](/wiki/zin/heroes). His battle abilities belong to the campaign rules. The comic supplies the political setting."
+    "status": "In development"
   },
   {
     "slug": "comics-coldor-1748",
     "title": "Coldor, 1748",
     "category": "Comics",
-    "summary": "The four panels of a northern opening move from a shared meal to the ice beyond the forts.",
+    "summary": "Coldor, 1748 is the four-panel opening comic of the northern realm of Coldor, about bread, winter and a frontier.",
     "aliases": [
       "Coldor opening"
     ],
@@ -34,11 +33,10 @@
       "man-from-the-ice",
       "lore-cold-lands"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/img/wiki/zin/comics-coldor-1748.png",
     "alt": "Horses pull sledges loaded with grain past a timber hall hung with blue banners.",
     "caption": "The first panel of Coldor’s opening follows the grain through the snow. The next shows how Aldor shares his bread.",
-    "status": "In development",
-    "body": "The first measure of power in Coldor is bread. A northern king must be able to feed the people who depend on him through a winter that can close the roads. The opening gives that claim a face in its second panel. King Aldor shares food with strangers as well as friends.\n\n### Why does the view move to the forts?\n\nThe next panel places a sentry above a frozen river. Riders wait on the far bank. They have a reason to watch the same winter that worries the people at the table. A poor year for the harvest could be a good year for a rival to cross.\n\n### What lies beyond the watch?\n\nThe last view goes beneath the ice. It leaves the reader with a question about something the sentry cannot see. The answer belongs to [the journey](/wiki/zin/man-from-the-ice). The opening stops before anyone at the forts can know it.\n\nRead about [the Cold Lands](/wiki/zin/lore-cold-lands) for the geography behind the page. For the cost of feeding a host through winter, see [grain and supplies](/wiki/zin/economy)."
+    "status": "In development"
   }
 ]

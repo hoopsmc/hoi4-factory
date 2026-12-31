@@ -1,12 +1,14 @@
 [
   {
     "slug": "how-zin-plays",
-    "title": "ZIN campaign mechanics",
+    "title": "ZIN gameplay",
     "category": "Gameplay",
-    "summary": "The campaign combines realm government, military supply, diplomacy and magic with events shared across Aoaz.",
+    "summary": "How the systems of a ZIN campaign work and affect one another, from court and economy to heroes, magic, towers, spies and great enemies.",
     "aliases": [
       "Campaign guide",
-      "How to play ZIN"
+      "How ZIN plays",
+      "How to play ZIN",
+      "ZIN campaign mechanics"
     ],
     "related": [
       "heroes",
@@ -16,7 +18,7 @@
       "man-from-the-ice",
       "economy"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/cover.jpg",
     "alt": "A giant carrying a club beside a walled harbour",
     "caption": "A single creature can threaten the roads that supply an entire front.",
