@@ -384,7 +384,10 @@
       "evolutions": "mentions",
       "advanced-settings": "mentions",
       "how-chaos-redux-works": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/super-events.webp",
+    "alt": "The super event window of the Anti-Zombie League",
+    "caption": "The super event of the Anti-Zombie League."
   },
   {
     "slug": "world-endings",
@@ -470,7 +473,10 @@
       "super-events": "related",
       "clusters": "related",
       "how-chaos-redux-works": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/evolutions.webp",
+    "alt": "The event details window with its list of evolutions",
+    "caption": "The event log lists the evolutions of an event."
   },
   {
     "slug": "clusters",

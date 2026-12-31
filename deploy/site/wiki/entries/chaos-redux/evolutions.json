@@ -17,7 +17,10 @@
       "chaos-meter": "requires",
       "evolutions": "mentions",
       "cluster-wars": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/war-contagion.webp",
+    "alt": "News report: War Chain Pulls in Six Countries",
+    "caption": "The news of a war chain."
   },
   {
     "slug": "insurgency-evolutions",
@@ -58,6 +61,9 @@
     "connections": {
       "natural-disasters": "mentions",
       "scenario-disasters": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/disaster-evolutions.webp",
+    "alt": "The Abnormal Disaster Path window with its route of impacts",
+    "caption": "The window that follows an abnormal disaster path."
   }
 ]

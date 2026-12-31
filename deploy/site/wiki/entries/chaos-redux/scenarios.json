@@ -38,7 +38,10 @@
       "scenario-soviets": "mentions",
       "scenarios": "mentions",
       "scenario-muster": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/scenario-clones.webp",
+    "alt": "A clone soldier with a rifle on the campaign map",
+    "caption": "Clone infantry on the campaign map."
   },
   {
     "slug": "scenario-soviets",
@@ -58,7 +61,10 @@
       "scenarios": "mentions",
       "scenario-clones": "related",
       "cluster-liberations": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/scenario-soviets.webp",
+    "alt": "A political map of many new states where the Soviet Union stood",
+    "caption": "The map after the Soviet republics have broken away."
   },
   {
     "slug": "scenario-africa",
@@ -101,7 +107,10 @@
       "scenario-coalition": "related",
       "world-endings": "related",
       "fury": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/scenario-fury.webp",
+    "alt": "News report: A Minor State Enters Fury",
+    "caption": "The news when a minor state turns to Fury."
   },
   {
     "slug": "scenario-death",
@@ -119,7 +128,10 @@
       "death",
       "scenarios",
       "world-endings"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/game/scenario-death.webp",
+    "alt": "The diplomacy window of the country Death with its hooded figure",
+    "caption": "The diplomacy window of Death."
   },
   {
     "slug": "scenario-disasters",
@@ -153,7 +165,10 @@
     "connections": {
       "scenario-soviets": "mentions",
       "scenarios": "mentions"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/scenario-independence.webp",
+    "alt": "A row of small new countries in the Caucasus",
+    "caption": "New countries on the map of the Caucasus."
   },
   {
     "slug": "scenario-coalition",
@@ -290,7 +305,10 @@
       "cluster-intelligence": "mentions",
       "scenarios": "mentions",
       "world-endings": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/scenario-assassins.webp",
+    "alt": "A hooded assassin with a pistol on the campaign map",
+    "caption": "A master assassin on the campaign map."
   },
   {
     "slug": "scenario-final-silence",
@@ -332,6 +350,9 @@
       "scenario-missiles",
       "scenario-final-silence",
       "advanced-settings"
-    ]
+    ],
+    "image": "/img/wiki/chaos-redux/game/scenario-fallout.webp",
+    "alt": "Fires and black smoke across a grey frozen land",
+    "caption": "Burning sites on the map after the strikes."
   }
 ]

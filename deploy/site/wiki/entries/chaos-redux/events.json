@@ -82,7 +82,10 @@
       "settings": "mentions",
       "mysterious-man": "mentions",
       "cluster-anomalies": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/boom.webp",
+    "alt": "A blinding explosion over a city on the map",
+    "caption": "A blast over a city on the campaign map."
   },
   {
     "slug": "great-embargo",
