@@ -371,7 +371,10 @@
    "units",
    "armies",
    "lore-forest-elves"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-forest-rangers.webp",
+  "alt": "An elven ranger with a longbow in a forest",
+  "caption": "A Forest Ranger of the elves."
  },
  {
   "slug": "unit-spellweavers",
@@ -386,7 +389,10 @@
    "units",
    "armies",
    "lore-forest-elves"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-spellweavers.webp",
+  "alt": "An elf in robes reading from a book by candlelight",
+  "caption": "A Spellweaver of the elves."
  },
  {
   "slug": "unit-sun-guard",
@@ -470,7 +476,10 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-war-shamans.webp",
+  "alt": "An orc shaman with a skull staff among burning brands",
+  "caption": "A War Shaman of the orcs."
  },
  {
   "slug": "unit-goblin-trappers",
@@ -532,7 +541,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-abyss-folk.webp",
+  "alt": "A rhinoceros-headed warrior with a great hammer",
+  "caption": "A warrior of the Abyss-folk."
  },
  {
   "slug": "unit-troll-brutes",
@@ -580,7 +592,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-giant-hurlers.webp",
+  "alt": "A giant lifting a boulder over his head",
+  "caption": "A Giant Hurler about to throw."
  },
  {
   "slug": "unit-ent-grove",
@@ -645,7 +660,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-nether-sorcerers.webp",
+  "alt": "A horned demon with a long white beard",
+  "caption": "A Nether Sorcerer."
  },
  {
   "slug": "unit-shachihata",
@@ -659,7 +677,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-shachihata.webp",
+  "alt": "A demon covered in dark plates before a fiery sky",
+  "caption": "One of the Shachihata."
  },
  {
   "slug": "unit-grave-host",
@@ -692,7 +713,10 @@
    "units",
    "armies",
    "lore-the-dead"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-grave-sorcerers.webp",
+  "alt": "A hooded skeleton holding a green lantern",
+  "caption": "A Grave Sorcerer."
  },
  {
   "slug": "unit-grave-reapers",
@@ -707,7 +731,10 @@
    "units",
    "armies",
    "lore-the-dead"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-grave-reapers.webp",
+  "alt": "A skeleton in armour with a sword under a red moon",
+  "caption": "A Grave Reaper."
  },
  {
   "slug": "unit-grave-riders",
@@ -787,7 +814,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-beasts-of-zol.webp",
+  "alt": "A black shaggy beast with long claws",
+  "caption": "A Beast of Zol."
  },
  {
   "slug": "unit-catapults",
@@ -818,7 +848,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-trebuchets.webp",
+  "alt": "A wooden trebuchet with a counterweight of stones",
+  "caption": "A trebuchet."
  },
  {
   "slug": "unit-bombard-battery",
@@ -832,7 +865,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-bombard-battery.webp",
+  "alt": "A heavy bombard on a wheeled wooden carriage",
+  "caption": "A bombard."
  },
  {
   "slug": "unit-ballista-battery",
@@ -863,7 +899,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-battering-rams.webp",
+  "alt": "A covered battering ram on wheels",
+  "caption": "A battering ram."
  },
  {
   "slug": "unit-siege-towers",
@@ -877,7 +916,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-siege-towers.webp",
+  "alt": "A wooden siege tower with a drawbridge",
+  "caption": "A siege tower."
  },
  {
   "slug": "unit-catapult-company",
@@ -891,7 +933,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-catapult-company.webp",
+  "alt": "A wooden catapult loaded with a stone",
+  "caption": "The engine of a Catapult Company."
  },
  {
   "slug": "unit-bombard-company",
@@ -905,7 +950,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-bombard-company.webp",
+  "alt": "A small bombard on a wheeled carriage with a trail",
+  "caption": "The gun of a Bombard Company."
  },
  {
   "slug": "unit-ballista-company",
@@ -919,7 +967,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-ballista-company.webp",
+  "alt": "A wheeled ballista",
+  "caption": "The engine of a Ballista Company."
  },
  {
   "slug": "unit-scorpion-company",
@@ -947,7 +998,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-scouts.webp",
+  "alt": "A scout in a green hood and cape",
+  "caption": "A scout."
  },
  {
   "slug": "unit-sappers",
@@ -1073,7 +1127,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/units/unit-nether-warlocks.webp",
+  "alt": "A demon with a horned goat skull for a head",
+  "caption": "A Nether Warlock."
  },
  {
   "slug": "unit-orc-shamans",
