@@ -588,7 +588,10 @@
       "lore-hot-lake",
       "lore-war-of-lids"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-saraun-builders.webp",
+    "alt": "Map of the Hot Lake",
+    "caption": "The Hot Lake on the map of Aoaz."
   },
   {
     "slug": "lore-eronel",

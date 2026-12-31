@@ -149,7 +149,10 @@
       "lore-black-roots",
       "lore-elzons-camps"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-long-assault.webp",
+    "alt": "Map of the Zilin Hills",
+    "caption": "The Zilin Hills on the map of Aoaz."
   },
   {
     "slug": "lore-bent-years",
@@ -162,7 +165,10 @@
       "lore-miherta",
       "lore-watch-charter"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-bent-years.webp",
+    "alt": "Map of Mirolon",
+    "caption": "Mirolon on the map of Aoaz."
   },
   {
     "slug": "lore-kersian",
@@ -174,7 +180,10 @@
       "lore-speech-of-rolls",
       "lore-rift-sea"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-kersian.webp",
+    "alt": "Map of Kersian and Osrale",
+    "caption": "Kersian and Osrale on the map of Aoaz."
   },
   {
     "slug": "lore-lantern-on-lake",
@@ -186,7 +195,10 @@
       "lore-first-teachers",
       "lore-hot-lake"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-lantern-on-lake.webp",
+    "alt": "Map of the Hot Lake and Ostoroth",
+    "caption": "The Hot Lake and Ostoroth on the map of Aoaz."
   },
   {
     "slug": "lore-buried-wars",
@@ -199,7 +211,10 @@
       "lore-history-dark-lands",
       "lore-goblin-peoples"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-buried-wars.webp",
+    "alt": "Map of Dolido",
+    "caption": "Dolido on the map of Aoaz."
   },
   {
     "slug": "lore-red-ice",
@@ -212,6 +227,9 @@
       "lore-long-ice",
       "lore-history-cold-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-red-ice.webp",
+    "alt": "Map of Poloto",
+    "caption": "Poloto on the map of Aoaz."
   }
 ]

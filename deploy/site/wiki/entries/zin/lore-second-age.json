@@ -44,7 +44,10 @@
       "lore-black-roads-war",
       "lore-orcs-goblins"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-wars-of-remnants.webp",
+    "alt": "Map of the Dark Lands",
+    "caption": "The Dark Lands on the map of Aoaz."
   },
   {
     "slug": "lore-hard-centuries",
@@ -222,7 +225,10 @@
       "lore-captains-dark-lands",
       "lore-nether"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-burning-gate.webp",
+    "alt": "Map of Nezer",
+    "caption": "Nezer on the map of Aoaz."
   },
   {
     "slug": "lore-black-roads-war",
@@ -235,7 +241,10 @@
       "lore-buried-wars",
       "lore-history-dark-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-black-roads-war.webp",
+    "alt": "Map of Goldoroth",
+    "caption": "Goldoroth on the map of Aoaz."
   },
   {
     "slug": "lore-war-of-lids",
@@ -248,7 +257,10 @@
       "lore-saraun-builders",
       "lore-well-peoples"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-war-of-lids.webp",
+    "alt": "Map of Ostoroth and Castrova",
+    "caption": "Ostoroth and Castrova on the map of Aoaz."
   },
   {
     "slug": "lore-sea-king-crowned",
@@ -261,6 +273,9 @@
       "lore-grey-breath",
       "lore-maelwens-folk"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/near/lore-sea-king-crowned.webp",
+    "alt": "Map of Nondondor and Torni",
+    "caption": "Nondondor and Torni on the map of Aoaz."
   }
 ]
