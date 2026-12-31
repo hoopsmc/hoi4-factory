@@ -1,5 +1,5 @@
 ---
-title: "Leader portraits with FLUX.2 Klein 9B: four ComfyUI workflows for HOI4"
+title: "HOI4 ComfyUI Portrait Workflow: leader portraits with FLUX.2 Klein 9B"
 short: "Node graphs for ComfyUI that frame a face, restore an old photograph, paint it in the style of the game's leaders and write the DDS file, or start from a text prompt instead."
 date: 2026-12-31
 updated: 2026-12-31
@@ -11,7 +11,7 @@ cover: cover.jpg
 coverAlt: "A badly faded photograph, the restored version and the painted Hearts of Iron IV portrait"
 ---
 
-[HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) is a set of node graphs that turn a photograph, or a text prompt, into a leader portrait in the painted style of Hearts of Iron IV. The image model is the distilled FLUX.2 Klein 9B. A LoRA, a small set of extra weights trained on one look, gives it the style. Each graph writes a 156×210 DDS file for a mod's `gfx/leaders/TAG/` folder.
+[HOI4 ComfyUI Portrait Workflow](https://github.com/hoopsmc/comfyui-hoi4-portraits) is a set of node graphs that turn a photograph, or a text prompt, into a leader portrait in the painted style of Hearts of Iron IV. The image model is the distilled FLUX.2 Klein 9B. A LoRA, a small set of extra weights trained on one look, gives it the style. Each graph writes a 156×210 DDS file for a mod's `gfx/leaders/TAG/` folder.
 
 The photographs a mod has of its leaders are often small, faded or full length, while the game shows a tightly framed painted face on a tiny canvas. The four graphs split that work: an adaptive crop finds and frames the face, a two-pass Adonis restoration repairs the photograph, a style sampling graph paints it with the LoRA, and the last step removes the background and saves both sizes and the DDS. A batch mode runs a folder of pictures.
 

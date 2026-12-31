@@ -10,7 +10,7 @@ cover: cover.jpg
 coverAlt: "The written island of Hy-Brasil close up: forest, grass and mountain ridges around a channel from the sea"
 ---
 
-[HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) is an MCP server, a program a coding agent starts and calls, that lets the agent read, check, preview and edit a Hearts of Iron IV mod from its files. Claude Code, Codex, Cursor and other MCP clients can use it.
+[HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools) is an MCP server, a program a coding agent starts and calls, that lets the agent read, check, preview and edit a Hearts of Iron IV mod from its files. Claude Code, Codex, Cursor and other MCP clients can use it. This article covers what the server offers and how to start, and [a second one on its internals](/blog/how-agent-tools-works) follows how it picks the right file, draws a tree and guards an edit.
 
 An agent that only has a text editor sees coordinates, sprite names and province colours. It cannot tell which of several files the game loads, whether two focus branches collide or what a window looks like, and a game start to find out takes minutes. The server resolves the mod over the installed game the way the game layers them and answers from that.
 
@@ -32,7 +32,7 @@ HOI4 Agent Tools is an MCP server. MCP (Model Context Protocol) is a standard wa
 
 The functions look things up, check script, render focus trees, technology folders and windows, and edit focus trees, events, decisions and maps. The run used version 4.24.0. What I describe here is release 4.25.0.
 
-[How Agent Tools finds the right file and redraws a focus tree](/blog/how-agent-tools-works) follows one edit through the file index, the renderer and the checks that can undo the write.
+[Symbol resolution, tree rendering and checked edits in HOI4 Agent Tools](/blog/how-agent-tools-works) follows one edit through the file index, the renderer and the checks that can undo the write.
 
 ## Reading the mod the way the game does
 

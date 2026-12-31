@@ -11,7 +11,7 @@ cover: cover.jpg
 coverAlt: "A German offensive in the west in the running game, with battle plan arrows and divisions, May 1940"
 ---
 
-[HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) is an MCP server that lets a coding agent work with a running game of Hearts of Iron IV, to test a mod or to play a campaign. Claude Code, Codex, Cursor and other MCP clients can use it.
+[HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) is an MCP server that lets a coding agent work with a running game of Hearts of Iron IV, to test a mod or to play a campaign. Claude Code, Codex, Cursor and other MCP clients can use it. This article covers what it can do and how to run it, and [a second one on its internals](/blog/how-live-tools-works) follows how an order is verified and what each report proves.
 
 Offline checks read files. They cannot show whether the game loads them, whether an event fires or whether a button does what its tooltip says. Live Tools closes that gap with a loop of reading the game's state, acting and reading again.
 

@@ -10,7 +10,7 @@ cover: cover.jpg
 coverAlt: "A red glow over Brandenburg and a blue glow over Saxony on the game map"
 ---
 
-The [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) is a library that sits beside `hoi4.exe` and gives a Hearts of Iron IV mod abilities the game's own script does not have. The mod stays ordinary script: it handles new on_actions, sets flags and asks new triggers.
+The [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) is a library that sits beside `hoi4.exe` and gives a Hearts of Iron IV mod abilities the game's own script does not have. The mod stays ordinary script: it handles new on_actions, sets flags and asks new triggers. This article covers what a mod gets and how to start, and [a second one on its internals](/blog/how-the-script-extender-works) follows the loader, a battle report, the ground painting and loading a save.
 
 Script has fixed limits that no amount of files gets around. Some moments, such as a single battle or a province changing hands, have no hook, and nothing in script burns the ground under a front or turns a camera. The extender watches the running game, fires the mod's on_actions and applies what the mod's flags ask for.
 
@@ -26,7 +26,7 @@ Italy attacks into Tigray. Provinces change hands one by one, and your mod hears
 
 The HOI4 Script Extender is made for this kind of gap. It is one DLL beside `hoi4.exe`, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
 
-[How the Script Extender turns a battle into ash on the map](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
+[Loader, battle hooks and ground painting in the HOI4 Script Extender](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
 
 ## When the clock is part of the event
 
