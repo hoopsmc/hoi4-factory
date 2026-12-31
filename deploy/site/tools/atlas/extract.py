@@ -3,10 +3,11 @@ Usage: python extract.py <ZIN checkout> [--crop x0,y0,x1,y1]. Coordinates are ha
 Only names which the public wiki entries already use are written; the rest go to names-left-out.txt."""
 import sys, os, re, glob, json, math, collections
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
-from relief import mountains, massifs_of, spine, to_coast, chain, letters, resample, TALLER
+from relief import spine, to_coast, chain, ridges, wave, resample, GREAT, THIN
+from ranges import RANGES, PASSES, GROUND
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
 ENTRIES = os.path.join(HERE, '../../wiki/entries/zin')
@@ -152,39 +153,61 @@ def scatter(mask, step, jit=.38):
 blur = lambda m: ndi.gaussian_filter(m.astype(np.float32), 2.5) > .5
 signs = []  # kind, x, y, size
 mount = blur(tmap == 2)
-tall = np.ones(NP, np.float32); side = np.zeros(NP, np.uint8)
+side = np.zeros(NP, np.uint8)
 for s in states.values():
     r = bytag.get(s['owner'])
-    if r:
-        tall[s['provs']] = TALLER.get(r['region'], 1)
-        side[s['provs']] = {'middle_lands': 1, 'magical_lands': 2}.get(r['region'], 0)
+    if r: side[s['provs']] = {'middle_lands': 1, 'magical_lands': 2}.get(r['region'], 0)
 great_wall = to_coast(spine(side[pid] == 1, side[pid] == 2), inner)
 # the passes: where the Wall's two named passes lie, and where the greatest roads cross it
 def state_at(name):
     return next((np.array([[float(np.mean(np.nonzero(pid == p)[1])), float(np.mean(np.nonzero(pid == p)[0]))] for p in s['provs'][:3]]).mean(0)
                  for i, s in states.items() if loc.get(f'STATE_{i}') == name), None)
 passes = []
-for name, shown in (('The Kingson Pass Wood', 'Kingson Pass'), ('The Tolling Pass', 'The Tolling Pass')):
+for name, shown in PASSES:
     at = state_at(name)
     if at is None: continue
     cross = great_wall[np.argmin(((great_wall - at) ** 2).sum(1))]
     passes.append((shown, [int(cross[0]), int(cross[1])]))
-ridge = resample(great_wall, 4, 20)
-near = lambda x, y, r: ((ridge[:, 0] - x) ** 2 + (ridge[:, 1] - y) ** 2).min() < r * r
-country = massifs_of(mountains(mount, height, inner, rng, tall[pid]), rng, lambda x, y: not near(x, y, 48), tall=tall[pid])
-signs += chain(great_wall, rng, inner, base=15, open_at=[p for _, p in passes])
-for x, y in scatter(blur(tmap == 3) & ~mount, 24): signs.append(['h', x, y, round(4 + float(rng.random()) * 1.5, 1)])
+passes_at = [p for _, p in passes]
+def dist_to(line):
+    q = resample(line, 4, 8)
+    return lambda x, y: float((((q - (x, y)) ** 2).sum(1)).min()) ** .5
+taken = [(dist_to(great_wall), 46)]
+peaks_, ranges, cores = [], [], np.zeros((H, W), bool)
+for name, rank, base, line in RANGES:
+    r = np.random.default_rng(int(line[0][0]) * 31 + int(line[0][1]))
+    q = wave(line, r, base * .45)
+    rows = GREAT if rank == 'great' else THIN
+    peaks_ += chain(q, r, inner, base=base, rows=rows, taper=.6, kind='h' if rank == 'hills' else None)
+    taken.append((dist_to(q), base * (2.0 if rank == 'great' else 1.5)))
+    if name and public(name): ranges.append(dict(name=name, rank=rank, base=base, line=resample(q, 6, 40).round(1).tolist()))
+free = lambda x, y: all(d(x, y) > w for d, w in taken)
+peaks_ += [s for s in ridges(mount, inner, rng) if free(s[1], s[2])]
+wall_signs = chain(great_wall, np.random.default_rng(1748), inner, base=15, taper=1.0, gaps=passes_at)
+peaks_ += wall_signs
+for x, y in scatter(blur(tmap == 3) & ~mount, 26): signs.append(['h', x, y, round(4 + float(rng.random()) * 1.5, 1)])
 woods = blur((tmap == 1) | (tmap == 7) | ((trees > 0) & (trees < 16) & land)) & ~mount
-for x, y in scatter(woods, 5):
-    signs.append(['p' if coldmap[y, x] else 'j' if (tmap[y, x] == 7 or trees[y, x] >= 28) else 't', x, y, round(2.3 + float(rng.random()), 1)])
+east = np.zeros(NP, bool)
+for s in states.values():
+    r = bytag.get(s['owner'])
+    if r and r['region'] in ('magical_lands', 'east_lands'): east[s['provs']] = True
+jungle = land & ((tmap == 7) | (trees >= 28))
+groves = []
+for tree, m in (('p', woods & coldmap), ('j', woods & jungle & ~coldmap), ('t', woods & ~jungle & ~coldmap)):
+    m = ndi.binary_closing(m, iterations=2) & land
+    groves.append([tree, shape(rings(m, tol=.8, sigma=1.4, minarea=45))])
+    for x, y in scatter(ndi.binary_erosion(m, iterations=2), 6, .55): signs.append([tree, x, y, round(3 + float(rng.random()) * .9, 1)])
+mist = [[x, y, int(rng.integers(30, 75))] for x, y in scatter(woods & east[pid], 90, .8)]
 for x, y in scatter(blur(tmap == 4) & ~mount, 6): signs.append(['d', x, y, round(2 + float(rng.random()) * 2, 1)])
 for x, y in scatter(blur(tmap == 6), 7): signs.append(['s', x, y, 3])
 for x, y in scatter(coldmap & ~mount & ~woods, 13): signs.append(['i', x, y, round(3 + float(rng.random()) * 2, 1)])
 for x, y in scatter((tmap == 0) & ~woods & ~mount & ~coldmap, 11, .7):
     if rng.random() < .55: signs.append(['g', x, y, round(2 + float(rng.random()), 1)])
-# nothing else stands on the Wall
-signs = [s for s in signs if s[0] in 'Mm' or not near(s[1], s[2], 24)] + [s for s in country if not near(s[1], s[2], 26)]
-signs.sort(key=lambda s: s[2])
+# nothing else stands in the mountains
+cover = Image.new('L', (W, H), 0); cd = ImageDraw.Draw(cover)
+for _, x, y, h in peaks_: cd.polygon([(x - h * .7, y), (x, y - h), (x + h * .8, y)], fill=1)
+cover = ndi.binary_dilation(np.asarray(cover) > 0, iterations=3)
+signs = [s for s in signs if not cover[int(min(s[2], H - 1)), int(min(s[1], W - 1))]] + peaks_
 wash = {k: [p for a, p in rings(m & land, tol=1.5, sigma=3, minarea=40) if np.sign(a) == SIGN]
         for k, m in dict(cold=coldmap, desert=tmap == 4, wood=woods).items()}
 
@@ -288,7 +311,7 @@ yav = next((i for i, k in inv.items() if bytag.get(k, {}).get('name') == 'Yaviet
 if yav:                                                                              # the highest ground of Yavieth
     my, mx = np.unravel_index(np.argmax(np.where(omap == yav, height, -1)), height.shape)
     add('Dragon Mountain', (mx, my), 25)
-    signs = sorted([s for s in signs if not (s[0] == 'm' and abs(s[1] - mx) < 16 and abs(s[2] - my) < 12)] + [['m', int(mx), int(my) + 4, 19.0]], key=lambda s: s[2])
+    signs = [s for s in signs if not (abs(s[1] - mx) < 16 and abs(s[2] - my) < 12)] + [['M', int(mx), int(my) + 4, 26.0]]
 
 roads = []
 for l in read(z('map/railways.txt')).splitlines():
@@ -297,17 +320,23 @@ for l in read(z('map/railways.txt')).splitlines():
     pts = [pt(p) for p in n[2:]]
     roads.append([n[0], [[x + int(rng.integers(-1, 2)), y + int(rng.integers(-1, 2))] for x, y in pts]])
 for shown, at in passes:          # a pass the wiki names, marked in its gap
-    if shown.lower() in pages.lower(): places.append(dict(name=shown, at=at, v=9, realm=None))
+    if shown.lower() in pages.lower():
+        places.append(dict(name=shown, at=at, v=9, realm=None, mark='pass'))
+        roads.append([5, [[at[0] - 34, at[1] + 3], [at[0], at[1]], [at[0] + 34, at[1] - 2]]])
     else: left.add(shown)
-# the name of the Wall runs on the chain itself, letter by letter
-wall = massif = None
-if public('Great Wall of Aenor'):
-    wall = dict(name='Great Wall of Aenor', size=11, on=letters(great_wall, 'GREAT WALL OF AENOR', 11, lo=.06, hi=.94))
-    massif = [resample(great_wall, 4, 20).tolist(), 11]
+wall = dict(name='Great Wall of Aenor', rank='wall', base=15, line=resample(great_wall, 6, 30).round(1).tolist()) if public('Great Wall of Aenor') else None
+ground = [dict(name=n, kind=k, line=l) for n, k, l in GROUND if public(n)]
+# the two ends of the Wall fall to the sea in cliffs
+cliffs = []
+for end in (great_wall[0], great_wall[-1]):
+    for area, ring in coast:
+        for x, y in ring:
+            if (x - end[0]) ** 2 + (y - end[1]) ** 2 < 26 ** 2: cliffs.append([x, y])
 signs.sort(key=lambda s: s[2])
 
 json.dump(dict(w=W, h=H, coast=coast, depth=depth, rivers=rivers, signs=signs, wash=wash, realms=realms,
-               regions=regions, seas=seas, places=places, roads=roads, wall=wall, massifs=[massif] if massif else [], provinces=[pt(p) for p in range(NP)]),
+               regions=regions, seas=seas, places=places, roads=roads, wall=wall, ranges=ranges, ground=ground, cliffs=cliffs,
+               groves=groves, mist=mist, provinces=[pt(p) for p in range(NP)]),
           open(os.path.join(HERE, 'data.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False, default=float)
 open(os.path.join(HERE, '../../../../../zin-atlas-names-left-out.txt'), 'w', encoding='utf-8').write('\n'.join(sorted(left)))
-print('signs', len(signs), 'realms', len(realms), 'places', len(places), 'seas', [s['name'] for s in seas], 'wall', wall, 'left', len(left))
+print('signs', len(signs), 'realms', len(realms), 'places', len(places), 'ranges', [r['name'] for r in ranges], 'passes', passes, 'left', len(left))

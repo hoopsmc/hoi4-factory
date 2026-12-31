@@ -85,18 +85,36 @@ class Sheet:
             d.line(sm, fill=(104, 140, 150), width=1, joint='curve')
             d.polygon(left + right[::-1], fill=RIVER)
 
-    def massifs(s):
-        """the ground of a named range: it covers borders and roads, so that nothing crosses its name"""
-        for line, w in D.get('massifs', []):
-            if not s.seen(bbox(line)): continue
-            q = s.P([line[0]] + line[1:])
-            m = Image.new('L', (s.im.size[0] // 4 + 1, s.im.size[1] // 4 + 1), 0); d = ImageDraw.Draw(m)
-            n = len(q)
-            for i, (x, y) in enumerate(q):
-                r = w * s.k * min(1, .35 + min(i, n - 1 - i) / n * 6) / 4
-                d.ellipse([x / 4 - r, y / 4 - r, x / 4 + r, y / 4 + r], fill=255)
-            m = m.filter(ImageFilter.GaussianBlur(w * s.k / 22)).resize(s.im.size)
-            s.im.paste((221, 208, 180), (0, 0), m)
+    def groves(s):
+        """a wood is one closed mass with a ragged crown edge; single crowns only shade it"""
+        k, ss = s.k, s.ss
+        d = ImageDraw.Draw(s.im)
+        tone = dict(t=(150, 163, 100), p=(120, 144, 120), j=(128, 150, 104))
+        for tree, rs in D['groves']:
+            for e, p in rs:
+                if not s.seen(bbox(p)): continue
+                q = chaikin([tuple(a) for a in p], 2)
+                pts = s.P(q)
+                if e:
+                    run = 0
+                    d.polygon(pts, fill=tone[tree])
+                    for i in range(len(q)):
+                        run += math.dist(q[i - 1], q[i])
+                        if run < 3.2: continue
+                        run = 0; X, Y = pts[i]; r = 2.5 * k
+                        d.ellipse([X - r, Y - r, X + r, Y + r], fill=tone[tree], outline=(78, 82, 50), width=max(1, int(min(.25 * k, ss))))
+                    d.polygon(pts, fill=tone[tree])
+                else: d.polygon(pts, fill=(226, 218, 184))
+
+    def mist(s):
+        """the east is a misty forest: soft pale banks over its woods"""
+        k = s.k / 4
+        m = Image.new('L', (s.im.size[0] // 4 + 1, s.im.size[1] // 4 + 1), 0); d = ImageDraw.Draw(m)
+        for x, y, r in D['mist']:
+            if not s.seen((x - r * 2, y - r, x + r * 2, y + r)): continue
+            X, Y = (x - s.x0) * k, (y - s.y0) * k
+            d.ellipse([X - r * k, Y - r * k * .22, X + r * k, Y + r * k * .22], fill=120)
+        s.im.paste((230, 234, 226), (0, 0), m.filter(ImageFilter.GaussianBlur(min(9 * k, 40))).resize(s.im.size))
 
     def signs(s):
         d = ImageDraw.Draw(s.im); k, ss = s.k, s.ss
@@ -127,15 +145,14 @@ class Sheet:
                     arc = [(dx + a * w_, dy + b * w_) for a, b in ((-.9, .1), (-.6, -.24), (-.2, -.42), (.2, -.4), (.55, -.22), (.85, .1))]
                     F(arc, (236, 224, 192)); L(arc, (112, 90, 62))
             elif kind == 't':
-                L([(0, .1), (0, .55)])
-                E(j(), -.16, .5, .48, fill=(136, 150, 90), outline=INK, width=max(1, pen * 2 // 3))
-                E(-.16, -.3, .2, .18, fill=(170, 180, 118))
+                E(0, 0, .55, .46, fill=(158, 171, 106))
+                d.arc([X - .55 * u, Y - .46 * u, X + .55 * u, Y + .46 * u], 190, 350, fill=(70, 72, 44), width=max(1, pen * 2 // 3))
             elif kind == 'p':
-                F([(-.45, .3), (0, -.75), (.45, .3)], (108, 134, 112)); L([(-.45, .3), (0, -.75), (.45, .3), (-.45, .3)], w=max(1, pen * 2 // 3)); L([(0, .3), (0, .55)])
+                F([(-.5, .35), (0, -.65), (.5, .35)], (104, 130, 108)); L([(-.5, .35), (0, -.65), (.5, .35)], (46, 62, 50), max(1, pen * 2 // 3))
             elif kind == 'j':
-                L([(0, .55), (j(), -.15)])
-                for a, b in ((-.6, .0), (-.4, -.45), (.05, -.6), (.48, -.42), (.62, .02)):
-                    L([(0, -.15), (a * .6, b - .12), (a, b)], (70, 108, 62), max(ss, pen))
+                L([(0, .45), (0, -.1)], (60, 80, 50), max(1, pen * 2 // 3))
+                for a, b in ((-.6, .05), (-.4, -.4), (0, -.55), (.4, -.4), (.6, .05)):
+                    L([(0, -.12), (a, b)], (66, 98, 58), max(1, pen * 2 // 3))
             elif kind == 'd':
                 if r.random() < .22: L([(-1, .1), (-.4, -.25), (.1, -.05), (.7, .1)], (166, 122, 60), max(1, pen * 2 // 3))
                 else:
@@ -151,6 +168,15 @@ class Sheet:
                 if r.random() < .5: L([(-.7, .1), (-.2, -.16), (.25, .02), (.75, -.1)], (146, 168, 180), max(1, pen * 2 // 3))
                 else:
                     for i in range(3): E(r.uniform(-.7, .7), r.uniform(-.5, .5), .07, .07, fill=(150, 170, 182))
+
+    def cliffs(s):
+        d = ImageDraw.Draw(s.im)
+        for x, y in D['cliffs']:
+            if not s.seen((x, y, x, y)): continue
+            r = random.Random(int(x * 13 + y * 7))
+            for i in range(3):
+                X, Y = (x + r.uniform(-2.5, 2.5) - s.x0) * s.k, (y + r.uniform(-1, 1) - s.y0) * s.k
+                d.line([(X, Y), (X + r.uniform(-.6, .6) * s.k, Y + r.uniform(3, 7) * s.k)], fill=INK, width=max(1, int(min(.45 * s.k, 1.6 * s.ss))))
 
     def finish(s):
         global GRAIN
@@ -225,7 +251,7 @@ class Sheet:
             if not vis(l): continue
             fn, size, track, _ = M['style'][l['k']]
             f = font(fn, int(round(size * grow) * unit * ss))
-            soft = l['k'] == 'land'
+            soft = l['k'] == 'land' and not l.get('solid')
             colour = SEAINK if l['k'] == 'sea' else (110, 46, 34) if l['k'] in ('realm', 'great', 'famous', 'wall') else (112, 88, 66) if soft else (92, 74, 56) if l['k'] == 'area' else INK
             halo = None if l['k'] == 'sea' or soft else (240, 231, 208)
             sw = 0 if halo is None else max(1, int((1.6 if l['k'] != 'land' else 1) * unit * ss))
@@ -256,26 +282,36 @@ class Sheet:
             d = ImageDraw.Draw(s.im)
 
 def _letters(s, l, unit):
+    """a name on a range or a wood: one calm soft light under the whole word, then the letters"""
     px = l['size'] * s.k
     f = font('name', max(int(round(px)), 8))
-    sw = max(2, int(px * .2))
+    sw = max(2, int(px * .32))
     side = int(px * 2.4) + sw * 2
+    light = Image.new('L', s.im.size, 0); inks = []
     for c, x, y, a in l['on']:
-        if not s.seen((x - l['size'], y - l['size'], x + l['size'], y + l['size'])): continue
+        if not s.seen((x - l['size'] * 2, y - l['size'] * 2, x + l['size'] * 2, y + l['size'] * 2)): continue
         X, Y = s.P([(x, y)])[0]
         halo = Image.new('L', (side, side), 0); ink = Image.new('L', (side, side), 0)
-        ImageDraw.Draw(halo).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=sw, stroke_fill=255)
-        ImageDraw.Draw(ink).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=max(0, int(px * .012)), stroke_fill=255)
+        ImageDraw.Draw(halo).ellipse([side / 2 - px * .66, side / 2 - px * .66, side / 2 + px * .66, side / 2 + px * .66], fill=170)
+        ImageDraw.Draw(ink).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=max(0, int(px * .014)), stroke_fill=255)
         rot, pos = -math.degrees(a), (int(X - side / 2), int(Y - side / 2))
-        s.im.paste((248, 241, 221), pos, halo.rotate(rot, Image.BICUBIC))
-        s.im.paste(tuple(l.get('ink', (92, 30, 22))), pos, ink.rotate(rot, Image.BICUBIC))
+        light.paste(255, pos, halo)
+        inks.append((pos, ink.rotate(rot, Image.BICUBIC)))
+    if not inks: return
+    box = light.getbbox()
+    if not box: return
+    pad = int(px)
+    box = (max(box[0] - pad, 0), max(box[1] - pad, 0), min(box[2] + pad, s.im.size[0]), min(box[3] + pad, s.im.size[1]))
+    soft = light.crop(box).filter(ImageFilter.GaussianBlur(px * .28)).point(lambda v: v * 78 // 100)
+    s.im.paste((246, 238, 216), box, soft)
+    for pos, ink in inks: s.im.paste(tuple(l.get('ink', (84, 26, 18))), pos, ink)
 Sheet.letters = _letters
 
 def view(x0, y0, w, h, k, level, unit=1.0, layers=True):
     s = Sheet(x0, y0, w, h, k)
-    s.terrain()
+    s.terrain(); s.groves()
     if layers: s.realms(); s.roads(level)
-    s.massifs(); s.signs()
+    s.mist(); s.cliffs(); s.signs()
     if layers: s.names(M['labels'], level, unit)
     return s.finish()
 
@@ -316,6 +352,12 @@ def save(im, path, q=80):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     im.save(path, 'WEBP', quality=q, method=6); print(os.path.basename(path), os.path.getsize(path) // 1024, 'KB')
 
+def wide():
+    """the whole world at 2000 pixels, with only the names which can be read at that size"""
+    s = Sheet(0, 0, 2000, 1000, 2000 / W, 3)
+    s.terrain(); s.groves(); s.realms(); s.mist(); s.cliffs(); s.signs(); s.names(M['wide'], 0, 1.0, 1.0)
+    save(s.finish(), OUT + '/aoaz-web.webp', 86)
+
 if __name__ == '__main__':
     what = sys.argv[1]
     if what == 'corner':
@@ -324,6 +366,7 @@ if __name__ == '__main__':
         view(p['x'] - 140, p['y'] - 90, 1120, 720, 4, 2).save(out + '/corner-close.png')
         view(p['x'] - 280, p['y'] - 180, 1120, 720, 2, 1).save(out + '/corner-mid.png')
         print(p['x'], p['y'])
+    if what == 'wide': wide()
     if what in ('tiles', 'all'):
         save(view(0, 0, 2048, 1024, 2048 / W, 0, layers=False), OUT + '/base.webp', 82)
         for z, k in ((1, 2), (2, 4)):
@@ -338,8 +381,8 @@ if __name__ == '__main__':
         for tx in range(8):
             for ty in range(4):
                 s = Sheet((tx * 1024 - 96) / 3.2, (ty * 1024 - 96) / 3.2, 1216, 1216, 3.2)
-                s.terrain(); s.realms(); s.roads(1); s.massifs(); s.signs(); s.names(M['poster'], 0, 1.0, M['grow'])
+                s.terrain(); s.groves(); s.realms(); s.roads(1); s.mist(); s.cliffs(); s.signs(); s.names(M['poster'], 0, 1.0, M['grow'])
                 full.paste(s.finish().crop((96, 96, 1120, 1120)), (tx * 1024, ty * 1024))
         full = furniture(full, 3.6)
         save(full, OUT + '/aoaz.webp', 84)
-        save(full.resize((2000, 1000), Image.LANCZOS), OUT + '/aoaz-web.webp', 82)
+        wide()

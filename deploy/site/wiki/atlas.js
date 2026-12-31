@@ -45,6 +45,10 @@ async function start(root) {
   }
   const roads = M.roads.map(([level, pts]) => { const path = new Path2D(); if (pts.length < 3) { path.moveTo(...pts[0]); path.lineTo(...pts.at(-1)); } else trace(path, pts, false); return { level, path, box: box(pts) }; });
 
+  const crags = new Path2D();                // realm borders and roads never run over a peak
+  for (const p of M.peaks) { crags.moveTo(p[0], p[1]); for (let i = 2; i < p.length; i += 2) crags.lineTo(p[i], p[i + 1]); crags.closePath(); }
+  const under = document.createElement('canvas');
+
   // ---- the view: c is the world point in the middle, s screen pixels per map unit ----
   let W = 0, H = 0, dpr = 1, c = [M.w / 2, M.h / 2], s = 1, mark = null;
   const least = () => Math.min(W / M.w, H / M.h), most = 18;
@@ -112,6 +116,7 @@ async function start(root) {
       const point = 'dx' in l;
       if (l.z > level || level > l.m || (point ? !opt.places : !opt.names && l.k !== 'sea')) continue;
       if (l.k === 'land' && opt.tint === 'peoples') continue;
+      if (l.on) { along(g, l, free); continue; }
       const [X, Y] = toScreen(l.x, l.y);
       if (X < -250 || X > W + 250 || Y < -100 || Y > H + 100) continue;
       const [font, base, track] = M.style[l.k], size = base * grow;
@@ -145,6 +150,20 @@ async function start(root) {
       }
     }
   }
+  // a name on a range or a wood: it lies on the thing itself and grows with it, on one soft light
+  function along(g, l, free) {
+    const size = clamp(l.size * s, 9, 34);
+    const set = l.on.map(([ch, x, y, a]) => { const [X, Y] = toScreen(x, y); return { ch, X, Y, a }; });
+    if (set.every(p => p.X < -size || p.X > W + size || p.Y < -size || p.Y > H + size)) return;
+    const boxes = set.map(p => [p.X - size * .45, p.Y - size * .45, p.X + size * .45, p.Y + size * .45]);
+    if (l.size * s < 7 || !free(boxes)) return;
+    hits.push({ l, boxes });
+    g.save(); g.fillStyle = 'rgba(246,238,216,.28)';
+    for (const r of [.95, .72, .52]) { g.beginPath(); for (const p of set) { g.moveTo(p.X + size * r, p.Y); g.arc(p.X, p.Y, size * r, 0, 7); } g.fill(); }
+    g.font = `${size}px 'Atlas Name'`; g.fillStyle = l.ink ? `rgb(${l.ink})` : '#541a12';
+    for (const p of set) { g.save(); g.translate(p.X, p.Y); g.rotate(p.a); g.fillText(p.ch, 0, 0); g.restore(); }
+    g.restore();
+  }
   function dot(g, kind, X, Y, grow) {
     const ring = (r, fill, width) => { g.beginPath(); g.arc(X, Y, r * grow, 0, 7); g.fillStyle = fill; g.fill(); if (width) { g.lineWidth = width; g.strokeStyle = INK; g.stroke(); } };
     g.save();
@@ -161,7 +180,14 @@ async function start(root) {
     painted = { c: [...c], s };
     shot.width = canvas.width; shot.height = canvas.height;
     const g = shot.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    terrain(g); land(g); names(g); stale = false;
+    terrain(g);
+    under.width = canvas.width; under.height = canvas.height;
+    const u = under.getContext('2d'); u.setTransform(dpr, 0, 0, dpr, 0, 0);
+    land(u);
+    u.globalCompositeOperation = 'destination-out';
+    u.translate(W / 2, H / 2); u.scale(s, s); u.translate(-c[0], -c[1]); u.fill(crags);
+    g.drawImage(under, 0, 0, W, H);
+    names(g); stale = false;
   }
   function frame() {
     queued = 0;
