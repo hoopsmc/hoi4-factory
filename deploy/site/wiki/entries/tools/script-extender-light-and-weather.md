@@ -25,6 +25,15 @@ set_country_flag = { flag = hse_cursor_light value = 210 days = 7 }
 
 The value is the radius from 24 to 1600 pixels at 1080 pixels high. `hse_cursor_softness` (0 to 100), `hse_cursor_red`, `hse_cursor_green`, `hse_cursor_blue` (0 to 255) and `hse_cursor_fade_ms` (0 to 5000) shape it. `hse_cursor_light_dark` lights only land darkened with `hse_ground_dark`. It does not change fog of war, visibility or what can be clicked. Details are in the [cursor light guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/CURSOR_LIGHT.md).
 
+## Which layer wins
+
+| Layers on one province | Shown |
+|---|---|
+| two colours of one style | the first of red, green, gold, blue, violet, white |
+| weather picture and travelling light, advancing front or ground tint | the light, front or tint, because they share one province channel |
+
+A light strength is `value` 20 to 90 in steps of ten. `days` on a flag ends the picture by itself, as in the snowstorm line above.
+
 ## Limits
 
 The light entries wait for a game check, apart from the ground tints and the red and blue glow listed as seen in the game under [world](/wiki/tools/script-extender-world). A travelling light, an advancing front or a ground tint uses the same province channel as weather and takes precedence. Water colour waves and camera scenes are listed with [world](/wiki/tools/script-extender-world) and [optional builds](/wiki/tools/script-extender-optional-builds).

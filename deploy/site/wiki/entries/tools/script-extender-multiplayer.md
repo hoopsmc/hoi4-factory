@@ -24,3 +24,7 @@ python scripts/shared_check.py <mod folder>
 ```
 
 It lists missing trigger files, rule calls and positive checks that stay false in visual mode. In a normal launch of a shared game the log says `SHARED GAME: rules are off` in the first hour.
+
+## Checksum
+
+The game compares `common`, `events`, `history` and `map`. The extender changes some of these as the game reads them, so two players with the same files can report different checksums. In visual mode the `hse_` trigger files stay unchanged on disk and every `hse_feature_` trigger that guards a rule answers no. `shared_check.py` reports missing stubs, rule calls and positive feature checks that never pass in that mode.

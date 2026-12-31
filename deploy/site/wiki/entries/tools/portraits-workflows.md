@@ -19,4 +19,12 @@ The source workflow uses three fixed seeds so a run repeats. Set **Control after
 
 ## Good source photos
 
-One clearly visible person, head and shoulders inside the frame, the face at least about 200 pixels tall and little blur. Portraits of real people raise personal rights questions, so think about them before publishing.
+One clearly visible person, head and shoulders inside the frame, the face at least about 200 pixels tall and little blur.
+
+## Source pipeline
+
+![One photo is cropped, restored by two Adonis passes, styled by three samplers and saved in two sizes](/img/wiki/tools/flow-portraits-source.png "The source workflow from photo to DDS.")
+
+## Stages of the source graph
+
+The source canvas has 82 nodes, text to image 21, processing only 45 and batch 59. Preparation scales to 1.7 MP in steps of 16. Adonis Base and Post each run six steps with `exponential/res_2s`, seed 42, eta 0.8 and 0.5. ComfyUI caches that result while source and settings stay the same. The three style samplers use seeds `757254001619850`, `629907966167866` and `42`.

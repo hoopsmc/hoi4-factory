@@ -5,7 +5,7 @@
 1. Open the mod folder in your coding client and approve the project MCP server.
 2. In Claude Code run `/mcp`. `hoi4_agent_tools` should show as connected.
 3. Ask `Use hoi4_mod_index on this mod.` It should return an index without errors.
-4. Describe what you want, such as `Add a focus tree for my country`. For a whole mod the agent drafts a short brief, asks one batch of questions with suggested answers and builds feature by feature. Plan and progress stay in `docs/mod/`, so a new session continues where the last stopped.
+4. Describe what you want, such as `Add a focus tree for my country`. For a whole mod the `hoi4-new-mod` skill writes a brief, asks one batch of questions with suggested answers and builds feature by feature, with the plan in `docs/mod/brief.md` and progress in `docs/mod/ledger.json`.
 
 If a step fails, open Setup, choose **Manage an existing project**, then **Update and repair**, and reconnect the client.
 
@@ -25,3 +25,7 @@ Setup, the kit and the HOI4 tools are free. The coding client needs its own acco
 - A mod built in one go has untuned balance, placeholder art without an image route and may not have been run in the game. The agent writes an in-game checklist for you.
 
 The full list is in [known limits](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/known-limits.md).
+
+## Requirements and checks
+
+Windows and macOS use Python 3.13 (recommended) and Node.js 22.19 or later in 22, or Node.js 24. `python -B .tools/check.py setup` installs the check dependencies, `python -B .tools/check.py doctor` starts the MCP server and compares the version it answers with the version the kit pins. A `SessionStart` hook in Claude Code prints one line when the installed tools are older than the pin.

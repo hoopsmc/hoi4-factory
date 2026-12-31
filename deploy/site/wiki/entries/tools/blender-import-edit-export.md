@@ -14,6 +14,12 @@ Tested in Blender 5.1.2, 5.2.2 LTS and 5.3.1. The add-on works offline.
 
 Select a mesh in Object Mode, use **Set HOI4 Material** on each used slot and give DDS file names relative to the model folder. Apply scale before binding. A skinned model needs an Armature modifier and vertex groups named like the bones.
 
+## How it works
+
+![Mesh, gfx and animation files are imported into a Blender scene, checked and exported as a copy only when no error blocks](/img/wiki/tools/flow-blender-flow.png "Import, check and export.")
+
+Imported meshes keep their stream assignments, rest pose, skeleton and locator list. A vertex is split where the normal, UV or tangent differs. A new animation needs uniform scale, and an imported three component scale track keeps its width. Export samples both ends of the action and converts with the frame rate of the scene.
+
 ## Limits
 
 Existing parts and locators of an imported model can be renamed, but new ones cannot be added. A material stream holds up to 65,535 vertices with four positive bone weights each. Apply geometry modifiers and bake shape keys before export. A sheared transform cannot be stored. Imported meshes keep their stream assignments, skeleton and locator list, and an export that would drop one is refused. The map preview uses Blender lighting, so check the look in the game.

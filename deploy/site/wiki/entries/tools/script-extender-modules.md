@@ -1,6 +1,6 @@
 [HOI4 Script Extender](/wiki/tools/script-extender) · v0.2.0 · [Writing a module](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/MODULES.md)
 
-Ask first whether a module is needed. A changed window needs only [insertions](/wiki/tools/script-extender-insertions), and a reaction often needs only an existing [moment](/wiki/tools/script-extender-moments).
+A changed window needs only [insertions](/wiki/tools/script-extender-insertions), and a reaction often needs only an existing [moment](/wiki/tools/script-extender-moments).
 
 ## Add a module
 
@@ -26,3 +26,17 @@ The DLL is in `target/release/` and the ZIP and installer in `dist/`. `cargo bui
 ## Native parts
 
 A mod can ship `hse/native/<name>.hsn` with a library beside it, made with `py scripts/make_native.py <hoi4.exe> <changed.exe> <name>.hsn`. Only parts whose SHA-256 was given at build time through `HSE_NATIVE` load, and the released extender knows none. Native code runs with the rights of the player, so review it before allowing it. See [the interface guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/INTERFACE.md#native-parts).
+
+## Build variables
+
+| Variable | Sets |
+|---|---|
+| `HSE_NATIVE` | SHA-256 of the native parts that may load |
+| `HSE_COMPANY`, `HSE_PRODUCT`, `HSE_ABOUT` | publisher, name and description in the file details, with `HSE_RC` |
+| `HSE_RC` | path of `rc.exe` from the Windows SDK |
+| `HSE_TERMS` | licence texts of the small build |
+| `HSE_TITLE` | installer name shown by Windows |
+| `HSE_MODS` | folder of mods the installer also puts in place |
+| `HSE_DLL` | the `winmm.dll` the installer carries |
+
+A native part names the exact game build it was made for and stays off in any other. A second part at the same call needs `--chain`, and only over a call registered in this run with the same original check. Files a part's library writes without a folder go to the player's `logs`. Files it reads are looked for beside the library and then in the active mods.

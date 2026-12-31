@@ -38,6 +38,14 @@ move 4 3
 
 `together` after `file` applies the marked pieces as a group, and skips all of them if one fails. `optional` before `find` accepts that another mod already made the same change. To tell the player about a lost piece, write `part <your_prefix_name>` before the pieces and ship `hse_missing_<name>` as a scripted trigger that answers no. It answers yes when a piece is lost. See [the interface guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/INTERFACE.md).
 
+## How it works
+
+![Insertion files of each mod and the named data file are combined in mod order into a changed copy in memory](/img/wiki/tools/flow-extender-insertions.png "Where an insertion goes and what happens to a failed piece.")
+
+## Order between mods
+
+The extender orders enabled mods by descriptor name and declared dependencies, which approximates the order of the game. When two replacements hit the same lines, the first keeps its place and the log names the later piece. Changes are held in memory: the game and mod files on disk stay as they are. In visual mode only paths under `interface`, `gfx` and `localisation` are changed.
+
 ## Limits
 
 A syntax error skips the whole insertion file, and the log gives the line number. Absolute paths, parent folders, saves and `hse_` trigger files are refused. Insertions do not work in zipped mods. Without the extender the game window stays as it is.

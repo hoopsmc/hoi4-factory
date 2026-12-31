@@ -25,3 +25,15 @@ Setup does this for you and can repair it later. Without it, follow [manual setu
 6. Run `python -B .tools/check.py setup`, then commit.
 
 The shipped `.mcp.json` starts a Windows command. On Linux and macOS write the registration from the [Linux](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/linux.md) or [macOS](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/macos.md) guide.
+
+## Generation
+
+![Canonical instructions, skills and subagents are generated into the files of other clients and checked with exit codes 0, 1 and 2](/img/wiki/tools/flow-kit-clients.png "Sources, generated copies and the check.")
+
+| Generator | Reads | Writes |
+|---|---|---|
+| `sync_instructions.py` | `CLAUDE.md` | `AGENTS.md` |
+| `sync_skills.py` | `.claude/skills/<name>/` | `.agents/skills/`, `.qoder/skills/`, `.grok/skills/`, `.kiro/skills/`, `.qwen/skills/` |
+| `sync_agents.py` | `.claude/agents/<name>.md` | `.codex/agents/*.toml` and `[agents.*]` in `.codex/config.toml`, `.cursor/agents/`, `.opencode/agent/`, `.gemini/agents/` and further client folders |
+
+`.tools/sync/generators.json` lists every generator with inputs and outputs. In Claude Code a hook runs them after each edit and refuses edits of generated files. With a `docs/mod/ledger.json`, the `Stop`, `SessionStart` and `UserPromptSubmit` hooks run `check.py gate`.

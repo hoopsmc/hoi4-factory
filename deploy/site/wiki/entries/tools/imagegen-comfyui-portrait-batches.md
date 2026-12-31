@@ -29,6 +29,14 @@ hoi4-imagegen comfy batch run portraits.json --max-usd 1.00 --max-minutes 60
 
 `hoi4-imagegen comfy use local`, then `comfy status` to list missing model files and `comfy test` for one small picture. The tool installs no models or nodes.
 
+## The run
+
+![A list is priced against the cap, rendered on one Pod that is recorded and terminated, and written as PNG, DDS and a contact sheet](/img/wiki/tools/flow-imagegen-comfy.png "The life of one portrait batch.")
+
+The spend cap counts earlier runs: the worst case of the new run is added to what was spent, and `spend_cap_reached` is returned before any request. Other error codes include `missing_key`, `key_scope_missing`, `pod_create_failed`, `pod_boot_timeout`, `max_minutes_reached`, `workflow_pin_mismatch`, `render_failed` and per item `source_too_small`, `prompt_missing`, `bad_out` and `duplicate_id`. The key needs pods read and write, catalogue read, templates read and serverless read, and is sent only to `api.runpod.io`.
+
+Before creating anything the tool saves the ids of your existing endpoints, templates and Pods to `baseline.json`. `cancel`, `stop` and `remove` act only on ids it recorded, never on a name or prefix. With `--candidates 2` or `3`, extra files are `.hoi4-imagegen/batch/<name>_candidate<N>.png` and candidate 1 becomes the PNG and DDS.
+
 ## Limits
 
 The default spend cap is USD 1.00 in total. A Pod bills by the second at the price RunPod lists. The portraits use FLUX.2 Klein under the FLUX Non-Commercial License, so check that it fits before publishing them.

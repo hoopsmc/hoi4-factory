@@ -22,6 +22,20 @@ Give every call of a round the same `batch` name. The tool keeps `.hoi4-imagegen
 
 `hoi4.image_reskin` makes the game window skin as one set: tiles, tooltips, buttons, tabs and scrollbars at vanilla size and frames, installed over vanilla textures, with a check of the set.
 
+## Files of a pack and a batch
+
+| File | Written by | Content |
+|---|---|---|
+| `packs/<name>/pack.toml` | `pack derive`, `pack import` or you | canvas, form lines, processing switches, references |
+| `packs/<name>/<family>/<name>_<family>_ref_<n>.png` | derive or import | pinned references with source path and SHA-256 |
+| `packs/<name>/derive.json` | `pack derive` | rules, counts, picks, alternates, reasons for skips |
+| `batches/<batch>.json` | every step of an asset in the batch | rebuilt from the ledger, safe to delete |
+| `batches/<batch>.picks.json` | review page | `pick` needs `candidate_id`, `regenerate` needs a `reason` of 3 to 1000 characters |
+
+All paths are under `.hoi4-imagegen/`. A pick file with one stale entry is refused as a whole with `stale_pick`. An applied file is renamed to `<batch>.picks.applied-<timestamp>.json`. A batch name is letters, digits, `_`, `-` and `.`, at most 64 characters.
+
+`hoi4.image_set` plans only icons the game cannot show yet (undefined sprite or missing texture) unless `only_missing: false`, and generates each under `<idempotency_key>-<asset>`, so a rerun repeats nothing that finished.
+
 ## Limits
 
 The first derive run can take ten minutes or more because it reads the game art and the mod art. A measurement cannot see what a picture shows, so someone must look at the sheets.

@@ -38,6 +38,20 @@ An empty `hse-disabled.txt` beside `hoi4.exe` turns the whole extender off for a
 > [!NOTE]
 > A save can keep flags, orders, territory changes and the results of effects. Removing the extender cannot undo them.
 
-## Next
+## Related
 
 The abilities are listed under [moments](/wiki/tools/script-extender-moments), [world](/wiki/tools/script-extender-world), [rules and screen](/wiki/tools/script-extender-rules-and-screen) and [optional builds](/wiki/tools/script-extender-optional-builds). Tools can read the same list from [abilities.json](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/abilities.json).
+
+## How it works
+
+![The game loads winmm.dll, the extender checks the build, logs ON or OFF, installs modules and then exchanges flags and on-actions with mods](/img/wiki/tools/flow-extender-load.png "Loading order and the two directions of the mod interface.")
+
+## Switch files
+
+| File beside `hoi4.exe` | Effect |
+|---|---|
+| `winmm.dll` | the extender itself |
+| `hse-disabled.txt` (empty) | the whole extender is off for this launch, not read by 0.1.0 and 0.1.1 |
+| `hse-shared.txt` (empty) | [visual mode](/wiki/tools/script-extender-multiplayer) |
+
+The extender checks the game build at start, records which modules it could install and writes the result to `hse.log`. A trigger `hse_feature_<module>` answers yes only for an installed module. The answers are read once at game start, so a change needs a restart.

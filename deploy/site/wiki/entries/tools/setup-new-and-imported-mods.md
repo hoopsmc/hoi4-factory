@@ -20,6 +20,23 @@ Nothing is applied until you choose **Start installation**. For a file you edite
 
 As a first check ask the agent to `Use hoi4_mod_index on this mod.` It should return an index of your mod without errors.
 
+## How it works
+
+![Setup reads the mod folder, builds a plan, records a journal and backups, applies it and writes the lock file](/img/wiki/tools/flow-setup-install.png "From the read only scan to the lock file.")
+
+## Files Setup writes
+
+| Path in the mod | Content |
+|---|---|
+| `.hoi4-mod-setup/install.lock.json` | The files the app owns, their hashes and your choices |
+| `.hoi4-mod-setup/state.json` | Current state of the setup |
+| `.hoi4-mod-setup/transactions/<id>/` | `journal.json`, `plan.json`, `readiness-report.json`, `rollback-record.json` |
+| `.hoi4-mod-setup/backups/<id>/` | The previous lock as `install.lock.json.bak` |
+
+Caches and file backups live outside the mod, in `%LOCALAPPDATA%/HOI4 Mod Setup/` on Windows and `~/Library/Application Support/HOI4 Mod Setup/` on macOS. Before a changed live file is touched, the journal records the intent, in groups of at most 64 operations. A recovery after a crash compares those records with the backups and the observed hashes.
+
+After a plan that keeps `.tools/check.py`, the desktop app runs `python -B .tools/check.py setup --save-game-dir "<game folder>"` from the mod root, with a 20 minute limit and no credentials. The script hash is checked against the reviewed plan first.
+
 ## Limits
 
 The setup assistant sends your description to the provider you pick. For an existing mod it also sends a scan summary with short excerpts and any documents you attach. The free model goes through a relay to Cloudflare or OpenRouter, may keep what you send and has one daily limit shared by all users. Choose **Local model** to keep everything on your computer. The Windows and macOS builds warn about an unknown publisher on first launch. The [Run anyway guide](https://github.com/hoopsmc/HOI4-Mod-Setup/blob/v1.0.6/docs/RUN_ANYWAY.md) shows the steps.

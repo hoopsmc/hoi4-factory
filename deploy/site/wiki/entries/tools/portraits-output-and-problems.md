@@ -20,3 +20,17 @@ Put the DDS in `gfx/leaders/TAG/` and check the portrait reference of the charac
 | Weak style | Keep `hoi4_portrait style` in the prompt and the style LoRA strength at 1.00 |
 | Unwanted colour change | Turn off the restoration switch |
 | Game crashes on the DDS | Check that it is 156x210 and 32-bit BGRA |
+
+## Folder tree
+
+```text
+output/1024x1365/                     master PNG
+output/1024x1365/processed/           prepared source
+output/1024x1365/restored/            restored source
+output/1024x1365/<batch_name>/        batch masters, with processed/ and restored/
+output/156x210/                       game PNG
+output/156x210/dds/                   DDS
+output/156x210/<batch_name>/dds/      batch DDS
+```
+
+Game size uses a center crop with Lanczos resampling and never stretches. Numbered counters keep repeated runs from overwriting files. The batch workflow reads its input folder again on every queue, in case insensitive filename order, one image at a time.

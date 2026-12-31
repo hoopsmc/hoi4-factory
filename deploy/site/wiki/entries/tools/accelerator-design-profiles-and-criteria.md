@@ -36,3 +36,7 @@ A tag `vX.Y.Z`, a zip with `version.dll`, the plugin files, licences and `accele
 ## Licence
 
 The accelerator changes the running game in memory. The project has not assessed whether the game licence permits that, and each user decides.
+
+## Comparison runs
+
+![One start state is played twice plain and twice accelerated, and the monthly saves are compared against criteria C0 to C4](/img/wiki/tools/flow-accelerator-check.png "The planned correctness check.")

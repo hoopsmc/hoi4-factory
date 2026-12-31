@@ -30,3 +30,20 @@ Run a script with `--background --factory-startup --offline-mode --python-exit-c
 ## Format
 
 The [format notes](https://github.com/hoopsmc/hoi4-blender-tools/blob/v0.1.1/docs/format.md) describe the binary layout the reader and writer use.
+
+## Arguments and output
+
+| Argument | Meaning |
+|---|---|
+| `check FILE` | inspect a `.mesh` or `.anim` |
+| `roundtrip FILE --out NEW` | read and write again, `--out` must be a different file |
+| `--gfx FILE` | sprite definitions with texture overrides, may repeat |
+| `--texture-root DIR` | further folder to search for textures, may repeat |
+| `--rig FILE` | reference mesh whose skeleton an animation is checked against |
+| `--fps N` | expected frame rate, finite and positive |
+
+The result is one JSON object with `ok` and a list of `issues`, each with `severity`, `code`, `where` and `message`. Exit code 0 means `ok`, 1 means an error, including a bad argument or an unreadable file.
+
+## File format
+
+A binary file starts with `@@b@`. Open brackets give the level of a block name that ends in a zero byte. A property is `!`, a one byte name length, the name, a type and a little endian 32 bit count. Integers and floats take four bytes and strings carry their own byte count. A skin has four slots per vertex, an inverse bind is four columns of three floats, quaternions are XYZW and animation samples are stored frame major by channel. Text files start with `@@t@`.

@@ -31,3 +31,16 @@ Run `HOI4-Portrait-Workflows-1.0.4-windows-x64.exe`. It detects the GPU, looks f
 The [installation guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/local-install.md#runpod) has the RunPod command and the [Cloud guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/comfy-cloud.md) the Cloud steps. Cloud has no GGUF variant, and importing the LoRA needs a Creator or Pro plan. Hosted runs send your inputs away from your machine and may cost money. [Imagegen](/wiki/tools/imagegen-comfyui-portrait-batches) can run a list on RunPod for you.
 
 After installing, restart ComfyUI and open **Workflows**, then **hoi4_portraits**.
+
+## Model files
+
+| File | Size | Role |
+|---|---|---|
+| `flux-2-klein-9b.safetensors` | 18,157,185,168 bytes | full diffusion model |
+| `flux-2-klein-9b-fp8.safetensors` | 9,433,061,528 bytes | FP8 |
+| `flux-2-klein-9b-Q4_K_M.gguf` to `Q8_0.gguf` | 5.9 to 10.0 GB | GGUF |
+| `Qwen3-8B-Q8_0.gguf` | | text encoder |
+| `flux2-vae.safetensors` | | VAE |
+| `hoi4_portrait_flux2_klein_9b_lora_000002500.safetensors` | | style LoRA |
+
+`models.json` lists each file with its folder, pinned Hugging Face revision, size and SHA-256. `download_models.py` checks size and hash of each download. `--verify-only` checks what is installed, `--only <file>` limits the run, `--gguf-quants` picks the quantizations and `--workers` sets parallel downloads.

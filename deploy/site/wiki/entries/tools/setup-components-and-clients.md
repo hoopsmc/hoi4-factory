@@ -27,3 +27,15 @@ An item your computer cannot run says why and does not block the rest of the set
 ## Git
 
 Initialize Git, keep the existing repository or skip. You can keep the mod local, connect a remote or create a public GitHub repository. Publishing and pushing ask for a separate confirmation.
+
+## What each choice adds to the mod
+
+| Choice | Files or configuration |
+|---|---|
+| Claude Code | `CLAUDE.md`, `.claude/skills/`, `.claude/agents/`, `.claude/settings.json`, `.mcp.json` |
+| Codex | `AGENTS.md`, `.agents/skills/`, `.codex/` |
+| Image generation | the `hoi4_imagegen` MCP entry, keys in the operating system credential store |
+| Tripo MCP | one `tripo` entry with `https://msapi.tripo3d.ai/mcp` in the MCP file of each client that supports it |
+| ChatGPT packager | `.tools/package_chatgpt_project_sources.py`, run with `--dry-run`, `--include`, `--exclude`, `--config` or `--output` |
+
+The Tripo entry goes to Claude Code, Codex, Cursor, Antigravity, Gemini CLI, Kiro, Qwen Code, OpenCode, Kilo Code and Grok Build. Qoder, GitHub Copilot, Aider and the hand configured clients use the Tripo website route. Setup stores no Tripo key, each client signs in once. A project that already uses another image provider keeps it, and **Update and repair** offers to move it.

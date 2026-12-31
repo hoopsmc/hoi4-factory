@@ -1,6 +1,6 @@
 [Agentic HOI4 Modding kit](/wiki/tools/modding-kit) · package-2026-12-30 · [Learning](https://github.com/hoopsmc/agentic-hoi4-modding/blob/package-2026-12-30/docs/learning.md)
 
-Tell the agent what to remember and it saves the rule and names where it went. Say `remember` with the rule to be sure.
+`.tools/learn/learn.py` stores the items below. In a client without hooks, say `remember` with the rule and check it with `learn.py list`.
 
 | What | Where |
 |---|---|
@@ -23,3 +23,9 @@ python -B .tools/learn/learn.py digest
 In Claude Code a hook at the end of a turn asks the agent to save a standing statement. `HOI4_LEARN_CAPTURE` can be `enforce` (default), `extract`, which uses two small model calls with your own sign-in, or `off`. Other clients run no hooks and rely on their instruction file.
 
 Notes with a secret, an email address or a home folder path are refused. Nothing leaves your computer apart from the calls of `extract`.
+
+## Data flow
+
+![A correction passes a secret scan into user, lesson or findings files, which the next session prints at its start](/img/wiki/tools/flow-kit-learning.png "Where a rule goes and when it is read.")
+
+Every file is capped in size and each item has an id, date and evidence. `learn.py patch`, `supersede` and `archive` change an item by id, `learn.py findings <topic>` returns earlier research. A rule that forbids or requires text is stored with a bad and a good sample, and `check.py` runs it on every build.

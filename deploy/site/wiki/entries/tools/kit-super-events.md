@@ -19,3 +19,16 @@ Start HOI4 with `-debug`, load the mod, open the console and run `event <prefix>
 5. From the caller run `set_variable = { global.<prefix>_super_event_id = <ID> }` and `<prefix>_show_super_event = yes`.
 
 Audio stays optional until its source and usage rights are checked. Updating from an older package changes several files together. Check files you had edited, as the guide describes.
+
+## Files
+
+| Path | Content |
+|---|---|
+| `interface/<prefix>_super_events.gui`, `.gfx` | window and sprites |
+| `common/scripted_guis/<prefix>_super_events.txt` | open and close behaviour |
+| `common/scripted_effects/<prefix>_super_events.txt` | `<prefix>_show_super_event` |
+| `common/scripted_localisation/<prefix>_super_events.txt` | five `defined_text` blocks keyed by the ID |
+| `localisation/english/<prefix>_super_events_l_english.yml` | title, description, quote, response |
+| `gfx/super_events/` | background, preview, example image, Photoshop templates |
+
+Each branch of a `defined_text` block tests `check_variable = { global.<prefix>_super_event_id = <ID> }`. Older packages passed the ID as the value of the visibility flag, so update every caller and all five blocks together. One old part beside a new one shows the default texts.

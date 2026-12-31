@@ -26,6 +26,27 @@ Copy the generated `common` and `hse` folders into the mod. Use `hse_land_rise_<
 
 A state that is to sink needs its designated owner and full control. Capitals, population, divisions, map buildings and resources block the move. `has_global_flag = hse_land_blocked_<name>` tells you a move was refused. Set `hse_land_protected` on a state that holds things the check cannot see. The effects never delete an object or move troops.
 
+## How it works
+
+![A JSON recipe is turned into mod script, and each step is checked before the stage changes or the block flag is set](/img/wiki/tools/flow-extender-land.png "From the recipe to a raised or refused stage.")
+
+## The recipe file
+
+```json
+{"islands": [{
+  "name": "talvyr",
+  "owner": "POR",
+  "bounds": [2431, 1244, 2502, 1289],
+  "quiet": [2431, 1244, 2502, 1289],
+  "anchor": [2447, 1264],
+  "states": [1082, 1083, 1084]
+}]}
+```
+
+Coordinates are map positions with z increasing to the north, and `bounds` is left, bottom, right, top. `quiet` hides map names and borders at every stage. `anchor` lies inside the first state that can rise. `states` is the rising order. `"permanent": true` keeps individual province markers dry at stage zero. The open sea under the island has height 89, the example coast and hills use 96 to 108.
+
+A daily request is `set_global_flag = hse_land_rise_<name>` or `hse_land_sink_<name>`. Repeated requests in one direction count once and opposite requests cancel. The log line `land: all four shaders delivered` confirms the start, or `land: terrain and water shaders delivered` without quiet rectangles.
+
 ## Limits
 
 A playset can declare up to 12 quiet rectangles of at most 512 by 512, with up to 128 states per island. Land in stages is a rule and stays off in shared games. A changed shader, overlapping rectangles, a duplicate name or a shared state disables the feature.

@@ -33,3 +33,14 @@ Both servers start in play mode, which refuses the console, effects and events. 
 ## Problems
 
 `unsupported_build` means the game build is not the one the reader knows. `no_session` appears before a single player map has loaded. More in [troubleshooting](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.6.0/docs/TROUBLESHOOTING.md).
+
+## Paths and clients
+
+| Item | Windows | macOS |
+|---|---|---|
+| Install folder | `%LOCALAPPDATA%\hoi4-live-tools` | `~/Library/Application Support/hoi4-live-tools` |
+| MCP server | `hoi4-live`, `app\hoi4-live-tools.cmd` | `hoi4-live-play`, `hoi4-live mcp` |
+
+The installer edits `~/.claude.json`, `~/.codex/config.toml`, `~/.cursor/mcp.json` and `~/.config/opencode/opencode.json` atomically and keeps `<file>.hoi4live.bak`. `--register claude,codex` or `none` picks clients. A Codex entry needs a long `tool_timeout_sec`, such as 1800, because a wait for a game date can take minutes. Release files can be checked with `SHA256SUMS.txt` and `gh attestation verify <file> --repo hoopsmc/HOI4-Live-Tools`.
+
+Test mode is read before the server starts. `HOI4_TEST_MODE=1` in the client entry works for both servers. On macOS `{"test_mode": true}` in `<run folder>/test_mode.json` also works. In play mode `hoi4_console`, `hoi4_eval_effect`, `hoi4_fire_event` and `hoi4_check_trigger` refuse with `test_mode_required`, and results omit what the player's screens do not show, named in `hidden_by_fog`.
