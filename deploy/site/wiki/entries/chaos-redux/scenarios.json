@@ -2,9 +2,9 @@
   {
     "slug": "scenario-zombies",
     "title": "Zombie Apocalypse",
-    "summary": "The outbreak can begin at scattered locations or along a single front.",
+    "summary": "Zombie Apocalypse is a triggerable scenario whose outbreak can begin at scattered locations or along a single front.",
     "category": "Scenarios",
-    "body": "Diverse deliberately mixes different kinds of outbreak. Random rolls each separately, so two distant fronts can share the same enemy. For a controlled challenge, choose a single profile across the outbreaks. The choices include standard, rabid, parasitic, mutant, undead, necrotic, demonic and wendigo.\n\nConnected concentrates the initial forces along a single front. Raising intensity changes the scale of the outbreak, the territory it takes and the divisions it starts with. In a dispersed opening, check each theatre before moving your reserve. Compare [Black Plague Unbound](/wiki/chaos-redux/scenario-plague), where two distinct powers can emerge from one epidemic.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Zombie Apocalypse scenario starts an outbreak of the dead with a chosen profile, spread and intensity. Diverse deliberately mixes different kinds of outbreak. Random rolls each separately, so two distant fronts can share the same enemy. A single profile across the outbreaks makes for a controlled challenge. The choices include standard, rabid, parasitic, mutant, undead, necrotic, demonic and wendigo.\n\nConnected concentrates the initial forces along a single front. Raising intensity changes the scale of the outbreak, the territory it takes and the divisions it starts with. A dispersed opening splits the fighting across several theatres, which affects where a reserve can go. In [Black Plague Unbound](/wiki/chaos-redux/scenario-plague), by comparison, two distinct powers can emerge from one epidemic.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -25,10 +25,10 @@
   {
     "slug": "scenario-clones",
     "title": "Army of Clones",
-    "summary": "A hostile artificial army opens a new front between Germany and the Soviet Union.",
+    "summary": "Army of Clones is a triggerable scenario in which a hostile artificial army opens a new front between Germany and the Soviet Union.",
     "category": "Scenarios",
-    "body": "The standard opening puts the new army across Polish territory, parts of Germany and the western Soviet borderlands. Check rail links to the threatened capitals before concentrating against a single salient.\n\nThe stronger variant brings better equipment and additional formations and pushes harder against neighbouring countries. Intensity also changes its initial territory and army. A neighbouring Soviet Union faces a very different kind of danger in [Soviet Collapse](/wiki/chaos-redux/scenario-soviets), where the threats come from inside its borders.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
-    "updated": "2026-12-30",
+    "body": "The Army of Clones scenario creates a new enemy army in eastern Europe. The standard opening puts it across Polish territory, parts of Germany and the western Soviet borderlands. Rail links to the threatened capitals matter before forces concentrate against a single salient.\n\nThe stronger variant brings better equipment and additional formations and pushes harder against neighbouring countries. Intensity also changes its initial territory and army. A neighbouring Soviet Union faces a very different kind of danger in [Soviet Collapse](/wiki/chaos-redux/scenario-soviets), where the threats come from inside its borders.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
+    "updated": "2026-12-31",
     "related": [
       "scenarios",
       "scenario-soviets",
@@ -43,9 +43,9 @@
   {
     "slug": "scenario-soviets",
     "title": "Soviet Collapse",
-    "summary": "The Soviet republics break away, form defensive leagues and go to war.",
+    "summary": "Soviet Collapse is a triggerable scenario in which the Soviet republics break away, form defensive leagues and go to war.",
     "category": "Scenarios",
-    "body": "The Soviet Union must still exist. The ordinary opening releases all available ordinary republics and starts their wars with the centre immediately. The Chaos variant also attempts the additional splinter states the map can support.\n\nIntensity changes the extra troops each breakaway receives. If you defend the centre, inspect league memberships before deciding which front can spare divisions. [Every Banner Rises](/wiki/chaos-redux/scenario-independence) offers a wider independence crisis with alternatives to immediate war.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Soviet Collapse scenario requires that the Soviet Union still exists. The ordinary opening releases all available ordinary republics and starts their wars with the centre immediately. The Chaos variant also attempts the additional splinter states the map can support.\n\nIntensity changes the extra troops each breakaway receives. For a defender of the centre, league memberships determine which front can spare divisions. [Every Banner Rises](/wiki/chaos-redux/scenario-independence) offers a wider independence crisis with alternatives to immediate war.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -66,9 +66,9 @@
   {
     "slug": "scenario-africa",
     "title": "Africa Is One",
-    "summary": "The campaign begins with a unified Africa and a choice between continental and global authority.",
+    "summary": "Africa Is One is a triggerable scenario that begins with a unified Africa and a choice between continental and global authority.",
     "category": "Scenarios",
-    "body": "The continental choice opens the Charter League and the unification war office. Review the Authority Atlas for regional control and check sponsors and recognised settlements before committing forces beyond the continent.\n\nWorld Is One starts farther along. It opens external candidates and war controls for a [world ending](/wiki/chaos-redux/world-endings). You still have to establish readiness and secure the required settlements. Pressing Launch alone cannot complete world unification.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Africa Is One scenario has two openings. The continental choice opens the Charter League and the unification war office. The Authority Atlas shows regional control, and sponsors and recognised settlements matter before forces are committed beyond the continent.\n\nWorld Is One starts farther along. It opens external candidates and war controls for a [world ending](/wiki/chaos-redux/world-endings). Readiness and the required settlements still have to be established. Launching alone cannot complete world unification.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -87,9 +87,9 @@
   {
     "slug": "scenario-fury",
     "title": "The World in Fury",
-    "summary": "Minor powers across the map turn militant, either together or against their neighbours.",
+    "summary": "The World in Fury is a triggerable scenario in which minor powers across the map turn militant, either together or against their neighbours.",
     "category": "Scenarios",
-    "body": "At least one eligible minor outside human control must remain. The pact choice groups the new powers in the Fury Pact. Check the alliance map before assuming an isolated border war will stay local.\n\nThe hostile choice sends the new governments after neighbouring countries immediately. Higher intensity spreads the transformation and strengthens the opening. The pact starts with more advanced developments at higher levels. Compare [Random War](/wiki/chaos-redux/random-war), where individual declarations can form a chain even without a new alliance.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The World in Fury scenario needs at least one eligible minor outside human control. The pact choice groups the new powers in the Fury Pact, so a border war that looks isolated may not stay local.\n\nThe hostile choice sends the new governments after neighbouring countries immediately. Higher intensity spreads the transformation and strengthens the opening. The pact starts with more advanced developments at higher levels. In [Random War](/wiki/chaos-redux/random-war), by comparison, individual declarations can form a chain even without a new alliance.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -112,9 +112,9 @@
   {
     "slug": "scenario-death",
     "title": "Death",
-    "summary": "A remote island and a mainland state fall at the same time.",
+    "summary": "Death is a triggerable scenario in which a remote island and a mainland state fall at the same time.",
     "category": "Scenarios",
-    "body": "An island origin and a mainland target must both be available. The challenge closes once [Death](/wiki/chaos-redux/death) is active or defeated, or a world ending has started. The instant outbreak consumes both states immediately.\n\nIncreasing intensity adds territory and ghost hosts. After the opening, ordinary spread takes over. Check both land access and the sea approaches to the original island. The [world-ending branch](/wiki/chaos-redux/world-endings) has its own control in Event Details.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Death scenario starts an instant outbreak and requires both an island origin and a mainland target. The challenge closes once [Death](/wiki/chaos-redux/death) is active or defeated, or a world ending has started. The instant outbreak consumes both states immediately.\n\nIncreasing intensity adds territory and ghost hosts. After the opening, ordinary spread takes over along land access and the sea approaches to the original island. The [world-ending branch](/wiki/chaos-redux/world-endings) has its own control in Event Details.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "connections": {
       "death": "starts",
@@ -133,9 +133,9 @@
   {
     "slug": "scenario-disasters",
     "title": "Disaster Barrage",
-    "summary": "The scenario covers a single country’s exposure to selected hazards, damage and recovery.",
+    "summary": "Disaster Barrage is a triggerable scenario that covers a single country’s exposure to selected hazards, damage and recovery.",
     "category": "Scenarios",
-    "body": "The selected country needs a valid target for the chosen hazard. A world ending blocks the launch. Finish the previous Maximum barrage and settle its aftermath before trying again.\n\nGeological disasters include earthquakes, landslides and eruptions. Weather covers storms, flood, drought and temperature extremes. Skyfall can leave ash or send a tsunami from an ocean impact. Random follows the selected intensity while the broadest mix removes many restrictions on disaster families.\n\nWatch the warnings as well as the news. Smaller local losses may never make a global headline. The [Natural Disasters cluster](/wiki/chaos-redux/cluster-disasters) can bring related shocks in a normal campaign.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Disaster Barrage scenario strikes a selected country, which needs a valid target for the chosen hazard. A world ending blocks the launch. A previous Maximum barrage has to finish and its aftermath settle before another attempt.\n\nGeological disasters include earthquakes, landslides and eruptions. Weather covers storms, flood, drought and temperature extremes. Skyfall can leave ash or send a tsunami from an ocean impact. Random follows the selected intensity while the broadest mix removes many restrictions on disaster families.\n\nSmaller local losses may never make a global headline, so the warnings carry information that the news does not. The [Natural Disasters cluster](/wiki/chaos-redux/cluster-disasters) can bring related shocks in a normal campaign.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -154,9 +154,9 @@
   {
     "slug": "scenario-independence",
     "title": "Every Banner Rises",
-    "summary": "New countries carve out homelands under competing rules for peace, patronage and war.",
+    "summary": "Every Banner Rises is a triggerable scenario in which new countries carve out homelands under competing rules for peace, patronage and war.",
     "category": "Scenarios",
-    "body": "Each viable movement gets a chance while a remnant survives for the previous holder. Sovereign Scatter leaves new countries outside any preset league. Common Congress gives them an informal network and a reserve that grows stronger with intensity. Patron Worlds seeks a nearby sympathetic major for each new government.\n\nWars of Separation can set a new state against the former host. An illegal declaration can become a regional threat mission. Other choices direct limited conflicts towards former hosts, neighbouring breakaways or nearby independent outsiders. The Great Partition protects a remnant, favouring the controlled capital, while intensifying border claims. Compare [Soviet Collapse](/wiki/chaos-redux/scenario-soviets) for a regional war from the first day.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Every Banner Rises scenario gives each viable movement a chance while a remnant survives for the previous holder. Sovereign Scatter leaves new countries outside any preset league. Common Congress gives them an informal network and a reserve that grows stronger with intensity. Patron Worlds seeks a nearby sympathetic major for each new government.\n\nWars of Separation can set a new state against the former host. An illegal declaration can become a regional threat mission. Other choices direct limited conflicts towards former hosts, neighbouring breakaways or nearby independent outsiders. The Great Partition protects a remnant, favouring the controlled capital, while intensifying border claims. [Soviet Collapse](/wiki/chaos-redux/scenario-soviets) is the comparable scenario for a regional war from the first day.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -173,9 +173,9 @@
   {
     "slug": "scenario-coalition",
     "title": "Coalition Unmasked",
-    "summary": "A group of governments organises against one target. Who sponsors it changes the danger.",
+    "summary": "Coalition Unmasked is a triggerable scenario in which a group of governments organises against one target, with the danger depending on the sponsor.",
     "category": "Scenarios",
-    "body": "A random coalition draws from eligible governments. Regional Ring looks close to home, favouring neighbouring and same-continent minors. Ideological Front unites opponents of the target’s regime. Great Power Sponsor needs a suitable major to organise the effort.\n\nUnlikely Coalition brings together distant or politically opposed partners whose conflicting promises weaken their initial resolve. Check the map before committing every unit to the capital. The regional version puts immediate pressure on borders, while a sponsor can matter from farther away. Compare [The World in Fury](/wiki/chaos-redux/scenario-fury) for a broader alliance crisis.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Coalition Unmasked scenario offers several kinds of coalition. A random coalition draws from eligible governments. Regional Ring looks close to home, favouring neighbouring and same-continent minors. Ideological Front unites opponents of the target’s regime. Great Power Sponsor needs a suitable major to organise the effort.\n\nUnlikely Coalition brings together distant or politically opposed partners whose conflicting promises weaken their initial resolve. The regional version puts immediate pressure on borders, while a sponsor can matter from farther away, so the map decides how much the capital can be defended at the expense of other fronts. [The World in Fury](/wiki/chaos-redux/scenario-fury) is a broader alliance crisis.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -194,9 +194,9 @@
   {
     "slug": "scenario-hunger",
     "title": "The Hunger Lines",
-    "summary": "A wartime provisioning failure can grow into armed groups fighting over territory.",
+    "summary": "The Hunger Lines is a triggerable scenario in which a wartime provisioning failure can grow into armed groups fighting over territory.",
     "category": "Scenarios",
-    "body": "Discipline Collapse starts in supply-starved formations. Watch Field Hunger while the command tries to contain the first incidents. Ritual Cells starts farther along, with compromised officers and Cult Cohesion already visible. Silent Islands shifts the danger to isolated garrisons and exposed convoy lanes.\n\nWarlord States puts armed governments on occupied ground, each with its own local forces. Convergence starts with mature groups and a public warning. Use that time to break the routes between them and defeat likely leaders before they unite. The [ending controls](/wiki/chaos-redux/world-endings) govern the final escalation separately.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Hunger Lines scenario has several starting points. Discipline Collapse starts in supply-starved formations, where Field Hunger rises while the command tries to contain the first incidents. Ritual Cells starts farther along, with compromised officers and Cult Cohesion already visible. Silent Islands shifts the danger to isolated garrisons and exposed convoy lanes.\n\nWarlord States puts armed governments on occupied ground, each with its own local forces. Convergence starts with mature groups and a public warning. That interval allows the routes between them to be broken and likely leaders to be defeated before they unite. The [ending controls](/wiki/chaos-redux/world-endings) govern the final escalation separately.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -213,9 +213,9 @@
   {
     "slug": "scenario-plague",
     "title": "Black Plague Unbound",
-    "summary": "A spreading plague divides the infected lands between a new nation and a royal stronghold.",
+    "summary": "Black Plague Unbound is a triggerable scenario in which a spreading plague divides the infected lands between a new nation and a royal stronghold.",
     "category": "Scenarios",
-    "body": "The first infections appear across several continents. Locate the Rat Nation, then find the separate territory gathering around the Rat King. Treating them as one front can leave routes into the second territory unguarded.\n\nTrack the later stages in [Evolutions](/wiki/chaos-redux/evolutions) as the outbreak develops. A [Diseases cluster](/wiki/chaos-redux/cluster-diseases) can instead combine the plague with another outbreak during an ordinary campaign.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Black Plague Unbound scenario places the first infections across several continents. The Rat Nation holds one territory, and a separate territory gathers around the Rat King. Treating them as one front can leave routes into the second territory unguarded.\n\nThe [Evolutions](/wiki/chaos-redux/evolutions) view tracks the later stages as the outbreak develops. A [Diseases cluster](/wiki/chaos-redux/cluster-diseases) can instead combine the plague with another outbreak during an ordinary campaign.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -238,9 +238,9 @@
   {
     "slug": "scenario-muster",
     "title": "The Unbidden Muster",
-    "summary": "Unexpected formations appear with their own commanders and equipment.",
+    "summary": "The Unbidden Muster is a triggerable scenario in which unexpected formations appear with their own commanders and equipment.",
     "category": "Scenarios",
-    "body": "Conventional Flood fills supply routes with ordinary formations, arsenal consignments and mutinies that start wars at once. Arsenal Lottery distributes uneven specialist equipment. Check whether a new armoured force has the support it needs before treating its arrival as a breakthrough.\n\nGeneral Mutiny gives mixed formations to rival commanders and puts every affected government at risk of revolt or takeover. Choose this when you want a struggle for command at home. [Army of Clones](/wiki/chaos-redux/scenario-clones) instead creates a common enemy across an existing border.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Unbidden Muster scenario adds armies in one of several patterns. Conventional Flood fills supply routes with ordinary formations, arsenal consignments and mutinies that start wars at once. Arsenal Lottery distributes uneven specialist equipment. A new armoured force is only a breakthrough if it has the support it needs.\n\nGeneral Mutiny gives mixed formations to rival commanders and puts every affected government at risk of revolt or takeover, which makes it a struggle for command at home. [Army of Clones](/wiki/chaos-redux/scenario-clones) instead creates a common enemy across an existing border.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -259,9 +259,9 @@
   {
     "slug": "scenario-missiles",
     "title": "Missile Age",
-    "summary": "The crisis can begin with wider access to missiles, an existing war or a breakdown of command.",
+    "summary": "Missile Age is a triggerable scenario whose crisis can begin with wider access to missiles, an existing war or a breakdown of command.",
     "category": "Scenarios",
-    "body": "Global Proliferation expands programmes around the world. Intensity changes technology, reserves, launch capacity and readiness. Saturation War needs an existing war between missile powers and gives the belligerents larger arsenals. Neutral programmes remain ordinary.\n\nCommand Breakdown puts control of launch sites at risk without an opening strike. Special Payload Crisis needs existing stockpiles. The scenario supplies no special warheads. Retaliation Network introduces warnings and national responses, with less immediate pressure at low intensity. Compare [Fallout](/wiki/chaos-redux/scenario-fallout) if you want to begin with the aftermath.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Missile Age scenario offers several openings. Global Proliferation expands programmes around the world. Intensity changes technology, reserves, launch capacity and readiness. Saturation War needs an existing war between missile powers and gives the belligerents larger arsenals. Neutral programmes remain ordinary.\n\nCommand Breakdown puts control of launch sites at risk without an opening strike. Special Payload Crisis needs existing stockpiles. The scenario supplies no special warheads. Retaliation Network introduces warnings and national responses, with less immediate pressure at low intensity. [Fallout](/wiki/chaos-redux/scenario-fallout) is the scenario that begins with the aftermath.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -278,9 +278,9 @@
   {
     "slug": "scenario-global-jihad",
     "title": "Global Jihad",
-    "summary": "A fictional extremist network threatens governments and communities across several regions.",
+    "summary": "Global Jihad is a triggerable scenario in which a fictional extremist network threatens governments and communities across several regions.",
     "category": "Scenarios",
-    "body": "Muslim governments and communities can be targets and opponents. The challenge does not assign their allegiance by religion. Dispersed Networks spreads the crisis across more countries with little territory under direct control. Border Corridors places pressure on neighbouring states and transport links.\n\nCapital Uprisings turns the emergency into a struggle for government control. Territorial Fronts opens conventional wars with relief and coalition objectives. Random Pattern mixes the available openings within the chosen intensity and the limits of the map. Use the [event log](/wiki/chaos-redux/event-log) to follow which countries are actually affected.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "In the Global Jihad scenario, Muslim governments and communities can be targets and opponents. The challenge does not assign their allegiance by religion. Dispersed Networks spreads the crisis across more countries with little territory under direct control. Border Corridors places pressure on neighbouring states and transport links.\n\nCapital Uprisings turns the emergency into a struggle for government control. Territorial Fronts opens conventional wars with relief and coalition objectives. Random Pattern mixes the available openings within the chosen intensity and the limits of the map. The [event log](/wiki/chaos-redux/event-log) shows which countries are actually affected.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -299,9 +299,9 @@
   {
     "slug": "scenario-assassins",
     "title": "Assassin Network",
-    "summary": "A killing in an eligible government triggers a succession crisis and a wider investigation.",
+    "summary": "Assassin Network is a triggerable scenario in which a killing in an eligible government triggers a succession crisis and a wider investigation.",
     "category": "Scenarios",
-    "body": "The opening shock leaves the host trying to establish who can govern and how far the organisation reaches. Intensity determines its initial reach and cohesion. Read the early findings before treating the first murder as the full extent of the crisis.\n\nFollow developments in [the investigation’s event history](/wiki/chaos-redux/event-log). A regular campaign can also bring a murder mystery alongside an [intelligence crisis](/wiki/chaos-redux/cluster-intelligence).\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Assassin Network scenario opens with a shock that leaves the host trying to establish who can govern and how far the organisation reaches. Intensity determines its initial reach and cohesion. The first murder is not the full extent of the crisis, which the early findings begin to show.\n\n[The investigation’s event history](/wiki/chaos-redux/event-log) records the developments. A regular campaign can also bring a murder mystery alongside an [intelligence crisis](/wiki/chaos-redux/cluster-intelligence).\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "related": [
       "scenarios",
@@ -322,9 +322,9 @@
   {
     "slug": "scenario-final-silence",
     "title": "Final Silence",
-    "summary": "The player’s country remains the surviving authority as successive waves strike other states.",
+    "summary": "Final Silence is a triggerable scenario in which the player’s country remains the surviving authority as successive waves strike other states.",
     "category": "Scenarios",
-    "body": "This choice begins a [world ending](/wiki/chaos-redux/world-endings). It closes once an ending has started. The nuclear and thermonuclear versions both spare the launching authority and strike other valid states in waves. The second version leaves stronger fallout and heavier losses.\n\nWatch the Deaths tab in the [Chaos Meter](/wiki/chaos-redux/chaos-meter) as affected lands deteriorate into wasteland. [Fallout](/wiki/chaos-redux/scenario-fallout) takes a different course, with a blackout and a fractured map after the strikes.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The Final Silence scenario begins a [world ending](/wiki/chaos-redux/world-endings) and closes once an ending has started. The nuclear and thermonuclear versions both spare the launching authority and strike other valid states in waves. The second version leaves stronger fallout and heavier losses.\n\nThe Deaths tab in the [Chaos Meter](/wiki/chaos-redux/chaos-meter) follows the losses as affected lands deteriorate into wasteland. [Fallout](/wiki/chaos-redux/scenario-fallout) takes a different course, with a blackout and a fractured map after the strikes.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "connections": {
       "world-endings": "starts",
@@ -345,9 +345,9 @@
   {
     "slug": "scenario-fallout",
     "title": "Fallout",
-    "summary": "A worldwide strike leads to a seven-day interval, a blackout and a new political map.",
+    "summary": "Fallout is a triggerable scenario in which a worldwide strike leads to a seven-day interval, a blackout and a new political map.",
     "category": "Scenarios",
-    "body": "The manual scenario sweeps every valid province. The seven days start after the sweep completes. At blackout, the death count takes in the population loss, surviving countries regress, wars end and territory is divided again.\n\nA country that launches [Final Silence](/wiki/chaos-redux/scenario-final-silence) survives as the issuing authority. This scenario gives no equivalent exemption. To prevent the atmospheric route before it begins, use Disable Fallout under [Miscellaneous](/wiki/chaos-redux/advanced-settings). Once the transition begins, that switch cannot undo it.\n\n[Choose a scenario and intensity](/wiki/chaos-redux/scenarios)",
+    "body": "The manual Fallout scenario sweeps every valid province. The seven days start after the sweep completes. At blackout, the death count takes in the population loss, surviving countries regress, wars end and territory is divided again.\n\nA country that launches [Final Silence](/wiki/chaos-redux/scenario-final-silence) survives as the issuing authority. The Fallout scenario gives no equivalent exemption. Disable Fallout under [Miscellaneous](/wiki/chaos-redux/advanced-settings) prevents the atmospheric route before it begins. Once the transition begins, that switch cannot undo it.\n\n[Scenario and intensity selection](/wiki/chaos-redux/scenarios)",
     "updated": "2026-12-31",
     "connections": {
       "world-endings": "starts",

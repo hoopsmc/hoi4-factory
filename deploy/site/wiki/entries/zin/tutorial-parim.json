@@ -3,17 +3,17 @@
     "slug": "tutorial-parim",
     "title": "One purse, two orders at Parim",
     "category": "Gameplay",
-    "summary": "The Parim exercise in the planned Aenor tutorial covers two musters, a 60-gold budget and recovery after a failed defence.",
+    "summary": "One purse, two orders at Parim is an exercise of the Aenor tutorial in development. It covers two musters, a 60-gold budget and recovery after a failed defence.",
     "related": [
       "tutorial",
       "economy",
       "armies"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/ledger.webp",
     "alt": "Two men sit on either side of a stack of ledgers in a candlelit hall.",
     "caption": "Treasury illustration. Both orders fit the purse separately, but buying grain leaves only 20 gold for a company that costs 60.",
     "status": "In development",
-    "body": "In this [Aenor tutorial](/wiki/zin/tutorial) exercise, the watch needs one company and four rations aboard. Opening an order costs nothing. During Sefan’s guided muster, only **Fill the Granaries** is available. **Take command** unlocks the hiring order. When commanding alone, choose **Cancel** to check the other order before paying.\n\n## One company and two rations\n\n1. Choose **Fill the Granaries** and **Pay 40 gold**. Six grain go into the barn at Parim. The wagons still carry only two rations.\n2. Choose **Load the wagons**. Two grain leave the barn. Check that four remain there and four rations are aboard.\n3. At the next muster, count the guards before repeating the purchase. You have a fresh purse.\n\n## Four rations and no company\n\nHire the frontier company. **Pay 60 gold** uses the full purse and 200 recruits. The four rations already on the wagons are enough for the new guards. Look for **The watch holds** above the result.\n\n## If the watch is empty\n\nBuying grain left you with 20 gold and nobody to defend the pass. Choose **Retry this muster**. The same shortage returns with all 60 gold. Hire the company.\n\n## If the watch goes hungry\n\nA second company used up the purse and left the wagons two rations short. Choose **Retry this muster**, buy grain and load the wagons. If you have already bought grain and still see two rations, check the barn before starting over.\n\nSee [the economy](/wiki/zin/economy) for local stores and [armies](/wiki/zin/armies) for the hosts they supply."
+    "body": "One purse, two orders at Parim is an [Aenor tutorial](/wiki/zin/tutorial) exercise in which the watch needs one company and four rations aboard. Opening an order costs nothing. During Sefan’s guided muster, only **Fill the Granaries** is available. **Take command** unlocks the hiring order. In command without Sefan, choose **Cancel** to check the other order before paying.\n\n## One company and two rations\n\n1. Choose **Fill the Granaries** and **Pay 40 gold**. Six grain go into the barn at Parim. The wagons still carry only two rations.\n2. Choose **Load the wagons**. Two grain leave the barn. Check that four remain there and four rations are aboard.\n3. At the next muster, count the guards before repeating the purchase. The purse is fresh.\n\n## Four rations and no company\n\nHire the frontier company. **Pay 60 gold** uses the full purse and 200 recruits. The four rations already on the wagons are enough for the new guards. Look for **The watch holds** above the result.\n\n## If the watch is empty\n\nBuying grain leaves 20 gold and nobody to defend the pass. Choose **Retry this muster**. The same shortage returns with all 60 gold. Hire the company.\n\n## If the watch goes hungry\n\nA second company uses up the purse and leaves the wagons two rations short. Choose **Retry this muster**, buy grain and load the wagons. If grain has been bought and the count still shows two rations, check the barn before starting over.\n\nSee [the economy](/wiki/zin/economy) for local stores and [armies](/wiki/zin/armies) for the hosts they supply."
   }
 ]

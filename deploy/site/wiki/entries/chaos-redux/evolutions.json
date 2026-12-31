@@ -2,9 +2,9 @@
   {
     "slug": "war-contagion",
     "title": "War Contagion",
-    "summary": "A victim becomes the next aggressor and the final attacker can bring the chain back to its starting point.",
+    "summary": "War Contagion is the evolution path of Random War, in which a victim becomes the next aggressor and the final attacker can bring the chain back to its starting point.",
     "category": "Evolutions",
-    "body": "The first [Random War](/wiki/chaos-redux/random-war) of a campaign can already use the strongest [evolution](/wiki/chaos-redux/evolutions) enabled at the current Chaos tier. No earlier war is required. Below 200 Chaos or with every eligible stage switched off, the incident attempts one declaration. Triangular Incident at 200 tries three declarations between ordinary countries. At 400 Four Fronts adds a fourth and opens a 20% chance for special countries to join the selection.\n\nContagious Ultimatums at 600 attempts five declarations with a 35% special-country chance. The War Week at 800 attempts six with 55%. Open Season at 1,000 attempts seven or eight with 70%. These figures describe selection, so missing legal pairs can shorten the chain.\n\nA government that both attacks and comes under attack receives the defender’s report. Prepare for the 25 political power cost of field defences before raising the tier. A second [Wars cluster](/wiki/chaos-redux/cluster-wars) incident still has to find fresh eligible participants.",
+    "body": "War Contagion is the evolution of the Random War event that turns one declaration into a chain. The first [Random War](/wiki/chaos-redux/random-war) of a campaign can already use the strongest [evolution](/wiki/chaos-redux/evolutions) enabled at the current Chaos tier. No earlier war is required. Below 200 Chaos or with every eligible stage switched off, the incident attempts one declaration. Triangular Incident at 200 tries three declarations between ordinary countries. At 400 Four Fronts adds a fourth and opens a 20% chance for special countries to join the selection.\n\nContagious Ultimatums at 600 attempts five declarations with a 35% special-country chance. The War Week at 800 attempts six with 55%. Open Season at 1,000 attempts seven or eight with 70%. These figures describe selection, so missing legal pairs can shorten the chain.\n\nA government that both attacks and comes under attack receives the defender’s report. Field defences cost the defender 25 political power. A second [Wars cluster](/wiki/chaos-redux/cluster-wars) incident still has to find fresh eligible participants.",
     "updated": "2026-12-31",
     "related": [
       "random-war",
@@ -25,9 +25,9 @@
   {
     "slug": "insurgency-evolutions",
     "title": "From unrest to world revolution",
-    "summary": "Local state control can change the threats facing every country.",
+    "summary": "From unrest to world revolution is the evolution path of the Communist Insurgency, in which local state control can change the threats facing every country.",
     "category": "Evolutions",
-    "body": "The [insurgency](/wiki/chaos-redux/communist-insurgency) checks for global progress during its upkeep. An eligible attempt has a 25% chance of success and a 90-day wait between attempts. Crossing a [Chaos threshold](/wiki/chaos-redux/chaos-meter) alone will not move the story forward.\n\nAt 200 Chaos, a single foothold can bring Unstable Revolutionary Activity and surprise revolts. At 400, a Level 2 state can bring Dark Worker Rituals. Disruption makes local interventions more expensive and raises the danger of a breakaway.\n\nAt 600, a Level 3 state can bring Whispers of the World Revolution. This lets World Revolution compete in the major-event draw. Further warnings can add 200 to its [weight](/wiki/chaos-redux/event-log). Even then the revolution may have to wait behind other crises.",
+    "body": "From unrest to world revolution is the evolution path of the Communist Insurgency. The [insurgency](/wiki/chaos-redux/communist-insurgency) checks for global progress during its upkeep. An eligible attempt has a 25% chance of success and a 90-day wait between attempts. Crossing a [Chaos threshold](/wiki/chaos-redux/chaos-meter) alone will not move the story forward.\n\nAt 200 Chaos, a single foothold can bring Unstable Revolutionary Activity and surprise revolts. At 400, a Level 2 state can bring Dark Worker Rituals. Disruption makes local interventions more expensive and raises the danger of a breakaway.\n\nAt 600, a Level 3 state can bring Whispers of the World Revolution. This lets World Revolution compete in the major-event draw. Further warnings can add 200 to its [weight](/wiki/chaos-redux/event-log). Even then the revolution may have to wait behind other crises.",
     "updated": "2026-12-31",
     "related": [
       "communist-insurgency",
@@ -46,10 +46,10 @@
   {
     "slug": "disaster-evolutions",
     "title": "Wider seasons and abnormal paths",
-    "summary": "The same disaster season can expand from a local repair job to a moving emergency across several coasts.",
+    "summary": "Wider seasons and abnormal paths are the evolutions of the disaster season, which can expand from a local repair job to a moving emergency across several coasts.",
     "category": "Evolutions",
-    "body": "At 200 Chaos, Wider Disaster Seasons lengthens the sequence and adds cyclones, blizzards, drought, dust storms, wet landslides, eruptions and storm surges. The immediate problem is deciding which [warnings](/wiki/chaos-redux/natural-disasters) deserve the available mission slots.\n\nAt 400, Regional Cascades adds tornado outbreaks, ashfall, lahars and tsunamis. Neighbours can receive smaller but persistent losses and recovery work. Check the whole region before concentrating every repair crew in the first state.\n\nAt 600, Abnormal Paths can carry storms across states or waves across coasts. An abnormal event can devastate several regions while ordinary campaign play continues. A Maximum [Disaster Barrage](/wiki/chaos-redux/scenario-disasters) can bypass the usual wait for that launch without earning the regular third milestone.",
-    "updated": "2026-12-30",
+    "body": "Wider seasons and abnormal paths are the evolutions of the Natural Disasters event. At 200 Chaos, Wider Disaster Seasons lengthens the sequence and adds cyclones, blizzards, drought, dust storms, wet landslides, eruptions and storm surges. The immediate problem is deciding which [warnings](/wiki/chaos-redux/natural-disasters) deserve the available mission slots.\n\nAt 400, Regional Cascades adds tornado outbreaks, ashfall, lahars and tsunamis. Neighbours can receive smaller but persistent losses and recovery work. Repair needs can therefore spread well beyond the first state.\n\nAt 600, Abnormal Paths can carry storms across states or waves across coasts. An abnormal event can devastate several regions while ordinary campaign play continues. A Maximum [Disaster Barrage](/wiki/chaos-redux/scenario-disasters) can bypass the usual wait for that launch without earning the regular third milestone.",
+    "updated": "2026-12-31",
     "aliases": [
       "Regional Cascades",
       "Abnormal Paths"

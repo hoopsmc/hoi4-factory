@@ -1,0 +1,1414 @@
+[
+ {
+  "slug": "units",
+  "title": "Units",
+  "category": "Units",
+  "summary": "Units are the companies, engines, ships and flyers of the armies in ZIN.",
+  "body": "Units are the companies, engines, ships and flyers that make up the armies of ZIN. A land unit is a company of about 200 soldiers. Great beings and engines are counted differently. How companies form a host is explained under [armies, formations and counters](/wiki/zin/armies).\n\n## Men\n\n- [Archers](/wiki/zin/unit-archers)\n- [Camel Riders](/wiki/zin/unit-camel-riders)\n- [Cavalry](/wiki/zin/unit-cavalry)\n- [Crossbowmen](/wiki/zin/unit-crossbowmen)\n- [Hand-Gunners](/wiki/zin/unit-hand-gunners)\n- [Heavy Infantry](/wiki/zin/unit-heavy-infantry)\n- [Hill Companies](/wiki/zin/unit-hill-companies)\n- [Horse Archers](/wiki/zin/unit-horse-archers)\n- [Knights](/wiki/zin/unit-knights)\n- [Levy](/wiki/zin/unit-levy)\n- [Line Infantry](/wiki/zin/unit-line-infantry)\n- [Mage Circle](/wiki/zin/unit-mage-circle)\n- [Pikemen](/wiki/zin/unit-pikemen)\n- [Rangers](/wiki/zin/unit-rangers)\n- [Sea Soldiers](/wiki/zin/unit-sea-soldiers)\n- [Temple Wardens](/wiki/zin/unit-temple-wardens)\n- [War Elephants](/wiki/zin/unit-war-elephants)\n\n## Elves\n\n- [Elven Archers](/wiki/zin/unit-elven-archers)\n- [Elven Riders](/wiki/zin/unit-elven-riders)\n- [Elven Wardens](/wiki/zin/unit-elven-wardens)\n- [Forest Rangers](/wiki/zin/unit-forest-rangers)\n- [Spellweavers](/wiki/zin/unit-spellweavers)\n- [Wardsingers](/wiki/zin/unit-wardsingers)\n\n## Sun Elves\n\n- [Sun Bowmen](/wiki/zin/unit-sun-bowmen)\n- [Sun Guard](/wiki/zin/unit-sun-guard)\n\n## Orcs and ogres\n\n- [Goblin Skirmishers](/wiki/zin/unit-goblin-skirmishers)\n- [Goblin Trappers](/wiki/zin/unit-goblin-trappers)\n- [Ogre Brutes](/wiki/zin/unit-ogre-brutes)\n- [Orc Raiders](/wiki/zin/unit-orc-raiders)\n- [Orc Shamans](/wiki/zin/unit-orc-shamans)\n- [Orc Warband](/wiki/zin/unit-orc-warband)\n- [War Shamans](/wiki/zin/unit-war-shamans)\n\n## Great folk\n\n- [Abyss-folk](/wiki/zin/unit-abyss-folk)\n- [Beasts of Zol](/wiki/zin/unit-beasts-of-zol)\n- [Ent Grove](/wiki/zin/unit-ent-grove)\n- [Giant Host](/wiki/zin/unit-giant-host)\n- [Giant Hurlers](/wiki/zin/unit-giant-hurlers)\n- [Troll Brutes](/wiki/zin/unit-troll-brutes)\n- [Yeti Band](/wiki/zin/unit-yeti-band)\n\n## Demons\n\n- [Nether Sorcerers](/wiki/zin/unit-nether-sorcerers)\n- [Nether Warlocks](/wiki/zin/unit-nether-warlocks)\n- [Netherborn](/wiki/zin/unit-netherborn)\n- [Shachihata](/wiki/zin/unit-shachihata)\n\n## The dead\n\n- [Black Ship Crews](/wiki/zin/unit-black-ship-crews)\n- [Grave Host](/wiki/zin/unit-grave-host)\n- [Grave Reapers](/wiki/zin/unit-grave-reapers)\n- [Grave Riders](/wiki/zin/unit-grave-riders)\n- [Grave Sorcerers](/wiki/zin/unit-grave-sorcerers)\n- [Red Necromancers](/wiki/zin/unit-red-necromancers)\n- [The Eshbein](/wiki/zin/unit-eshbein)\n\n## Great beings\n\n- [A Great Spirit](/wiki/zin/unit-a-great-spirit)\n- [The Bearer of Glo](/wiki/zin/unit-bearer-of-glo)\n- [Volgan Himself](/wiki/zin/unit-volgan-himself)\n\n## Siege engines\n\n- [Ballista Battery](/wiki/zin/unit-ballista-battery)\n- [Battering Rams](/wiki/zin/unit-battering-rams)\n- [Bombard Battery](/wiki/zin/unit-bombard-battery)\n- [Catapults](/wiki/zin/unit-catapults)\n- [Siege Towers](/wiki/zin/unit-siege-towers)\n- [Trebuchets](/wiki/zin/unit-trebuchets)\n\n## Companies\n\n- [Armourers](/wiki/zin/unit-armourers)\n- [Ballista Company](/wiki/zin/unit-ballista-company)\n- [Battle Mages](/wiki/zin/unit-battle-mages)\n- [Bombard Company](/wiki/zin/unit-bombard-company)\n- [Catapult Company](/wiki/zin/unit-catapult-company)\n- [Field Healers](/wiki/zin/unit-field-healers)\n- [Headquarters companies](/wiki/zin/unit-headquarters-companies)\n- [Heralds and Beacons](/wiki/zin/unit-heralds-and-beacons)\n- [Mercenary companies](/wiki/zin/unit-mercenary-companies)\n- [Provosts](/wiki/zin/unit-provosts)\n- [Quartermasters](/wiki/zin/unit-quartermasters)\n- [Sappers](/wiki/zin/unit-sappers)\n- [Scorpion Company](/wiki/zin/unit-scorpion-company)\n- [Scouts](/wiki/zin/unit-scouts)\n- [Wardens](/wiki/zin/unit-wardens)\n\n## Ships\n\n- [Corsair](/wiki/zin/unit-corsair)\n- [Great Warship](/wiki/zin/unit-great-warship)\n- [War Galley](/wiki/zin/unit-war-galley)\n- [Warship](/wiki/zin/unit-warship)\n\n## In the air\n\n- [Dragon Flight](/wiki/zin/unit-dragon-flight)\n- [Griffin Riders](/wiki/zin/unit-griffin-riders)",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "related": [
+   "armies",
+   "sieges",
+   "towers"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_infantry-figure.png",
+  "alt": "Reference art of Line Infantry",
+  "caption": "Reference art made for Line Infantry. It is not a screenshot."
+ },
+ {
+  "slug": "unit-levy",
+  "title": "Levy",
+  "category": "Units",
+  "summary": "Levy is a foot unit in ZIN.",
+  "body": "Levy is a foot unit in ZIN. Farmers and townsmen called out with spears and clubs. They come cheap, they come fast, and they break first.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 40 |\n| Hit points | 20 |\n| Manpower | 200 |\n| Training time in days | 45 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 4 |\n| Hard attack | 0.5 |\n| Defence | 16 |\n| Breakthrough | 1.5 |\n| Piercing | 2 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 80 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), [Giants](/wiki/zin/lore-giants) and [Ents](/wiki/zin/lore-ents). Research unlocks it.\n\n## Counter\n\n![Counter icon of Levy](/img/wiki/zin/units/zin_men_levy-counter.png \"The unit icon of Levy from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_levy-figure.png",
+  "alt": "Reference art of Levy",
+  "caption": "Reference art made for Levy. It is not a screenshot."
+ },
+ {
+  "slug": "unit-line-infantry",
+  "title": "Line Infantry",
+  "category": "Units",
+  "summary": "Line Infantry is a foot unit in ZIN.",
+  "body": "Line Infantry is a foot unit in ZIN. Trained spearmen and swordsmen in good iron, the core of every host of men.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 25 |\n| Manpower | 200 |\n| Training time in days | 90 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 22 |\n| Breakthrough | 3 |\n| Piercing | 5 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men) and [Giants](/wiki/zin/lore-giants). Research unlocks it.\n\n## Counter\n\n![Counter icon of Line Infantry](/img/wiki/zin/units/zin_men_infantry-counter.png \"The unit icon of Line Infantry from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_infantry-figure.png",
+  "alt": "Reference art of Line Infantry",
+  "caption": "Reference art made for Line Infantry. It is not a screenshot."
+ },
+ {
+  "slug": "unit-archers",
+  "title": "Archers",
+  "category": "Units",
+  "summary": "Archers are foot units in ZIN.",
+  "body": "Archers are foot units in ZIN. Bowmen who shoot over the shields of the foot. Their volleys wear down a host before it closes.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 50 |\n| Hit points | 18 |\n| Manpower | 160 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 9 |\n| Hard attack | 0.5 |\n| Defence | 14 |\n| Breakthrough | 2 |\n| Piercing | 4 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Bows and Crossbows | 100 |\n| Arms | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), [Giants](/wiki/zin/lore-giants) and [Ents](/wiki/zin/lore-ents). Research unlocks it.\n\n## Counter\n\n![Counter icon of Archers](/img/wiki/zin/units/zin_men_archers-counter.png \"The unit icon of Archers from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_archers-figure.png",
+  "alt": "Reference art of Archers",
+  "caption": "Reference art made for Archers. It is not a screenshot."
+ },
+ {
+  "slug": "unit-crossbowmen",
+  "title": "Crossbowmen",
+  "category": "Units",
+  "summary": "Crossbowmen are foot units in ZIN.",
+  "body": "Crossbowmen are foot units in ZIN. Foot with heavy crossbows, spanned by hook and belt behind tall shields. A bolt goes through mail, hide and troll-plate. They shoot slowly, and plain bowmen outshoot them.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 44 |\n| Hit points | 16 |\n| Manpower | 160 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 7 |\n| Hard attack | 29 |\n| Defence | 14 |\n| Breakthrough | 1.5 |\n| Piercing | 23 |\n| Speed in km/h | 3.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Bows and Crossbows | 140 |\n| Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), [Giants](/wiki/zin/lore-giants) and [Ents](/wiki/zin/lore-ents). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_crossbowmen-counter.png",
+  "alt": "Counter icon of Crossbowmen",
+  "caption": "The unit icon of Crossbowmen from the game files, enlarged."
+ },
+ {
+  "slug": "unit-pikemen",
+  "title": "Pikemen",
+  "category": "Units",
+  "summary": "Pikemen are foot units in ZIN.",
+  "body": "Pikemen are foot units in ZIN. Foot who fight in a square behind pikes three men long. No horse will run onto the points, and a knight who tries is pulled from his saddle. A troll breaks the pikes like reeds.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 64 |\n| Hit points | 26 |\n| Manpower | 200 |\n| Training time in days | 110 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 10.9 |\n| Defence | 30 |\n| Breakthrough | 2 |\n| Piercing | 9.8 |\n| Speed in km/h | 3.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack -20%, defence -20% |\n| Towns | attack -20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 130 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_pikemen-counter.png",
+  "alt": "Counter icon of Pikemen",
+  "caption": "The unit icon of Pikemen from the game files, enlarged."
+ },
+ {
+  "slug": "unit-hand-gunners",
+  "title": "Hand-Gunners",
+  "category": "Units",
+  "summary": "Hand-Gunners are foot units in ZIN.",
+  "body": "Hand-Gunners are foot units in ZIN. Foot with hand-guns and black powder, who fire in ranks behind a hedge of pikes. Slow to reload, they pierce mail and plate.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 45 |\n| Hit points | 18 |\n| Manpower | 160 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 10 |\n| Hard attack | 1.5 |\n| Defence | 13 |\n| Breakthrough | 2.5 |\n| Piercing | 9 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Hand-Guns | 100 |\n| Arms | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Hand-Gunners](/img/wiki/zin/units/zin_men_handgunners-counter.png \"The unit icon of Hand-Gunners from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_handgunners-figure.png",
+  "alt": "Reference art of Hand-Gunners",
+  "caption": "Reference art made for Hand-Gunners. It is not a screenshot."
+ },
+ {
+  "slug": "unit-heavy-infantry",
+  "title": "Heavy Infantry",
+  "category": "Units",
+  "summary": "Heavy Infantry is a foot unit in ZIN.",
+  "body": "Heavy Infantry is a foot unit in ZIN. Foot in mail and plate who hold the line where others give way. Slow, costly and hard to kill.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 55 |\n| Hit points | 28 |\n| Manpower | 200 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 7 |\n| Hard attack | 2 |\n| Defence | 28 |\n| Breakthrough | 6 |\n| Armour | 8 |\n| Piercing | 8 |\n| Hardness | 15% |\n| Speed in km/h | 3.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 100 |\n| Mail and Plate | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Heavy Infantry](/img/wiki/zin/units/zin_men_heavy_infantry-counter.png \"The unit icon of Heavy Infantry from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_heavy_infantry-figure.png",
+  "alt": "Reference art of Heavy Infantry",
+  "caption": "Reference art made for Heavy Infantry. It is not a screenshot."
+ },
+ {
+  "slug": "unit-hill-companies",
+  "title": "Hill Companies",
+  "category": "Units",
+  "summary": "Hill Companies are foot units in ZIN.",
+  "body": "Hill Companies are foot units in ZIN. Mountain-bred spearmen who fight best on slopes and passes, and who know every goat track.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 70 |\n| Hit points | 25 |\n| Manpower | 200 |\n| Training time in days | 150 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 24 |\n| Breakthrough | 4 |\n| Piercing | 5 |\n| Speed in km/h | 4 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Hills | attack +25%, defence +25% |\n| Mountains | attack +25%, defence +25% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Hill Companies](/img/wiki/zin/units/zin_men_hill_companies-counter.png \"The unit icon of Hill Companies from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_hill_companies-figure.png",
+  "alt": "Reference art of Hill Companies",
+  "caption": "Reference art made for Hill Companies. It is not a screenshot."
+ },
+ {
+  "slug": "unit-sea-soldiers",
+  "title": "Sea Soldiers",
+  "category": "Units",
+  "summary": "Sea Soldiers are foot units in ZIN.",
+  "body": "Sea Soldiers are foot units in ZIN. Shipborne spears and boarding axes. They land from cogs and galleys and take a beach before the defenders form.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 70 |\n| Hit points | 25 |\n| Manpower | 200 |\n| Training time in days | 150 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 22 |\n| Breakthrough | 4 |\n| Piercing | 5 |\n| Speed in km/h | 4 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Landing from sea | attack +40% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Sea Soldiers](/img/wiki/zin/units/zin_men_sea_soldiers-counter.png \"The unit icon of Sea Soldiers from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_sea_soldiers-figure.png",
+  "alt": "Reference art of Sea Soldiers",
+  "caption": "Reference art made for Sea Soldiers. It is not a screenshot."
+ },
+ {
+  "slug": "unit-rangers",
+  "title": "Rangers",
+  "category": "Units",
+  "summary": "Rangers are foot units in ZIN.",
+  "body": "Rangers are foot units in ZIN. Bowmen of the woods and hills who shoot from cover and vanish. Selen's rangers are the model.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 70 |\n| Hit points | 22 |\n| Manpower | 160 |\n| Training time in days | 150 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 7 |\n| Hard attack | 1 |\n| Defence | 18 |\n| Breakthrough | 5 |\n| Piercing | 6 |\n| Speed in km/h | 5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack +20% |\n| Hills | attack +20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Bows and Crossbows | 60 |\n| Arms | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men) and [Ents](/wiki/zin/lore-ents). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_rangers-counter.png",
+  "alt": "Counter icon of Rangers",
+  "caption": "The unit icon of Rangers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-cavalry",
+  "title": "Cavalry",
+  "category": "Units",
+  "summary": "Cavalry is a mounted unit in ZIN.",
+  "body": "Cavalry is a mounted unit in ZIN. Riders with lance and sword on strong horses. They strike the flank and run down the broken.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 22 |\n| Manpower | 160 |\n| Training time in days | 120 |\n| Supply use | 0.08 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 14 |\n| Breakthrough | 5 |\n| Piercing | 5 |\n| Hardness | 25% |\n| Speed in km/h | 9 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 100 |\n| Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_cavalry-counter.png",
+  "alt": "Counter icon of Cavalry",
+  "caption": "The unit icon of Cavalry from the game files, enlarged."
+ },
+ {
+  "slug": "unit-horse-archers",
+  "title": "Horse Archers",
+  "category": "Units",
+  "summary": "Horse Archers are mounted units in ZIN.",
+  "body": "Horse Archers are mounted units in ZIN. Riders who shoot at the gallop, as on the steppe. They wheel, loose and wheel again.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 50 |\n| Hit points | 18 |\n| Manpower | 140 |\n| Training time in days | 150 |\n| Supply use | 0.08 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 9 |\n| Hard attack | 0.5 |\n| Defence | 10 |\n| Breakthrough | 6 |\n| Piercing | 4 |\n| Hardness | 20% |\n| Speed in km/h | 9 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 80 |\n| Bows and Crossbows | 80 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Horse Archers](/img/wiki/zin/units/zin_men_horse_archers-counter.png \"The unit icon of Horse Archers from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_horse_archers-figure.png",
+  "alt": "Reference art of Horse Archers",
+  "caption": "Reference art made for Horse Archers. It is not a screenshot."
+ },
+ {
+  "slug": "unit-knights",
+  "title": "Knights",
+  "category": "Units",
+  "summary": "Knights are heavy units in ZIN.",
+  "body": "Knights are heavy units in ZIN. Mailed riders on war horses. Their charge breaks lines, but they founder in woods, marsh and streets, and on a hedge of pikes.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 50 |\n| Hit points | 22 |\n| Manpower | 100 |\n| Training time in days | 180 |\n| Supply use | 0.1 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 9 |\n| Hard attack | 4 |\n| Defence | 10 |\n| Breakthrough | 18 |\n| Armour | 12 |\n| Piercing | 10 |\n| Hardness | 35% |\n| Speed in km/h | 8 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack -30% |\n| Marsh | attack -30% |\n| Mountains | attack -30% |\n| Towns | attack -30% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 60 |\n| Mail and Plate | 60 |\n| Arms | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Knights](/img/wiki/zin/units/zin_men_knights-counter.png \"The unit icon of Knights from the game files, enlarged.\")\n\n## On the map\n\n![Knight figures on the campaign map near Borepar](/img/wiki/zin/units/knights-map.png \"Screenshot from a test build, enlarged: the knight figure on the map near Borepar.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_knights-figure.png",
+  "alt": "Reference art of Knights",
+  "caption": "Reference art made for Knights. It is not a screenshot."
+ },
+ {
+  "slug": "unit-camel-riders",
+  "title": "Camel Riders",
+  "category": "Units",
+  "summary": "Camel Riders are mounted units in ZIN.",
+  "body": "Camel Riders are mounted units in ZIN. Desert warriors on camels, at home on sand and salt flats, ill at ease in forest and marsh.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 22 |\n| Manpower | 160 |\n| Training time in days | 120 |\n| Supply use | 0.08 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 14 |\n| Breakthrough | 5 |\n| Piercing | 5 |\n| Hardness | 25% |\n| Speed in km/h | 8 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Desert | attack +20% |\n| Forest | attack -20% |\n| Marsh | attack -20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 100 |\n| Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of Camel Riders](/img/wiki/zin/units/zin_men_camel_riders-counter.png \"The unit icon of Camel Riders from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_camel_riders-figure.png",
+  "alt": "Reference art of Camel Riders",
+  "caption": "Reference art made for Camel Riders. It is not a screenshot."
+ },
+ {
+  "slug": "unit-war-elephants",
+  "title": "War Elephants",
+  "category": "Units",
+  "summary": "War Elephants are heavy units in ZIN.",
+  "body": "War Elephants are heavy units in ZIN. Elephants of the desert realms with their riders and tower-archers. Their charge breaks any line on open sand, but they panic in forest, marsh and streets.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 40 |\n| Hit points | 30 |\n| Manpower | 80 |\n| Training time in days | 200 |\n| Supply use | 0.12 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 11 |\n| Hard attack | 5 |\n| Defence | 8 |\n| Breakthrough | 22 |\n| Armour | 14 |\n| Piercing | 8 |\n| Hardness | 40% |\n| Speed in km/h | 6 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Desert | attack +15% |\n| Plains | attack +10% |\n| Forest | attack -30% |\n| Marsh | attack -30% |\n| Mountains | attack -30% |\n| Towns | attack -20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Elephants | 24 |\n| Arms | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). Research unlocks it.\n\n## Counter\n\n![Counter icon of War Elephants](/img/wiki/zin/units/zin_men_war_elephants-counter.png \"The unit icon of War Elephants from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_war_elephants-figure.png",
+  "alt": "Reference art of War Elephants",
+  "caption": "Reference art made for War Elephants. It is not a screenshot."
+ },
+ {
+  "slug": "unit-temple-wardens",
+  "title": "Temple Wardens",
+  "category": "Units",
+  "summary": "Temple Wardens are foot units in ZIN.",
+  "body": "Temple Wardens are foot units in ZIN. The sworn guard of a temple, in plain grey with iron caps. They keep its roads and its pilgrim houses. Those of the Zilin valleys and of the old temples of the Twelve are the best known.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 25 |\n| Manpower | 120 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 24 |\n| Breakthrough | 3 |\n| Armour | 2 |\n| Piercing | 6 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 80 |\n| Mail and Plate | 20 |\n\n## Who can field it\n\nThis unit is fielded by [Worshipdom](/wiki/zin/realm-worshipdom), [Dolsul](/wiki/zin/realm-dolsul), [Sevaron](/wiki/zin/realm-sevaron), [Dolard](/wiki/zin/realm-dolard), [Lorsulim](/wiki/zin/realm-lorsulim), [Isasul](/wiki/zin/realm-isasul), [Nolkesir](/wiki/zin/realm-nolkesir) and [Saeldar](/wiki/zin/realm-saeldar). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_temple_wardens-counter.png",
+  "alt": "Counter icon of Temple Wardens",
+  "caption": "The unit icon of Temple Wardens from the game files, enlarged."
+ },
+ {
+  "slug": "unit-mage-circle",
+  "title": "Mage Circle",
+  "category": "Units",
+  "summary": "Mage Circle is a foot unit in ZIN.",
+  "body": "Mage Circle is a foot unit in ZIN. Wizards and their pupils who stand in the line. Mail is no shelter from their fire and it bites what a sword cannot. Let a blade reach them and they fall quickly.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 40 |\n| Hit points | 12 |\n| Manpower | 100 |\n| Training time in days | 240 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 18 |\n| Hard attack | 11 |\n| Defence | 9 |\n| Breakthrough | 2 |\n| Piercing | 30 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 200 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men) and [Giants](/wiki/zin/lore-giants). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Men",
+  "related": [
+   "units",
+   "armies",
+   "lore-men"
+  ],
+  "image": "/img/wiki/zin/units/zin_men_mages-counter.png",
+  "alt": "Counter icon of Mage Circle",
+  "caption": "The unit icon of Mage Circle from the game files, enlarged."
+ },
+ {
+  "slug": "unit-elven-wardens",
+  "title": "Elven Wardens",
+  "category": "Units",
+  "summary": "Elven Wardens are foot units in ZIN.",
+  "body": "Elven Wardens are foot units in ZIN. Swordsmen of the old forests, long trained and slow to tire. Under the trees they are very hard to dislodge.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 75 |\n| Hit points | 25 |\n| Manpower | 140 |\n| Training time in days | 160 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 8 |\n| Hard attack | 2 |\n| Defence | 28 |\n| Breakthrough | 5 |\n| Armour | 2 |\n| Piercing | 10 |\n| Speed in km/h | 5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack +20%, defence +20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Elven Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: Elves. Research unlocks it.\n\n## Counter\n\n![Counter icon of Elven Wardens](/img/wiki/zin/units/zin_elves_warden-counter.png \"The unit icon of Elven Wardens from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-forest-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_elves_warden-figure.png",
+  "alt": "Reference art of Elven Wardens",
+  "caption": "Reference art made for Elven Wardens. It is not a screenshot."
+ },
+ {
+  "slug": "unit-elven-archers",
+  "title": "Elven Archers",
+  "category": "Units",
+  "summary": "Elven Archers are foot units in ZIN.",
+  "body": "Elven Archers are foot units in ZIN. Longbowmen whose arrows fly farther and truer than any mortal bow. They shoot until dusk and rarely miss.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 18 |\n| Manpower | 120 |\n| Training time in days | 160 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 11 |\n| Hard attack | 1 |\n| Defence | 16 |\n| Breakthrough | 3 |\n| Piercing | 6 |\n| Speed in km/h | 5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Elven Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: Elves. Research unlocks it.\n\n## Counter\n\n![Counter icon of Elven Archers](/img/wiki/zin/units/zin_elves_archers-counter.png \"The unit icon of Elven Archers from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-forest-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_elves_archers-figure.png",
+  "alt": "Reference art of Elven Archers",
+  "caption": "Reference art made for Elven Archers. It is not a screenshot."
+ },
+ {
+  "slug": "unit-elven-riders",
+  "title": "Elven Riders",
+  "category": "Units",
+  "summary": "Elven Riders are mounted units in ZIN.",
+  "body": "Elven Riders are mounted units in ZIN. Light riders on tall steeds who move through the forest without a sound.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 62 |\n| Hit points | 22 |\n| Manpower | 120 |\n| Training time in days | 180 |\n| Supply use | 0.08 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 8 |\n| Hard attack | 2 |\n| Defence | 16 |\n| Breakthrough | 7 |\n| Piercing | 6 |\n| Hardness | 23% |\n| Speed in km/h | 10 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 80 |\n| Elven Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: Elves. Research unlocks it.\n\n## Counter\n\n![Counter icon of Elven Riders](/img/wiki/zin/units/zin_elves_riders-counter.png \"The unit icon of Elven Riders from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-forest-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_elves_riders-figure.png",
+  "alt": "Reference art of Elven Riders",
+  "caption": "Reference art made for Elven Riders. It is not a screenshot."
+ },
+ {
+  "slug": "unit-forest-rangers",
+  "title": "Forest Rangers",
+  "category": "Units",
+  "summary": "Forest Rangers are foot units in ZIN.",
+  "body": "Forest Rangers are foot units in ZIN. Elven scouts and snipers who live among the trees for years at a time.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 75 |\n| Hit points | 22 |\n| Manpower | 120 |\n| Training time in days | 180 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 9 |\n| Hard attack | 1 |\n| Defence | 20 |\n| Breakthrough | 5 |\n| Piercing | 8 |\n| Speed in km/h | 5.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack +20%, defence +20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Elven Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: Elves. Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-forest-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_elves_rangers-counter.png",
+  "alt": "Counter icon of Forest Rangers",
+  "caption": "The unit icon of Forest Rangers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-spellweavers",
+  "title": "Spellweavers",
+  "category": "Units",
+  "summary": "Spellweavers are foot units in ZIN.",
+  "body": "Spellweavers are foot units in ZIN. Elven loremasters who fight with woven spells. Armour and thick hides do not turn them aside, but they wear no iron and cannot stand a charge.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 46 |\n| Hit points | 13 |\n| Manpower | 90 |\n| Training time in days | 260 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 19 |\n| Hard attack | 16 |\n| Defence | 10 |\n| Breakthrough | 1 |\n| Piercing | 34 |\n| Speed in km/h | 5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Elven Arms | 130 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: Elves and [Sun Elves](/wiki/zin/lore-sunhot-elves). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-forest-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_elves_spellweavers-counter.png",
+  "alt": "Counter icon of Spellweavers",
+  "caption": "The unit icon of Spellweavers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-sun-guard",
+  "title": "Sun Guard",
+  "category": "Units",
+  "summary": "Sun Guard is a foot unit in ZIN.",
+  "body": "Sun Guard is a foot unit in ZIN. Sunhot guardsmen over three metres tall, armoured in gilt bronze. Few in number and enormous in weight.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 70 |\n| Hit points | 40 |\n| Manpower | 160 |\n| Training time in days | 180 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 9 |\n| Hard attack | 3 |\n| Defence | 30 |\n| Breakthrough | 8 |\n| Armour | 10 |\n| Piercing | 12 |\n| Speed in km/h | 4.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Elven Arms | 120 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Sun Elves](/wiki/zin/lore-sunhot-elves). Research unlocks it.\n\n## Counter\n\n![Counter icon of Sun Guard](/img/wiki/zin/units/zin_sun_elves_guard-counter.png \"The unit icon of Sun Guard from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Sun Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-sunhot-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_sun_elves_guard-figure.png",
+  "alt": "Reference art of Sun Guard",
+  "caption": "Reference art made for Sun Guard. It is not a screenshot."
+ },
+ {
+  "slug": "unit-sun-bowmen",
+  "title": "Sun Bowmen",
+  "category": "Units",
+  "summary": "Sun Bowmen is a foot unit in ZIN.",
+  "body": "Sun Bowmen is a foot unit in ZIN. Sunhot archers whose great bows throw arrows like spears.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 65 |\n| Hit points | 30 |\n| Manpower | 140 |\n| Training time in days | 180 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 12 |\n| Hard attack | 1 |\n| Defence | 18 |\n| Breakthrough | 4 |\n| Armour | 2 |\n| Piercing | 6 |\n| Speed in km/h | 4.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Elven Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Sun Elves](/wiki/zin/lore-sunhot-elves). Research unlocks it.\n\n## Counter\n\n![Counter icon of Sun Bowmen](/img/wiki/zin/units/zin_sun_elves_bowmen-counter.png \"The unit icon of Sun Bowmen from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Sun Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-sunhot-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_sun_elves_bowmen-figure.png",
+  "alt": "Reference art of Sun Bowmen",
+  "caption": "Reference art made for Sun Bowmen. It is not a screenshot."
+ },
+ {
+  "slug": "unit-orc-warband",
+  "title": "Orc Warband",
+  "category": "Units",
+  "summary": "Orc Warband is a foot unit in ZIN.",
+  "body": "Orc Warband is a foot unit in ZIN. A warband under one chief, fierce in the first rush and fiercer at night. They need little training and less pay.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 45 |\n| Hit points | 25 |\n| Manpower | 200 |\n| Training time in days | 60 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 8 |\n| Hard attack | 1.5 |\n| Defence | 16 |\n| Breakthrough | 5 |\n| Armour | 2 |\n| Piercing | 5 |\n| Speed in km/h | 4.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun), [Khorvrath](/wiki/zin/realm-khorvrath), [Dolon](/wiki/zin/realm-dolon), [Nezer](/wiki/zin/realm-nezer) and [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.\n\n## Counter\n\n![Counter icon of Orc Warband](/img/wiki/zin/units/zin_orcs_warrior-counter.png \"The unit icon of Orc Warband from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_orcs_warrior-figure.png",
+  "alt": "Reference art of Orc Warband",
+  "caption": "Reference art made for Orc Warband. It is not a screenshot."
+ },
+ {
+  "slug": "unit-goblin-skirmishers",
+  "title": "Goblin Skirmishers",
+  "category": "Units",
+  "summary": "Goblin Skirmishers are foot units in ZIN.",
+  "body": "Goblin Skirmishers are foot units in ZIN. Swarms of small, quick slingers and trappers. They harass, steal and run.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 1 |\n| Organisation | 35 |\n| Hit points | 15 |\n| Manpower | 120 |\n| Training time in days | 30 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 5 |\n| Hard attack | 0.5 |\n| Defence | 12 |\n| Breakthrough | 3 |\n| Piercing | 2 |\n| Speed in km/h | 5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Bows and Crossbows | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins) and [Trolls](/wiki/zin/lore-trolls-ogres). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun), [Khorvrath](/wiki/zin/realm-khorvrath), [Dolon](/wiki/zin/realm-dolon), [Nezer](/wiki/zin/realm-nezer), [Oxur](/wiki/zin/realm-oxur) and [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_orcs_goblins-counter.png",
+  "alt": "Counter icon of Goblin Skirmishers",
+  "caption": "The unit icon of Goblin Skirmishers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-war-shamans",
+  "title": "War Shamans",
+  "category": "Units",
+  "summary": "War Shamans are foot units in ZIN.",
+  "body": "War Shamans are foot units in ZIN. The oldest shamans of the war bands, who call hail and grass fire on a whole host. A spear in the belly ends the song.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 38 |\n| Hit points | 14 |\n| Manpower | 120 |\n| Training time in days | 200 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 17 |\n| Hard attack | 11 |\n| Defence | 9 |\n| Breakthrough | 1 |\n| Piercing | 26 |\n| Speed in km/h | 4.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 200 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins) and [Trolls](/wiki/zin/lore-trolls-ogres). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun), [Khorvrath](/wiki/zin/realm-khorvrath), [Dolon](/wiki/zin/realm-dolon), [Nezer](/wiki/zin/realm-nezer) and [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_orcs_hexers-counter.png",
+  "alt": "Counter icon of War Shamans",
+  "caption": "The unit icon of War Shamans from the game files, enlarged."
+ },
+ {
+  "slug": "unit-goblin-trappers",
+  "title": "Goblin Trappers",
+  "category": "Units",
+  "summary": "Goblin Trappers are foot units in ZIN.",
+  "body": "Goblin Trappers are foot units in ZIN. Goblins who dig pits, throw weighted nets and drag big things down with hooked poles. Alone they are nothing. Beside a warband they bring down trolls, giants and knights.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 40 |\n| Hit points | 18 |\n| Manpower | 160 |\n| Training time in days | 60 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 5 |\n| Hard attack | 24 |\n| Defence | 10 |\n| Breakthrough | 2 |\n| Piercing | 23 |\n| Speed in km/h | 4.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack +15%, defence +15% |\n| Marsh | attack +15%, defence +15% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 30 |\n| Bows and Crossbows | 50 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins) and [Trolls](/wiki/zin/lore-trolls-ogres). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun), [Khorvrath](/wiki/zin/realm-khorvrath), [Dolon](/wiki/zin/realm-dolon), [Nezer](/wiki/zin/realm-nezer) and [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_orcs_trappers-counter.png",
+  "alt": "Counter icon of Goblin Trappers",
+  "caption": "The unit icon of Goblin Trappers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-orc-raiders",
+  "title": "Orc Raiders",
+  "category": "Units",
+  "summary": "Orc Raiders are mounted units in ZIN.",
+  "body": "Orc Raiders are mounted units in ZIN. Orc riders on shaggy mounts that no one else will ride. They burn farms and are gone by morning.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 42 |\n| Hit points | 20 |\n| Manpower | 160 |\n| Training time in days | 90 |\n| Supply use | 0.08 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 8 |\n| Hard attack | 1 |\n| Defence | 10 |\n| Breakthrough | 6 |\n| Piercing | 4 |\n| Hardness | 25% |\n| Speed in km/h | 9 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 100 |\n| Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins). This unit can also be fielded by [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_orcs_raiders-counter.png",
+  "alt": "Counter icon of Orc Raiders",
+  "caption": "The unit icon of Orc Raiders from the game files, enlarged."
+ },
+ {
+  "slug": "unit-ogre-brutes",
+  "title": "Ogre Brutes",
+  "category": "Units",
+  "summary": "Ogre Brutes are heavy units in ZIN.",
+  "body": "Ogre Brutes are heavy units in ZIN. Hulking ogres with clubs of iron-bound oak. Spears barely mark them. Crossbow bolts do.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 40 |\n| Hit points | 50 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 12 |\n| Hard attack | 6 |\n| Defence | 14 |\n| Breakthrough | 14 |\n| Armour | 15 |\n| Piercing | 10 |\n| Hardness | 50% |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Ogre Gear | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun) and [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.\n\n## Counter\n\n![Counter icon of Ogre Brutes](/img/wiki/zin/units/zin_ogres_brutes-counter.png \"The unit icon of Ogre Brutes from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_ogres_brutes-figure.png",
+  "alt": "Reference art of Ogre Brutes",
+  "caption": "Reference art made for Ogre Brutes. It is not a screenshot."
+ },
+ {
+  "slug": "unit-abyss-folk",
+  "title": "Abyss-folk",
+  "category": "Units",
+  "summary": "Abyss-folk are heavy units in ZIN.",
+  "body": "Abyss-folk are heavy units in ZIN. The rhinoceros-headed people of Roka. They keep apart on the ledges of the Abyss until the horn is blown at his hall, and they fight with horn, fist and heel. A few have come when Volgan called.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 40 |\n| Hit points | 50 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 12 |\n| Hard attack | 6 |\n| Defence | 14 |\n| Breakthrough | 14 |\n| Armour | 15 |\n| Piercing | 10 |\n| Hardness | 50% |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Ogre Gear | 40 |\n\n## Who can field it\n\nThis unit is fielded by [Roka's Domain](/wiki/zin/realm-roka-s-domain). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_abyss_folk-counter.png",
+  "alt": "Counter icon of Abyss-folk",
+  "caption": "The unit icon of Abyss-folk from the game files, enlarged."
+ },
+ {
+  "slug": "unit-troll-brutes",
+  "title": "Troll Brutes",
+  "category": "Units",
+  "summary": "Troll Brutes are heavy units in ZIN.",
+  "body": "Troll Brutes are heavy units in ZIN. Trolls with clubs and hide plates. They shrug off arrows and tear a shield wall apart. Only ballistae, heavy crossbows and the hooks of the goblins bring them down.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 40 |\n| Hit points | 60 |\n| Manpower | 50 |\n| Training time in days | 150 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 14 |\n| Hard attack | 8 |\n| Defence | 16 |\n| Breakthrough | 16 |\n| Armour | 22 |\n| Piercing | 14 |\n| Hardness | 60% |\n| Speed in km/h | 3.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Troll Gear | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Trolls](/wiki/zin/lore-trolls-ogres). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.\n\n## Counter\n\n![Counter icon of Troll Brutes](/img/wiki/zin/units/zin_trolls_brute-counter.png \"The unit icon of Troll Brutes from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_trolls_brute-figure.png",
+  "alt": "Reference art of Troll Brutes",
+  "caption": "Reference art made for Troll Brutes. It is not a screenshot."
+ },
+ {
+  "slug": "unit-giant-host",
+  "title": "Giant Host",
+  "category": "Units",
+  "summary": "Giant Host is a heavy unit in ZIN.",
+  "body": "Giant Host is a heavy unit in ZIN. Giants of the hills and the ice, each worth a company of men. A few of them can hold a pass. Whoever comes without ballistae should turn back.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 4 |\n| Organisation | 50 |\n| Hit points | 70 |\n| Manpower | 40 |\n| Training time in days | 180 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 14 |\n| Hard attack | 10 |\n| Defence | 24 |\n| Breakthrough | 14 |\n| Armour | 20 |\n| Piercing | 18 |\n| Hardness | 70% |\n| Speed in km/h | 4 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +30% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Giant Gear | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Giants](/wiki/zin/lore-giants). Research unlocks it.\n\n## Counter\n\n![Counter icon of Giant Host](/img/wiki/zin/units/zin_giants_host-counter.png \"The unit icon of Giant Host from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_giants_host-figure.png",
+  "alt": "Reference art of Giant Host",
+  "caption": "Reference art made for Giant Host. It is not a screenshot."
+ },
+ {
+  "slug": "unit-giant-hurlers",
+  "title": "Giant Hurlers",
+  "category": "Units",
+  "summary": "Giant Hurlers are siege units in ZIN.",
+  "body": "Giant Hurlers are siege units in ZIN. Giants who throw boulders and felled trees. They need no engine and no crew.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 30 |\n| Hit points | 30 |\n| Manpower | 30 |\n| Training time in days | 180 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 30 |\n| Hard attack | 5 |\n| Defence | 6 |\n| Breakthrough | 2 |\n| Armour | 10 |\n| Piercing | 12 |\n| Hardness | 40% |\n| Speed in km/h | 4 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +50% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Giant Gear | 30 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Giants](/wiki/zin/lore-giants). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_giants_hurlers-counter.png",
+  "alt": "Counter icon of Giant Hurlers",
+  "caption": "The unit icon of Giant Hurlers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-ent-grove",
+  "title": "Ent Grove",
+  "category": "Units",
+  "summary": "Ent Grove is a heavy unit in ZIN.",
+  "body": "Ent Grove is a heavy unit in ZIN. Ancient tree-folk, slow to rouse and very hard to break. In their forests they are nearly unbeatable.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 4 |\n| Organisation | 60 |\n| Hit points | 90 |\n| Manpower | 30 |\n| Training time in days | 240 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 10 |\n| Hard attack | 12 |\n| Defence | 40 |\n| Breakthrough | 8 |\n| Armour | 30 |\n| Piercing | 20 |\n| Hardness | 80% |\n| Speed in km/h | 2.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack +20%, defence +40% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Grove Wardings | 40 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Ents](/wiki/zin/lore-ents). Research unlocks it.\n\n## Counter\n\n![Counter icon of Ent Grove](/img/wiki/zin/units/zin_ents_grove-counter.png \"The unit icon of Ent Grove from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_ents_grove-figure.png",
+  "alt": "Reference art of Ent Grove",
+  "caption": "Reference art made for Ent Grove. It is not a screenshot."
+ },
+ {
+  "slug": "unit-yeti-band",
+  "title": "Yeti Band",
+  "category": "Units",
+  "summary": "Yeti Band is a foot unit in ZIN.",
+  "body": "Yeti Band is a foot unit in ZIN. Furred hunters of the frozen north, at home in snow and cold that would kill other folk.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 55 |\n| Hit points | 40 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 10 |\n| Hard attack | 3 |\n| Defence | 20 |\n| Breakthrough | 10 |\n| Armour | 6 |\n| Piercing | 6 |\n| Hardness | 30% |\n| Speed in km/h | 5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Hills | attack +25% |\n| Mountains | attack +25% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Yeti Gear | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Yeti](/wiki/zin/lore-yeti). Research unlocks it.\n\n## Counter\n\n![Counter icon of Yeti Band](/img/wiki/zin/units/zin_yeti_band-counter.png \"The unit icon of Yeti Band from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_yeti_band-figure.png",
+  "alt": "Reference art of Yeti Band",
+  "caption": "Reference art made for Yeti Band. It is not a screenshot."
+ },
+ {
+  "slug": "unit-netherborn",
+  "title": "Netherborn",
+  "category": "Units",
+  "summary": "Netherborn are foot units in ZIN.",
+  "body": "Netherborn are foot units in ZIN. Demons of the deep halls, quick and cruel. Heat does not trouble them. Frost does.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 35 |\n| Manpower | 80 |\n| Training time in days | 150 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 12 |\n| Hard attack | 4 |\n| Defence | 16 |\n| Breakthrough | 12 |\n| Armour | 10 |\n| Piercing | 12 |\n| Hardness | 20% |\n| Speed in km/h | 5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Nether Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.\n\n## Counter\n\n![Counter icon of Netherborn](/img/wiki/zin/units/zin_demons_netherborn-counter.png \"The unit icon of Netherborn from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Demons",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_demons_netherborn-figure.png",
+  "alt": "Reference art of Netherborn",
+  "caption": "Reference art made for Netherborn. It is not a screenshot."
+ },
+ {
+  "slug": "unit-nether-sorcerers",
+  "title": "Nether Sorcerers",
+  "category": "Units",
+  "summary": "Nether Sorcerers are foot units in ZIN.",
+  "body": "Nether Sorcerers are foot units in ZIN. Sorcerers of the Netherborn who throw fire that eats through plate. They are few, and iron kills them like other flesh.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 42 |\n| Hit points | 15 |\n| Manpower | 80 |\n| Training time in days | 260 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 19 |\n| Hard attack | 17 |\n| Defence | 9 |\n| Breakthrough | 1 |\n| Piercing | 32 |\n| Speed in km/h | 4.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Nether Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Demons",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_demons_firecallers-counter.png",
+  "alt": "Counter icon of Nether Sorcerers",
+  "caption": "The unit icon of Nether Sorcerers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-shachihata",
+  "title": "Shachihata",
+  "category": "Units",
+  "summary": "Shachihata is a heavy unit in ZIN.",
+  "body": "Shachihata is a heavy unit in ZIN. A great demon of fire and horn, rare beyond counting. No realm can make one. A realm can only be given one.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 6 |\n| Organisation | 40 |\n| Hit points | 150 |\n| Manpower | 10 |\n| Training time in days | 365 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 30 |\n| Hard attack | 20 |\n| Defence | 20 |\n| Breakthrough | 30 |\n| Armour | 40 |\n| Piercing | 40 |\n| Hardness | 90% |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Shachihata | 1 |\n\n## Who can field it\n\nNo realm can train it. A realm receives it only as a grant.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Demons",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_demons_shachihata-counter.png",
+  "alt": "Counter icon of Shachihata",
+  "caption": "The unit icon of Shachihata from the game files, enlarged."
+ },
+ {
+  "slug": "unit-grave-host",
+  "title": "Grave Host",
+  "category": "Units",
+  "summary": "Grave Host is a foot unit in ZIN.",
+  "body": "Grave Host is a foot unit in ZIN. The restless dead of the Ember Lands, raised in ranks. They cost little, tire never, and fade when carried far from home.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 80 |\n| Hit points | 30 |\n| Manpower | 40 |\n| Training time in days | 30 |\n| Supply use | 0.01 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 1 |\n| Defence | 24 |\n| Breakthrough | 3 |\n| Armour | 4 |\n| Piercing | 4 |\n| Hardness | 10% |\n| Speed in km/h | 3.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Grave Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [The dead](/wiki/zin/lore-the-dead). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.\n\n## Counter\n\n![Counter icon of Grave Host](/img/wiki/zin/units/zin_the_dead_revenant-counter.png \"The unit icon of Grave Host from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_the_dead_revenant-figure.png",
+  "alt": "Reference art of Grave Host",
+  "caption": "Reference art made for Grave Host. It is not a screenshot."
+ },
+ {
+  "slug": "unit-grave-sorcerers",
+  "title": "Grave Sorcerers",
+  "category": "Units",
+  "summary": "Grave Sorcerers are foot units in ZIN.",
+  "body": "Grave Sorcerers are foot units in ZIN. Sorcerers who serve the grave hosts and wither the living where they stand. Their own bodies are as frail as any.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 44 |\n| Hit points | 13 |\n| Manpower | 60 |\n| Training time in days | 220 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 17 |\n| Hard attack | 15 |\n| Defence | 10 |\n| Breakthrough | 1 |\n| Piercing | 28 |\n| Speed in km/h | 3.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Grave Arms | 130 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [The dead](/wiki/zin/lore-the-dead). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_dead_gravecallers-counter.png",
+  "alt": "Counter icon of Grave Sorcerers",
+  "caption": "The unit icon of Grave Sorcerers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-grave-reapers",
+  "title": "Grave Reapers",
+  "category": "Units",
+  "summary": "Grave Reapers are foot units in ZIN.",
+  "body": "Grave Reapers are foot units in ZIN. The tallest of the raised dead, with scythes as long as a boat. The cold on the blade cracks plate and hide, so that even a troll bleeds. The rites that hold them are slow, and few stand in a host.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 60 |\n| Hit points | 24 |\n| Manpower | 30 |\n| Training time in days | 70 |\n| Supply use | 0.01 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 5 |\n| Hard attack | 24 |\n| Defence | 16 |\n| Breakthrough | 6 |\n| Armour | 4 |\n| Piercing | 23 |\n| Hardness | 10% |\n| Speed in km/h | 3.5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Grave Arms | 120 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [The dead](/wiki/zin/lore-the-dead). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_dead_reapers-counter.png",
+  "alt": "Counter icon of Grave Reapers",
+  "caption": "The unit icon of Grave Reapers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-grave-riders",
+  "title": "Grave Riders",
+  "category": "Units",
+  "summary": "Grave Riders are mounted units in ZIN.",
+  "body": "Grave Riders are mounted units in ZIN. Dead horsemen on dead horses, silent and quick. They hunt down what flees the Grave Host.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 66 |\n| Hit points | 26 |\n| Manpower | 40 |\n| Training time in days | 60 |\n| Supply use | 0.01 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 7 |\n| Hard attack | 1 |\n| Defence | 14 |\n| Breakthrough | 6 |\n| Armour | 4 |\n| Piercing | 5 |\n| Hardness | 27% |\n| Speed in km/h | 8 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| War Mounts | 80 |\n| Grave Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [The dead](/wiki/zin/lore-the-dead). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.\n\n## Counter\n\n![Counter icon of Grave Riders](/img/wiki/zin/units/zin_dead_grave_riders-counter.png \"The unit icon of Grave Riders from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_dead_grave_riders-figure.png",
+  "alt": "Reference art of Grave Riders",
+  "caption": "Reference art made for Grave Riders. It is not a screenshot."
+ },
+ {
+  "slug": "unit-red-necromancers",
+  "title": "Red Necromancers",
+  "category": "Units",
+  "summary": "Red Necromancers are support companies in ZIN.",
+  "body": "Red Necromancers are support companies in ZIN. A named red necromancer and the robed who follow them, sworn to Volgan and taught by Elzon. A realm fields one company for each red necromancer who serves it. Where they walk, the Grave Host does not fade and fewer of the fallen stay down.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 60 |\n| Hit points | 5 |\n| Manpower | 10 |\n| Training time in days | 120 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 8 |\n| Defence | 3 |\n| Breakthrough | 1 |\n| Piercing | 30 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| The Red Robe | 1 |\n| Grave Arms | 10 |\n\n## Who can field it\n\nThis unit is fielded by [Nazerun](/wiki/zin/realm-nazerun), [Khorvrath](/wiki/zin/realm-khorvrath), [Dolon](/wiki/zin/realm-dolon), [Nezer](/wiki/zin/realm-nezer) and [Oxur](/wiki/zin/realm-oxur). It cannot be researched. A realm receives it as a grant.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_dead_necromancers-counter.png",
+  "alt": "Counter icon of Red Necromancers",
+  "caption": "The unit icon of Red Necromancers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-eshbein",
+  "title": "The Eshbein",
+  "category": "Units",
+  "summary": "The Eshbein is a foot unit in ZIN.",
+  "body": "The Eshbein is a foot unit in ZIN. The ash-bones: shapes of the dead held together by Zol's will. Ordinary iron breaks them, but cannot end them.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 30 |\n| Hit points | 30 |\n| Manpower | 4 |\n| Training time in days | 30 |\n| Supply use | 0.01 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 7 |\n| Hard attack | 2 |\n| Defence | 26 |\n| Breakthrough | 5 |\n| Armour | 80 |\n| Piercing | 8 |\n| Hardness | 85% |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Deathless Bonds | 100 |\n\n## Who can field it\n\nThis unit is fielded by [Umbravel](/wiki/zin/realm-umbravel). Research unlocks it.\n\n## Counter\n\n![Counter icon of The Eshbein](/img/wiki/zin/units/zin_zol_deathless-counter.png \"The unit icon of The Eshbein from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_zol_deathless-figure.png",
+  "alt": "Reference art of The Eshbein",
+  "caption": "Reference art made for The Eshbein. It is not a screenshot."
+ },
+ {
+  "slug": "unit-black-ship-crews",
+  "title": "Black Ship Crews",
+  "category": "Units",
+  "summary": "Black Ship Crews are foot units in ZIN.",
+  "body": "Black Ship Crews are foot units in ZIN. The silent crews of Zol's black ships. They need no food, and no rest.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 30 |\n| Hit points | 25 |\n| Manpower | 4 |\n| Training time in days | 30 |\n| Supply use | 0.01 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 7 |\n| Hard attack | 2 |\n| Defence | 22 |\n| Breakthrough | 5 |\n| Armour | 80 |\n| Piercing | 8 |\n| Hardness | 85% |\n| Speed in km/h | 4 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Landing from sea | attack +20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Deathless Bonds | 100 |\n\n## Who can field it\n\nThis unit is fielded by [Umbravel](/wiki/zin/realm-umbravel). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "The dead",
+  "related": [
+   "units",
+   "armies",
+   "lore-the-dead"
+  ],
+  "image": "/img/wiki/zin/units/zin_zol_deathless_crews-counter.png",
+  "alt": "Counter icon of Black Ship Crews",
+  "caption": "The unit icon of Black Ship Crews from the game files, enlarged."
+ },
+ {
+  "slug": "unit-beasts-of-zol",
+  "title": "Beasts of Zol",
+  "category": "Units",
+  "summary": "Beasts of Zol are heavy units in ZIN.",
+  "body": "Beasts of Zol are heavy units in ZIN. Black, shaggy and twice the height of a man, with hands that can close round a horse's neck. They hunt in packs of fifty, by night, and they do not cross water.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 35 |\n| Hit points | 70 |\n| Manpower | 50 |\n| Training time in days | 150 |\n| Supply use | 0.24 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 16 |\n| Hard attack | 6 |\n| Defence | 14 |\n| Breakthrough | 22 |\n| Armour | 12 |\n| Piercing | 10 |\n| Hardness | 40% |\n| Speed in km/h | 5.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | attack +30%, defence +20% |\n| Plains | attack -10% |\n| Towns | attack -20% |\n| River crossing | attack -40% |\n| Landing from sea | attack -70% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Dark Blood | 40 |\n\n## Who can field it\n\nThis unit is fielded by [Bloody Forest](/wiki/zin/realm-bloody-forest). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great folk",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_beasts_pack-counter.png",
+  "alt": "Counter icon of Beasts of Zol",
+  "caption": "The unit icon of Beasts of Zol from the game files, enlarged."
+ },
+ {
+  "slug": "unit-catapults",
+  "title": "Catapults",
+  "category": "Units",
+  "summary": "Catapults are siege units in ZIN.",
+  "body": "Catapults are siege units in ZIN. Torsion catapults throwing stone. They batter walls and break up massed ranks.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 15 |\n| Hit points | 6 |\n| Manpower | 100 |\n| Training time in days | 120 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 15 |\n| Hard attack | 2 |\n| Defence | 3 |\n| Breakthrough | 1 |\n| Piercing | 5 |\n| Speed in km/h | 3.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +60% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Catapults | 12 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Orcs](/wiki/zin/lore-orcs-goblins), [Giants](/wiki/zin/lore-giants) and [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.\n\n## Counter\n\n![Counter icon of Catapults](/img/wiki/zin/units/zin_siege_catapult-counter.png \"The unit icon of Catapults from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Siege engines",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_siege_catapult-figure.png",
+  "alt": "Reference art of Catapults",
+  "caption": "Reference art made for Catapults. It is not a screenshot."
+ },
+ {
+  "slug": "unit-trebuchets",
+  "title": "Trebuchets",
+  "category": "Units",
+  "summary": "Trebuchets are siege units in ZIN.",
+  "body": "Trebuchets are siege units in ZIN. Counterweight trebuchets that throw a great weight a long way. Slow to bring up, terrible against stone.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 4 |\n| Organisation | 10 |\n| Hit points | 6 |\n| Manpower | 120 |\n| Training time in days | 150 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 22 |\n| Hard attack | 4 |\n| Defence | 2 |\n| Breakthrough | 1 |\n| Piercing | 8 |\n| Speed in km/h | 2.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +100% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Trebuchets | 8 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Siege engines",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_siege_trebuchet-counter.png",
+  "alt": "Counter icon of Trebuchets",
+  "caption": "The unit icon of Trebuchets from the game files, enlarged."
+ },
+ {
+  "slug": "unit-bombard-battery",
+  "title": "Bombard Battery",
+  "category": "Units",
+  "summary": "Bombard Battery is a siege unit in ZIN.",
+  "body": "Bombard Battery is a siege unit in ZIN. Bombards on heavy carriages and the powder carts that feed them. Slow on the road, they break walls that no engine can.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 12 |\n| Hit points | 6 |\n| Manpower | 100 |\n| Training time in days | 150 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 24 |\n| Hard attack | 6 |\n| Defence | 2 |\n| Breakthrough | 1.5 |\n| Piercing | 14 |\n| Speed in km/h | 2.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +130% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Bombards | 6 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), [Orcs](/wiki/zin/lore-orcs-goblins) and [Demons](/wiki/zin/lore-angels-demons). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Siege engines",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_siege_bombard-counter.png",
+  "alt": "Counter icon of Bombard Battery",
+  "caption": "The unit icon of Bombard Battery from the game files, enlarged."
+ },
+ {
+  "slug": "unit-ballista-battery",
+  "title": "Ballista Battery",
+  "category": "Units",
+  "summary": "Ballista Battery is a siege unit in ZIN.",
+  "body": "Ballista Battery is a siege unit in ZIN. Great bolt-throwers on wheels, set in the line of battle. One bolt goes through a troll and the troll behind him. Against plain foot they are a waste of timber.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 20 |\n| Hit points | 8 |\n| Manpower | 100 |\n| Training time in days | 120 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 4 |\n| Hard attack | 72 |\n| Defence | 8 |\n| Breakthrough | 3 |\n| Piercing | 40 |\n| Speed in km/h | 3.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +10% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Ballistae | 14 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves and [Sun Elves](/wiki/zin/lore-sunhot-elves). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.\n\n## Counter\n\n![Counter icon of Ballista Battery](/img/wiki/zin/units/zin_siege_ballista-counter.png \"The unit icon of Ballista Battery from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Siege engines",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_siege_ballista-figure.png",
+  "alt": "Reference art of Ballista Battery",
+  "caption": "Reference art made for Ballista Battery. It is not a screenshot."
+ },
+ {
+  "slug": "unit-battering-rams",
+  "title": "Battering Rams",
+  "category": "Units",
+  "summary": "Battering Rams are siege units in ZIN.",
+  "body": "Battering Rams are siege units in ZIN. An oak trunk with an iron head, slung on chains under a roof of wet hides. The crew walks it to the gate and swings until the gate is gone. In the open field it is only a slow roof.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 2 |\n| Organisation | 30 |\n| Hit points | 14 |\n| Manpower | 120 |\n| Training time in days | 90 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 3 |\n| Hard attack | 2 |\n| Defence | 8 |\n| Breakthrough | 3 |\n| Piercing | 5 |\n| Speed in km/h | 2.5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +150% |\n| Towns | attack +30% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 20 |\n| Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves and [Orcs](/wiki/zin/lore-orcs-goblins). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Siege engines",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_siege_ram-counter.png",
+  "alt": "Counter icon of Battering Rams",
+  "caption": "The unit icon of Battering Rams from the game files, enlarged."
+ },
+ {
+  "slug": "unit-siege-towers",
+  "title": "Siege Towers",
+  "category": "Units",
+  "summary": "Siege Towers are siege units in ZIN.",
+  "body": "Siege Towers are siege units in ZIN. Wooden towers on wheels, as high as the wall they are pushed against. The storm party waits inside, the bridge falls, and the fight is on top of the wall. A tower that is caught in the field burns.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Combat width | 3 |\n| Organisation | 40 |\n| Hit points | 16 |\n| Manpower | 200 |\n| Training time in days | 120 |\n| Supply use | 0.18 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 2 |\n| Defence | 8 |\n| Breakthrough | 8 |\n| Piercing | 5 |\n| Speed in km/h | 2 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +120% |\n| Towns | attack +20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 40 |\n| Arms | 100 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves and [Orcs](/wiki/zin/lore-orcs-goblins). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Siege engines",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_siege_tower-counter.png",
+  "alt": "Counter icon of Siege Towers",
+  "caption": "The unit icon of Siege Towers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-catapult-company",
+  "title": "Catapult Company",
+  "category": "Units",
+  "summary": "Catapult Company is a support company in ZIN.",
+  "body": "Catapult Company is a support company in ZIN. A few light catapults that follow the host and answer its needs.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.1 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 12 |\n| Hard attack | 1 |\n| Defence | 4 |\n| Breakthrough | 1 |\n| Piercing | 5 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +20% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Catapults | 6 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Orcs](/wiki/zin/lore-orcs-goblins), [Giants](/wiki/zin/lore-giants) and [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_catapults-counter.png",
+  "alt": "Counter icon of Catapult Company",
+  "caption": "The unit icon of Catapult Company from the game files, enlarged."
+ },
+ {
+  "slug": "unit-bombard-company",
+  "title": "Bombard Company",
+  "category": "Units",
+  "summary": "Bombard Company is a support company in ZIN.",
+  "body": "Bombard Company is a support company in ZIN. A few light bombards and their powder carts, drawn behind the host. A host takes them or a catapult company, not both.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.12 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 16 |\n| Hard attack | 3 |\n| Defence | 3 |\n| Breakthrough | 1 |\n| Piercing | 14 |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +30% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Bombards | 3 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), [Orcs](/wiki/zin/lore-orcs-goblins) and [Demons](/wiki/zin/lore-angels-demons). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_bombards-counter.png",
+  "alt": "Counter icon of Bombard Company",
+  "caption": "The unit icon of Bombard Company from the game files, enlarged."
+ },
+ {
+  "slug": "unit-ballista-company",
+  "title": "Ballista Company",
+  "category": "Units",
+  "summary": "Ballista Company is a support company in ZIN.",
+  "body": "Ballista Company is a support company in ZIN. Great bolt-throwers that pierce the hides of monsters and the plate of knights.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 2 |\n| Hard attack | 36 |\n| Defence | 6 |\n| Breakthrough | 1 |\n| Piercing | 40 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Ballistae | 6 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Sun Elves](/wiki/zin/lore-sunhot-elves) and [Giants](/wiki/zin/lore-giants). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_ballistae-counter.png",
+  "alt": "Counter icon of Ballista Company",
+  "caption": "The unit icon of Ballista Company from the game files, enlarged."
+ },
+ {
+  "slug": "unit-scorpion-company",
+  "title": "Scorpion Company",
+  "category": "Units",
+  "summary": "Scorpion Company is a support company in ZIN.",
+  "body": "Scorpion Company is a support company in ZIN. Light bolt-throwers on wheeled frames. They keep winged things off the host.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.06 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 1 |\n| Hard attack | 1 |\n| Defence | 4 |\n| Piercing | 5 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Scorpions | 6 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves and [Sun Elves](/wiki/zin/lore-sunhot-elves). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_scorpions-counter.png",
+  "alt": "Counter icon of Scorpion Company",
+  "caption": "The unit icon of Scorpion Company from the game files, enlarged."
+ },
+ {
+  "slug": "unit-scouts",
+  "title": "Scouts",
+  "category": "Units",
+  "summary": "Scouts are support companies in ZIN.",
+  "body": "Scouts are support companies in ZIN. Light riders and woodsmen who ride ahead of the host. They tell the captain what lies beyond the next hill.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.02 |\n\n## Effect on the division\n\n| Value | Change |\n| --- | --- |\n| Soft attack | -90% |\n| Hard attack | -90% |\n| Defence | -50% |\n| Breakthrough | -50% |\n| Reconnaissance | +200% |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Forest | movement +10% |\n| Hills | movement +10% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 10 |\n| War Mounts | 10 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Sun Elves](/wiki/zin/lore-sunhot-elves), [Orcs](/wiki/zin/lore-orcs-goblins), [Trolls](/wiki/zin/lore-trolls-ogres), [Giants](/wiki/zin/lore-giants), [Ents](/wiki/zin/lore-ents), [Yeti](/wiki/zin/lore-yeti) and [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_scouts-counter.png",
+  "alt": "Counter icon of Scouts",
+  "caption": "The unit icon of Scouts from the game files, enlarged."
+ },
+ {
+  "slug": "unit-sappers",
+  "title": "Sappers",
+  "category": "Units",
+  "summary": "Sappers are support companies in ZIN.",
+  "body": "Sappers are support companies in ZIN. Masons and carpenters who dig trenches, build ladders and undermine walls.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.02 |\n\n## Effect on the division\n\n| Value | Change |\n| --- | --- |\n| Soft attack | -50% |\n| Defence | +10% |\n| Breakthrough | +50% |\n| Entrenchment | +200% |\n\n## Ground\n\n| Ground | Change |\n| --- | --- |\n| Against forts | attack +25%, defence +25% |\n| River crossing | attack +20%, defence +25%, movement +25% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Orcs](/wiki/zin/lore-orcs-goblins), [Giants](/wiki/zin/lore-giants) and [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_sappers-counter.png",
+  "alt": "Counter icon of Sappers",
+  "caption": "The unit icon of Sappers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-field-healers",
+  "title": "Field Healers",
+  "category": "Units",
+  "summary": "Field Healers are support companies in ZIN.",
+  "body": "Field Healers are support companies in ZIN. Surgeons and herb-wives who tend the wounded behind the line. Fewer men die, and more come back.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.05 |\n\n## Effect on the division\n\n| Value | Change |\n| --- | --- |\n| Trickle back of casualties | +30% |\n| Experience lost to casualties | -30% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Sun Elves](/wiki/zin/lore-sunhot-elves), [Giants](/wiki/zin/lore-giants) and [Ents](/wiki/zin/lore-ents). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_healers-counter.png",
+  "alt": "Counter icon of Field Healers",
+  "caption": "The unit icon of Field Healers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-heralds-and-beacons",
+  "title": "Heralds and Beacons",
+  "category": "Units",
+  "summary": "Heralds and Beacons are support companies in ZIN.",
+  "body": "Heralds and Beacons are support companies in ZIN. Horn-blowers, banner-bearers and beacon crews. Orders arrive sooner, and men who see the banner stand before things they would run from.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.02 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 10 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves and [Sun Elves](/wiki/zin/lore-sunhot-elves). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_heralds-counter.png",
+  "alt": "Counter icon of Heralds and Beacons",
+  "caption": "The unit icon of Heralds and Beacons from the game files, enlarged."
+ },
+ {
+  "slug": "unit-quartermasters",
+  "title": "Quartermasters",
+  "category": "Units",
+  "summary": "Quartermasters are support companies in ZIN.",
+  "body": "Quartermasters are support companies in ZIN. Wagon-masters and storekeepers. A host that eats well marches farther.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.02 |\n\n## Effect on the division\n\n| Value | Change |\n| --- | --- |\n| Supply use of the division | -15% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Sun Elves](/wiki/zin/lore-sunhot-elves) and [Giants](/wiki/zin/lore-giants). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_quartermasters-counter.png",
+  "alt": "Counter icon of Quartermasters",
+  "caption": "The unit icon of Quartermasters from the game files, enlarged."
+ },
+ {
+  "slug": "unit-provosts",
+  "title": "Provosts",
+  "category": "Units",
+  "summary": "Provosts are support companies in ZIN.",
+  "body": "Provosts are support companies in ZIN. Sworn marshals who keep order in the rear and the peace in a conquered town.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.02 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 10 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), [Orcs](/wiki/zin/lore-orcs-goblins) and [Giants](/wiki/zin/lore-giants). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_provosts-counter.png",
+  "alt": "Counter icon of Provosts",
+  "caption": "The unit icon of Provosts from the game files, enlarged."
+ },
+ {
+  "slug": "unit-armourers",
+  "title": "Armourers",
+  "category": "Units",
+  "summary": "Armourers are support companies in ZIN.",
+  "body": "Armourers are support companies in ZIN. Smiths with portable forges who mend broken gear and strip the fallen.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 20 |\n| Hit points | 2 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.03 |\n\n## Effect on the division\n\n| Value | Change |\n| --- | --- |\n| Reliability of equipment | +5% |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men), Elves, [Orcs](/wiki/zin/lore-orcs-goblins) and [Giants](/wiki/zin/lore-giants). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_armourers-counter.png",
+  "alt": "Counter icon of Armourers",
+  "caption": "The unit icon of Armourers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-wardens",
+  "title": "Wardens",
+  "category": "Units",
+  "summary": "Wardens are support companies in ZIN.",
+  "body": "Wardens are support companies in ZIN. Bearers of lantern-glass and hallowed tokens, who carry the old wards to the front. Ordinary iron cannot end the dead. Their wards can.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 3 |\n| Hard attack | 1 |\n| Defence | 4 |\n| Breakthrough | 1 |\n| Piercing | 30 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Wards | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men) and [Giants](/wiki/zin/lore-giants). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_wardens-counter.png",
+  "alt": "Counter icon of Wardens",
+  "caption": "The unit icon of Wardens from the game files, enlarged."
+ },
+ {
+  "slug": "unit-battle-mages",
+  "title": "Battle Mages",
+  "category": "Units",
+  "summary": "Battle Mages are support companies in ZIN.",
+  "body": "Battle Mages are support companies in ZIN. A few wizards who march with a host of men. Their spells find the knight in plate and the troll in its hide, while the foot keeps the spears away from them.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 50 |\n| Hit points | 2 |\n| Manpower | 40 |\n| Training time in days | 180 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 14 |\n| Hard attack | 11 |\n| Defence | 14 |\n| Breakthrough | 6 |\n| Piercing | 30 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Arms | 60 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Men](/wiki/zin/lore-men) and [Giants](/wiki/zin/lore-giants). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_support_mages-counter.png",
+  "alt": "Counter icon of Battle Mages",
+  "caption": "The unit icon of Battle Mages from the game files, enlarged."
+ },
+ {
+  "slug": "unit-nether-warlocks",
+  "title": "Nether Warlocks",
+  "category": "Units",
+  "summary": "Nether Warlocks are support companies in ZIN.",
+  "body": "Nether Warlocks are support companies in ZIN. Warlocks who march with a host of the Netherborn and burn a way through armour and hide.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 50 |\n| Hit points | 2 |\n| Manpower | 40 |\n| Training time in days | 180 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 14 |\n| Hard attack | 16 |\n| Defence | 14 |\n| Breakthrough | 6 |\n| Piercing | 30 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Nether Arms | 30 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Demons](/wiki/zin/lore-angels-demons). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Demons",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_demons_warlocks-counter.png",
+  "alt": "Counter icon of Nether Warlocks",
+  "caption": "The unit icon of Nether Warlocks from the game files, enlarged."
+ },
+ {
+  "slug": "unit-orc-shamans",
+  "title": "Orc Shamans",
+  "category": "Units",
+  "summary": "Orc Shamans are support companies in ZIN.",
+  "body": "Orc Shamans are support companies in ZIN. Old orcs with bone rattles, skin drums and smoke pots. They call hail and grass fire down on a host, and mock a troll or a spell until it falters.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 40 |\n| Training time in days | 90 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 5 |\n| Hard attack | 6 |\n| Defence | 3 |\n| Breakthrough | 1 |\n| Piercing | 20 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Camp Gear | 10 |\n| Bows and Crossbows | 10 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: [Orcs](/wiki/zin/lore-orcs-goblins) and [Trolls](/wiki/zin/lore-trolls-ogres). This unit can also be fielded by [Nazerun](/wiki/zin/realm-nazerun), [Khorvrath](/wiki/zin/realm-khorvrath), [Dolon](/wiki/zin/realm-dolon), [Nezer](/wiki/zin/realm-nezer) and [Goldoroth](/wiki/zin/realm-goldoroth). Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Orcs and ogres",
+  "related": [
+   "units",
+   "armies",
+   "lore-orcs-goblins"
+  ],
+  "image": "/img/wiki/zin/units/zin_orcs_shamans-counter.png",
+  "alt": "Counter icon of Orc Shamans",
+  "caption": "The unit icon of Orc Shamans from the game files, enlarged."
+ },
+ {
+  "slug": "unit-wardsingers",
+  "title": "Wardsingers",
+  "category": "Units",
+  "summary": "Wardsingers are support companies in ZIN.",
+  "body": "Wardsingers are support companies in ZIN. Elven singers who weave the old wards into song. The host that hears them fights with a steadier heart.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Hit points | 0.6 |\n| Manpower | 60 |\n| Training time in days | 120 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 6 |\n| Hard attack | 8 |\n| Defence | 4 |\n| Breakthrough | 1 |\n| Piercing | 50 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Wards | 20 |\n\n## Who can field it\n\nRealms of these peoples can field this unit: Elves. Research unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Elves",
+  "related": [
+   "units",
+   "armies",
+   "lore-forest-elves"
+  ],
+  "image": "/img/wiki/zin/units/zin_elves_wardsingers-counter.png",
+  "alt": "Counter icon of Wardsingers",
+  "caption": "The unit icon of Wardsingers from the game files, enlarged."
+ },
+ {
+  "slug": "unit-bearer-of-glo",
+  "title": "The Bearer of Glo",
+  "category": "Units",
+  "summary": "The Bearer of Glo is a single great being in ZIN.",
+  "body": "The Bearer of Glo is a single great being in ZIN. One who carries Glo, the great light. Where the bearer stands, the dead cannot.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 10 |\n| Hit points | 1 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 20 |\n| Hard attack | 20 |\n| Piercing | 300 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| The Bearer of Glo | 1 |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great beings",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_glo_bearer-counter.png",
+  "alt": "Counter icon of The Bearer of Glo",
+  "caption": "The unit icon of The Bearer of Glo from the game files, enlarged."
+ },
+ {
+  "slug": "unit-volgan-himself",
+  "title": "Volgan Himself",
+  "category": "Units",
+  "summary": "Volgan Himself is a single great being in ZIN.",
+  "body": "Volgan Himself is a single great being in ZIN. The Lord of the Ember Lands rides with the host. His presence is felt in every rank.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 10 |\n| Hit points | 1 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 60 |\n| Hard attack | 30 |\n| Piercing | 200 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| Volgan's Presence | 1 |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great beings",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_volgan_presence-counter.png",
+  "alt": "Counter icon of Volgan Himself",
+  "caption": "The unit icon of Volgan Himself from the game files, enlarged."
+ },
+ {
+  "slug": "unit-a-great-spirit",
+  "title": "A Great Spirit",
+  "category": "Units",
+  "summary": "A Great Spirit is a single great being in ZIN.",
+  "body": "A Great Spirit is a single great being in ZIN. A great spirit bound to the host, old and mighty. Its coming steadies the dark ranks.\n\n## Values\n\n| Value | Per unit |\n| --- | --- |\n| Organisation | 10 |\n| Hit points | 1 |\n| Supply use | 0.03 |\n\n## In battle\n\nThese are the fighting values with the equipment of 1748, the opening year. Better equipment raises them.\n\n| Value | Per unit |\n| --- | --- |\n| Soft attack | 15 |\n| Piercing | 60 |\n| Speed in km/h | 4 |\n\n## Equipment\n\n| Equipment | Needed |\n| --- | --- |\n| A Great Spirit | 1 |",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Great beings",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_great_spirit-counter.png",
+  "alt": "Counter icon of A Great Spirit",
+  "caption": "The unit icon of A Great Spirit from the game files, enlarged."
+ },
+ {
+  "slug": "unit-war-galley",
+  "title": "War Galley",
+  "category": "Units",
+  "summary": "War Galley is a ship class in ZIN.",
+  "body": "War Galley is a ship class in ZIN. A fast oared ship with a ram. It screens the fleet and runs down what it catches.\n\n## Values\n\n| Value | Per ship |\n| --- | --- |\n| Organisation | 40 |\n| Supply use | 0.04 |\n| Role in the fleet | screen |\n| Hull | Galley Hull |\n\n## Hull\n\nA shallow hull with benches for the rowers. It keeps to coasts and calm water. Weapons and fittings are chosen in the ship designer, so a fighting strength depends on the design.\n\n## Unlocking\n\nResearch unlocks it.\n\n## Counter\n\n![Counter icon of War Galley](/img/wiki/zin/units/zin_ship_galley-counter.png \"The unit icon of War Galley from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Ships",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_ship_galley-figure.png",
+  "alt": "Reference art of War Galley",
+  "caption": "Reference art made for War Galley. It is not a screenshot."
+ },
+ {
+  "slug": "unit-warship",
+  "title": "Warship",
+  "category": "Units",
+  "summary": "Warship is a ship class in ZIN.",
+  "body": "Warship is a ship class in ZIN. A tall sailing ship with bolt-throwers on her decks, the strength of any fleet.\n\n## Values\n\n| Value | Per ship |\n| --- | --- |\n| Organisation | 35 |\n| Supply use | 0.15 |\n| Role in the fleet | capital ship |\n| Hull | Warship Hull |\n\n## Hull\n\nA deep hull for the open sea, with room for two decks of engines. Weapons and fittings are chosen in the ship designer, so a fighting strength depends on the design.\n\n## Unlocking\n\nResearch unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Ships",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_ship_warship-counter.png",
+  "alt": "Counter icon of Warship",
+  "caption": "The unit icon of Warship from the game files, enlarged."
+ },
+ {
+  "slug": "unit-great-warship",
+  "title": "Great Warship",
+  "category": "Units",
+  "summary": "Great Warship is a ship class in ZIN.",
+  "body": "Great Warship is a ship class in ZIN. A towering ship with castles fore and aft. Few realms can build more than one.\n\n## Values\n\n| Value | Per ship |\n| --- | --- |\n| Organisation | 35 |\n| Supply use | 0.25 |\n| Role in the fleet | capital ship |\n| Hull | Great Warship Hull |\n\n## Hull\n\nThe largest hull a yard can lay. It costs a fortune and few fleets can stand against it. Weapons and fittings are chosen in the ship designer, so a fighting strength depends on the design.\n\n## Unlocking\n\nResearch unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Ships",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_ship_great_warship-counter.png",
+  "alt": "Counter icon of Great Warship",
+  "caption": "The unit icon of Great Warship from the game files, enlarged."
+ },
+ {
+  "slug": "unit-corsair",
+  "title": "Corsair",
+  "category": "Units",
+  "summary": "Corsair is a ship class in ZIN.",
+  "body": "Corsair is a ship class in ZIN. A low, dark ship that creeps up on merchant fleets and strikes by night.\n\n## Values\n\n| Value | Per ship |\n| --- | --- |\n| Organisation | 35 |\n| Supply use | 0.04 |\n| Role in the fleet | raider |\n| Hull | Raider Hull |\n\n## Hull\n\nA low, narrow hull that is hard to see on the water, built to hunt traders and slip away. Weapons and fittings are chosen in the ship designer, so a fighting strength depends on the design.\n\n## Unlocking\n\nResearch unlocks it.",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Ships",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_ship_raider-counter.png",
+  "alt": "Counter icon of Corsair",
+  "caption": "The unit icon of Corsair from the game files, enlarged."
+ },
+ {
+  "slug": "unit-griffin-riders",
+  "title": "Griffin Riders",
+  "category": "Units",
+  "summary": "Griffin Riders is a flying wing in ZIN.",
+  "body": "Griffin Riders is a flying wing in ZIN. Riders on bred griffins who contest the sky above a battle.\n\n## Values\n\n| Value | Per wing |\n| --- | --- |\n| Wing size | 20 |\n| Role | fights other flyers |\n| Equipment | Griffins |\n\n## Unlocking\n\nResearch unlocks it.\n\n## Counter\n\n![Counter icon of Griffin Riders](/img/wiki/zin/units/zin_air_griffin_riders-counter.png \"The unit icon of Griffin Riders from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "In the air",
+  "related": [
+   "units",
+   "armies"
+  ],
+  "image": "/img/wiki/zin/units/zin_air_griffin_riders-figure.png",
+  "alt": "Reference art of Griffin Riders",
+  "caption": "Reference art made for Griffin Riders. It is not a screenshot."
+ },
+ {
+  "slug": "unit-dragon-flight",
+  "title": "Dragon Flight",
+  "category": "Units",
+  "summary": "Dragon Flight is a flying wing in ZIN.",
+  "body": "Dragon Flight is a flying wing in ZIN. Three dragons who answer an old pact. Their fire is the surest answer to a host in the open.\n\n## Values\n\n| Value | Per wing |\n| --- | --- |\n| Wing size | 3 |\n| Role | attacks troops on the ground |\n| Equipment | Dragons |\n\n## Unlocking\n\nResearch unlocks it.\n\n## Counter\n\n![Counter icon of Dragon Flight](/img/wiki/zin/units/zin_air_dragon_flight-counter.png \"The unit icon of Dragon Flight from the game files, enlarged.\")",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "In the air",
+  "related": [
+   "units",
+   "armies",
+   "lore-dragons"
+  ],
+  "image": "/img/wiki/zin/units/zin_air_dragon_flight-figure.png",
+  "alt": "Reference art of Dragon Flight",
+  "caption": "Reference art made for Dragon Flight. It is not a screenshot."
+ },
+ {
+  "slug": "unit-headquarters-companies",
+  "title": "Headquarters companies",
+  "category": "Units",
+  "summary": "Headquarters companies are the officers and household troops of a command in ZIN.",
+  "body": "Headquarters companies are the officers and household troops that can stand with a command in ZIN. There are 21 of them in the game files.\n\n## Companies\n\n| Company | What it is |\n| --- | --- |\n| Standard-Bearers | The banner and its guard. Where they stand, the host knows its lord is present. |\n| Master of Sappers | Digs the ditches, breaks the walls and builds the camp palisade. |\n| Master of Scouts | Sends riders and woodsmen ahead of the host and reads their reports. |\n| Provost-Marshal | Keeps order in the camp and on the road, and hangs thieves. |\n| Master Armourer | Mends mail, grinds blades and keeps the host's iron in order. |\n| The Healers' Tent | Herbs, bandages and patient hands. The hurt are carried here first. |\n| Quartermaster-General | Counts the wagons, the sacks and the days to the next depot. |\n| Master of Horns | Sets the calls and the beacons that carry the lord's orders across the field. |\n| Harbour Liaison | A captain of the fleet who rides with the camp and speaks for the ships. |\n| Eyrie Liaison | A rider of the wings who rides with the camp and tells the host where its beasts will strike. |\n| Ranger-Captain | Leads the few who go ahead of the scouts and behind the enemy. |\n| Household Foot | The lord's own foot, picked men who guard the camp and the banner. |\n| Household Wardens | Wardens of the lord's own house, who have stood at the same door longer than most realms have had one. |\n| Household of the Grave | The risen dead who never leave their lord's side. |\n| Household of the Nether | Bound demons sworn to guard their master's tent. |\n| Household Riders | Mounted guards who carry the lord's word and ride down those who flee. |\n| Household Knights | Armoured lords of the lord's own house, who ride at the centre of the charge. |\n| Great-Kin Guard of the Trolls | Trolls of the lord's own warren, bound by hunger and loyalty to the camp. |\n| Great-Kin Guard of the Giants | Giants of the lord's own kin, who carry the banner at three times the height of a man. |\n| Great-Kin Guard of the Ents | A grove of ents who stand around the camp and do not move until they must. |\n| Great-Kin Guard of the Yeti | Yeti of the high snows, who keep the camp from the cold as well as from the foe. |\n\nThe fighting units are listed under [units](/wiki/zin/units).",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies"
+  ]
+ },
+ {
+  "slug": "unit-mercenary-companies",
+  "title": "Mercenary companies",
+  "category": "Units",
+  "summary": "Mercenary banners mark the hired free companies of ZIN.",
+  "body": "Mercenary banners are the units that mark a hired free company in ZIN. The game files hold 14 of them. The banner and its captain travel with the pay chest.\n\n## Companies\n\n| Company | Banner |\n| --- | --- |\n| The Grey Company | The grey swallowtail. The banner and pay chest travel with the captain. |\n| The Cape Watch | Three watch-fires. The banner and pay chest travel with the captain. |\n| The Hesmar Riders | The white camp. The banner and pay chest travel with the captain. |\n| Daskund Sappers | A split gate. The banner and pay chest travel with the captain. |\n| The Roc-Riders | The Gold Eye. The banner and pay chest travel with the captain. |\n| The Salt Companies | Five salt gates. The banner and pay chest travel with the captain. |\n| The Bronze Escort | A bronze measure. The banner and pay chest travel with the captain. |\n| The Black Sails | A sail without a mast. The banner and pay chest travel with the captain. |\n| The Mirror Guard | The hill mirror. The banner and pay chest travel with the captain. |\n| The Night Pens | A bitten rein. The banner and pay chest travel with the captain. |\n| The Well Riders | Seven wells. The banner and pay chest travel with the captain. |\n| The Black Banner | Black cloth, uncut. The banner and pay chest travel with the captain. |\n| The Last Watch | The last fort. The banner and pay chest travel with the captain. |\n| The Broken Ford | A snapped reed. The banner and pay chest travel with the captain. |\n\nHiring and wages are explained under [armies, formations and counters](/wiki/zin/armies).",
+  "status": "In development",
+  "updated": "2026-12-31",
+  "subtopic": "Companies",
+  "related": [
+   "units",
+   "armies",
+   "economy"
+  ]
+ }
+]

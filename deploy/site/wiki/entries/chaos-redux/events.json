@@ -2,9 +2,9 @@
   {
     "slug": "random-war",
     "title": "Random War",
-    "summary": "A government orders an attack without warning. At high Chaos its victim may already be marching on a third country.",
+    "summary": "Random War is a Chaos Redux event in which a government orders an attack without warning. At high Chaos its victim may already be marching on a third country.",
     "category": "Events",
-    "body": "This repeatable event needs two sovereign countries that still control land and have not capitulated. Allies and existing enemies cannot form the pair, and a declaration must be legal. Calm World keeps majors and minor powers apart. Forcing a launch with no viable pair gives a failure report.\n\n### Orders have already gone out\n\nThe attacker can back the order for 5 command power and gain 3 percentage points of war support. Blaming the general staff costs 2 points of stability and bars selection as aggressor for 180 days. Neither choice recalls the troops. Ordinary protection lasts 90 days in each role separately.\n\nA defender can pay 25 political power for 3 points of war support and 45 days of field defences. These give 10% more defence on core territory, 5% faster organisation recovery and 25% faster entrenchment. This suits troops that are already on home ground. Calling reserves instead costs 2 points of stability and gives 45 days of 25% faster mobilisation, 5% more recruitable population relative to the existing pool and 10% less training time. It takes time to fill the ranks.\n\n### War Contagion\n\nAt 200 [Chaos](/wiki/chaos-redux/chaos-meter), Triangular Incident attempts three declarations. At 400, Four Fronts tries four. Contagious Ultimatums at 600 tries five, The War Week at 800 tries six and Open Season at 1,000 tries seven or eight. Each new victim can attack the next country and the last can turn on the first. A country caught on both sides gets the defender’s choice once.\n\nEven the first declaration can start [War Contagion](/wiki/chaos-redux/war-contagion). The highest enabled stage at the current Chaos tier wins. Disable one in [Evolutions](/wiki/chaos-redux/event-log) to let the next lower stage apply. Special countries can enter from Four Fronts onward, with selection chances of 20%, 35%, 55% and 70% as the stages climb.",
+    "body": "Random War is a repeatable event that needs two sovereign countries that still control land and have not capitulated. Allies and existing enemies cannot form the pair, and a declaration must be legal. Calm World keeps majors and minor powers apart. Forcing a launch with no viable pair gives a failure report.\n\n### Orders have already gone out\n\nThe attacker can back the order for 5 command power and gain 3 percentage points of war support. Blaming the general staff costs 2 points of stability and bars selection as aggressor for 180 days. Neither choice recalls the troops. Ordinary protection lasts 90 days in each role separately.\n\nA defender can pay 25 political power for 3 points of war support and 45 days of field defences. These give 10% more defence on core territory, 5% faster organisation recovery and 25% faster entrenchment. This suits troops that are already on home ground. Calling reserves instead costs 2 points of stability and gives 45 days of 25% faster mobilisation, 5% more recruitable population relative to the existing pool and 10% less training time. It takes time to fill the ranks.\n\n### War Contagion\n\nAt 200 [Chaos](/wiki/chaos-redux/chaos-meter), Triangular Incident attempts three declarations. At 400, Four Fronts tries four. Contagious Ultimatums at 600 tries five, The War Week at 800 tries six and Open Season at 1,000 tries seven or eight. Each new victim can attack the next country and the last can turn on the first. A country caught on both sides gets the defender’s choice once.\n\nEven the first declaration can start [War Contagion](/wiki/chaos-redux/war-contagion). The highest enabled stage at the current Chaos tier wins. Disabling one in [Evolutions](/wiki/chaos-redux/event-log) lets the next lower stage apply. Special countries can enter from Four Fronts onward, with selection chances of 20%, 35%, 55% and 70% as the stages climb.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 4",
@@ -44,7 +44,7 @@
   {
     "slug": "third-balkan-war",
     "title": "Third Balkan War",
-    "summary": "Four new guard divisions appear in each participating capital just as the region breaks into war.",
+    "summary": "Third Balkan War is a Chaos Redux event in which four new guard divisions appear in each participating capital just as the region breaks into war.",
     "category": "Events",
     "body": "[Event 45](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nOne day after the outbreak, Balkan governments receive orders to fight their neighbours. Greece, Bulgaria, Romania, Albania and Turkey are in the group alongside Yugoslavia and the successor countries present on the map. Kosovo can receive orders but is absent from the target list.\n\nThe report has a five-day deadline. Its single response raises four green divisions of six infantry battalions each in the capital and issues annexation declarations against the other listed targets. News follows on day five. The capital may need the new guards before the longest front does. A second opponent may already have a shorter route in. [Border Fortifications](/wiki/chaos-redux/border-fortifications) can buy time at the frontier.",
     "updated": "2026-12-31",
@@ -69,7 +69,7 @@
   {
     "slug": "boom",
     "title": "BOOM!",
-    "summary": "A nuclear explosion hits a randomly selected country from within.",
+    "summary": "BOOM! is a Chaos Redux event in which a nuclear explosion hits a randomly selected country from within.",
     "category": "Events",
     "body": "[Event 47](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe country is picked first. One day later, a random state it owns becomes the target and the blast comes before the government can answer the report. The notification leads to the affected state.\n\nThe announcement follows two days later. The blast can leave repairs to queue and supply routes to restore. A capital can also suffer this fate in [Mysterious Man](/wiki/chaos-redux/mysterious-man), where taking the money is a choice.",
     "updated": "2026-12-31",
@@ -96,7 +96,7 @@
   {
     "slug": "great-embargo",
     "title": "The Great Embargo",
-    "summary": "A major power or a player country finds every other government closing its markets.",
+    "summary": "The Great Embargo is a Chaos Redux event in which a major power or a player country finds every other government closing its markets.",
     "category": "Events",
     "body": "[Event 50](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe embargo is already in place when the target reads the report. A human-led minor can be picked even if all the computer-controlled candidates are major powers. The news reaches the world two days later.\n\nThe affected country can then shift production to the equipment its own resources can sustain. A fresh [civilian factory](/wiki/chaos-redux/industrial-complexes) can build replacements at home, but extra buying power alone cannot reopen a closed market. The report offers no bargain or expiry date.",
     "updated": "2026-12-31",
@@ -125,7 +125,7 @@
   {
     "slug": "heat-wave",
     "title": "Heat Wave",
-    "summary": "A two-year heat emergency reaches every army in the world.",
+    "summary": "Heat Wave is a Chaos Redux event in which a two-year heat emergency reaches every army in the world.",
     "category": "Events",
     "body": "[Event 51](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe existing overlapping heat effects of natural disasters are cleared when the worldwide heat wave begins. Each country takes a 100% increase to heat attrition and a 100% penalty to its rate of acclimatisation to hot climates for two years.\n\nIdle reserves moved out of hot areas early are spared. Leaving a fresh formation in the heat to acclimatise is a costly gamble under this penalty. The same units can suffer equipment shortages if [Half Gone](/wiki/chaos-redux/half-gone) strikes during the emergency.",
     "updated": "2026-12-31",
@@ -152,7 +152,7 @@
   {
     "slug": "intelligence-leak",
     "title": "Intelligence Leak",
-    "summary": "A wartime government loses its civilian and military secrets to the entire world.",
+    "summary": "Intelligence Leak is a Chaos Redux event in which a wartime government loses its civilian and military secrets to the entire world.",
     "category": "Events",
     "body": "[Event 52](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe leak seeks a major power or player country at war. If none qualifies, it falls back to the country that drew the event. The report gives every country 100 intelligence on the victim in each of four areas, covering the civilian economy, army, navy and air force. News follows a day later.\n\nDeployments that depended on surprise are the most exposed. A new [radar station](/wiki/chaos-redux/radar) helps monitor approaching aircraft, but the leak reaches far beyond a single region. There is no option in the report to recall the intelligence.",
     "updated": "2026-12-31",
@@ -181,9 +181,9 @@
   {
     "slug": "mysterious-man",
     "title": "Mysterious Man",
-    "summary": "A stranger offers 50 political power. Accepting his offer leaves the price to chance.",
+    "summary": "Mysterious Man is a Chaos Redux event in which a stranger offers 50 political power. Accepting his offer leaves the price to chance.",
     "category": "Events",
-    "body": "[Event 53](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nPaying him instead uses the current Black Friday price for a 200 political power purchase. That choice avoids the lottery. The price is shown on the button.\n\n### Taking the money\n\nThe outcomes have equal weight among eligible possibilities. The country might inherit a minor country’s technology. It could also lose two research slots, see the capital suffer a [nuclear blast](/wiki/chaos-redux/boom), run out of fuel, face a fascist civil war or lose 50 percentage points each of stability and war support. Holding non-core territory adds another possibility, a 100-point resistance increase throughout those holdings.\n\nThe last three possibilities strike every state the country owns. One removes a military factory per state, another a civilian factory per state, and the third damages both types along with infrastructure. For a sprawling country, the value at stake can dwarf a [political windfall](/wiki/chaos-redux/political-power).",
+    "body": "[Event 53](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nPaying him, instead of accepting the offer, uses the current Black Friday price for a 200 political power purchase. That choice avoids the lottery. The price is shown on the button.\n\n### Taking the money\n\nThe outcomes have equal weight among eligible possibilities. The country might inherit a minor country’s technology. It could also lose two research slots, see the capital suffer a [nuclear blast](/wiki/chaos-redux/boom), run out of fuel, face a fascist civil war or lose 50 percentage points each of stability and war support. Holding non-core territory adds another possibility, a 100-point resistance increase throughout those holdings.\n\nThe last three possibilities strike every state the country owns. One removes a military factory per state, another a civilian factory per state, and the third damages both types along with infrastructure. For a sprawling country, the value at stake can dwarf a [political windfall](/wiki/chaos-redux/political-power).",
     "updated": "2026-12-31",
     "aliases": [
       "Event 53",
@@ -208,7 +208,7 @@
   {
     "slug": "infrastructure-project",
     "title": "The Great Infrastructure Project",
-    "summary": "One country receives a nationwide construction programme overnight.",
+    "summary": "The Great Infrastructure Project is a Chaos Redux event in which one country receives a nationwide construction programme overnight.",
     "category": "Events",
     "body": "[Event 55](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nOnly countries that own at least eleven states enter the draw. The selected government gets one response. It orders five levels of infrastructure in each owned state immediately, subject to the building limit. The world hears about it two days later.\n\nAn undeveloped interior stands to gain more than a capital already at the limit. This can change where the next factories are best built. The [Industrial Complexes](/wiki/chaos-redux/industrial-complexes) event can supply the factories themselves.",
     "updated": "2026-12-31",
@@ -235,9 +235,9 @@
   {
     "slug": "navy",
     "title": "The Navy",
-    "summary": "Even a small coastal power can wake up with a carrier fleet and a large submarine arm.",
+    "summary": "The Navy is a Chaos Redux event in which even a small coastal power can wake up with a carrier fleet and a large submarine arm.",
     "category": "Events",
-    "body": "[Event 56](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nOwning a single coastal state qualifies a country. Each qualifying government receives the same package of 20 destroyers, 50 submarines, three cruisers, two battleships and one carrier. The ships come with designs even when the recipient lacks the usual technology. The press report follows two days after the draw.\n\nSeparate the submarines from the surface fleet and check fuel and carrier aircraft before sailing. Rivals with a coast received the same offer. An old estimate of enemy strength may be dangerously low, especially after [Mines](/wiki/chaos-redux/mines) closes off a familiar route.",
+    "body": "[Event 56](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nOwning a single coastal state qualifies a country. Each qualifying government receives the same package of 20 destroyers, 50 submarines, three cruisers, two battleships and one carrier. The ships come with designs even when the recipient lacks the usual technology. The press report follows two days after the draw.\n\nBefore the fleet sails, the submarines have to be separated from the surface ships, and fuel and carrier aircraft checked. Rivals with a coast received the same offer. An old estimate of enemy strength may be dangerously low, especially after [Mines](/wiki/chaos-redux/mines) closes off a familiar route.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 56",
@@ -266,7 +266,7 @@
   {
     "slug": "radar",
     "title": "Radar",
-    "summary": "A new radar installation appears in the capital or a state with little existing coverage.",
+    "summary": "Radar is a Chaos Redux event in which a new radar installation appears in the capital or a state with little existing coverage.",
     "category": "Events",
     "body": "[Event 57](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nEvery government receives the offer. Countries with no more than one radar level built get the capital site. Otherwise the project looks for a random owned state with at most one level. If none qualifies, there is no alternate location to choose.\n\nThe order adds six levels immediately, within the building limit. The actual coverage matters for where fighters are of use. A station far inland may leave the sea approaches exposed just as [The Navy](/wiki/chaos-redux/navy) gives neighbouring coastal powers new fleets.",
     "updated": "2026-12-31",
@@ -290,7 +290,7 @@
   {
     "slug": "industrial-complexes",
     "title": "Industrial Complexes",
-    "summary": "Every state gains room for a new civilian factory and the factory itself.",
+    "summary": "Industrial Complexes is a Chaos Redux event in which every state gains room for a new civilian factory and the factory itself.",
     "category": "Events",
     "body": "[Event 58](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nEach government adds one shared building slot and immediately builds one civilian factory per owned state. Six owned states therefore bring six additional slots, each occupied by its new factory. The distribution follows ownership, so military occupation alone does not qualify a state for a share.\n\nThe free construction capacity depends on consumer goods and trade. Unlike [arms factory conversions](/wiki/chaos-redux/factory-conversions), this programme leaves weapons production intact. Rivals gain in proportion to their own holdings.",
     "updated": "2026-12-31",
@@ -321,7 +321,7 @@
   {
     "slug": "aggressive-policies",
     "title": "Aggressive Policies",
-    "summary": "Computer-controlled governments adopt a more aggressive political outlook together.",
+    "summary": "Aggressive Policies is a Chaos Redux event in which computer-controlled governments adopt a more aggressive political outlook together.",
     "category": "Events",
     "body": "[Event 59](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe change applies to every computer-controlled country at the moment of the draw. The national modifier adds 100% to the aggressive AI focus factor. Human governments keep their own policies. News appears a day later.\n\nThis leaves room to prepare. The announcement itself issues no war declaration. Actual moves by neighbours show the risk, especially if [Random War](/wiki/chaos-redux/random-war) is also enabled. The policy has no scheduled end.",
     "updated": "2026-12-31",
@@ -343,9 +343,9 @@
   {
     "slug": "research-failure",
     "title": "Research Failure",
-    "summary": "A research collapse cuts a country to two slots unless its resident scientist can intervene.",
+    "summary": "Research Failure is a Chaos Redux event in which a research collapse cuts a country to two slots unless its resident scientist can intervene.",
     "category": "Events",
-    "body": "[Event 60](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA major power or player country needs at least three research slots to be picked. Accept the setback and the total falls to two. A five-slot country loses three slots. News follows the next day.\n\n### Calling in the scientist\n\nThe current host of the Brilliant Scientist can spend 50 [political power](/wiki/chaos-redux/political-power) to save the programme once, before the world ends. The scientist gains 10 Mandate, 15 Dependence and 10 Exposure. Project Capacity falls by 5 and Independent Capacity by 10. Grievance rises by 10. Saving three research slots may be worth that dependence. A country facing only one lost slot has a harder decision.",
+    "body": "[Event 60](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA major power or player country needs at least three research slots to be picked. If the government accepts the setback, the total falls to two. A five-slot country loses three slots. News follows the next day.\n\n### Calling in the scientist\n\nThe current host of the Brilliant Scientist can spend 50 [political power](/wiki/chaos-redux/political-power) to save the programme once, before the world ends. The scientist gains 10 Mandate, 15 Dependence and 10 Exposure. Project Capacity falls by 5 and Independent Capacity by 10. Grievance rises by 10. Saving three research slots may be worth that dependence. A country facing only one lost slot has a harder decision.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 60",
@@ -368,7 +368,7 @@
   {
     "slug": "factory-conversions",
     "title": "Conversions of Arms Factories",
-    "summary": "States with several weapons factories lose about half of them to civilian production.",
+    "summary": "Conversions of Arms Factories is a Chaos Redux event in which states with several weapons factories lose about half of them to civilian production.",
     "category": "Events",
     "body": "[Event 61](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe conversion is calculated separately in every owned state worldwide. A state with one military factory is spared. A state with six converts three, and odd totals are rounded after division by two. Each removed level becomes a civilian factory immediately.\n\nTwo factories concentrated in one state therefore lose one production line’s worth of capacity. Two states with one factory each escape. Production priorities determine the next delivery. The extra civilian capacity can help replace the lost plants, particularly after [the infrastructure project](/wiki/chaos-redux/infrastructure-project).",
     "updated": "2026-12-31",
@@ -399,7 +399,7 @@
   {
     "slug": "allies-backstab",
     "title": "Allies Backstab",
-    "summary": "An alliance expels one of its members and turns its guns on the former partner.",
+    "summary": "Allies Backstab is a Chaos Redux event in which an alliance expels one of its members and turns its guns on the former partner.",
     "category": "Events",
     "body": "[Event 62](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe first candidates are independent minor members of Britain’s faction. If that pool is empty, the event looks for a faction leader with more than one member and an independent member of its faction.\n\nThe victim’s report offers no negotiation. Britain expels the target and declares an annexation war, with its faction partners also ordered into the attack. In the fallback case the selected leader orders the expulsion and declaration. The actual belligerents determine where units are needed. The frontier that looked safest yesterday may need the [strongest defences](/wiki/chaos-redux/border-fortifications) today.",
     "updated": "2026-12-31",
@@ -426,9 +426,9 @@
   {
     "slug": "subject-independence",
     "title": "Subject Independence",
-    "summary": "One subject walks away. The former overlord must decide whether to risk the rest of the empire.",
+    "summary": "Subject Independence is a Chaos Redux event in which one subject walks away and the former overlord must decide whether to risk the rest of the empire.",
     "category": "Events",
-    "body": "[Event 63](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA randomly selected subject becomes independent before the overlord gets a vote. Accept the break and lose 5 percentage points of stability. Fight and gain 10 points of war support while declaring a war to restore subject status.\n\nEach remaining subject then has a separate 50% chance of leaving and declaring its own war to subjugate the former overlord. With two remaining subjects, the chance that both stay is only one in four.  Either answer sends news after two days. The [Chaos Meter](/wiki/chaos-redux/chaos-meter) reflects how independence and the new wars changed the world.",
+    "body": "[Event 63](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA randomly selected subject becomes independent before the overlord gets a vote. Accepting the break costs 5 percentage points of stability. Fighting it gains 10 points of war support and declares a war to restore subject status.\n\nEach remaining subject then has a separate 50% chance of leaving and declaring its own war to subjugate the former overlord. With two remaining subjects, the chance that both stay is only one in four.  Either answer sends news after two days. The [Chaos Meter](/wiki/chaos-redux/chaos-meter) reflects how independence and the new wars changed the world.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 63",
@@ -448,9 +448,9 @@
   {
     "slug": "border-fortifications",
     "title": "Border Fortifications",
-    "summary": "Two levels of land forts go up along borders held by every country.",
+    "summary": "Border Fortifications is a Chaos Redux event in which two levels of land forts go up along borders held by every country.",
     "category": "Events",
-    "body": "[Event 64](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe engineers work in controlled states and add two land fort levels to border provinces immediately, within construction limits. Occupied territory can therefore receive works. Interior provinces do not get a second line from this order.\n\nInspect the opposing side of the border too. A planned attack may now run into the same reinforcement. During [World War I](/wiki/chaos-redux/world-war-one), entrenched divisions behind those works are especially difficult to dislodge.",
+    "body": "[Event 64](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe engineers work in controlled states and add two land fort levels to border provinces immediately, within construction limits. Occupied territory can therefore receive works. Interior provinces do not get a second line from this order.\n\nThe opposing side of the border is reinforced too, so a planned attack may now run into the same works. During [World War I](/wiki/chaos-redux/world-war-one), entrenched divisions behind those works are especially difficult to dislodge.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 64",
@@ -479,9 +479,9 @@
   {
     "slug": "construction-capacity",
     "title": "Construction Industrial Capacity",
-    "summary": "A single major power or player country gains 100,000 units of civilian construction capacity.",
+    "summary": "Construction Industrial Capacity is a Chaos Redux event in which a single major power or player country gains 100,000 units of civilian construction capacity.",
     "category": "Events",
-    "body": "[Event 66](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA human-led minor can receive the investment alongside the major powers in the draw. The selected government accepts a lump sum of construction capacity, and an international report follows two days later.\n\nThe figure is construction work. For a permanent increase in the number of factories, look for [Industrial Complexes](/wiki/chaos-redux/industrial-complexes). Urgent repairs and supply projects in the queue benefit when the investment lands.",
+    "body": "[Event 66](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA human-led minor can receive the investment alongside the major powers in the draw. The selected government accepts a lump sum of construction capacity, and an international report follows two days later.\n\nThe figure is construction work. A permanent increase in the number of factories comes from [Industrial Complexes](/wiki/chaos-redux/industrial-complexes). Urgent repairs and supply projects in the queue benefit when the investment lands.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 66",
@@ -505,7 +505,7 @@
   {
     "slug": "mobilisation-law",
     "title": "Step Toward Mobilization",
-    "summary": "Every country receives a step up its economic mobilisation ladder.",
+    "summary": "Step Toward Mobilization is a Chaos Redux event in which every country receives a step up its economic mobilisation ladder.",
     "category": "Events",
     "body": "[Event 82](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe government’s single response advances the economy law. The law now in force matters before spending [political power](/wiki/chaos-redux/political-power) on another change. A country near the top has less room to gain than one still organised for civilian life.\n\nThe law changes the consumer goods requirement and construction speed. A better law can free civilian capacity while [factory conversions](/wiki/chaos-redux/factory-conversions) simultaneously cut the supply of military factories.",
     "updated": "2026-12-31",
@@ -529,7 +529,7 @@
   {
     "slug": "agency-upgrade",
     "title": "Agency Upgrade",
-    "summary": "An intelligence improvement is selected for each country without a choice of department.",
+    "summary": "Agency Upgrade is a Chaos Redux event in which an intelligence improvement is selected for each country without a choice of department.",
     "category": "Events",
     "body": "[Event 83](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe government accepts a random agency improvement. The agency screen shows which upgrade was received. Countries with different existing upgrades may come away with different capabilities.\n\nThe offer includes no choice of target country and no promise of new intelligence on a particular enemy. A separate [Intelligence Leak](/wiki/chaos-redux/intelligence-leak) can expose a government’s secrets to the world.",
     "updated": "2026-12-31",
@@ -554,7 +554,7 @@
   {
     "slug": "political-power",
     "title": "Political Power",
-    "summary": "A worldwide windfall adds 100 political power to each government.",
+    "summary": "Political Power is a Chaos Redux event in which a worldwide windfall adds 100 political power to each government.",
     "category": "Events",
     "body": "[Event 84](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe cabinet accepts the grant in a single step. Rivals get the same amount. A defender in [Random War](/wiki/chaos-redux/random-war) needs 25 for field defences, leaving 75 from the grant.\n\nKeeping 50 in reserve can also save the host of the Brilliant Scientist from [Research Failure](/wiki/chaos-redux/research-failure). Spending the whole grant on a law change closes that escape until political power recovers.",
     "updated": "2026-12-31",
@@ -584,7 +584,7 @@
   {
     "slug": "experience",
     "title": "Experience",
-    "summary": "Every government chooses one service to receive 100 experience.",
+    "summary": "Experience is a Chaos Redux event in which every government chooses one service to receive 100 experience.",
     "category": "Events",
     "body": "[Event 85](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe options are Army, Air and Navy. The full award goes to one branch. The choice depends on the cost of a planned redesign and how close that service is to its experience limit.\n\nA [division template lock](/wiki/chaos-redux/template-lock) can delay an army redesign even if the award covers it. A coastal country that has just received [a new fleet](/wiki/chaos-redux/navy) has another use for the award. Other countries choose independently.",
     "updated": "2026-12-31",
@@ -610,10 +610,10 @@
   {
     "slug": "world-claims",
     "title": "World Claims",
-    "summary": "Germany must decide whether to assert a claim to every state in the world.",
+    "summary": "World Claims is a Chaos Redux event in which Germany must decide whether to assert a claim to every state in the world.",
     "category": "Events",
     "body": "[Event 86](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nGermany receives the question if it exists. Accepting adds a German claim in every state and brings an international announcement the next day. A claim leaves the existing owner and controller in place. It grants no immediate occupation or factories.\n\nRefusing costs 50 [political power](/wiki/chaos-redux/political-power) and 5 percentage points of war support. The decision matters even to a Germany that has no intention of attacking, because refusing carries the domestic cost immediately.",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "aliases": [
       "Event 86",
       "086"
@@ -632,7 +632,7 @@
   {
     "slug": "world-war-one",
     "title": "World War I",
-    "summary": "For nine months armies dig in much faster and suffer more attrition.",
+    "summary": "World War I is a Chaos Redux event in which armies dig in much faster and suffer more attrition for nine months.",
     "category": "Events",
     "body": "[Event 87](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nEvery country receives the same nine-month shift towards trench warfare. Entrenchment speed and maximum entrenchment each gain 200%. Reconnaissance while entrenched gains 100%. The price is 10% more attrition.\n\nAn enemy that has just moved is easier to attack than one already behind [border forts](/wiki/chaos-redux/border-fortifications). A mobile reserve helps against the first breach. A long pause lets both sides restore their positions and burns equipment while the bonus lasts.",
     "updated": "2026-12-31",
@@ -657,9 +657,9 @@
   {
     "slug": "mines",
     "title": "Mines",
-    "summary": "One sea region becomes a danger to traffic from every side.",
+    "summary": "Mines is a Chaos Redux event in which one sea region becomes a danger to traffic from every side.",
     "category": "Events",
-    "body": "[Event 88](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe event picks one sea region for the whole world. Every country receives an order to lay 1,000 mines in that same region. The report offers no way to choose the water or exempt a friendly convoy route.\n\nInspect the naval map before sending the ships from [The Navy](/wiki/chaos-redux/navy) to sea. An alternate convoy route or minesweeping, where available, limits the damage. The announcement carries no automatic clearance date.",
+    "body": "[Event 88](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe event picks one sea region for the whole world. Every country receives an order to lay 1,000 mines in that same region. The report offers no way to choose the water or exempt a friendly convoy route.\n\nThe naval map shows which routes cross that region before the ships from [The Navy](/wiki/chaos-redux/navy) are sent to sea. An alternate convoy route or minesweeping, where available, limits the damage. The announcement carries no automatic clearance date.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 88",
@@ -682,7 +682,7 @@
   {
     "slug": "suicide-craft",
     "title": "Suicide Craft",
-    "summary": "Governments worldwide receive a new technology and a surge in war support.",
+    "summary": "Suicide Craft is a Chaos Redux event in which governments worldwide receive a new technology and a surge in war support.",
     "category": "Events",
     "body": "[Event 90](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nEach country’s single response grants the Suicide Craft technology and increases war support by 20 percentage points, subject to the normal ceiling. Countries near that ceiling receive less practical benefit.\n\nThe technology award leaves aircraft production and deployment to the player. The air forces on both sides decide whether a fleet gained from [The Navy](/wiki/chaos-redux/navy) has a free passage.",
     "updated": "2026-12-31",
@@ -707,9 +707,9 @@
   {
     "slug": "half-gone",
     "title": "Half Gone",
-    "summary": "Depot reports reveal that half of one country’s military equipment has disappeared.",
+    "summary": "Half Gone is a Chaos Redux event in which depot reports reveal that half of one country’s military equipment has disappeared.",
     "category": "Events",
-    "body": "[Event 94](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA major power or human-controlled country is selected. Its only response cuts the equipment fraction to one half. News reaches the rest of the world two days later. The loss has no timed refund.\n\nThe logistics screen shows frontline needs against equipment committed to training. Pause deployments that compete for the same kit. A simultaneous [factory conversion](/wiki/chaos-redux/factory-conversions) can make rebuilding stocks slower just as the shortage becomes public.",
+    "body": "[Event 94](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nA major power or human-controlled country is selected. Its only response cuts the equipment fraction to one half. News reaches the rest of the world two days later. The loss has no timed refund.\n\nThe logistics screen shows frontline needs against equipment committed to training. Deployments that compete for the same kit can be paused. A simultaneous [factory conversion](/wiki/chaos-redux/factory-conversions) can make rebuilding stocks slower just as the shortage becomes public.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 94",
@@ -731,7 +731,7 @@
   {
     "slug": "template-lock",
     "title": "Division Templates Locked",
-    "summary": "Every country loses the ability to edit division templates for 90 days.",
+    "summary": "Division Templates Locked is a Chaos Redux event in which every country loses the ability to edit division templates for 90 days.",
     "category": "Events",
     "body": "[Event 96](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe freeze takes effect before the first notice. The date of release matters. A second report arrives 90 days later and its response unlocks the templates. There is no early release in the first report.\n\nAn existing design may already cover the needed role. A fresh [experience award](/wiki/chaos-redux/experience) can fund a redesign when the freeze lifts, but it cannot buy an exemption today.",
     "updated": "2026-12-31",
@@ -757,10 +757,10 @@
   {
     "slug": "collaboration",
     "title": "Collaboration",
-    "summary": "Every country gains a measure of collaboration in every other country.",
+    "summary": "Collaboration is a Chaos Redux event in which every country gains a measure of collaboration in every other country.",
     "category": "Events",
-    "body": "[Event 97](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nAs governments acknowledge the event, each gives all other countries 10 percentage points of collaboration towards itself. By the end, potential occupiers on both sides have gained the same advantage. No province changes hands during the exchange.\n\nA small country facing an invasion should check the enemy’s position as carefully as its own. If a partner turns hostile in [Allies Backstab](/wiki/chaos-redux/allies-backstab), the former ally shares in the gain.",
-    "updated": "2026-12-30",
+    "body": "[Event 97](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nAs governments acknowledge the event, each gives all other countries 10 percentage points of collaboration towards itself. By the end, potential occupiers on both sides have gained the same advantage. No province changes hands during the exchange.\n\nFor a small country facing an invasion, the enemy’s position matters as much as its own. If a partner turns hostile in [Allies Backstab](/wiki/chaos-redux/allies-backstab), the former ally shares in the gain.",
+    "updated": "2026-12-31",
     "aliases": [
       "Event 97",
       "097"
@@ -779,10 +779,10 @@
   {
     "slug": "new-ore",
     "title": "New Ore",
-    "summary": "A discovered deposit can make its controller’s armoured formations far stronger.",
+    "summary": "New Ore is a Chaos Redux event in which a discovered deposit can make its controller’s armoured formations far stronger.",
     "category": "Events",
-    "body": "[Event 98](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe discovery marks a random state without the special ore and takes the camera there. The owner gets the report. News follows the next day. The national advantage gives armoured formations 100% bonuses to speed, defence and attack, plus a 100% armour value bonus to armour equipment.\n\nControl of the deposit matters after the discovery. Losing the state can pass the advantage to its new controller. Defend the approaches even if the state has little ordinary industry. [Border Fortifications](/wiki/chaos-redux/border-fortifications) may give the defenders time to react.",
-    "updated": "2026-12-30",
+    "body": "[Event 98](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe discovery marks a random state without the special ore and takes the camera there. The owner gets the report. News follows the next day. The national advantage gives armoured formations 100% bonuses to speed, defence and attack, plus a 100% armour value bonus to armour equipment.\n\nControl of the deposit matters after the discovery. Losing the state can pass the advantage to its new controller. The approaches are worth defending even if the state has little ordinary industry. [Border Fortifications](/wiki/chaos-redux/border-fortifications) may give the defenders time to react.",
+    "updated": "2026-12-31",
     "aliases": [
       "Event 98",
       "098"
@@ -801,7 +801,7 @@
   {
     "slug": "communist-insurgency",
     "title": "Communist Insurgency",
-    "summary": "A foothold outside the capital can grow into a civil war even after a border crossing.",
+    "summary": "Communist Insurgency is a Chaos Redux event in which a foothold outside the capital can grow into a civil war even after a border crossing.",
     "category": "Events",
     "body": "The crisis can start once. Ordinary non-communist countries owning at least two states each receive a Level 1 foothold outside the capital. The jump in communist support rises from 4 percentage points in Calm World to 8, 10, 12, 15 and finally 20 as the tiers climb. The national movement and each state under its control keep adding pressure. Capturing such a state can bring the crisis home to its new controller.\n\n### The first 180 days\n\nThe states themselves show the situation when the reports stop. Spread and escalation continue on a 40 to 70 day cycle even when a familiar warning no longer appears. A 21-day local intervention can reduce or clear Level 1 or 2 control. Disrupt Communist Organizing lowers national support even after the last foothold has been dealt with.\n\nTo end the crisis at home, a country must hold no insurgent states, finish any war with communist rebels and push communist support below 8%. At least 180 days must have passed since it entered the crisis.\n\n### When the local response fails\n\nA Level 3 state or control of more than half the owned states opens the emergency response. It consumes political and command power, troops and equipment and costs stability and war support. The uprising risk starts at 15%, adds three points per controlled state and twelve more per Level 3 state, then rises with communist support up to a 90% ceiling. Success brings control and support down. Failure leaves an army to defeat.\n\n[The spread of revolution](/wiki/chaos-redux/insurgency-evolutions) depends on conditions across countries. It can advance while a country recovers from [Domestic Unrest](/wiki/chaos-redux/cluster-unrest).",
     "updated": "2026-12-31",
@@ -825,9 +825,9 @@
   {
     "slug": "fury",
     "title": "Fury",
-    "summary": "A minor power mobilises for expansion and begins looking for a neighbouring target.",
+    "summary": "Fury is a Chaos Redux event in which a minor power mobilises for expansion and begins looking for a neighbouring target.",
     "category": "Events",
-    "body": "The repeatable draw needs an independent computer-controlled minor with a mainland capital and at least one valid neighbour. Capitulated countries, recent Fury powers and governments already fighting a human player are excluded. Several new powers can share one news report. The first target check comes two days later.\n\n### Hold through the reserves\n\nA Fury Column has six infantry battalions and engineers. The opening army can have 5, 7, 10 or 14 columns, backed by reserves of 8, 12, 16 or 20 respectively. One reserve can be used each week. Depot decisions can replenish the pool, up to 100 grants over the campaign. Ordinary recruitment continues after reserves run down.\n\nHardened Fury strengthens mobilisation. Two Fires can create partners or rivals. All Borders allows several neighbouring wars at once. [Wars](/wiki/chaos-redux/cluster-wars) can add other outbreaks.\n\n[The World in Fury](/wiki/chaos-redux/scenario-fury) starts a challenge directly. The ordinary ending also needs World Collapse, readiness, the relevant focus route and eligible countries. It creates a pact across continents.",
+    "body": "The repeatable draw needs an independent computer-controlled minor with a mainland capital and at least one valid neighbour. Capitulated countries, recent Fury powers and governments already fighting a human player are excluded. Several new powers can share one news report. The first target check comes two days later.\n\n### Columns and reserves {#hold-through-the-reserves}\n\nA Fury Column has six infantry battalions and engineers. The opening army can have 5, 7, 10 or 14 columns, backed by reserves of 8, 12, 16 or 20 respectively. One reserve can be used each week. Depot decisions can replenish the pool, up to 100 grants over the campaign. Ordinary recruitment continues after reserves run down.\n\nHardened Fury strengthens mobilisation. Two Fires can create partners or rivals. All Borders allows several neighbouring wars at once. [Wars](/wiki/chaos-redux/cluster-wars) can add other outbreaks.\n\n[The World in Fury](/wiki/chaos-redux/scenario-fury) starts a challenge directly. The ordinary ending also needs World Collapse, readiness, the relevant focus route and eligible countries. It creates a pact across continents.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 7",
@@ -848,7 +848,7 @@
   {
     "slug": "tensions-rising",
     "title": "Tensions Rising",
-    "summary": "A diplomatic scare can damage relations and hurry the next event before the first report closes.",
+    "summary": "Tensions Rising is a Chaos Redux event in which a diplomatic scare can damage relations and hurry the next event before the first report closes.",
     "category": "Events",
     "body": "In Calm World this repeatable shock raises world tension. At full tension the ordinary shock has nowhere to go. It needs an enabled stage of Diplomatic Fever to remain eligible. The event also stops during a world ending.\n\n### Diplomatic Fever\n\nAt 200, 400, 600 and 800 Chaos the evolved shock adds 10, 15, 25 and 50 Chaos respectively. Governments can take a harder line for 45, 75, 100 or 140 days at those stages. At the two highest stages a border clash becomes possible.\n\nThe shock affects the [countdown](/wiki/chaos-redux/countdown). A stronger pulse replaces a weaker one. An equally strong one extends the remaining time up to its limit. If shocks overlap before they are acknowledged, their effects can share one report and bring at most one delayed follow-up from the batch. The [Diplomacy cluster](/wiki/chaos-redux/cluster-diplomacy) can change allegiances.",
     "updated": "2026-12-31",
@@ -871,7 +871,7 @@
   {
     "slug": "white-peace",
     "title": "White Peace",
-    "summary": "Two governments can learn that their war has already ended and their gains have been returned.",
+    "summary": "White Peace is a Chaos Redux event in which two governments can learn that their war has already ended and their gains have been returned.",
     "category": "Events",
     "body": "From 200 Chaos, this repeatable settlement looks for an isolated war. Each side must hold its capital and have only the other as an active enemy. Subjects, faction members, civil wars, protected powers, countries near surrender and recent settlement partners are excluded. A failed manual request states why the settlement could not go ahead.\n\n### A decision already taken\n\nThe sides return to their prewar borders without indemnities and receive a mutual opinion adjustment. The report acknowledges the terms. There is no veto at that point. Successful settlements make one capped reduction to Chaos. The ordinary country restriction lasts 181 days and the same pair is remembered for 360 days.\n\nThe basic settlement between minors can happen with every evolution turned off. Under greater war pressure, enabled stages can settle several minor wars, include major powers or reach a broader settlement. Each extra settlement needs a fresh legal pair. In a [Peace cluster](/wiki/chaos-redux/cluster-peace) the second attempt can therefore run out of wars even when the map still looks busy.",
     "updated": "2026-12-31",
@@ -892,9 +892,9 @@
   {
     "slug": "death",
     "title": "Death",
-    "summary": "A missing island may be the first warning of an enemy that leaves no living settlements behind.",
+    "summary": "Death is a Chaos Redux crisis in which a missing island may be the first warning of an enemy that leaves no living settlements behind.",
     "category": "Events",
-    "body": "The ordinary crisis starts once, in silence. One suitable island disappears. Months later its former authorities and nearby observers can receive marine reports. An active or defeated Death, an existing world ending or a lack of suitable islands blocks another start. The [manual scenario](/wiki/chaos-redux/scenario-death) adds an immediate mainland loss.\n\n### Missing Island Reports\n\nThe file belongs to the affected country. A neighbour’s evidence cannot settle the case. The options are to check the telegraph office, send a survey boat or issue harbour sanitation notices. The file progresses from fragmentary evidence through patterned and probable to confirmed. Dismissing the loss as weather removes three evidence points and increases the pressure to spread. A survey can establish hostile action before the world learns its name.\n\n### Taking back the dead zones\n\nDeath must lose its last controlled state. Ordinary capitulation is insufficient. Its units disappear on defeat, but recaptured land remains devastated. Surveys, outposts, participation in the Living Compact and fighting in the war help earn limited capacity to administer it.\n\nSurvey a dead zone and establish an outpost before choosing a permanent policy. Sealed Exclusion, Memorial Stewardship and Transit Custodianship are mutually exclusive. Transit needs recurring stores to keep its corridor working. The [Last Shores branch](/wiki/chaos-redux/world-endings) is the outcome of further escalation.",
+    "body": "The ordinary crisis starts once, in silence. One suitable island disappears. Months later its former authorities and nearby observers can receive marine reports. An active or defeated Death, an existing world ending or a lack of suitable islands blocks another start. The [manual scenario](/wiki/chaos-redux/scenario-death) adds an immediate mainland loss.\n\n### Missing Island Reports\n\nThe file belongs to the affected country. A neighbour’s evidence cannot settle the case. The options are to check the telegraph office, send a survey boat or issue harbour sanitation notices. The file progresses from fragmentary evidence through patterned and probable to confirmed. Dismissing the loss as weather removes three evidence points and increases the pressure to spread. A survey can establish hostile action before the world learns its name.\n\n### Taking back the dead zones\n\nDeath must lose its last controlled state. Ordinary capitulation is insufficient. Its units disappear on defeat, but recaptured land remains devastated. Surveys, outposts, participation in the Living Compact and fighting in the war help earn limited capacity to administer it.\n\nA dead zone is surveyed and given an outpost before a permanent policy is chosen. Sealed Exclusion, Memorial Stewardship and Transit Custodianship are mutually exclusive. Transit needs recurring stores to keep its corridor working. The [Last Shores branch](/wiki/chaos-redux/world-endings) is the outcome of further escalation.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 10",
@@ -918,9 +918,9 @@
   {
     "slug": "natural-disasters",
     "title": "Natural Disasters",
-    "summary": "An early warning allows time for preparations. A second disaster can strike before repairs are complete.",
+    "summary": "Natural Disasters is a Chaos Redux event in which an early warning allows time for preparations and a second disaster can strike before repairs are complete.",
     "category": "Events",
-    "body": "Disaster Warnings and Aftermath opens with the first forecast. Each warning gives the state, impact date and hazard. Each family offers three mutually exclusive preparations. The resource cost is shown before trucks, trains, convoys or civilian factories are committed. After impact, use the casualty and damage reports to decide where the next shipment matters most.\n\n### A second deadline\n\nA follow-up mission ends one day before the expected impact. A tsunami evacuation needs transport, manpower and fuel. Famine relief needs a rail or convoy corridor. Aftershocks call for inspections and a lahar for clearing threatened valleys. Other missions cover disease, wildfire spread and supply failure. Complete the objective to cancel that follow-up. Partial work softens the blow and failure makes it worse.\n\n[Disaster evolutions](/wiki/chaos-redux/disaster-evolutions) can spread damage into neighbouring states. When a [cluster](/wiki/chaos-redux/cluster-disasters) brings several hazards, keep checking local cards even if only one international report appears.",
+    "body": "Disaster Warnings and Aftermath opens with the first forecast. Each warning gives the state, impact date and hazard. Each family offers three mutually exclusive preparations. The resource cost is shown before trucks, trains, convoys or civilian factories are committed. After impact, the casualty and damage reports show where the next shipment matters most.\n\n### A second deadline\n\nA follow-up mission ends one day before the expected impact. A tsunami evacuation needs transport, manpower and fuel. Famine relief needs a rail or convoy corridor. Aftershocks call for inspections and a lahar for clearing threatened valleys. Other missions cover disease, wildfire spread and supply failure. Completing the objective cancels that follow-up. Partial work softens the blow and failure makes it worse.\n\n[Disaster evolutions](/wiki/chaos-redux/disaster-evolutions) can spread damage into neighbouring states. When a [cluster](/wiki/chaos-redux/cluster-disasters) brings several hazards, the local cards carry information even if only one international report appears.",
     "updated": "2026-12-31",
     "aliases": [
       "Event 13",
@@ -938,7 +938,7 @@
   {
     "slug": "doctrine-research",
     "title": "Doctrine Research",
-    "summary": "A curriculum gives each eligible country a series of doctrine choices, with more decisions at higher Chaos.",
+    "summary": "Doctrine Research is a Chaos Redux event in which a curriculum gives each eligible country a series of doctrine choices, with more decisions at higher Chaos.",
     "category": "Events",
     "body": "A government needs an active doctrine system and at least one legal step. Subjects and governments in exile can take part. The oldest waiting curriculum goes first. A first draw in Calm World gives one choice. Enabled stages at 200, 400, 600 and 800 Chaos raise the batch to two, three, four and five respectively.\n\n### Decisions that commit a branch\n\nThe country chooses a domain and, if necessary, a Grand Doctrine. Assigning an empty track and adopting a doctrine require confirmation. Chaos Warfare has a civilian cost that is shown before acceptance. Every Special Forces track opens its choice page. On other tracks, selecting a track with an unfinished subdoctrine advances it immediately.\n\nThe result page can continue the same branch, switch tracks or domains, or hand the remaining choices to the general staff. An interruption or a lack of legal choices gets a separate report. [National Breakthroughs](/wiki/chaos-redux/cluster-breakthroughs) can bring this opportunity even in Calm World.",
     "updated": "2026-12-31",
@@ -948,7 +948,7 @@
     ],
     "image": "/img/wiki/chaos-redux/chaos_warfare_doctrine.jpg",
     "alt": "Chaos Warfare in the doctrine interface",
-    "caption": "Check the cost of adopting Chaos Warfare before confirming.",
+    "caption": "The cost of adopting Chaos Warfare is shown before confirmation.",
     "related": [
       "cluster-breakthroughs"
     ],
