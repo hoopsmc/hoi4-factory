@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'Indexing', 'page', [([('file', 'Mod and notes', 'cleared for answers'), ('file', 'Tools and docs', 'checkouts')], None, True), ([('tool', 'Filter and redact', 'tokens, name=value')], None, True), ([('tool', 'Split code', 'about 1,400 chars')], None, True), ([('file', 'source_docs', 'path, class, commit, hash, text')], None, True), ([('file', 'FTS5 table', 'kept by 3 triggers')], None, True)]
+TITLE, SYMBOL, ROWS = 'Indexing', 'page', [([('file', 'Mod and notes', 'cleared for answers'), ('file', 'Tools and docs', 'checkouts')], None, True), ([('tool', 'Filter and redact', 'tokens, name=value')], None, True), ([('tool', 'Split code', 'tool checkouts, about 1,400 chars')], None, True), ([('file', 'source_docs', 'path, class, commit, hash, text')], None, True), ([('file', 'FTS5 table', 'kept by 3 triggers')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

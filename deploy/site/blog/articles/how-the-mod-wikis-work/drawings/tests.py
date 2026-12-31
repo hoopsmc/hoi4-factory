@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'What the tests assert', 'page', [([('tool', 'Offline build', 'into a temporary folder')], None, True), ([('tool', 'Crawl', 'links, anchors, canonicals'), ('tool', 'Search', 'first hit and section')], None, True), ([('bad', 'Broken library', 'each fault stops the load')], None, False)]
+TITLE, SYMBOL, ROWS = 'What the tests assert', 'page', [([('tool', 'Offline build', 'into a temporary folder')], None, True), ([('tool', 'Crawl', 'links, anchors, canonicals'), ('tool', 'Search', 'first hit, section offered')], None, True), ([('bad', 'Broken library', 'each fault stops the load')], None, False)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

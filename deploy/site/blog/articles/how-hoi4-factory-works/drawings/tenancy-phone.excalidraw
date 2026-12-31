@@ -925,7 +925,7 @@
    "x": 0.0,
    "y": 486.0,
    "width": 216.0,
-   "height": 74
+   "height": 94
   },
   {
    "id": "e24",
@@ -987,12 +987,12 @@
    "locked": false,
    "index": "a0025",
    "type": "text",
-   "x": 31.519999999999996,
+   "x": 14.560000000000002,
    "y": 527.25,
-   "width": 152.96,
-   "height": 20.0,
-   "text": "this account's rows",
-   "originalText": "this account's rows",
+   "width": 186.88,
+   "height": 40.0,
+   "text": "this account's rows and\npublic projects",
+   "originalText": "this account's rows and\npublic projects",
    "fontSize": 16,
    "fontFamily": 5,
    "textAlign": "center",

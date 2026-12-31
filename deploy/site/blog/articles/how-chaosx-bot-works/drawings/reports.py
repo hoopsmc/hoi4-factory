@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'From report to notice', 'page', [([('you', '/report, form, message', '')], None, True), ([('tool', 'Word gate', 'ordinary messages')], None, True), ([('agent', 'Classify', 'one model call')], None, True), ([('tool', 'Scrub', 'private strings')], None, True), ([('tool', 'Search issues', '')], None, True), ([('file', 'Issue or comment', '')], ('bad', 'Fails', 'owner review'), True), ([('you', 'Closed', 'reporter told once')], None, True)]
+TITLE, SYMBOL, ROWS = 'From report to notice', 'page', [([('you', 'Message or /report', '')], None, True), ([('tool', 'Word gate', 'channel messages only')], None, True), ([('agent', 'Classify', 'one model call')], None, True), ([('tool', 'Scrub', 'private strings')], None, True), ([('tool', 'Search issues', '')], None, True), ([('file', 'Issue or comment', '')], ('bad', 'Fails', 'owner review'), True), ([('you', 'Closed', 'reporter told once')], None, True), ([('you', 'The form', 'its own review, then filed with the member\'s words')], None, False)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'From a request to rows', 'page', [([('you', 'Request', 'session cookie')], None, True), ([('tool', 'Session row', 'token stored as hash')], None, True), ([('tool', 'Project and role', '')], ('bad', 'Not visible', '404'), True), ([('tool', 'Transaction', 'app.account_id set')], None, True), ([('file', 'Row security', "this account's rows")], None, True)]
+TITLE, SYMBOL, ROWS = 'From a request to rows', 'page', [([('you', 'Request', 'session cookie')], None, True), ([('tool', 'Session row', 'token stored as hash')], None, True), ([('tool', 'Project and role', '')], ('bad', 'Not visible', '404'), True), ([('tool', 'Transaction', 'app.account_id set')], None, True), ([('file', 'Row security', "this account's rows and public projects")], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'After the model', 'page', [([('agent', 'Model text', '')], None, True), ([('tool', 'Unsupported refusal?', 'one retry')], None, True), ([('tool', 'File name in index?', 'else marked')], None, True), ([('tool', 'Strip', 'tool markup, code dumps')], None, True), ([('tool', 'Link policy', '6 hour window')], None, True), ([('game', 'Send', 'no previews, no pings')], None, True)]
+TITLE, SYMBOL, ROWS = 'After the model', 'page', [([('agent', 'Model text', '')], None, True), ([('tool', 'Unsupported refusal?', 'slash commands, one retry')], None, True), ([('tool', 'File name in index?', 'slash commands, else marked')], None, True), ([('tool', 'Strip', 'tool markup, code dumps')], None, True), ([('tool', 'Link policy', '6 hour window')], None, True), ([('game', 'Send', 'no previews, no pings')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

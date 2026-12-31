@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'One path for two hands', 'screen', [([('you', 'Drag or edit', ''), ('agent', 'Agent', 'focus_edit')], None, True), ([('tool', 'Operations', 'move, cost, link, text, create')], None, True), ([('tool', 'Lock and hashes', 'one task at a time')], ('bad', 'stale_base', 'nothing written'), True), ([('tool', 'focus_rewrite', 'only the tree file')], None, True), ([('file', 'Proposal', 'diffs and hash')], None, True)]
+TITLE, SYMBOL, ROWS = 'One path for two hands', 'screen', [([('you', 'Drag or edit', ''), ('agent', 'Agent', 'focus_edit')], None, True), ([('tool', 'Operations', 'move, cost, link, text, create')], None, True), ([('tool', 'Lock and hashes', 'one task at a time')], ('bad', 'stale_base', 'nothing written'), True), ([('tool', 'focus_rewrite', 'the tree file, the host writes texts')], None, True), ([('file', 'Proposal', 'diffs and hash')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

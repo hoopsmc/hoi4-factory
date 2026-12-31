@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'Two ways in', 'page', [([('you', 'ZIP or folder', ''), ('you', 'GitHub App', 'one repository')], None, True), ([('tool', 'Checks', 'names, types, sizes'), ('tool', 'Import', 'short-lived token')], None, True), ([('file', 'source folder', 'with Git history')], None, True), ([('file', 'Task worktree', 'branch hoi4factory/<task>')], None, True)]
+TITLE, SYMBOL, ROWS = 'Two ways in', 'page', [([('you', 'ZIP or folder', ''), ('you', 'GitHub App', 'one repository')], None, True), ([('tool', 'Checks', 'names, types, sizes'), ('tool', 'Import', 'short-lived token')], None, True), ([('file', 'source folder', 'Git, for a ZIP by consent')], None, True), ([('file', 'Task worktree', 'branch hoi4factory/<task>')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'Modules between a message and a reply', 'robot', [([('you', 'Surfaces', 'bot.py, help_center, assistant')], None, True), ([('tool', 'Gates', 'chat_gate, auto_scan')], None, True), ([('tool', 'Knowledge', 'indexer, knowledge, catalog')], None, True), ([('agent', 'Model', 'hermes_bridge, ask_api')], None, True), ([('tool', 'Checks', 'grounding, link_policy'), ('tool', 'Pictures', 'focus_trees, visual_cache')], None, True), ([('file', 'State and follow-up', 'storage, memory, issue_drafts')], None, False)]
+TITLE, SYMBOL, ROWS = 'Modules between a message and a reply', 'robot', [([('you', 'Surfaces', 'bot.py, help_center, assistant')], None, True), ([('tool', 'Gates', 'chat_gate, auto_scan')], None, True), ([('tool', 'Knowledge', 'indexer, knowledge, catalog')], None, True), ([('agent', 'Model', 'hermes_bridge, ask_api')], None, True), ([('tool', 'Checks', 'grounding, link_policy')], None, True), ([('tool', 'Pictures', 'from commands, no model'), ('file', 'State and follow-up', 'storage, memory, issue_drafts')], None, False)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

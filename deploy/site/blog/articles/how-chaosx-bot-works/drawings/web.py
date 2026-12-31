@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'Web chat', 'screen', [([('you', 'Site, Setup', 'Discord linked')], None, True), ([('tool', 'Accounts service', 'adds who asks')], None, True), ([('tool', 'Bot', 'same prompt, model, filter')], None, True), ([('file', 'Chats', '90 days, deletable'), ('file', 'Setup state', 'opt in, private only')], None, True)]
+TITLE, SYMBOL, ROWS = 'Web chat', 'screen', [([('you', 'Site, Setup', 'Discord linked')], None, True), ([('tool', 'Accounts service', 'adds who asks and shared setup state')], None, True), ([('tool', 'Bot', 'same prompt, model, filter')], None, True), ([('file', 'Chats', '90 days, deletable')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

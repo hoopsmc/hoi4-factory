@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'A tool call', 'page', [([('agent', 'Model tool call', '')], None, True), ([('tool', 'Gate', 'schema, fence, grant')], ('bad', 'Refused', 'reason goes back'), True), ([('tool', 'File tools', 'list, read, write'), ('tool', 'Agent Tools', 'nine reading tools'), ('tool', "Host's own", 'finish, artifact, focus')], None, True), ([('file', 'Result', 'cut at 60,000 characters')], None, True)]
+TITLE, SYMBOL, ROWS = 'A tool call', 'page', [([('agent', 'Model tool call', '')], None, True), ([('tool', 'Gate', 'schema, fence, grant')], ('bad', 'Refused', 'reason goes back'), True), ([('tool', 'One of three groups', 'file tools, nine Agent Tools readers, or the host\'s own: finish, artifact, focus')], None, True), ([('file', 'Result', 'cut at 60,000 bytes')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

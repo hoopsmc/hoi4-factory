@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'Modules in the order of a build', 'robot', [([('tool', 'build.mjs', 'renders the blog first')], None, True), ([('tool', 'content.mjs', 'load, validate, link')], None, True), ([('tool', 'wiki.mjs', 'HTML and indexes'), ('tool', 'search.mjs', 'one ranking')], None, True), ([('file', 'dist/', 'static files'), ('tool', 'wiki.js', 'browser search')], None, True), ([('tool', 'edition.mjs, export.mjs', 'digest and portable copy')], None, False)]
+TITLE, SYMBOL, ROWS = 'Modules in the order of a build', 'robot', [([('tool', 'build.mjs', 'renders the blog first'), ('tool', 'content.mjs', 'load, validate, link')], None, True), ([('tool', 'wiki.mjs', 'HTML and indexes')], None, True), ([('file', 'dist/', 'static files')], None, True), ([('tool', 'search.mjs', 'one ranking')], None, False), ([('tool', 'wiki.js', 'browser search')], None, True), ([('tool', 'edition.mjs, export.mjs', 'digest and portable copy')], None, False)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

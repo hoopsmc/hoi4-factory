@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'Five ways in', 'screen', [([('you', 'Command, mention, reply', 'always an explicit request')], None, True), ([('tool', 'Answer path', '')], None, True), ([('you', 'Help channel', 'sorted first')], None, False), ([('tool', 'Question', 'answer path'), ('file', 'Thanks', 'silence')], None, True), ([('you', 'Ordinary message', 'local classifier')], None, False), ([('tool', 'Casual gates', 'addressed, budget'), ('file', 'No signal', 'silence')], None, True)]
+TITLE, SYMBOL, ROWS = 'Five ways in', 'screen', [([('you', 'Command, mention, reply', 'always an explicit request')], None, True), ([('tool', 'Answer path', '')], None, True), ([('you', 'Help channel', 'sorted first')], None, False), ([('tool', 'Question', 'answer path'), ('file', 'Thanks', 'silence')], None, True), ([('you', 'Ordinary message', 'local classifier')], None, False), ([('tool', 'Engages', 'answer path or casual gates'), ('file', 'No signal', 'silence')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

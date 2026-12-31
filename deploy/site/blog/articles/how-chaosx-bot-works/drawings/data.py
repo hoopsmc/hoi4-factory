@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'State and control', 'page', [([('file', 'SQLite', 'audit, chains, ideas'), ('file', 'Memory', 'window 500, member facts')], None, True), ([('file', 'Usage counts', 'salted hash, opt out')], None, False), ([('you', 'Owner', 'a sentence')], None, False), ([('tool', 'Plan', 'whitelist, stored')], None, True), ([('you', 'Confirm by id', '')], None, True), ([('game', 'Discord action', '')], None, True), ([('tool', 'Bot on its own', 'default and tier roles')], None, False)]
+TITLE, SYMBOL, ROWS = 'State and control', 'page', [([('file', 'SQLite', 'audit, chains, ideas'), ('file', 'Memory', 'window 500, member facts, message archive')], None, True), ([('file', 'Usage counts', 'salted hash, opt out')], None, False), ([('you', 'Owner', '/admin do and a sentence')], None, False), ([('tool', 'Plan', 'whitelist, stored')], None, True), ([('you', 'Confirm by id', '')], None, True), ([('game', 'Discord action', '')], None, True), ([('tool', 'Bot on its own', 'roles, moderation if not dry run')], None, False), ([('you', 'Owner in plain messages', 'ban, kick, purge, deletion ask first, the rest runs at once')], None, False)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)

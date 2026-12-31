@@ -1,7 +1,7 @@
 from atlas import Sheet, measure
 
 # rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
-TITLE, SYMBOL, ROWS = 'The blocks of one prompt', 'page', [([('file', 'Boundary', 'scope and rules')], None, True), ([('file', 'Members', 'facts, names'), ('file', 'Talk', 'reply chain, window')], None, False), ([('file', 'Server', 'rules, live facts'), ('file', 'Excerpts', 'from the index')], None, False), ([('file', 'Web results', 'not for catalog lookups'), ('you', 'Question', 'and attachments')], None, False), ([('tool', 'Joined into one prompt', '')], None, False), ([('agent', 'Model provider', 'chat completion, no tools')], None, True)]
+TITLE, SYMBOL, ROWS = 'The blocks of one prompt', 'page', [([('file', 'Boundary', 'scope and rules')], None, True), ([('file', 'Members', 'facts, names'), ('file', 'Talk', 'reply chain, window')], None, False), ([('file', 'Server', 'rules, live facts'), ('file', 'Excerpts', 'from the index')], None, False), ([('file', 'Web results', 'when a search ran'), ('you', 'Question', 'and attachments')], None, False), ([('tool', 'Joined into one prompt', '')], None, False), ([('agent', 'Model provider', 'chat completion, no tools')], None, True)]
 
 for phone in (False, True):
     d = Sheet(__file__, phone)
