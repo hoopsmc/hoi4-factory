@@ -37,8 +37,8 @@
   .ahead h1, .ahead h2 { width: 100%; font-size: 24px; }
   .atlaspage { padding-inline: 8px; }
   .afind { width: 100%; }
-  .alayers { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
-  .alayers button { white-space: nowrap; font-size: 14px; }
+  .alayers { max-width: 100%; }
+  .alayers button { padding: 0 8px; white-space: nowrap; font-size: 14px; }
   .atlas.on .aview { height: calc(100svh - 190px); min-height: 440px; }
 }
 .wiki:has(> #browse > .atlaspage) { padding-top: 0; }

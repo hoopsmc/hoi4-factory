@@ -36,7 +36,7 @@ export const portals = {
     tiles: [
       ['Events', [C + 'art/zombie-outbreak.webp'], 'Every event, grouped by the cluster it belongs to.', ['events'], ['zombie-outbreak', 'holy-realm', 'soviet-collapse']],
       ['Clusters', [C + 'art/natural-disasters.webp'], 'Families of events that are drawn together.', ['clusters'], ['cluster-wars', 'cluster-peace', 'cluster-disasters']],
-      ['Super events', [C + 'art/super-event-death.webp'], 'Full screen announcements that mark turning points of the world.', [], ['super-events', 'death', 'advanced-settings']],
+      ['Super events', [C + 'art/super-event-death.webp'], 'Full screen announcements that mark turning points of the world.', [], ['super-events', 'death']],
       ['World ends', [C + 'art/asteroid-incoming.webp'], 'The ways a campaign can end for everyone.', [], ['world-endings', 'scenario-fury', 'scenario-hunger']],
       ['How the chaos works', [], 'The meter, the countdown and what happens next.', ['campaign'], ['how-chaos-redux-works', 'chaos-meter', 'countdown'], 'campaign'],
       ['Evolutions', [], 'How a running crisis turns into a worse one.', ['evolutions'], ['war-contagion', 'insurgency-evolutions', 'disaster-evolutions'], 'evolutions'],

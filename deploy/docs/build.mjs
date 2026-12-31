@@ -74,6 +74,15 @@ async function fetchReadme(repo) {
   return t.replace(/hoops-mccann-dev(?=\/)/g, "hoopsmc");
 }
 
+// A drawing of drawings/<name>.py with its own version for phones. A click opens it in full size.
+function drawing(name, alt, caption) {
+  return `<figure class="pic draw"><a href="/img/${name}.svg" aria-label="Open the drawing in full size"><picture><source media="(max-width: 640px)" srcset="/img/${name}-phone.svg"><img src="/img/${name}.svg" alt="${alt}"></picture></a><figcaption>${caption}</figcaption></figure>`;
+}
+
+function screen(name, width, height, alt, caption) {
+  return `<figure class="pic"><a href="/img/${name}.webp" aria-label="Open the picture in full size"><img src="/img/${name}.webp" width="${width}" height="${height}" loading="lazy" alt="${alt}"></a><figcaption>${caption}</figcaption></figure>`;
+}
+
 function gameClip(src, still, height, alt, caption, href, label) {
   return `<figure class="pic"><a href="${href}" aria-label="${label}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${still}"><img src="${src}" width="630" height="${height}" alt="${alt}"></picture></a><figcaption>${caption}</figcaption></figure>`;
 }
@@ -321,6 +330,7 @@ h1+.notice{margin-bottom:var(--docs-sub-gap)}
 .lead{font-size:var(--fs-lead);color:var(--color-muted-strong);max-width:var(--docs-measure);margin:0 0 var(--docs-sub-gap)}
 .prose img,.card img{max-width:100%;height:auto;border-radius:var(--radius-md)}.prose img{margin:var(--space-2) 0}
 .prose td img[align]{float:none;display:block;width:100%;margin:0 0 var(--space-3)}
+.st{display:inline-block;padding:0 var(--space-2);border:var(--border-w) solid currentColor;border-radius:999px;font-size:.8em;font-weight:var(--fw-semibold);line-height:1.6;white-space:nowrap}.st.now{color:#5fd9a8}.st.built{color:#f2c46b}.st.plan{color:#aab4d8;border-style:dashed}
 .prose figure.pic{margin:var(--docs-block-gap) 0}.prose figure.pic a{display:block}.prose figure.pic img{display:block;width:100%;margin:0;border:var(--border-w) solid var(--color-line)}.prose figure.pic figcaption{margin-top:var(--space-2);color:var(--color-muted-strong);font-size:var(--docs-fs-small)}
 .prose p>a:only-child>img{display:block;width:100%}
 @media(max-width:1000px){.page{grid-template-columns:minmax(0,var(--docs-measure))}.toc{display:none}}
@@ -549,30 +559,148 @@ const staticPages = {
 </ul>`,
   },
   "hoi4-factory": {
-    lead: "The upcoming all-in-one app that brings every tool together in one place, where people and AI agents build Hearts of Iron IV mods.",
-    body: `<p>HOI4 Factory is the free and open-source app this site is named after, and the product all of today's tools lead to: one app that brings them together, where people and AI agents build mods side by side. It is in development and has no release date yet. The tools below work today on their own, and a preview of the app is already online.</p>
-<h2 id="what-it-is-for">What it is for</h2>
-<p>HOI4 Factory will be one place, in your browser, where you and an AI agent build a real Hearts of Iron IV mod together. This is what it is being built to do. None of it can be used today.</p>
+    lead: "A platform for making whole Hearts of Iron IV mods, from the first idea to the Workshop, where people and AI agents work on the same project. In development.",
+    body: `<p>HOI4 Factory is a platform for making Hearts of Iron IV mods, in development as a web app. One project in it holds a whole mod: its idea and plan, its files and their history, its pictures and models, the people and AI agents who work on it, every check that ran, and the way to the Steam Workshop. You work on the mod by describing what you want, by editing it in visual editors that look like the game, or by hand in the files. All three change the same ordinary mod files.</p>
+<p>The aim is to change how HOI4 mods are made and to set a new standard for it. Someone with an idea and no tools should be able to reach a playable mod, and an experienced team should be able to run a large one with the plan, the files and the tests in one place. The app is open source, but you cannot build a mod in it yet. The separate tools it is made from can be used today. They are free, work on your own computer and are described in these docs.</p>
+<p>This page describes the finished platform as it is intended, and much of it does not exist yet. The steps and parts below carry one of three marks, and <a href="#state">a list near the end</a> sorts everything by them:</p>
+<div class="tw"><table>
+<tr><th>Mark</th><th>Meaning</th></tr>
+<tr><td><span class="st now">Today</span></td><td>Released or online. You can use it now.</td></tr>
+<tr><td><span class="st built">In development</span></td><td>Built and running in the development version of the app. Not open to the public yet.</td></tr>
+<tr><td><span class="st plan">Planned</span></td><td>Designed or intended, not built. It can still change.</td></tr>
+</table></div>
+
+<h2 id="the-problem">The problem it solves</h2>
+<p>A HOI4 mod is made of many kinds of work that depend on each other. One new focus branch needs script for the focuses, events and ideas they start, icons, text in every language, and a sensible place in the tree. A new country also needs a map, history files, leaders, portraits and an army. Each kind has its own file format and usually its own program. The game often says little when something is wrong: a missing bracket or a misspelled name can switch off a whole file, and you find out after a restart, or from a player.</p>
+<p>AI coding agents can write much of this, but an agent alone does not solve it. It can invent script commands the game does not have, forget what was decided last week, or report something as finished that nobody has opened in the game. And when several people work on one mod, the plan sits in a chat, the art in a shared folder, the newest files on one person's computer and the knowledge in someone's head.</p>
+<p>HOI4 Factory puts the work into one process with one source, a shared memory and checks that run the same way for every change, whoever made it.</p>
+
+<h2 id="software-factory">What a software factory is</h2>
+<p>A software factory is a way of organising development as a repeatable process. An idea enters on one side, a tested release leaves on the other, and each stage between them has a defined input, a defined result and a check. AI agents do much of the work inside the stages. People decide what is made, settle questions of taste and approve the results. The process itself gets better too: a fault that is found once becomes a new check, which catches it if it comes back.</p>
+<p>For a mod it means this:</p>
+<div class="tw"><table>
+<tr><th>Stage</th><th>What it means for a mod</th></tr>
+<tr><td><strong>Idea</strong></td><td>You describe the mod in your own words. The agent asks about what is missing.<br><strong>Leaves behind:</strong> A brief: theme, period, countries, mechanics, what the mod is not.</td></tr>
+<tr><td><strong>Plan</strong></td><td>The brief becomes features with an order, and a test for each: "the player can finish the branch by 1939".<br><strong>Leaves behind:</strong> A feature list, the decisions and the canon, meaning what is true in the world of the mod.</td></tr>
+<tr><td><strong>Building</strong></td><td>Agents and people write script and text, draw icons and maps and make models, one limited task at a time.<br><strong>Leaves behind:</strong> Mod files on a branch, a separate line of versions beside the main one.</td></tr>
+<tr><td><strong>Checks</strong></td><td>Tools check the script against the game's real commands and files, and look for broken references, missing text and missing pictures.<br><strong>Leaves behind:</strong> A list of findings, compared with the state before the change.</td></tr>
+<tr><td><strong>In the game</strong></td><td>The mod runs in Hearts of Iron IV. Someone opens the tree, fires the event and reads the error log.<br><strong>Leaves behind:</strong> Screenshots, log lines and a result for each test.</td></tr>
+<tr><td><strong>Publishing</strong></td><td>The approved version becomes a release with a description, pictures and a list of changes.<br><strong>Leaves behind:</strong> A Workshop item and a version you can return to.</td></tr>
+<tr><td><strong>Upkeep</strong></td><td>Player reports and new game versions come back as tasks and go through the same stages.<br><strong>Leaves behind:</strong> Fixes, and new checks so that the same fault does not return.</td></tr>
+</table></div>
+<p>The free tools already allow this process on one computer. <a href="${SITE}/blog/how-the-modding-workflow-works">How the modding workflow works</a> goes through it in detail. HOI4 Factory is the place where the whole process runs together, for one person or a team.</p>
+
+<h2 id="way-of-a-mod">The way of one mod, from the first sentence to the Workshop</h2>
+${drawing("factory-way", "The way of a mod in seven steps and its upkeep: the first sentence, questions and plan, setup, a task for the agent, checks and review, a test in the running game, and the release on the Workshop. Player reports lead back to new tasks.", "One mod from the first sentence to its upkeep. Player reports and new game versions start the next round.")}
+<p>Take a mod in which the states along the Danube form a federation.</p>
+<ol>
+<li><strong>The first sentence.</strong> "I want a mod where Austria can rebuild a Danubian federation without a war." You can start a new mod with it or bring an existing one, as a ZIP file, a folder or a GitHub repository. An import is reported file by file, and nothing in the mod is changed. <span class="st built">In development</span> for importing, <span class="st plan">Planned</span> for starting from a sentence.</li>
+<li><strong>Questions and plan.</strong> The agent asks what it cannot know: which countries take part, whether other powers react, whether the federation can fail. For everything else it chooses an answer itself and tells you which. The result is the brief, the canon and the list of features. <span class="st plan">Planned</span></li>
+<li><strong>Setup.</strong> HOI4 Agentic Setup scans the mod, suggests its settings and shows exactly which files it would add or change. It writes them after you approve that plan. <span class="st built">In development</span></li>
+<li><strong>A task.</strong> "Add a three-focus branch for the customs union, with a national spirit and English text." The task has a spending limit and a permission that says what the agent may touch. The agent works in a copy of the project on its own branch. You can watch it, pause it, stop it or take its permission away. <span class="st built">In development</span></li>
+<li><strong>Checks and review.</strong> The changed tree appears as the game would draw it, with new focuses in green and changed ones in orange. The script check compares the mod before and after, and shows which faults this change added or removed. You approve it, reject it or drag a focus somewhere else yourself. Then the change is saved as a new version (a commit), and can go to GitHub as a proposal others can review (a pull request). <span class="st built">In development</span></li>
+<li><strong>The running game.</strong> The branch is tested in Hearts of Iron IV on your own computer. A companion program connects the project with your game and brings screenshots, the error log and the test results back into it. <span class="st plan">Planned</span> The separate <a href="/hoi4-live-tools/">HOI4 Live Tools</a> do such tests without the app. <span class="st now">Today</span></li>
+<li><strong>The Workshop.</strong> HOI4 Factory collects the approved changes into a version, prepares the description and pictures, and publishes it when you say so. Reports from players become new tasks. <span class="st plan">Planned</span></li>
+</ol>
+${screen("factory-focus-review", 1440, 900, "The focus tree editor of HOI4 Factory. Four new focuses are marked green and one changed focus orange. Below the tree the agent says what it did, with the buttons Approve and Reject and a field to ask for a change.", "The development version of the app: the agent added a trade branch and made one focus cheaper, and waits for an answer. The mod in the picture is another example.")}
+
+<h2 id="main-parts">The main parts and how they work together</h2>
+${drawing("factory-parts", "People and the agent work in the same three ways: by describing, in visual editors and in the files. The project holds the mod files with their history, the plan and memory, and the evidence. All three ways go through Setup and the HOI4 tools. GitHub, the running game and the Workshop are connected to the project.", "The whole of HOI4 Factory. Everything leads to one project, whose mod files stay the source of truth.")}
+<div class="tw"><table>
+<tr><th>Part</th><th>What it does and its state</th></tr>
+<tr><td><strong>Project</strong></td><td>One mod with its files, history, members, tasks and settings. It is private unless its owner opens it.<br><span class="st built">In development</span></td></tr>
+<tr><td><strong>Setup</strong></td><td>Prepares a new or existing mod for the work with agents, always from a plan you approve first.<br><span class="st now">Today</span> as its own app, <span class="st built">In development</span> inside HOI4 Factory</td></tr>
+<tr><td><strong>Agent</strong></td><td>Runs inside the app, so no coding client is needed. It plans a task, reads the mod and the game's documentation, calls the tools and corrects its own work. You connect a language model with your own API key, the access key you get from a model's provider. Services that speak the same protocol as OpenAI work too, including models on your own server.<br><span class="st built">In development</span></td></tr>
+<tr><td><strong>Visual editors</strong></td><td>Show content as the game draws it and let you change it there.<br><span class="st built">In development</span> for focus trees, <span class="st plan">Planned</span> for events, decisions, characters, ideas and text, maps, technology, windows and units</td></tr>
+<tr><td><strong>HOI4 tools</strong></td><td>Know the game's formats. They read, check, render and edit script, and make icons, portraits and models.<br><span class="st now">Today</span> as separate tools, <span class="st built">In development</span> inside the app for reading and checking script and for drawing and editing focus trees, <span class="st plan">Planned</span> for the art tools</td></tr>
+<tr><td><strong>Checks and evidence</strong></td><td>Record what was tested, how and with which result.<br><span class="st built">In development</span></td></tr>
+<tr><td><strong>Memory</strong></td><td>Keeps the canon, the decisions and the lessons of a mod, so that the next task and the next person start with them.<br><span class="st plan">Planned</span> in the app, <span class="st now">Today</span> as files through the <a href="/agentic-hoi4-modding-kit/">kit</a></td></tr>
+<tr><td><strong>Git and GitHub</strong></td><td>Keep every version. Changes can be committed, pushed, proposed as a pull request, undone or downloaded.<br><span class="st built">In development</span></td></tr>
+<tr><td><strong>Companion on your PC</strong></td><td>Connects the project with your game, your mod folder and HOI4 Live Tools.<br><span class="st plan">Planned</span></td></tr>
+<tr><td><strong>Workshop publishing</strong></td><td>Turns an approved version into a Steam Workshop release.<br><span class="st plan">Planned</span></td></tr>
+</table></div>
+<p>Four rules hold the parts together:</p>
 <ul>
-<li><strong>Every tool in one app.</strong> It will build on HOI4 Agentic Setup to create, upload or import a mod, and on the HOI4 tools for focus trees, events, decisions and previews.</li>
-<li><strong>No coding client needed.</strong> The agent will run in the app itself. You will be able to use your own model API key or any OpenAI-compatible service.</li>
-<li><strong>Your mod stays yours.</strong> The source will be ordinary mod files with their Git history. You will be able to download it, push it to GitHub and carry on outside the app at any time.</li>
-<li><strong>Words, visuals or both.</strong> You will be able to describe a task in plain language or make a change in a visual preview. Both will lead to the same mod files.</li>
-<li><strong>Every change can be reviewed.</strong> The app will check what the agent changed, show it as a diff, say what was checked and what was not, and let you undo it.</li>
-<li><strong>Work together.</strong> You will be able to invite other people into a project, and each will work on their own branch.</li>
+<li><strong>The mod files are the source of truth.</strong> The editors have no hidden format of their own. Dragging a focus rewrites its position in the focus file and leaves the rest as it was. You can open the same file in any editor, and leave the app with the complete mod and its history at any time.</li>
+<li><strong>People and agents use the same operations.</strong> When you move a focus and when the agent moves one, the app performs the same edit and runs the same checks. Work can pass from one to the other in the middle.</li>
+<li><strong>The model proposes and the app acts.</strong> The language model has no access of its own. It asks for an action, the app compares it with the permission of the task, carries it out and records the result. A task that is interrupted can continue without doing the same thing twice.</li>
+<li><strong>A picture is not a test.</strong> A picture drawn from the files, a script check, a calculation and an observation in the running game prove different things. The app says which of them exist and never counts one as another. A check that could not finish is shown as incomplete, not as passed.</li>
 </ul>
-<p>Map editing and more editors are planned for later.</p>
-<h2 id="use-today">What you can use today</h2>
+<p><a href="${SITE}/blog/how-hoi4-factory-works">How HOI4 Factory works</a> explains the inside of the app: the agent's loop, permissions, budgets, the import and the focus tree editor.</p>
+${screen("factory-task", 1280, 900, "A task in HOI4 Factory in review. It shows the money spent against its limit, two attempts, the result, the changed files, the branch and an open question of the agent.", "A task in the development version: what it cost, which files changed, on which branch, and what the agent still wants to know.")}
+
+<h2 id="who-it-is-for">Who it is for</h2>
+<p>The finished app is meant for three kinds of people:</p>
 <ul>
-<li><a href="/hoi4-agentic-setup/">HOI4 Agentic Setup</a> prepares your mod and installs the tools, on Windows, macOS and Linux. <a href="/getting-started/">Getting started</a> walks you through it.</li>
-<li>Its <a href="${SITE}/setup/">browser edition</a> prepares a mod in your browser and gives it to you as a ZIP file. The desktop app does the full setup.</li>
-<li>The <a href="/">HOI4 tools</a> work with the coding client you already use, such as Claude Code or Codex. Each tool's page says what it needs and whether it has a release yet.</li>
-<li>An <a href="${SITE}/signin">HOI4 Factory account</a> signs you in on hoi4factory.app and stores your profile, Setup defaults and synced project records.</li>
+<li><strong>A beginner without tools.</strong> The browser will be enough to build a mod. You describe what you want and see it as it would look in the game, and the script stays visible for when you want to learn it. To play and test the mod you still need Hearts of Iron IV on your computer.</li>
+<li><strong>An experienced modder.</strong> You bring your existing mod and keep your habits. Hand over the repetitive parts, such as text keys, icons or the search for broken references, and write the rest yourself. Your own editor and coding agent keep working, because the project is an ordinary Git repository.</li>
+<li><strong>A team.</strong> Writers, scripters, artists, map makers and testers see the same plan and the same state of the mod.</li>
 </ul>
-<h2 id="preview">The preview</h2>
-<p>A preview of the HOI4 Factory interface runs at <a href="https://panel.hoi4factory.app/">panel.hoi4factory.app</a>. It is not a release. It has its own sign-in, and the parts that need a server say so on the page. Do not use it for work you want to keep.</p>
-<h2 id="follow-along">Follow along</h2>
-<p>Join the <a href="https://discord.gg/rAXesGcT2t">Discord</a> to hear when there is news.</p>`,
+<p>How much the agent does alone is a choice for each task. It can stop at the plan and at every visible result, or work through and come back with a finished change. A higher degree of independence never gives it more permissions, and publishing always stays with a person. <span class="st plan">Planned</span></p>
+
+<h2 id="working-together">Several people on one mod</h2>
+<p>The owner invites people and gives each a role, such as lore writer, scripter, artist, map designer, balancer or maintainer. A role decides what someone may change and approve. An agent that works for someone never has more rights than that person. <span class="st plan">Planned</span></p>
+<p>Take the customs union again. The lore writer changes the event texts, the artist draws the icons and an agent writes the script, at the same time. Each works on a separate branch, so nobody overwrites anyone. A finished change arrives as a proposal with its pictures and checks. If two changes touch the same place, the app shows the conflict before anything is merged. The maintainer decides what goes into the mod. <span class="st plan">Planned</span></p>
+<p>Notes and the list of open work belong to the project too. The notes are Markdown files beside the mod, and open work is linked to GitHub issues, so both can be read without the app. Typing in the same document at the same moment, as in an online text editor, is an idea for later. <span class="st plan">Planned</span></p>
+
+<h2 id="setup-and-local-tools">How it relates to Setup and the free local tools</h2>
+<p>HOI4 Factory is built on the tools in these docs and does not replace them. The app uses HOI4 Agentic Setup to prepare a mod and HOI4 Agent Tools to read, check and render it. An improvement to a tool therefore helps in both places.</p>
+<div class="tw"><table>
+<tr><th></th><th>Local tools</th><th>HOI4 Factory</th></tr>
+<tr><td><strong>State</strong></td><td><span class="st now">Today</span></td><td><span class="st built">In development</span></td></tr>
+<tr><td><strong>Where it runs</strong></td><td>On your computer</td><td>In the browser, on a server</td></tr>
+<tr><td><strong>The agent</strong></td><td>The coding client you already use, such as Claude Code or Codex</td><td>Built in, with a model you connect</td></tr>
+<tr><td><strong>Setting up</strong></td><td>The Setup app installs the parts, you maintain them</td><td>Nothing to install for building</td></tr>
+<tr><td><strong>Working together</strong></td><td>Through Git and GitHub</td><td>Members, roles and reviews in the project <span class="st plan">Planned</span></td></tr>
+<tr><td><strong>Testing in the game</strong></td><td>HOI4 Live Tools on your computer</td><td>The same tools, through the companion <span class="st plan">Planned</span></td></tr>
+</table></div>
+<p>You can move between them, because both work on the same files. The tools stay free, and anyone who wants to run everything on their own machine can keep doing so.</p>
+
+<h2 id="state">What exists, what is being built and what is planned</h2>
+<h3>Released or online today</h3>
+<ul>
+<li><a href="/hoi4-agentic-setup/">HOI4 Agentic Setup</a> as a desktop app, and its <a href="${SITE}/setup/">browser edition</a>, which prepares a mod and returns it as a ZIP file. <a href="/getting-started/">Getting started</a> leads you through it.</li>
+<li>The <a href="/agentic-hoi4-modding-kit/">kit</a> with the agent's instructions, and the tools for <a href="/hoi4-agent-tools/">script, maps and focus trees</a>, <a href="/hoi4-imagegen/">art</a>, <a href="/comfyui-hoi4-portraits/">portraits</a>, <a href="/hoi4-blender-tools/">3D models</a>, <a href="/hoi4-script-extender/">new script abilities</a> and <a href="/hoi4-live-tools/">tests in the running game</a>. Each page says what the tool needs and how finished it is.</li>
+<li>A <a href="${SITE}/signin">HOI4 Factory account</a> for your profile, Setup defaults and synced project records.</li>
+<li>A <a href="https://panel.hoi4factory.app/">preview of the interface</a>. It shows the sign-in and account pages. Projects and agent tasks do not work there yet, so do not use it for work you want to keep.</li>
+</ul>
+<h3>Running in the development version</h3>
+<ul>
+<li>Import from a ZIP file, a folder or GitHub, and Setup on the server.</li>
+<li>The built-in agent with tasks, permissions, spending limits, pause and stop.</li>
+<li>The focus tree editor for people and agents.</li>
+<li>Script checks before and after a change, review, undo, commit, pull request and download.</li>
+</ul>
+<p>The development version has not been tried from start to end by outside users. The path from a new GitHub import through Setup in the browser, and dragging focuses against the real server, are not fully tested. Pictures of a mod in it are drawn from the mod files and are not taken in the game.</p>
+<h3>Planned before the first public version</h3>
+<ul>
+<li>The plan, the canon and the lessons of earlier work as a part of every project.</li>
+<li>Invitations, roles, and reviews and merges inside the app.</li>
+<li>Several tasks of people and agents at the same time.</li>
+<li>Editors for events, decisions, characters, ideas and text, and checks for icons and other pictures.</li>
+<li>Safe hosting: projects separated from each other, backups, and a trial with a small group.</li>
+</ul>
+<h3>Planned for later</h3>
+<ul>
+<li>Editors for units and divisions. The editors for maps, technology and game windows come either before the first public version or after it, which is not decided.</li>
+<li>The companion for your PC and tests in the running game.</li>
+<li>Publishing to the Steam Workshop.</li>
+<li>Access for coding agents from outside, such as Claude Code or Codex, to a project in the app.</li>
+<li>Help with whole worlds: from geography and history to a playable map.</li>
+</ul>
+
+<h2 id="cost">What it will cost</h2>
+<p>The app is meant to be free for everyone, within limits, because every project on a server uses storage, computing time and, for the agent, a language model. For use beyond the limits, paid credits or a similar model are planned. How large the limits are and what credits cost is not decided. With your own API key you pay the provider of the model directly. <span class="st plan">Planned</span> The local tools are free and stay free.</p>
+
+<h2 id="open-questions">Open questions</h2>
+<ul>
+<li><strong>Game files on a server.</strong> The checks and the pictures need files of Hearts of Iron IV. Which of them a public service may use has to be settled before it opens.</li>
+<li><strong>Proof from the game.</strong> The server does not run the game. A passed check lowers the risk of a fault, but only a test in the game shows that a feature works. How much of that testing can run by itself is open.</li>
+<li><strong>Strangers' files.</strong> A public service opens mods and runs tools for people it does not know. The separation between projects has to be proven first.</li>
+<li><strong>Quality.</strong> Agents make script faster than they make good design. How well the process keeps a large mod coherent, balanced and in one style has to show in real mods.</li>
+<li><strong>Limits and credits.</strong> A fair free share, the order of waiting tasks and the price of credits depend on the real cost of running it.</li>
+</ul>
+<p>There is no release date. News is posted on <a href="https://discord.gg/rAXesGcT2t">Discord</a>, where you can also ask questions.</p>`,
   },
   "getting-started": {
     lead: "Install HOI4 Agentic Setup, open it on your mod, and start working with your AI agent.",
@@ -681,9 +809,10 @@ copyFileSync(join(here, "brand-mark.png"), join(dist, "brand-mark.png"));
 copyFileSync(join(here, "..", "site", "src", "account-state.js"), join(dist, "account-state.js"));
 for (const f of ["chaosx-chat.js", "chaosx-chat.css"]) copyFileSync(join(here, "..", "site", "src", f), join(dist, f));
 mkdirSync(join(dist, "img"), { recursive: true });
-for (const file of ["setup-home.webp", "setup-parts.webp", "setup-web.webp"]) {
+for (const file of ["setup-home.webp", "setup-parts.webp", "setup-web.webp", "factory-focus-review.webp", "factory-task.webp"]) {
   copyFileSync(join(here, "assets", file), join(dist, "img", file));
 }
+for (const name of ["factory-parts", "factory-way"]) for (const size of ["", "-phone"]) copyFileSync(join(here, "drawings", `${name}${size}.svg`), join(dist, "img", `${name}${size}.svg`));
 for (const suffix of [".gif", "-still.webp"]) {
   copyFileSync(join(here, "..", "site", "src", "img", "workshop", "zin-map" + suffix), join(dist, "img", "world-map" + suffix));
 }
@@ -726,7 +855,7 @@ const CARDS = [
   ["hoi4-live-tools", "i-play", "Experimental. Test mods and play campaigns in the game."],
   ["hoi4-engine-accelerator", "i-gauge", "Experimental. Test faster game simulation."],
   ["chaosx-bot", "i-discord", "The community bot, in Discord and in the chat at the bottom."],
-  ["hoi4-factory", "i-sparkles", "Upcoming. Every tool together in one app."],
+  ["hoi4-factory", "i-sparkles", "In development. The platform for a whole mod, for people and agents."],
 ];
 const cardHtml = CARDS.filter(([slug]) => pages.some((p) => p.slug === slug)).map(([slug, icon, line]) => `<a class="card dcard" href="/${slug}/"><span class="ico"><svg class="icon" aria-hidden="true"><use href="#${icon}"/></svg></span><span class="txt"><h3>${esc(pages.find((p) => p.slug === slug).title)}</h3><p>${esc(line)}</p></span></a>`).join("");
 const SEARCH_JS = `<script>(function(){var inp=document.getElementById("dsearch-input"),list=document.getElementById("dsearch-list");if(!inp||!list)return;var idx=null,loading=false,act=-1,items=[];

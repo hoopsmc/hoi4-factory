@@ -37,7 +37,7 @@ The wiki has a [guide to each tool](https://hoi4factory.app/wiki/tools).
 
 ## Develop the hosted workspace
 
-This repository also contains the open-source modding workspace under development. It keeps mods as native game files in Git. You can import a mod, run Setup and give an agent a task on its own branch. The [focus editor](evidence/S04/handoff.md) brings visual editing into that workflow.
+This repository also contains the HOI4 Factory app, an open-source platform in development for making a whole mod in one place: idea and plan, building by people and AI agents, checks, tests in the running game, publishing and upkeep. Mods stay native game files in Git. In the development version you can import a mod, run Setup, give an agent a task on its own branch and edit focus trees visually. [What HOI4 Factory will be](https://docs.hoi4factory.app/hoi4-factory/) explains the whole and marks what exists, what is being built and what is planned. The [focus editor](evidence/S04/handoff.md) has its own report.
 
 See the [implementation status](docs/PACKAGE_STATUS.md) for what runs locally and the [roadmap](docs/04-implementation-stages/ROADMAP.md) for planned features.
 
