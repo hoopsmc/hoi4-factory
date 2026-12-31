@@ -143,7 +143,7 @@ With Python 3.9 or newer and an MCP client installed, use the [download for your
 
 Then run `hoi4-live doctor`, which names each missing item and the step that fixes it. To test a mod, set `HOI4_TEST_MODE=1` in the `env` block of the server in your client's settings, restart the client, open your mod and say "Test my mod."
 
-See [Testing a mod](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/MOD_TESTING.md) for the test session and [the README](https://github.com/hoopsmc/HOI4-Live-Tools) for installation details. Live Tools is free for non-commercial use under PolyForm Noncommercial 1.0.0. Monetised videos and streams need permission.
+See [Testing a mod](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/MOD_TESTING.md) for the test session and [the README](https://github.com/hoopsmc/HOI4-Live-Tools) for installation details.
 
 ## Where it sits
 

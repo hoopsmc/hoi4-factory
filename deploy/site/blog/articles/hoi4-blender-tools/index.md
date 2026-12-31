@@ -24,7 +24,7 @@ I wrote [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) so I
 
 ## What HOI4 Blender Tools does
 
-HOI4 Blender Tools is a Blender extension under GPL-3.0-or-later. In [release 0.1.1](https://github.com/hoopsmc/hoi4-blender-tools/releases/tag/v0.1.1) you can open a unit and check it before you export it.
+HOI4 Blender Tools is a Blender extension. In [release 0.1.1](https://github.com/hoopsmc/hoi4-blender-tools/releases/tag/v0.1.1) you can open a unit and check it before you export it.
 
 - Imports and exports meshes, materials, UV layers, skin weights, bones, collision shapes and locators.
 - Keeps the frame rate of an imported animation, whatever your scene is set to.
@@ -113,7 +113,7 @@ The generator is a paid service with its own account. These are the kit's readin
 - One animation made from text: **20 credits**
 - Preset animations in the web app, and the export: **free**
 
-A foot unit with empty hands, where presets fit, comes to 50 credits. Through Tripo's server for agents (MCP) preset clips cost about 10 each, so the same unit is about 100. A free account can try the route, with public models for non-commercial use. The steps on your PC cost no credits. Your agent asks for a credit budget for each unit and stops there. Your coding agent's own plan is a separate cost.
+A foot unit with empty hands, where presets fit, comes to 50 credits. Through Tripo's server for agents (MCP) preset clips cost about 10 each, so the same unit is about 100. A free account can try the route, its models are public. The steps on your PC cost no credits. Your agent asks for a credit budget for each unit and stops there. Your coding agent's own plan is a separate cost.
 
 ## What it cannot do
 

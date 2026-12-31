@@ -14,7 +14,7 @@ coverAlt: "A black and white photograph, the restored version and the painted He
 
 ::overview name="pipeline" alt="The source photo is framed, upscaled, restored, painted in the HOI4 style and saved in two sizes and as DDS" caption="The source workflow from photograph to file. Open a stage to follow it below. Gold marks a choice by a person, violet the model, blue a tool, grey a file and green the game."
 
-::figure src="douglas-hyde-before-after.webp" alt="Profile photograph of a man with a large moustache, the restored colour version and the painted portrait" caption="Source photograph, restoration and style result for Douglas Hyde, a published example from the repository. Source: photograph by Chancellor, from The Cabinet of Irish Literature (1903), on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Douglas_Hyde_by_Chancellor.jpg), no known copyright restrictions."
+::figure src="douglas-hyde-before-after.webp" alt="Profile photograph of a man with a large moustache, the restored colour version and the painted portrait" caption="Source photograph, restoration and style result for Douglas Hyde, a published example from the repository. Source: photograph by Chancellor, from The Cabinet of Irish Literature (1903), on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Douglas_Hyde_by_Chancellor.jpg)."
 
 ## Four workflows
 
@@ -44,7 +44,7 @@ The diffusion model comes in three forms of the same distilled weights. The inst
 
 GGUF is a quantized file format that stores the weights with fewer bits. With it, 8 GB cards work and are slow, because ComfyUI moves the text encoder to system memory.
 
-Beside the diffusion model the graphs load the Qwen 3 8B text encoder (Q8 GGUF, 8.7 GB), the FLUX.2 VAE (the network that translates between pixels and the latent space the model works in), the 2500-step HOI4 LoRA, the Adonis Base and Post restoration adapters (the installer also downloads Refine, an alternative first pass that no graph loads), RealESRGAN x2, the BiRefNet background remover and two face detectors, MediaPipe and YuNet. Every file is listed in `models.json` with a pinned revision, size and SHA-256. The full and FP8 weights are gated on Hugging Face: the licence has to be accepted and a read token supplied. The GGUF files are not gated. The model licence is non-commercial for every variant.
+Beside the diffusion model the graphs load the Qwen 3 8B text encoder (Q8 GGUF, 8.7 GB), the FLUX.2 VAE (the network that translates between pixels and the latent space the model works in), the 2500-step HOI4 LoRA, the Adonis Base and Post restoration adapters (the installer also downloads Refine, an alternative first pass that no graph loads), RealESRGAN x2, the BiRefNet background remover and two face detectors, MediaPipe and YuNet. Every file is listed in `models.json` with a pinned revision, size and SHA-256. The full and FP8 weights are gated on Hugging Face: access has to be requested on the model's page and a read token supplied. The GGUF files are not gated.
 
 ::drawing name="models" part="Model files" alt="The diffusion model with three LoRAs, the text encoder, the VAE and the helper networks, and the stage that uses each" caption="Which weights serve which stage."
 
@@ -126,7 +126,7 @@ The batch graph reads `*.png`, `*.jpg`, `*.jpeg` and `*.webp` from a folder insi
 
 ## Limits
 
-- The full and FP8 FLUX.2 Klein 9B weights are gated, and the model licence is non-commercial for every variant. The repository says MIT for its workflows and the LoRA, which does not lift that. The LoRA's [Hugging Face page](https://huggingface.co/Hoops-McCann/hoi4-portraits-flux2-klein-9b-lora) declares no licence. The Adonis adapter repository names no licence.
+- The full and FP8 FLUX.2 Klein 9B weights are gated, the GGUF files are not.
 - A group photograph can pick the wrong person. The manual crop is the fix.
 - The repository advises a face at least about 200 pixels tall in the source, one person, head and shoulders in frame and little blur.
 - Restoration invents detail that the photograph does not contain, including colour. Clothing and insignia need a look against a second source.
@@ -134,7 +134,7 @@ The batch graph reads `*.png`, `*.jpg`, `*.jpeg` and `*.webp` from a folder insi
 
 ## Running it
 
-On Windows the installer (`HOI4-Portrait-Workflows-1.0.4-windows-x64.exe` in the [latest release](https://github.com/hoopsmc/comfyui-hoi4-portraits/releases/latest)) detects the GPU, offers to install portable ComfyUI if it is missing, installs the node packs and downloads the chosen models. On RunPod the public template [HOI4 Portraits ComfyUI](https://console.runpod.io/deploy?template=b9ubvqo5do&ref=9t44ghaf) starts ComfyUI with the workflows installed. It needs a GPU with 16 GB or more and a `COMFYUI_PASSWORD` of 12 or more characters, defaults to GGUF Q8_0 and keeps nothing after the Pod is removed. Sign up through the [RunPod referral link](https://runpod.io/?ref=9t44ghaf) if you have no account. An existing ComfyUI takes the manual route:
+On Windows the installer (the `windows-x64.exe` file in the [latest release](https://github.com/hoopsmc/comfyui-hoi4-portraits/releases/latest)) detects the GPU, offers to install portable ComfyUI if it is missing, installs the node packs and downloads the chosen models. On RunPod the public template [HOI4 Portraits ComfyUI](https://console.runpod.io/deploy?template=b9ubvqo5do&ref=9t44ghaf) starts ComfyUI with the workflows installed. It needs a GPU with 16 GB or more and a `COMFYUI_PASSWORD` of 12 or more characters, defaults to GGUF Q8_0 and keeps nothing after the Pod is removed. Sign up through the [RunPod referral link](https://runpod.io/?ref=9t44ghaf) if you have no account. An existing ComfyUI takes the manual route:
 
 ```sh From the cloned repository
 python scripts/install_workflows.py --comfyui-root /path/to/ComfyUI
