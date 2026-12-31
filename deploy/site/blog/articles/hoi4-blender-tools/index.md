@@ -24,7 +24,7 @@ I wrote [HOI4 Blender Tools](https://github.com/hoopsmc/hoi4-blender-tools) so I
 
 ## What HOI4 Blender Tools does
 
-HOI4 Blender Tools is a Blender extension under GPL-3.0-or-later. In [release 0.1.0](https://github.com/hoopsmc/hoi4-blender-tools/releases/tag/v0.1.0) you can open a unit and check it before you export it.
+HOI4 Blender Tools is a Blender extension under GPL-3.0-or-later. In [release 0.1.1](https://github.com/hoopsmc/hoi4-blender-tools/releases/tag/v0.1.1) you can open a unit and check it before you export it.
 
 - Imports and exports meshes, materials, UV layers, skin weights, bones, collision shapes and locators.
 - Keeps the frame rate of an imported animation, whatever your scene is set to.
@@ -92,7 +92,7 @@ A model that is lovely up close can be a blob on the map. **Map Distance** turns
 
 ## How a picture becomes a unit
 
-The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). HOI4 Blender Tools handles the game's mesh and animation files. For example, I can put a rider and horse in the same scene and check the frame where a boot leaves the stirrup. The kit runs these checks through its Blender adapter. Kit maintainers can also install Blender Lab MCP 1.0.3 to let an agent work in an open scene. Textures, rig, clip rules and the script blocks are described stage by stage in [The HOI4 3D unit pipeline](/blog/from-picture-to-3d-unit).
+The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit from a picture to game files. For the Blender stage, use [Blender 5.3.1](https://download.blender.org/release/Blender5.3/). HOI4 Blender Tools handles the game's mesh and animation files. For example, I can put a rider and horse in the same scene and check the frame where a boot leaves the stirrup. The kit runs these checks through its Blender adapter. Kit maintainers can also install Blender Lab MCP 1.0.3 to let an agent work in an open scene. Rig, clip rules, textures and the script blocks are described stage by stage in [The HOI4 3D unit pipeline](/blog/from-picture-to-3d-unit).
 
 ::drawing name="route" alt="Nine steps from reference picture to unit on the map, with who does each and what costs credits" caption="The route as the kit's 3D unit skill and guide describe it, for the Tripo generator."
 
@@ -119,7 +119,7 @@ A foot unit with empty hands, where presets fit, comes to 50 credits. Through Tr
 
 - You can rename the parts and locators of an imported model. You cannot add new ones to it.
 - An imported mesh must keep its material groups, skeleton, rest pose and locators, or the export is refused.
-- The published tests for version 0.1.0 ran in Blender 5.1.2 and 5.2.2 LTS.
+- Release 0.1.1 is listed as tested in Blender 5.1.2, 5.2.2 LTS and 5.3.1.
 - A passed check means the file is sound. It does not mean the unit looks good.
 
 > [!LIMIT]
@@ -129,7 +129,7 @@ A foot unit with empty hands, where presets fit, comes to 50 credits. Through Tr
 
 To open and check models:
 
-1. Download `hoi4_blender_tools-0.1.0.zip` from the [latest release](https://github.com/hoopsmc/hoi4-blender-tools/releases/latest). Do not unpack it.
+1. Download `hoi4_blender_tools-0.1.1.zip` from the [latest release](https://github.com/hoopsmc/hoi4-blender-tools/releases/latest). Do not unpack it.
 2. In Blender, open **Edit → Preferences → Get Extensions**, open the menu at the top right, choose **Install from Disk** and pick the ZIP.
 3. In the 3D Viewport press **N**, open the **HOI4** tab, then **File → Import → Hearts of Iron IV (.mesh)**.
 

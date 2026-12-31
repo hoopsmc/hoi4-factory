@@ -10,10 +10,10 @@ draw(__file__, "routes", [
         ("file", "GLB export", "model and maps"),
         ("tool", "Span check", "against the picture")]),
     ("rig", "Rig", "page", [
-        ("tool", "Auto rig", "at the generator"),
-        ("file", "Skeleton", "Mixamo names")]),
+        ("tool", "Auto rig", "at Tripo, or in Blender for four legs"),
+        ("file", "Skeleton", "Mixamo names on two legs")]),
     ("clips", "Animations", "screen", [
-        ("tool", "Candidates", "presets or text"),
+        ("tool", "Candidates", "presets, text or Blender"),
         ("file", "Rigged export", "all candidates"),
         ("agent", "Measure and pick", "one clip per role")]),
     ("mesh", "Intake and scale", "page", [

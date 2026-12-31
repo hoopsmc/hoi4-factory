@@ -44,7 +44,7 @@ The diffusion model comes in three forms of the same distilled weights. The inst
 
 GGUF is a quantized file format that stores the weights with fewer bits. With it, 8 GB cards work and are slow, because ComfyUI moves the text encoder to system memory.
 
-Beside the diffusion model the graphs load the Qwen 3 8B text encoder (Q8 GGUF, 8.7 GB), the FLUX.2 VAE (the network that translates between pixels and the latent space the model works in), the 2500-step HOI4 LoRA, the Adonis Base, Refine and Post restoration adapters, RealESRGAN x2, the BiRefNet background remover and two face detectors, MediaPipe and YuNet. Every file is listed in `models.json` with a pinned revision, size and SHA-256. The full and FP8 weights are gated on Hugging Face: the licence has to be accepted and a read token supplied. The GGUF files are not gated. The model licence is non-commercial for every variant.
+Beside the diffusion model the graphs load the Qwen 3 8B text encoder (Q8 GGUF, 8.7 GB), the FLUX.2 VAE (the network that translates between pixels and the latent space the model works in), the 2500-step HOI4 LoRA, the Adonis Base and Post restoration adapters (the installer also downloads Refine, an alternative first pass that no graph loads), RealESRGAN x2, the BiRefNet background remover and two face detectors, MediaPipe and YuNet. Every file is listed in `models.json` with a pinned revision, size and SHA-256. The full and FP8 weights are gated on Hugging Face: the licence has to be accepted and a read token supplied. The GGUF files are not gated. The model licence is non-commercial for every variant.
 
 ::drawing name="models" part="Model files" alt="The diffusion model with three LoRAs, the text encoder, the VAE and the helper networks, and the stage that uses each" caption="Which weights serve which stage."
 
@@ -126,7 +126,7 @@ The batch graph reads `*.png`, `*.jpg`, `*.jpeg` and `*.webp` from a folder insi
 
 ## Limits
 
-- The FLUX.2 Klein 9B weights are gated and licensed for non-commercial use. The MIT licence of the workflows and the LoRA does not lift that.
+- The full and FP8 FLUX.2 Klein 9B weights are gated, and the model licence is non-commercial for every variant. The repository says MIT for its workflows and the LoRA, which does not lift that. The LoRA's [Hugging Face page](https://huggingface.co/Hoops-McCann/hoi4-portraits-flux2-klein-9b-lora) declares no licence. The Adonis adapter repository names no licence.
 - A group photograph can pick the wrong person. The manual crop is the fix.
 - The repository advises a face at least about 200 pixels tall in the source, one person, head and shoulders in frame and little blur.
 - Restoration invents detail that the photograph does not contain, including colour. Clothing and insignia need a look against a second source.
