@@ -48,11 +48,11 @@ export const portals = {
   tools: {
     wide: [T + 'cover.png'],
     start: ['modding-workflow', 'setup', 'campaign-design'],
-    columns: [5, 3],
+    columns: [4, 3],
     tiles: [],
     // One picture for each topic that has one of exactly itself. The others get a plain tile with their name.
     pictures: {
-      'blender-tools':[T + 'blender-model.webp'], 'imagegen-mcp':['/blog/hoi4-imagegen/cover.jpg'], 'live-tools':['/blog/hoi4-live-tools/cover.jpg'],
+      'blender-tools':[T + 'blender-model.webp'], 'imagegen-mcp':['/blog/hoi4-imagegen/cover.jpg'],
       'portraits':[T + 'portraits-game-ready.png'], 'script-extender':['/blog/hoi4-script-extender/cover.jpg']
     },
     // What the whole topic holds, so that one article never stands for it.

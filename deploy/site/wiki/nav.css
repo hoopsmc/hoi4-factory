@@ -68,6 +68,11 @@
 .dpic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .door:not(.zin) .dpic img { object-fit: contain; }
 .door.tools .dpic { background: #01102b; }
+/* The square cover stays whole. A blurred copy of it fills the rest of the frame. */
+.door.chaos-redux .dpic::before { content: ""; position: absolute; inset: -24px; background: url(/img/wiki/chaos-redux/cover.png) center / cover; filter: blur(18px) brightness(.7); }
+.door.chaos-redux .dpic img { position: absolute; }
+/* Words in a table column are not broken apart. */
+.wiki .prosebody th, .wiki .prosebody td { overflow-wrap: normal; }
 .door > div { display: flex; flex-direction: column; flex: 1; padding: var(--space-4); }
 .door h2 { margin: 0 0 var(--space-2); }
 .door h2 img { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; vertical-align: -10px; margin-right: var(--space-2); }
