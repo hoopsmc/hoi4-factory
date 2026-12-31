@@ -6,6 +6,8 @@ Open Setup on hoi4factory.app under `/setup/`. Choose a setup assistant (the fre
 
 Unpack the ZIP over a **copy** or a Git checkout of the mod. The download page lists the steps for your system, including how to install HOI4 Agent Tools and hoi4-imagegen and approve their MCP servers. If the mod has its own `CLAUDE.md`, the setup instructions are not merged into it and the page says how to get them. To update later, drop the folder again and choose **Update**.
 
+![The browser reads the mod into memory, an assistant and GitHub are asked, you review and download a ZIP](/img/wiki/tools/flow-setup-web.png "Data flow of the web edition, ending in the ZIP and its file names.")
+
 ## Privacy
 
 Files stay in the browser tab and a key stays in the tab memory. The provider sees your description or a scan summary. The page downloads only the selected files from GitHub at one exact commit and checks each against its published SHA-256.

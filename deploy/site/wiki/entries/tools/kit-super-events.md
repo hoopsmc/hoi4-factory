@@ -32,3 +32,5 @@ Audio stays optional until its source and usage rights are checked. Updating fro
 | `gfx/super_events/` | background, preview, example image, Photoshop templates |
 
 Each branch of a `defined_text` block tests `check_variable = { global.<prefix>_super_event_id = <ID> }`. Older packages passed the ID as the value of the visibility flag, so update every caller and all five blocks together. One old part beside a new one shows the default texts.
+
+![A new ID gets a sprite, localisation branches and text, then a caller sets the ID and opens the window](/img/wiki/tools/flow-super-events.png "Registering one Super Event and showing it.")

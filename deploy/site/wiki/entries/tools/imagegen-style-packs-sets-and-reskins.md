@@ -36,6 +36,8 @@ All paths are under `.hoi4-imagegen/`. A pick file with one stale entry is refus
 
 `hoi4.image_set` plans only icons the game cannot show yet (undefined sprite or missing texture) unless `only_missing: false`, and generates each under `<idempotency_key>-<asset>`, so a rerun repeats nothing that finished.
 
+![A pack is derived from a mod, used by a batch, and picks are applied only when every entry is current](/img/wiki/tools/flow-imagegen-packs.png "From pack derive to an applied picks file.")
+
 ## Limits
 
 The first derive run can take ten minutes or more because it reads the game art and the mod art. A measurement cannot see what a picture shows, so someone must look at the sheets.

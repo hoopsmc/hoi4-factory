@@ -40,3 +40,5 @@ A mod can ship `hse/native/<name>.hsn` with a library beside it, made with `py s
 | `HSE_DLL` | the `winmm.dll` the installer carries |
 
 A native part names the exact game build it was made for and stays off in any other. A second part at the same call needs `--chain`, and only over a call registered in this run with the same original check. Files a part's library writes without a folder go to the player's `logs`. Files it reads are looked for beside the library and then in the active mods.
+
+![A module file is added to the library and module list, gets a stub and test, is documented, built and packaged](/img/wiki/tools/flow-extender-module.png "From the example file to the installer.")
