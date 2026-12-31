@@ -12,7 +12,7 @@ coverAlt: "A design document leads through a feature spec and an acceptance line
 
 ::overview name="overview" alt="The parts of the kit: a manifest installs files into the mod, skills load when a task needs them, game facts come from a search, a design document and ledger track features, specialists work from written briefs, a gate decides whether work may stop and a memory keeps corrections." caption="The parts of [Agentic HOI4 Modding, package-2026-12-30](https://github.com/hoopsmc/Agentic-HOI4-Modding/releases/tag/package-2026-12-30). Open a group to see what happens inside it."
 
-Agentic HOI4 Modding is a set of files that lives inside a Hearts of Iron IV mod and is read by a coding client, the program that gives a language model access to files and tools. It holds project instructions, 42 skills, 24 specialist roles, an offline copy of the modding wiki, checks written in Python and a store for what has been learned. A model knows programming and some Paradox script. The kit supplies the rest: how this mod is organised, where to look up a command, what counts as finished and what was corrected last time.
+Agentic HOI4 Modding is a set of files that lives inside a Hearts of Iron IV mod and is read by a coding client, the program that gives a language model access to files and tools. In release package-2026-12-30 it holds project instructions, 42 skills, 24 specialist roles, an offline copy of the modding wiki, checks written in Python and a store for what has been learned. A model knows programming and some Paradox script. The kit supplies the rest: how this mod is organised, where to look up a command, what counts as finished and what was corrected last time.
 
 The parts below follow package-2026-12-30. The [introduction to the kit](/blog/agentic-hoi4-modding-kit) says what it is for, the [workflow article](/blog/how-the-modding-workflow-works) shows how it sits among the other tools and the [kit page in the wiki](/wiki/tools/modding-kit) lists its contents.
 
@@ -37,7 +37,9 @@ A **skill** is a folder with a `SKILL.md` and often reference files and scripts.
 ```text .claude/skills/hoi4-events/SKILL.md
 ---
 name: hoi4-events
-description: Use when implementing, updating, auditing or documenting HOI4 events and event chains, including country, news and report events, on_actions, event text, localisation, pictures, hooks and validation.
+description: Use when implementing, updating, auditing or documenting
+  HOI4 events and event chains, including country, news and report events,
+  on_actions, event text, localisation, pictures, hooks and validation.
 ---
 ```
 
