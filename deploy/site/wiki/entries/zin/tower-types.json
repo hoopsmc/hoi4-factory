@@ -1,805 +1,91 @@
 [
- {
-  "status": "In development",
-  "updated": "2026-12-31",
-  "slug": "tower-bowmen",
-  "title": "Bowmen watch",
-  "category": "Towers",
-  "subtopic": "Watch crews",
-  "aliases": [
-   "Bowmen tower"
-  ],
-  "summary": "Bowmen is a tower crew in ZIN.",
-  "body": "The bowmen watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. A flight of arrows each day wears down ordinary hosts.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy speed falls by 8% | 21 |\n| 2 | Enemy speed falls by 10% | 28 |\n| 3 | Enemy speed falls by 12% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\nWith **Yew longbows** the blows of the tower are 35% harder. With **Covered walks** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.\n\n## Planned towers of this crew {#planned}\n\n[Beacon Tower](/wiki/zin/tower-beacon-tower), [Crossbow Loft](/wiki/zin/tower-crossbow-loft), [Eagle Roost](/wiki/zin/tower-eagle-roost) and [Harpoon Drum](/wiki/zin/tower-harpoon-drum).",
-  "related": [
-   "towers",
-   "sieges",
-   "armies"
-  ]
- },
- {
-  "status": "In development",
-  "updated": "2026-12-31",
-  "slug": "tower-mages",
-  "title": "Mages watch",
-  "category": "Towers",
-  "subtopic": "Watch crews",
-  "aliases": [
-   "Mages tower"
-  ],
-  "summary": "Mages is a tower crew in ZIN.",
-  "body": "The mages watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Spell bolts ignore steel and bite hardest against the dead and trolls.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy supplies fall by 8% | 21 |\n| 2 | Enemy supplies fall by 10% | 28 |\n| 3 | Enemy supplies fall by 12% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are magical.\n\n## Third rank choice {#upgrade}\n\nWith **Forked lightning** the blows of the tower are 35% harder. With **A warded well** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.\n\n## Planned towers of this crew {#planned}\n\n[Barrow Tower](/wiki/zin/tower-barrow-tower), [Lamp House](/wiki/zin/tower-lamp-house), [Shepherd's Folly](/wiki/zin/tower-shepherd-s-folly), [Singing Bough Watch](/wiki/zin/tower-singing-bough-watch), [Sun Mirror Spire](/wiki/zin/tower-sun-mirror-spire), [Brazier Spire](/wiki/zin/tower-brazier-spire), [Mirage Well](/wiki/zin/tower-mirage-well), [Alchemist's Still](/wiki/zin/tower-alchemist-s-still) and [Copper Mast](/wiki/zin/tower-copper-mast).",
-  "related": [
-   "towers",
-   "sieges",
-   "armies"
-  ]
- },
- {
-  "status": "In development",
-  "updated": "2026-12-31",
-  "slug": "tower-stone-throwers",
-  "title": "Stone throwers watch",
-  "category": "Towers",
-  "subtopic": "Watch crews",
-  "aliases": [
-   "Stone throwers tower"
-  ],
-  "summary": "Stone throwers is a tower crew in ZIN.",
-  "body": "The stone throwers watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Stones strike all enemy approaches at once, breaking up a massed attack.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy attrition rises by 5% | 21 |\n| 2 | Enemy attrition rises by 7% | 28 |\n| 3 | Enemy attrition rises by 8% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\nWith **Iron-bound stones** the blows of the tower are 35% harder. With **A covered magazine** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.\n\n## Planned towers of this crew {#planned}\n\n[Chain Tower](/wiki/zin/tower-chain-tower), [Thunder Pot](/wiki/zin/tower-thunder-pot), [Giants' Hurling Mound](/wiki/zin/tower-giants-hurling-mound), [Stone Throwing Oak](/wiki/zin/tower-stone-throwing-oak) and [Hum Horn](/wiki/zin/tower-hum-horn).",
-  "related": [
-   "towers",
-   "sieges",
-   "armies"
-  ]
- },
- {
-  "status": "In development",
-  "updated": "2026-12-31",
-  "slug": "tower-watch-family-gate",
-  "title": "Watch Family Gate",
-  "category": "Towers",
-  "subtopic": "Watch crews",
-  "aliases": [
-   "Watch Family Gate tower"
-  ],
-  "summary": "The Watch Family Gate is a tower crew in ZIN.",
-  "body": "The Watch Family Gate is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Families live above the iron doors and hold the road.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy speed falls by 14%. Army defence rises by 4% | 28 |\n| 2 | Enemy speed falls by 18%. Army defence rises by 5% | 35 |\n| 3 | Enemy speed falls by 22%. Army defence rises by 6% | 42 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\n**Oil and Grate** pours oil through the grate every 7 days and strikes harder on the road. **Oath Shields** keeps 10 more days of food, and a host in the yard holds a massed attack to one ration a day.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.\n\n## Planned towers of this crew {#planned}\n\n[Skull Drum Tower](/wiki/zin/tower-skull-drum-tower), [Warren Stack](/wiki/zin/tower-warren-stack), [Boulder Den](/wiki/zin/tower-boulder-den) and [Hush Post](/wiki/zin/tower-hush-post).",
-  "related": [
-   "towers",
-   "sieges",
-   "armies"
-  ]
- },
- {
-  "status": "In development",
-  "updated": "2026-12-31",
-  "slug": "tower-black-towers-of-yeldenne",
-  "title": "The Black Towers of Yeldenne",
-  "category": "Towers",
-  "subtopic": "Named towers",
-  "summary": "The Black Towers of Yeldenne are a named tower of ZIN with a mage watch.",
-  "body": "The Black Towers of Yeldenne are a named [tower](/wiki/zin/towers) of ZIN at the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne). They are a landmark that cannot be rebuilt elsewhere.\n\n## At the start {#start}\n\nThey stand at castle rank 3 with a [mage watch](/wiki/zin/tower-mages) already posted and paid for.\n\n## Their two works {#works}\n\nWith Glo in the [Hall](/wiki/zin/heroes) the keepers can choose between **Seven Rooks**, enchanted rooks, and the **Green Ward**.\n\n## Failure {#failure}\n\nThe watch can be broken and unpaid keepers go home, as for any other tower.",
-  "image": "/img/wiki/zin/lore-castle-yeldenne.png",
-  "alt": "The Castle of Yeldenne",
-  "caption": "Picture of the Castle of Yeldenne from ZIN.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-beacon-tower",
-  "title": "Beacon Tower",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Beacon Tower is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Beacon Tower is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Herez on the pass.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Muster Fire** and **Blinding Blaze**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-skull-drum-tower",
-  "title": "Skull Drum Tower",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Skull Drum Tower is a planned tower type of ZIN in the Dark Lands.",
-  "body": "The Skull Drum Tower is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nDark Lands: Goldoroth.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Wolf Call** and **Blood Drum**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-barrow-tower",
-  "title": "Barrow Tower",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Barrow Tower is a planned tower type of ZIN in the realm of Zol.",
-  "body": "The Barrow Tower is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nRealm of Zol: the black wastes.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Bone Colossus** and **Black Gaze**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-crossbow-loft",
-  "title": "Crossbow Loft",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Crossbow Loft is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Crossbow Loft is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Aenor.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Green Bolts** and **Far Eyes**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-chain-tower",
-  "title": "Chain Tower",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Chain Tower is a planned tower type of ZIN in the Triton's Islands.",
-  "body": "The Chain Tower is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nTriton's Islands: Adel.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Wrecker's Hook** and **Burning Chain**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-lamp-house",
-  "title": "Lamp House",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Lamp House is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Lamp House is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: temple towns of men.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Dawn Flash** and **Mercy Ward**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-shepherd-s-folly",
-  "title": "Shepherd's Folly",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Shepherd's Folly is a planned tower type of ZIN in the Magical Lands.",
-  "body": "The Shepherd's Folly is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Herrodon.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Great Flock** and **Unmaking Glass**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-singing-bough-watch",
-  "title": "Singing Bough Watch",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Singing Bough Watch is a planned tower type of ZIN in the Magical Lands.",
-  "body": "The Singing Bough Watch is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Lyralora.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Lullaby** and **Root Wardens**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-eagle-roost",
-  "title": "Eagle Roost",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Eagle Roost is a planned tower type of ZIN in the Magical Lands.",
-  "body": "The Eagle Roost is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Yavieth, Thoriveniel.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Stone Droppers** and **Rider's Perch**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-sun-mirror-spire",
-  "title": "Sun Mirror Spire",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Sun Mirror Spire is a planned tower type of ZIN in the Lands of the Sun.",
-  "body": "The Sun Mirror Spire is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nLands of the Sun: Gala.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Seven Glasses** and **One White Eye**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-harpoon-drum",
-  "title": "Harpoon Drum",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Harpoon Drum is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Harpoon Drum is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: dwarf halls of the Great Wall.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Rune Barbs** and **Twin Throwers**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-thunder-pot",
-  "title": "Thunder Pot",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Thunder Pot is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Thunder Pot is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Hrodost.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Earthshaker** and **Scatter Fire**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-warren-stack",
-  "title": "Warren Stack",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Warren Stack is a planned tower type of ZIN in the Dark Lands.",
-  "body": "The Warren Stack is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nDark Lands: goblin warrens of Burrikkrit.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Big Pit** and **Thieves' Market**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-boulder-den",
-  "title": "Boulder Den",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Boulder Den is a planned tower type of ZIN in the Dark Lands.",
-  "body": "The Boulder Den is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nDark Lands: Troll Forest.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Cook Pot** and **Stone Skins**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-giants-hurling-mound",
-  "title": "Giants' Hurling Mound",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Giants' Hurling Mound is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Giants' Hurling Mound is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Hirolon.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Rockfall** and **Giant's Stride**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-stone-throwing-oak",
-  "title": "Stone Throwing Oak",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Stone Throwing Oak is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Stone Throwing Oak is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Kilinti Forest.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Wandering Oak** and **Grasping Roots**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-hum-horn",
-  "title": "Hum Horn",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Hum Horn is a planned tower type of ZIN in the Cold Lands.",
-  "body": "The Hum Horn is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nCold Lands: Yeti Lands.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Glass Winter** and **Down They Come**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-brazier-spire",
-  "title": "Brazier Spire",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Brazier Spire is a planned tower type of ZIN in the Ember Lands.",
-  "body": "The Brazier Spire is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nEmber Lands: demon holds.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Fire Walkers** and **Red Channel**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-mirage-well",
-  "title": "Mirage Well",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Mirage Well is a planned tower type of ZIN in the East Lands.",
-  "body": "The Mirage Well is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nEast Lands: Noris.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Drinking Sands** and **Riders of the Haze**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-alchemist-s-still",
-  "title": "Alchemist's Still",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Alchemist's Still is a planned tower type of ZIN in the West Lands.",
-  "body": "The Alchemist's Still is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nWest Lands: the guild yards.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Golden Rank** and **Stone Hedge**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-copper-mast",
-  "title": "Copper Mast",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Copper Mast is a planned tower type of ZIN in the Middle Lands.",
-  "body": "The Copper Mast is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: the dwarf heights of Kunhrim.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Long Chain** and **Sky Call**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-hush-post",
-  "title": "Hush Post",
-  "category": "Towers",
-  "subtopic": "Planned tower types",
-  "summary": "Hush Post is a planned tower type of ZIN in the North Lands.",
-  "body": "The Hush Post is a planned tower type of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nNorth Lands: the witch finder towns.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Stolen Voices** and **Deaf Road**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-lamp-tower-of-parim",
-  "title": "The Lamp Tower of Parim",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Lamp Tower of Parim is a planned named tower of ZIN in the Middle Lands.",
-  "body": "The Lamp Tower of Parim is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Aenor, Parim.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Every House Kept** and **Hand Lamps**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-hearthgate-fire-tower",
-  "title": "The Hearthgate Fire Tower",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Hearthgate Fire Tower is a planned named tower of ZIN in the Middle Lands.",
-  "body": "The Hearthgate Fire Tower is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Kingson, Hearthgate.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Long Fire** and **Far Flame**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-black-book-tower-of-straton",
-  "title": "The Black Book Tower of Straton",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Black Book Tower of Straton is a planned named tower of ZIN in the Triton's Islands.",
-  "body": "The Black Book Tower of Straton is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nTriton's Islands: Santon, Straton.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Ransom Tide** and **Free Masters**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-lamplighter-s-white-tower",
-  "title": "The Lamplighter's White Tower",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Lamplighter's White Tower is a planned named tower of ZIN in the Magical Lands.",
-  "body": "The Lamplighter's White Tower is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Filion, the drowned quay.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Teacher's Flame** and **Harbour of the Living**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-last-tower-of-filion",
-  "title": "The Last Tower of Filion",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Last Tower of Filion is a planned named tower of ZIN in the Magical Lands.",
-  "body": "The Last Tower of Filion is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Filion, the hill over the bay.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Broken Seat** and **Cold Bargain**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-broken-towers-of-sodoloro",
-  "title": "The Broken Towers of Šodolôrō",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Broken Towers of Šodolôrō is a planned named tower of ZIN in the realm of Zol.",
-  "body": "The Broken Towers of Šodolôrō is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nRealm of Zol: Šodolôrō.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Waking Cold** and **Great Muster**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-crown-tower-of-mirolon",
-  "title": "The Crown Tower of Mirolon",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Crown Tower of Mirolon is a planned named tower of ZIN in the Ember Lands.",
-  "body": "The Crown Tower of Mirolon is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nEmber Lands: Mirolon, Miherta.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Crown Worn** and **Crown Hanging**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-four-moles-of-the-cursed-square",
-  "title": "The Four Moles of the Cursed Square",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Four Moles of the Cursed Square is a planned named tower of ZIN in the Triton's Islands.",
-  "body": "The Four Moles of the Cursed Square is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nTriton's Islands: the Cursed Square off Adel.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Laid to Rest** and **Drowned Watch**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-saddle-cairn",
-  "title": "The Saddle Cairn",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Saddle Cairn is a planned named tower of ZIN in the Middle Lands.",
-  "body": "The Saddle Cairn is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMiddle Lands: Hirolon, the Grano Saddle.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Hundred Lives** and **Stone Speakers**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-frost-king-s-watch",
-  "title": "The Frost King's Watch",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Frost King's Watch is a planned named tower of ZIN in the Cold Lands.",
-  "body": "The Frost King's Watch is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nCold Lands: Nivaros, Xitore.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Deep Winter** and **Ice Road**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-tower-of-three-oaths",
-  "title": "The Tower of Three Oaths",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Tower of Three Oaths is a planned named tower of ZIN in the West Lands.",
-  "body": "The Tower of Three Oaths is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nWest Lands: Gunwyn, the Grey Ford.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Sworn Three** and **Oath Breaker's Curse**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-oath-stone-watch",
-  "title": "The Oath Stone Watch",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Oath Stone Watch is a planned named tower of ZIN in the West Lands.",
-  "body": "The Oath Stone Watch is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nWest Lands: Dolw-Grewn.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Grain Debt** and **Stone Oath**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-great-light-of-lighon",
-  "title": "The Great Light of Lighon",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Great Light of Lighon is a planned named tower of ZIN in the Triton's Islands.",
-  "body": "The Great Light of Lighon is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nTriton's Islands: The Lens.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Burning Glass** and **Safe Passage**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-narrows-forts-of-farnardur",
-  "title": "The Narrows Forts of Farnardur",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Narrows Forts of Farnardur is a planned named tower of ZIN in the North Lands.",
-  "body": "The Narrows Forts of Farnardur is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nNorth Lands: R'en, Farnardur.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Iron Toll** and **Sworn Shut**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-gallery-door-of-the-stone-road",
-  "title": "The Gallery Door of the Stone Road",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Gallery Door of the Stone Road is a planned named tower of ZIN in the North Lands.",
-  "body": "The Gallery Door of the Stone Road is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nNorth Lands: under the Narrow Strait.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Dry Galleries** and **Sea Gate**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-tower-of-the-first-fire",
-  "title": "The Tower of the First Fire",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Tower of the First Fire is a planned named tower of ZIN in the Dark Lands.",
-  "body": "The Tower of the First Fire is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nDark Lands: Goldoroth, the Fire Mountain.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Black Ash** and **Fire Stones**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-drowning-stilts-of-dreson",
-  "title": "The Drowning Stilts of Dreson",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Drowning Stilts of Dreson is a planned named tower of ZIN in the Dark Lands.",
-  "body": "The Drowning Stilts of Dreson is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nDark Lands: Dreson, Dolido.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Deep Mire** and **Reed Guard**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-archive-spire-of-lenkei",
-  "title": "The Archive Spire of Lenkei",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Archive Spire of Lenkei is a planned named tower of ZIN in the Magical Lands.",
-  "body": "The Archive Spire of Lenkei is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Eldafaen, Lenkei.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Read the Foe** and **Old Roads**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-silent-harbour-mole",
-  "title": "The Silent Harbour Mole",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Silent Harbour Mole is a planned named tower of ZIN in the realm of Zol.",
-  "body": "The Silent Harbour Mole is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nRealm of Zol: Furviatlon.\n\n## Watch {#watch}\n\nIt belongs to the [stone throwers](/wiki/zin/tower-stone-throwers) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Unheard Fleet** and **Beast Fire**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-stone-throwers"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-hundred-wells-tower",
-  "title": "The Hundred Wells Tower",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Hundred Wells Tower is a planned named tower of ZIN in the East Lands.",
-  "body": "The Hundred Wells Tower is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nEast Lands: Noris, Furvior.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Salt Crown** and **Dry Curse**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-gold-road-light",
-  "title": "The Gold Road Light",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Gold Road Light is a planned named tower of ZIN in the East Lands.",
-  "body": "The Gold Road Light is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nEast Lands: Stabilo, Postondoroth.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Gilded Roof** and **Sellsword Bell**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-keeper-of-biir-raab",
-  "title": "The Keeper of Biir-Raab",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Keeper of Biir-Raab is a planned named tower of ZIN in the South Lands.",
-  "body": "The Keeper of Biir-Raab is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nSouth Lands: Wahatud, Biir-Raab.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Sand Wall** and **Sand Riders**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-gorge-door-of-hardtmuth",
-  "title": "The Gorge Door of Hardtmuth",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Gorge Door of Hardtmuth is a planned named tower of ZIN in the South Lands.",
-  "body": "The Gorge Door of Hardtmuth is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nSouth Lands: Miaed, Erdozan.\n\n## Watch {#watch}\n\nIt belongs to the [gate guard](/wiki/zin/tower-watch-family-gate) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Rope Walkers** and **Gorge Fall**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-watch-family-gate"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-storm-gate-of-nafeher",
-  "title": "The Storm Gate of Nafeher",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Storm Gate of Nafeher is a planned named tower of ZIN in the Ember Lands.",
-  "body": "The Storm Gate of Nafeher is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nEmber Lands: Volgan, Nafeher.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Howling Wall** and **Lightning Spire**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-bell-under-the-tide",
-  "title": "The Bell Under the Tide",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Bell Under the Tide is a planned named tower of ZIN in the Islands of the South.",
-  "body": "The Bell Under the Tide is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nIslands of the South: Enhis Is Rond, Suyowan.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Great Wave** and **Sea Peace**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-reef-lantern-of-nara",
-  "title": "The Reef Lantern of Nara",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Reef Lantern of Nara is a planned named tower of ZIN in the Islands of the South.",
-  "body": "The Reef Lantern of Nara is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nIslands of the South: Nara, Riwang.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Green Lure** and **Canoe Swarm**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-mirror-watch-of-sodoli",
-  "title": "The Mirror Watch of Sodoli",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Mirror Watch of Sodoli is a planned named tower of ZIN in the Lands of the Sun.",
-  "body": "The Mirror Watch of Sodoli is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nLands of the Sun: Gala, Sodoli.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Veiled Sight** and **Spoken Plain**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-dark-lamp-of-loyol",
-  "title": "The Dark Lamp of Loyol",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Dark Lamp of Loyol is a planned named tower of ZIN in the Lands of the Sun.",
-  "body": "The Dark Lamp of Loyol is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nLands of the Sun: Loyol, the headland.\n\n## Watch {#watch}\n\nIt belongs to the [mages](/wiki/zin/tower-mages) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **White Flame** and **Keeper's Fleet**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-mages"
-  ]
- },
- {
-  "status": "Planned",
-  "updated": "2026-12-31",
-  "slug": "tower-keepers-perch",
-  "title": "The Keepers' Perch",
-  "category": "Towers",
-  "subtopic": "Planned named towers",
-  "summary": "The Keepers' Perch is a planned named tower of ZIN in the Magical Lands.",
-  "body": "The Keepers' Perch is a planned named tower of ZIN. It is designed and cannot yet be built.\n\n## Place {#place}\n\nMagical Lands: Dragon Mountain.\n\n## Watch {#watch}\n\nIt belongs to the [bowmen](/wiki/zin/tower-bowmen) line of crews.\n\n## Planned works {#works}\n\nTwo alternative works are planned: **Wide Wing** and **War Perch**. Their effects are not yet settled.",
-  "related": [
-   "towers",
-   "tower-bowmen"
-  ]
- }
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-bowmen",
+    "title": "Bowmen watch",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Bowmen tower"
+    ],
+    "summary": "Bowmen is a tower crew in ZIN.",
+    "body": "The bowmen watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. A flight of arrows each day wears down ordinary hosts.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy speed falls by 8% | 21 |\n| 2 | Enemy speed falls by 10% | 28 |\n| 3 | Enemy speed falls by 12% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\nWith **Yew longbows** the blows of the tower are 35% harder. With **Covered walks** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-mages",
+    "title": "Mages watch",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Mages tower"
+    ],
+    "summary": "Mages is a tower crew in ZIN.",
+    "body": "The mages watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Spell bolts ignore steel and bite hardest against the dead and trolls.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy supplies fall by 8% | 21 |\n| 2 | Enemy supplies fall by 10% | 28 |\n| 3 | Enemy supplies fall by 12% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are magical.\n\n## Third rank choice {#upgrade}\n\nWith **Forked lightning** the blows of the tower are 35% harder. With **A warded well** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-stone-throwers",
+    "title": "Stone throwers watch",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Stone throwers tower"
+    ],
+    "summary": "Stone throwers is a tower crew in ZIN.",
+    "body": "The stone throwers watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Stones strike all enemy approaches at once, breaking up a massed attack.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy attrition rises by 5% | 21 |\n| 2 | Enemy attrition rises by 7% | 28 |\n| 3 | Enemy attrition rises by 8% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\nWith **Iron-bound stones** the blows of the tower are 35% harder. With **A covered magazine** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-watch-family-gate",
+    "title": "Watch Family Gate",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Watch Family Gate tower"
+    ],
+    "summary": "The Watch Family Gate is a tower crew in ZIN.",
+    "body": "The Watch Family Gate is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Families live above the iron doors and hold the road.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy speed falls by 14%. Army defence rises by 4% | 28 |\n| 2 | Enemy speed falls by 18%. Army defence rises by 5% | 35 |\n| 3 | Enemy speed falls by 22%. Army defence rises by 6% | 42 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\n**Oil and Grate** pours oil through the grate every 7 days and strikes harder on the road. **Oath Shields** keeps 10 more days of food, and a host in the yard holds a massed attack to one ration a day.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-black-towers-of-yeldenne",
+    "title": "The Black Towers of Yeldenne",
+    "category": "Towers",
+    "subtopic": "Named towers",
+    "summary": "The Black Towers of Yeldenne are a named tower of ZIN with a mage watch.",
+    "body": "The Black Towers of Yeldenne are a named [tower](/wiki/zin/towers) of ZIN at the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne). They are a landmark that cannot be rebuilt elsewhere.\n\n## At the start {#start}\n\nThey stand at castle rank 3 with a [mage watch](/wiki/zin/tower-mages) already posted and paid for.\n\n## Their two works {#works}\n\nWith Glo in the [Hall](/wiki/zin/heroes) the keepers can choose between **Seven Rooks**, enchanted rooks, and the **Green Ward**.\n\n## Failure {#failure}\n\nThe watch can be broken and unpaid keepers go home, as for any other tower.",
+    "image": "/img/wiki/zin/lore-castle-yeldenne.png",
+    "alt": "The Castle of Yeldenne",
+    "caption": "Picture of the Castle of Yeldenne from ZIN.",
+    "related": [
+      "towers",
+      "tower-mages"
+    ]
+  }
 ]
