@@ -36,9 +36,11 @@ export const portals = {
       ['Events', [C + 'event_logs_events_details.jpg'], 'Every event, grouped by the cluster it belongs to.', ['events'], ['zombie-outbreak', 'holy-realm', 'soviet-collapse', 'independence-wave']],
       ['Evolutions', [C + 'abnormal_disaster_path.jpg'], 'How a running crisis turns into a worse one.', ['evolutions'], ['war-contagion', 'insurgency-evolutions', 'disaster-evolutions']],
       ['Clusters', [C + 'cluster_details.jpg'], 'Families of events that are drawn together.', ['clusters'], ['cluster-wars', 'cluster-peace', 'cluster-disasters']],
-      ['World ends', [C + 'super_event_announcement.jpg'], 'The ways a campaign can end for everyone.', [], ['world-endings', 'super-events']],
+      ['Super events', [C + 'super_event_announcement.jpg'], 'Full screen announcements that mark turning points of the world.', [], ['super-events']],
+      ['World ends', [C + 'event_world_end_details.jpg'], 'The ways a campaign can end for everyone.', [], ['world-endings']],
       ['Scenarios', [C + 'scenario_controls.jpg'], 'Prepared starts that begin in the middle of a crisis.', ['scenarios'], ['scenario-zombies', 'scenario-clones', 'scenario-soviets']],
-      ['Settings', [C + 'settings_advanced.jpg'], 'Which events can fire, and how often.', [], ['settings', 'advanced-settings', 'event-log']]
+      ['Settings', [C + 'settings_advanced.jpg'], 'Which events can fire, and how often.', [], ['settings', 'advanced-settings', 'event-log']],
+      ['Chaos warfare', [C + 'chaos_warfare_doctrine.jpg'], 'A military doctrine branch for the wars the mod brings.', [], ['doctrine-research']]
     ]
   },
   tools: {
@@ -50,6 +52,24 @@ export const portals = {
       'setup':['/blog/hoi4-agentic-setup/cover.jpg'], 'portraits':[T + 'portraits-game-ready.png'], 'blender-tools':['/blog/hoi4-blender-tools/scout-edges.webp'],
       'live-tools':['/blog/hoi4-live-tools/cover.jpg'], 'script-extender':['/blog/hoi4-script-extender/cover.jpg'], 'imagegen-mcp':['/blog/hoi4-imagegen/cover.jpg'],
       'agent-tools-mcp':['/blog/hoi4-agent-tools/loop-check.jpg'], 'kit-reference':[T + 'modding-kit.png'], 'chaosx-bot':[T + 'chaosx.png'], 'engine-accelerator':[T + 'accelerator.png']
+    },
+    // What the whole topic holds, so that one article never stands for it.
+    texts: {
+      'start-here':'How a mod idea becomes a design and how a change is made and checked.',
+      'products':'Every tool of the suite, what it does and how to get it.',
+      'setup':'Creating or importing a mod, choosing clients and tools, updating, repairing and the web edition.',
+      'agent-tools-mcp':'Offline reading, writing, checking and previewing of countries, focus trees, events, windows, maps, technology and assets.',
+      'blender-tools':'Importing, editing, checking and exporting HOI4 models and animations, in Blender or from a script.',
+      'chaosx-bot':'The Discord bot for modding questions, previews, documentation, ideas and defect reports.',
+      'engine-accelerator':'Speeding up the running game, with its profiles, correctness checks and release form.',
+      'imagegen-mcp':'Making icons, portraits, flags and window art, from the request to the installed file.',
+      'kit-reference':'The skills, specialist agents, game reference, memory and workflows the kit gives a coding agent.',
+      'linux-mcp':'Reading the running game on Linux.',
+      'live-tools':'An agent plays and tests a campaign in the running game.',
+      'native-mcp':'Reading and ordering economy, research, politics, armies, navies, air forces and the map in the running game.',
+      'portraits':'Turning photos and descriptions into game portraits with ComfyUI.',
+      'script-extender':'New abilities for mods: effects, map changes, light and weather, window rules and own modules.',
+      'windows-mcp':'Screen, input, time, pop-ups and campaign actions for an agent playing on Windows.'
     }
   }
 };
@@ -91,7 +111,7 @@ export function portal(mod, art, atlas, updates) {
     if (!entries.length && !chosen.length) return '';
     return tile(art, {href:topics[0]?.url || chosen[0].url, picture:best([...chosen, ...entries], wishes), title, meta:entries.length ? n(entries.length) : '', text, links:chosen});
   });
-  if (!p.tiles.length) tiles = mod.topics.map(t => tile(art, {href:t.url, picture:p.pictures[t.key]?.find(s => art.has(s)), title:t.title, meta:n(t.entries.length), key:t.key, text:t.entries[0].summary, links:t.entries.slice(0, 4)}));
+  if (!p.tiles.length) tiles = mod.topics.map(t => tile(art, {href:t.url, picture:p.pictures[t.key]?.find(s => art.has(s)), title:t.title, meta:n(t.entries.length), key:t.key, text:p.texts[t.key] || t.entries[0].summary, links:t.entries.slice(0, 4)}));
   const banner = p.wide.find(s => art.has(s));
   const world = atlas?.[mod.key];
   return `<header class="whero${mod.key === 'zin' ? '' : ' contain'}">${art.img(banner, '', false)}
@@ -103,7 +123,7 @@ export function portal(mod, art, atlas, updates) {
 }
 
 export function start(books, art, updates) {
-  const pictures = {zin:P + 'door.webp', 'chaos-redux':books.find(b => b.key === 'chaos-redux')?.card?.image || C + 'cover.png', tools:T + 'cover.png'};
+  const pictures = {zin:P + 'door.webp', 'chaos-redux':C + 'cover.png', tools:T + 'cover.png'};
   // Each selected article with a 16:9 picture of exactly its subject.
   const featured = [['zin', 'magic', P + 'magic.webp'], ['zin', 'heroes', P + 'heroes.webp'], ['zin', 'sieges', P + 'towers.webp'],
     ['chaos-redux', 'super-events', C + 'super_event_announcement.jpg'], ['chaos-redux', 'scenarios', C + 'scenario_launch.jpg'], ['tools', 'setup', T + 'setup.png']]

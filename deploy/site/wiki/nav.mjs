@@ -48,6 +48,11 @@ const signs = {
   encounters:'M4 4c2 4 3 5 8 5s6-1 8-5c1 8-2 12-8 16C6 16 3 12 4 4zM9 12h1M14 12h1', disasters:'M13 2L5 14h6l-1 8 9-13h-6z',
   realms:'M5 21V3h13l-3 4 3 4H5', 'peoples-and-origins':'M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-4 3-6 6-6s6 2 6 6M16 11a3 3 0 100-6M18 14c2 1 3 3 3 6',
   places:'M3 20l6-11 4 6 3-4 5 9z', history:'M6 3h12M6 21h12M7 3c0 6 10 12 10 18M17 3c0 6-10 12-10 18', legends:'M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3zM9 9h5',
+  campaign:'M12 3v2M5 5l2 2M19 5l-2 2M4 19h16M7 19a5 5 0 1110 0M12 12v3', events:'M6 4h12v16H6zM9 8h6M9 12h6M9 16h3', evolutions:'M4 18l6-6 4 4 6-10M15 6h5v5',
+  clusters:'M7 10a3 3 0 100-6 3 3 0 000 6zM17 10a3 3 0 100-6 3 3 0 000 6zM12 20a3 3 0 100-6 3 3 0 000 6zM9 10l2 4M15 10l-2 4', scenarios:'M5 4l14 8-14 8z',
+  'agent-tools-mcp':'M14 6a4 4 0 00-5 5l-6 6 4 4 6-6a4 4 0 005-5l-3 3-4-4z', 'blender-tools':'M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9', 'chaosx-bot':'M5 8h14v11H5zM12 4v4M9 13h1M14 13h1',
+  'engine-accelerator':'M4 18a8 8 0 1116 0M12 18l4-6', 'imagegen-mcp':'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15 9h1', 'kit-reference':'M4 8h16v12H4zM9 8V4h6v4M4 13h16',
+  'live-tools':'M12 21a9 9 0 100-18 9 9 0 000 18zM10 8l6 4-6 4z', portraits:'M5 3h14v18H5zM12 12a3 3 0 100-6 3 3 0 000 6zM8 18c0-3 2-4 4-4s4 1 4 4', 'script-extender':'M9 4h4v3a2 2 0 104 0h3v5h-3a2 2 0 100 4h3v4H4v-6h3a2 2 0 100-4H4V7h5z',
   setup:'M12 3v10M8 9l4 4 4-4M4 17h16v4H4z', products:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z', 'start-here':'M6 3v18M6 4h12l-3 4 3 4H6',
   'windows-mcp':'M3 4h18v13H3zM8 21h8M12 17v4', 'native-mcp':'M3 4h18v13H3zM8 21h8M12 17v4', 'linux-mcp':'M3 4h18v13H3zM7 9l3 3-3 3M12 15h5',
   mythology:'M12 4v2M12 18v2M4 12h2M18 12h2M12 8a4 4 0 100 8 4 4 0 000-8z', comics:'M3 5h8v14H3zM13 5h8v6h-8zM13 13h8v6h-8z'
