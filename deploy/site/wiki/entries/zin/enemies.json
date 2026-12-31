@@ -90,7 +90,10 @@
       "lore-nether",
       "lore-burning-gate",
       "school-light-and-healing"
-    ]
+    ],
+    "image": "/img/wiki/zin/figures/boss-ulgoch.webp",
+    "alt": "Portrait of Ulgoch, King of Demons",
+    "caption": "Ulgoch, King of Demons, as painted for ZIN."
   },
   {
     "status": "In development",

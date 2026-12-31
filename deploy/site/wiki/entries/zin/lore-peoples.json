@@ -126,7 +126,10 @@
       "lore-stone-road",
       "lore-great-wall"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/figures/lore-dwarves.webp",
+    "alt": "A figure of The Dwarves in their own country",
+    "caption": "The Dwarves, as painted for ZIN."
   },
   {
     "slug": "lore-giants",
@@ -168,7 +171,10 @@
       "lore-red-ice",
       "lore-long-ice"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/figures/lore-yeti.webp",
+    "alt": "A figure of The Yeti in their own country",
+    "caption": "The Yeti, as painted for ZIN."
   },
   {
     "slug": "lore-mycids-arcanists",
@@ -208,7 +214,10 @@
       "lore-dark-lands",
       "lore-strange-north-west"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/figures/lore-trolls-ogres.webp",
+    "alt": "A figure of Trolls and Ogres in their own country",
+    "caption": "Trolls and Ogres, as painted for ZIN."
   },
   {
     "slug": "lore-the-dead",
@@ -463,7 +472,10 @@
       "lore-men",
       "lore-folk-of-middle-lands"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/figures/lore-small-folk.webp",
+    "alt": "A figure of The Small Folk and the Gnomes in their own country",
+    "caption": "The Small Folk and the Gnomes, as painted for ZIN."
   },
   {
     "slug": "lore-strange-north-west",
