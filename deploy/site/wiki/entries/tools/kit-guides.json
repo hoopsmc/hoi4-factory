@@ -1,0 +1,109 @@
+[
+ {
+  "slug": "kit-first-run-and-updates",
+  "title": "Kit • First run, updates and known limits",
+  "category": "Kit reference",
+  "summary": "Checking that a freshly set up agent works, what to ask it first, how to update and what the package does not do yet.",
+  "aliases": [
+   "first run",
+   "hoi4_mod_index",
+   "known limits",
+   "check.py doctor"
+  ],
+  "related": [
+   "setup-new-and-imported-mods",
+   "modding-kit-skills",
+   "kit-learning"
+  ],
+  "image": "/blog/agentic-hoi4-modding-kit/built.webp",
+  "alt": "A rendered island with hills and a long inlet built from a plan",
+  "caption": "A sample island built with the kit, as a map preview.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "kit-coding-clients",
+  "title": "Kit • Coding clients and manual setup",
+  "category": "Kit reference",
+  "summary": "Which files each coding client reads, how the copies are generated and how to install the kit without the app.",
+  "aliases": [
+   "manual setup",
+   "runtimes",
+   "CLAUDE.md",
+   "AGENTS.md",
+   "sync generators"
+  ],
+  "related": [
+   "modding-kit",
+   "setup-components-and-clients"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "kit-offline-reference",
+  "title": "Kit • Offline HOI4 reference",
+  "category": "Kit reference",
+  "summary": "The searchable copy of HOI4 modding pages that ships with the kit, for syntax lookups without a browser.",
+  "aliases": [
+   "hoi4_wiki",
+   "offline wiki",
+   "SOURCES.json"
+  ],
+  "related": [
+   "modding-kit",
+   "agent-tools-source-and-diagnostics"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "kit-3d-units",
+  "title": "Kit • 3D units from a picture",
+  "category": "Kit reference",
+  "summary": "The workflow that turns a picture into an animated HOI4 unit with Tripo or Meshy and Blender.",
+  "aliases": [
+   "3D models workflow",
+   "Tripo",
+   "Meshy",
+   "hoi4-3d-model-pipeline"
+  ],
+  "related": [
+   "blender",
+   "setup-components-and-clients"
+  ],
+  "image": "/blog/hoi4-blender-tools/loop-unit.mp4",
+  "alt": "A tank model imported into Blender and driving in the preview",
+  "caption": "A unit model driving in the Blender preview.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "kit-super-events",
+  "title": "Kit • Super Events",
+  "category": "Kit reference",
+  "summary": "The optional popup for a large moment, with image, quote, response button and optional sound.",
+  "aliases": [
+   "Super Events workflow",
+   "hoi4-super-events",
+   "show_super_event"
+  ],
+  "related": [
+   "setup-components-and-clients",
+   "modding-kit-skills"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "kit-learning",
+  "title": "Kit • What the agent remembers",
+  "category": "Kit reference",
+  "summary": "Corrections and lessons are saved as small plain files that later sessions read.",
+  "aliases": [
+   "learn.py",
+   "lessons.md",
+   "HOI4_LEARN_CAPTURE"
+  ],
+  "related": [
+   "modding-kit",
+   "kit-first-run-and-updates"
+  ],
+  "updated": "2026-12-31"
+ }
+]

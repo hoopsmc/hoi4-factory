@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "chaosx-commands",
+  "title": "ChaosX • Discord commands",
+  "category": "ChaosX Bot",
+  "summary": "The community commands for questions, previews, documentation, ideas and reports, and their limits.",
+  "aliases": [
+   "/event",
+   "/scenario",
+   "/cluster",
+   "/status",
+   "/playtest"
+  ],
+  "related": [
+   "chaosx",
+   "agent-tools"
+  ],
+  "image": "/blog/hoi4-agent-tools/loop-tree.mp4",
+  "alt": "A focus tree preview growing branch by branch",
+  "caption": "An Agent Tools focus tree preview. ChaosX attaches still images from the same renderer.",
+  "updated": "2026-12-31"
+ }
+]

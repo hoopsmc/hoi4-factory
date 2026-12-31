@@ -1,0 +1,43 @@
+[
+ {
+  "slug": "blender-import-edit-export",
+  "title": "Blender Tools • Import, edit, check and export",
+  "category": "Blender Tools",
+  "summary": "Opening a game mesh and animation in Blender, changing it, checking it for HOI4 and writing a copy for the mod.",
+  "aliases": [
+   "Check for HOI4",
+   "Map Distance",
+   "Set HOI4 Material",
+   ".mesh",
+   ".anim"
+  ],
+  "related": [
+   "blender",
+   "blender-command-line-and-python",
+   "kit-3d-units"
+  ],
+  "image": "/blog/hoi4-blender-tools/map-distance.webp",
+  "alt": "The Scout aircraft up close beside the same model at map size",
+  "caption": "Map Distance shows a unit at about its size on the map.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "blender-command-line-and-python",
+  "title": "Blender Tools • Command line and Python",
+  "category": "Blender Tools",
+  "summary": "The same checks and round trips from a terminal or a Python script, with JSON output and no Blender needed for the file checks.",
+  "aliases": [
+   "hoi4_blender_tools.cli",
+   "roundtrip",
+   "wire.read"
+  ],
+  "related": [
+   "blender-import-edit-export",
+   "blender"
+  ],
+  "image": "/blog/hoi4-blender-tools/scout-edges.webp",
+  "alt": "The Scout aircraft with its mesh edges drawn over the surface",
+  "caption": "The example aircraft that the repository builds.",
+  "updated": "2026-12-31"
+ }
+]
