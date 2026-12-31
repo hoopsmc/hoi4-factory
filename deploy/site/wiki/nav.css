@@ -227,7 +227,10 @@ body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { widt
 /* The round chat button stays off the text: in the right margin on wide screens, in the header on narrow ones. */
 @media (min-width: 1101px) { .wiki .wrap, .wiki .wframe { width: min(1540px, 100% - 160px); } }
 @media (max-width: 1100px) {
-  body:has(main.wiki) .cx-root { top: 9px; bottom: auto; right: 72px; }
-  body:has(main.wiki) .cx-launch { width: 44px; height: 44px; transform: none !important; }
-  body:has(main.wiki) .cx-panel { position: fixed; top: 62px; bottom: auto; right: 12px; width: min(380px, calc(100vw - 24px)); height: min(560px, calc(100vh - 80px)); }
+  .wiki .wbar { justify-content: flex-end; }
+  .wiki .wbar > :first-child { margin-right: auto; }
+  .wiki .wbar #search { width: auto; flex: 1 1 260px; max-width: 520px; }
+  .wiki .wbar .cx-root { position: relative; inset: auto; flex: none; margin-left: auto; }
+  .wiki .wbar .cx-launch { width: 44px; height: 44px; transform: none !important; }
+  .wiki .wbar .cx-panel { position: fixed; top: 72px; bottom: auto; right: 12px; width: min(380px, calc(100vw - 24px)); height: min(560px, calc(100vh - 90px)); }
 }

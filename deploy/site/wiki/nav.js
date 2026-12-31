@@ -97,6 +97,17 @@
     })();
   }
 
+  // On narrow screens the chat button stands in the search line, where it covers no text and no header button.
+  const bar = document.querySelector('.wbar');
+  const narrow = matchMedia('(max-width: 1100px)');
+  const dock = () => {
+    const chat = document.querySelector('.cx-root');
+    if (chat) (narrow.matches ? bar : document.body).append(chat);
+    return chat;
+  };
+  if (bar && !dock()) new MutationObserver((_, watch) => { if (dock()) watch.disconnect(); }).observe(document.body, {childList:true});
+  narrow.addEventListener('change', dock);
+
   const filter = document.getElementById('ixfilter');
   if (filter) {
     const count = document.getElementById('ixcount');
