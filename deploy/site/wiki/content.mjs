@@ -20,7 +20,7 @@ export const mods = [
     image: '/img/wiki/zin/cover.png', alt: 'The ZIN rune, a silver square crossed by two diagonals and a vertical stroke on black'
   },
   {
-    key: 'chaos-redux', name: 'Chaos Redux', build: 'Public source · 2b1bc02278',
+    key: 'chaos-redux', name: 'Chaos Redux', build: 'Public version · 25 December 2026',
     revision: '2b1bc02278ca3ba7cb26f0d547efa225ce25aed2',
     source: 'https://github.com/hoopsmc/Chaos-Redux/tree/2b1bc02278ca3ba7cb26f0d547efa225ce25aed2',
     feature: 'how-chaos-redux-works',
@@ -42,7 +42,7 @@ export const mods = [
       ['agent-tools', 'Event previews'],
       ['live-tools', 'In-game testing']
     ],
-    text: 'HOI4 Factory is a suite of tools with which AI coding agents and modders build Hearts of Iron IV mods from the first idea to the running game. It covers project setup, skills and checks for agents, maps, focus trees, events and windows, icons, portraits and 3D models, new abilities for mods, and testing in the running game.',
+    text: 'The HOI4 Factory tools let AI coding agents and modders build Hearts of Iron IV mods from the first idea to the running game. They cover project setup, skills and checks for agents, maps, focus trees, events and windows, icons, portraits and 3D models, new abilities for mods, and testing in the running game. They are also the parts of HOI4 Factory, a platform in development where people and agents make a whole mod in one place.',
     image: '/img/wiki/tools/cover.png', alt: 'The HOI4 Factory mark, a blue gear with a white checkmark'
   }
 ];
