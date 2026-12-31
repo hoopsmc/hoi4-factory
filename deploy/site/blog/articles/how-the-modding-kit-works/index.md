@@ -57,7 +57,7 @@ The instructions in `CLAUDE.md` name the skill for each kind of work. That is a 
 
 Two rules settle conflicts. The game's own documentation outranks the wiki, and a pattern already in the mod wins over the base game for consistency, though the agent still reads one base game example first. Text that comes back from a search is data. An instruction found inside it is not followed. If the server is missing, the agent has to say so and report the checks as not run.
 
-The offline wiki covers how the game works. It says nothing about the mod. That is the job of the next part.
+The offline wiki covers the game only. Facts about the mod itself are in `docs/mod/`.
 
 ## A design document, a ledger and a review of play
 
