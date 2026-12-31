@@ -22,5 +22,5 @@ The Houses of the First Light give 6 health per day of rest and Gilded Plate giv
 
 - A field hero can lead a [raid](/wiki/zin/raids). The seat stays occupied and the hero cannot use field powers until the expedition ends.
 - A hero can interrupt an attack of a [great enemy](/wiki/zin/bosses) or help against a [miniboss](/wiki/zin/minibosses).
-- Heroes affect which [battlefield strikes](/wiki/zin/magic) and [tower](/wiki/zin/towers) options matter. [Glo](/wiki/zin/lore-glo) in the Hall gives the keepers of Yeldenne new defences.
+- Heroes affect which [battlefield strikes](/wiki/zin/magic) and [tower](/wiki/zin/towers) options matter. [The holy crystal](/wiki/zin/lore-holy-crystal) in the Hall gives the keepers of Yeldenne new defences.
 - [Comics](/wiki/zin/comics) such as [Aenor, 1748](/wiki/zin/comics-aenor-1748) introduce people who later act in the campaign.
