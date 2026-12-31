@@ -202,7 +202,10 @@ POSTER_K, POSTER_GROW = 3.2, 1.3
 if __name__ == '__main__':
     labels, left = lay(K)
     poster, pleft = lay([POSTER_K], POSTER_GROW, True)
-    realms = [dict(n=r['name'], c=r['c'], p=r['people'], g=r['region'], key=r['key'], rings=r['rings']) for r in D['realms']]
+    def realm_card(r):
+        slug = 'realm-' + r['key'].replace('_', '-')
+        return card(r['name'], f'A realm of the {r["region"].replace("_", " ").title()}.', slug if slug in entries else None) if r['name'] else {}
+    realms = [dict(n=r['name'], c=r['c'], p=r['people'], g=r['region'], key=r['key'], rings=r['rings'], **realm_card(r)) for r in D['realms']]
     M = dict(w=D['w'], h=D['h'], labels=labels, poster=poster, style=STYLE, k=K, grow=POSTER_GROW, realms=realms, roads=D['roads'])
     json.dump(M, open(os.path.join(HERE, 'map.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
     for name, ls, lf in (('atlas', labels, left), ('poster', poster, pleft)):

@@ -1,4 +1,5 @@
 import { copyFile, mkdir, writeFile } from 'node:fs/promises';
+import { atlasBlock, writeAtlas, mapText } from './atlas.mjs';
 import { join } from 'node:path';
 import { esc, headTags } from '../blog/blog.mjs';
 import { letter, loadWiki, pictures } from './content.mjs';
@@ -34,7 +35,8 @@ function search(books, mod, topic) {
   </section>`;
 }
 
-function page({books, art, mod, topic, entry, url, title, description, body}) {
+function page({books, art, mod, topic, entry, url, title, description, body, wide}) {
+  const atlas = body.includes('data-atlas');
   const trail = [wiki, mod, topic].filter(item => item && item.url !== url);
   const image = art.poster(entry?.image || mod?.image || books[0].image);
   const meta = headTags({title:mod ? `${title} | ${entry ? mod.name + ' Wiki' : 'HOI4 Factory'}` : title, text:description, url, image, size:art.dimensions(image)});
@@ -60,22 +62,22 @@ ${meta}
 <link rel="icon" href="/brand-mark.png" type="image/png">
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/blog.css">
-<link rel="stylesheet" href="/wiki.css">
+<link rel="stylesheet" href="/wiki.css">${atlas ? '\n<link rel="stylesheet" href="/atlas.css">' : ''}
 </head>
 <body>
 {{>icons}}
 {{>header}}
 <main id="main" class="wiki">
-  <div class="wrap wbar">
+  ${wide ? '' : `<div class="wrap wbar">
     ${trail.length ? `<nav class="wtrail" aria-label="Breadcrumb">${trail.map(link).join('<span aria-hidden="true">/</span>')}</nav>` : '<span class="eyebrow">Hearts of Iron IV</span>'}
     ${search(books, mod, entry ? undefined : topic)}
-  </div>
+  </div>`}
   <div id="browse">${body}</div>
 </main>
 {{>footer}}
 <script src="/site.js"></script>
 ${entry ? '<script src="/blog.js"></script>' : ''}
-<script type="module" src="/wiki.js"></script>
+<script type="module" src="/wiki.js"></script>${atlas ? '\n<script type="module" src="/atlas.js"></script>' : ''}
 </body>
 </html>`;
 }
@@ -132,7 +134,7 @@ function home(mod, art) {
     ${paths.length || tutorial ? `<nav class="wpaths" aria-label="Selected subjects">${tutorial ? link(tutorial) : ''}${list(paths, ([slug, title]) => `<a href="${mod.url}/${slug}">${esc(title)} ${arrow}</a>`)}</nav>` : ''}
     <section class="wsection"><div class="wline"><h2>Topics</h2><span class="wmeta">${count(mod.entries.length)}</span></div>${topics(mod)}</section>
     ${updates(mod.entries.filter(e => e !== first))}
-    ${mod.key === 'zin' ? '<a class="wopen" href="/blog/how-zin-is-built">ZIN development ' + arrow + '</a>' : ''}
+    ${mod.key === 'zin' ? '<a class="wopen" href="/wiki/zin/map">World map ' + arrow + '</a><a class="wopen" href="/blog/how-zin-is-built">ZIN development ' + arrow + '</a>' : ''}
   </div>`;
 }
 
@@ -182,7 +184,7 @@ function article(e, art) {
   const status = e.status && !e.mod.build.startsWith(e.status) ? `<span class="btopic">${esc(e.status)}</span>` : '';
   const reviewed = e.updated && !e.mod.build.endsWith(longDate.format(new Date(e.updated)));
   const toc = list(e.headings, h => `<li><a href="#${h.id}">${esc(h.title)}</a></li>`);
-  const body = `${e.image ? art.figure(e, false) : ''}${e.html}`;
+  const body = `${e.slug === 'lore-aoaz' && e.mod.key === 'zin' ? atlasBlock(true) : ''}${e.image ? art.figure(e, false) : ''}${e.html}`;
   const back = e.back.filter(x => !e.near.includes(x)).sort((a,b) => Number(a.mod === e.mod) - Number(b.mod === e.mod));
   const more = back.length > 5 ? `<details class="wmore"><summary>${back.length - 5} more references</summary><div class="wgroup"><div>${list(back.slice(5),link)}</div></div></details>` : '';
   return `<article class="post">
@@ -224,6 +226,10 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
     }
     for (const entry of mod.entries) {
       await save({url:entry.url, mod, topic:entry.topic, entry, title:entry.title, description:entry.summary, body:article(entry, art)});
+    }
+    if (key === 'zin') {
+      await writeAtlas(dist);
+      await save({url:`${mod.url}/map`, mod, wide:true, title:'Map of Aoaz, the world of ZIN', description:mapText, body:`<div class="wrap atlaspage">${atlasBlock(false)}</div>`});
     }
     console.log(`wrote ${mod.url}, ${mod.topics.length} topics, ${count(mod.entries.length)}`);
   }
