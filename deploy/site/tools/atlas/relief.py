@@ -1,5 +1,6 @@
-"""Where the mountain signs stand. Ranges are chains on their ridge lines which grow with the height of the land;
-the Great Wall is one unbroken chain along the border of the Middle and the Magical Lands, open only at its passes.
+"""Where the mountain signs stand. A named range is one narrow chain along its line with its
+name running on it; other mountain ground holds small massifs. The Great Wall follows the border of the Middle and the
+Magical Lands from coast to coast, open only at its passes.
 Kinds: M a great snow peak with a long shadow, m a peak, h a foothill."""
 import numpy as np
 from collections import deque
@@ -27,8 +28,8 @@ def spine(middle, magical, gap=11):
     p = np.array(path[::-1])
     return ndi.uniform_filter1d(p, 31, axis=0, mode='nearest')
 
-def mountains(mount, height, inner, rng, tall=None, wall=None, passes=()):
-    """mount: mountain ground, height: heightmap, tall: a factor per pixel, wall: spine of the Great Wall"""
+def mountains(mount, height, inner, rng, tall=None):
+    """candidate signs on all mountain ground, which massifs_of thins. height: heightmap, tall: a factor per pixel"""
     H, W = mount.shape
     g = ndi.gaussian_filter(height, 3)
     lo, hi = np.percentile(g[mount], [8, 99]) if mount.any() else (0, 1)
@@ -47,30 +48,6 @@ def mountains(mount, height, inner, rng, tall=None, wall=None, passes=()):
         if not (0 <= x < W and 0 <= y < H) or not inner[y, x]: return
         grid.setdefault((x // cell, y // cell), []).append((x, y, h)); signs.append([kind, x, y, round(float(h), 1)])
 
-    if wall is not None:
-        d = np.hypot(*np.diff(wall, axis=0).T); run = np.r_[0, np.cumsum(d)]
-        def at(t):
-            i = min(int(np.searchsorted(run, t)), len(wall) - 1); j = max(i - 3, 0); k = min(i + 3, len(wall) - 1)
-            v = wall[k] - wall[j]; v = v / (np.hypot(*v) or 1)
-            return wall[i], np.array([-v[1], v[0]])
-        open_at = lambda p: any((p[0] - a) ** 2 + (p[1] - b) ** 2 < 13 ** 2 for a, b in passes)
-        # the crest, then a row on either flank, then foothills: offset, step, size, spread of size
-        for off, step, size, var, kind in ((0, 8, 21, 3, 'M'), (-9, 9, 13, 2, 'M'), (9, 9, 13, 2, 'M'),
-                                           (-16, 7, 7, 1.5, 'm'), (16, 7, 7, 1.5, 'm'), (-22, 8, 3.8, 1, 'h'), (22, 8, 3.8, 1, 'h')):
-            t = float(rng.random()) * step
-            while t < run[-1]:
-                p, n = at(t); q = p + n * (off + rng.normal(0, 1.2))
-                if not open_at(q): put(kind, q[0], q[1], size + rng.uniform(-var, var))
-                t += step * (.85 + .3 * rng.random())
-
-    # beside the Wall the other heights stay low and leave it a clear margin, so that its chain reads as one
-    fall = np.ones((H, W), np.float32)
-    if wall is not None:
-        on = np.ones((H, W), bool); on[np.clip(wall[:, 1].astype(int), 0, H - 1), np.clip(wall[:, 0].astype(int), 0, W - 1)] = False
-        far = ndi.distance_transform_edt(on).astype(np.float32)
-        fall = np.clip(.4 + (far - 34) / 180, .4, 1).astype(np.float32)
-        mount = mount & (far > 34)
-    tall = tall * fall
     ys, xs = np.nonzero(skeletonize(ndi.binary_closing(mount, iterations=3)) & inner)   # the ridge lines
     order = np.argsort(-(rank[ys, xs] + rng.normal(0, .06, len(ys))))
     wide = ndi.distance_transform_edt(mount).astype(np.float32)
@@ -114,48 +91,64 @@ def letters(line, text, size, fill=.9, lo=.04, hi=.96):
         out.append([c, round(float(q[k][0]), 1), round(float(q[k][1]), 1), round(float(np.arctan2(d[1], d[0])), 3)])
     return out
 
-def room(x, y, h, lets, size, pad=1.5):
-    """the height at which a peak standing at x,y leaves every letter free, or 0"""
-    for f in (1, .72, .52):
-        H = h * f
-        if not any(abs(x - a) < H * .62 + size * .42 + pad and y - H * 1.05 - pad < b + size * .46 and y + H * .2 + pad > b - size * .46
-                   for _, a, b, _ in lets):
-            return H
-    return 0
+def to_coast(line, inner):
+    """a range which runs from coast to coast: carry both ends on in their own direction until the water"""
+    q = resample(line, 2.0, 25).tolist()
+    H, W = inner.shape
+    for end, back in ((0, 8), (-1, -9)):
+        p, v = np.array(q[end]), np.array(q[end]) - np.array(q[back]); v = v / (np.hypot(*v) or 1) * 2
+        add = []
+        for _ in range(60):
+            p = p + v
+            if not (0 <= p[0] < W and 0 <= p[1] < H) or not inner[int(p[1]), int(p[0])]: break
+            add.append(p.tolist())
+        q = add[::-1] + q if end == 0 else q + add
+    return np.array(q)
 
-def chain(line, rng, inner, lets=(), size=0, big=22.0, width=20.0, open_at=(), wild=0.0):
-    """one connected range on a line: great peaks on the crest and beside the name, lower ones on the flanks,
-    a few foothills. Returns signs [kind, x, y, height]."""
-    q = resample(line, 1.0, 25)
+def chain(line, rng, inner, base=14.0, open_at=()):
+    """one narrow range on a line: a crest of overlapping peaks of very unequal size, smaller ones close on both
+    flanks, lower toward both ends. Returns signs [kind, x, y, height]."""
+    q = resample(line, 1.0, 15)
     H, W = inner.shape
     out = []
     def normal(k):
         v = q[min(k + 8, len(q) - 1)] - q[max(k - 8, 0)]; v = v / (np.hypot(*v) or 1)
         n = np.array([-v[1], v[0]])
         return n if n[0] >= 0 else -n
-    #       offset (in widths), step (in heights), height, chance
-    rows = ((0, .4, .9, 1), (-1.05, .42, 1.0, 1), (1.05, .42, 1.0, 1), (-1.75, .62, .66, 1), (1.75, .62, .66, 1), (-2.35, 1.2, .36, .7), (2.35, 1.2, .36, .7))
-    for off, step, share, chance in rows:
-        t = float(rng.random()) * 4
+    #       offset (in base heights), step (in units of the base), size, spread of size
+    for off, step, lo, hi in ((0, .36, .7, 1.6), (-.5, .5, .5, .95), (.5, .5, .5, .95)):
+        t = float(rng.random()) * 3
         while t < len(q):
             k = int(t)
-            end = min(k, len(q) - 1 - k) / (len(q) - 1)                       # the chain rises from its ends
-            h = big * share * min(1, .68 + end * 4) * (1 + rng.uniform(-.16, .2) + wild * rng.random())
-            p = q[k] + normal(k) * (off * width + rng.normal(0, width * .06))
-            x, y = float(p[0]), float(p[1]) + h * .3
-            t += max(big * share * step * (1 + rng.uniform(-.12, .12)), 3)
-            if rng.random() > chance or not (0 <= x < W and 0 <= y < H) or not inner[int(y), int(x)]: continue
-            if any((x - a) ** 2 + (y - b) ** 2 < (h * .7 + 6) ** 2 for a, b in open_at): continue
-            h = room(x, y, h, lets, size) if size else h
-            if h < 4: continue
-            out.append(['M' if h >= big * .8 else 'm' if h >= big * .36 else 'h', round(x, 1), round(y, 1), round(float(h), 1)])
+            end = min(k, len(q) - 1 - k) / (len(q) - 1)
+            h = base * min(1, .55 + end * 4) * rng.uniform(lo, hi)
+            p = q[k] + normal(k) * (off * base + rng.normal(0, base * .13))
+            x, y = float(p[0]), float(p[1]) + h * .32
+            t += base * step * rng.uniform(.8, 1.2)
+            if not (0 <= x < W and 0 <= y < H) or not inner[int(min(y, H - 1)), int(x)]: continue
+            if any((x - a) ** 2 + (y - b) ** 2 < (h * .6 + 4) ** 2 for a, b in open_at): continue
+            out.append(['M' if h >= base * .72 else 'm', round(x, 1), round(y, 1), round(float(h), 1)])
     return out
 
-def sparse(signs, gap=2.5, keep=lambda x, y: True):
-    """mountain country without a ridge: a few single peaks with room between them, the largest first"""
-    taken, out = [], [s for s in signs if s[0] not in 'Mmh']
-    for s in sorted((s for s in signs if s[0] in 'Mm'), key=lambda s: -s[3]):
-        x, y, h = s[1], s[2], min(max(s[3] * 1.2, 8), 15)
-        if keep(x, y) and all((x - a) ** 2 + ((y - b) * 1.35) ** 2 > (gap * max(h, o)) ** 2 for a, b, o in taken):
-            taken.append((x, y, h)); out.append(['m', x, y, round(h, 1)])
+def massifs_of(signs, rng, keep=lambda x, y: True, gap=58, tall=None):
+    """mountain country without a named ridge: small massifs of three to seven peaks, or hills, with open land
+    between them. No mountain stands alone."""
+    peaks_ = [s for s in signs if s[0] in 'Mm' and keep(s[1], s[2])]
+    out, taken = [s for s in signs if s[0] not in 'Mmh'], []
+    if not peaks_: return out
+    pts = np.array([[s[1], s[2]] for s in peaks_], float)
+    dense = np.array([(((pts - p) ** 2).sum(1) < 30 ** 2).sum() for p in pts])
+    for i in np.argsort(-dense):
+        x, y = pts[i]
+        if any((x - a) ** 2 + ((y - b) * 1.3) ** 2 < gap ** 2 for a, b in taken): continue
+        taken.append((x, y))
+        if dense[i] < 5:                                  # thin ground: a few hills
+            for dx, dy in ((0, 0), (11, 6), (-8, 9))[:int(rng.integers(2, 4))]:
+                out.append(['h', round(x + dx, 1), round(y + dy, 1), round(float(rng.uniform(4.5, 6.5)), 1)])
+            continue
+        n = int(min(7, 3 + dense[i] // 6))
+        big = float(rng.uniform(11, 15)) * (1 if tall is None else float(tall[int(y), int(x)]))
+        for j, (dx, dy, f) in enumerate(((0, 0, 1.0), (-.7, .24, .7), (.72, .3, .74), (.14, .55, .55), (-.3, -.42, .66), (1.25, .55, .5), (-1.25, .5, .48))[:n]):
+            h = big * f * rng.uniform(.88, 1.12)
+            out.append(['M' if h > 12.5 else 'm', round(x + dx * big, 1), round(y + dy * big, 1), round(float(h), 1)])
     return out

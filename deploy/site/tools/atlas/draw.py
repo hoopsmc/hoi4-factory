@@ -1,6 +1,7 @@
 """Paints the map. usage: draw.py corner|tiles|still|all. One painter for the tiles, the still map and the close views."""
 import os, sys, json, math, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import peaks
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(os.path.join(HERE, '../../src/img/wiki/zin/map'))
 load = lambda n: json.load(open(os.path.join(HERE, n), encoding='utf-8'))
@@ -108,20 +109,23 @@ class Sheet:
             F = lambda pts, c: d.polygon([(X + a * u, Y + b * u) for a, b in pts], fill=c)
             E = lambda a, b, rx, ry, **kw: d.ellipse([X + (a - rx) * u, Y + (b - ry) * u, X + (a + rx) * u, Y + (b + ry) * u], **kw)
             j = lambda v=.08: r.uniform(-v, v)
-            if kind in 'Mm':      # a peak: opaque, lit from the west, its shaded side to the east
-                top = (j(.1), -1.08 + j(.08)); l = (-.72 + j(), .14); rr = (.72 + j(), .14)
-                ml = (-.34 + j(), -.46 + j()); mr = (.33 + j(), -.48 + j())
-                F([l, ml, top, mr, rr, (.1, .24)], (243, 235, 214))
-                F([top, mr, rr, (.1, .24), (.2, -.24), (-.02, -.66)], (146, 122, 97))
+            if kind in 'Mm':      # a peak: opaque, lit from the west, hatched on its shaded side
+                lit, dark, ridge = peaks.shape(x, y, h)
+                F(lit + dark + [(.1, .07)], (241, 232, 210))
+                F(dark + [(.1, .07)] + ridge[::-1], (158, 135, 108))
+                for i, (hx, hy) in enumerate(((.26, -.36), (.34, -.26), (.42, -.16), (.2, -.2))):
+                    L([(hx, hy), (hx + .12, hy + .15)], (92, 72, 54), max(1, pen // 2))
                 if kind == 'M':
-                    F([top, (top[0] - .2, -.72), (top[0] - .05, -.78), (top[0] + .03, -.62), (top[0] + .14, -.76), (top[0] + .22, -.7)], (254, 253, 248))
-                L([l, ml, top, mr, rr], w=max(ss, int(pen * (1.3 if kind == 'M' else 1))))
-                L([top, (-.02 + j(), -.66), (.2 + j(), -.34), (.1, .2)], w=max(1, pen * 2 // 3))
+                    cap = peaks.snow(lit, dark, ridge)
+                    F(cap, (253, 252, 248))
+                L(lit + dark, w=max(ss, pen))
+                L(ridge[:-1], (84, 66, 50), max(1, pen * 2 // 3))
                 if k / ss >= 2:
-                    for i in range(3): L([(-.42 + i * .1, -.2 + i * .09), (-.52 + i * .1, .04 + i * .03)], (120, 100, 76), max(1, pen // 2))
-            elif kind == 'h':
-                arc = [(-.8, .1), (-.45, -.28), (-.05, -.42 + j()), (.35, -.3), (.8, .1)]
-                F(arc, (232, 218, 184)); L(arc, (112, 90, 62)); L([(.25, -.25), (.45, .03)], (112, 90, 62), max(1, pen // 2))
+                    for i in range(3): L([(-.34 + i * .09, -.2 + i * .06), (-.44 + i * .09, -.02 + i * .03)], (130, 110, 84), max(1, pen // 2))
+            elif kind == 'h':     # a hill: two soft arcs
+                for dx, dy, w_ in ((0, 0, 1), (.62, .24, .7)):
+                    arc = [(dx + a * w_, dy + b * w_) for a, b in ((-.9, .1), (-.6, -.24), (-.2, -.42), (.2, -.4), (.55, -.22), (.85, .1))]
+                    F(arc, (236, 224, 192)); L(arc, (112, 90, 62))
             elif kind == 't':
                 L([(0, .1), (0, .55)])
                 E(j(), -.16, .5, .48, fill=(136, 150, 90), outline=INK, width=max(1, pen * 2 // 3))
@@ -254,7 +258,7 @@ class Sheet:
 def _letters(s, l, unit):
     px = l['size'] * s.k
     f = font('name', max(int(round(px)), 8))
-    sw = max(2, int(px * .16))
+    sw = max(2, int(px * .2))
     side = int(px * 2.4) + sw * 2
     for c, x, y, a in l['on']:
         if not s.seen((x - l['size'], y - l['size'], x + l['size'], y + l['size'])): continue

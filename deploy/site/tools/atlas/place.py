@@ -46,8 +46,8 @@ for ring in [p for _, p in D['coast']] + [p for r in D['realms'] for _, p in r['
             t = i / max(1, int(math.hypot(bx - ax, by - ay)))
             x, y = ax + (bx - ax) * t, ay + (by - ay) * t
             lines.add((x, y, x, y))
-for kind, x, y, h in D['signs']:           # the great peaks stay free of names too
-    if kind == 'M':
+for kind, x, y, h in D['signs']:           # peaks stay free of other names
+    if kind in 'Mm':
         for dx, dy in ((0, -.8), (-.4, -.2), (.4, -.2)): lines.add((x + dx * h, y + dy * h, x + dx * h, y + dy * h))
 def on_line(bs, k, cut):
     """does a box (screen pixels at k) cover a border; cut shrinks the box to the letters themselves"""
@@ -166,10 +166,14 @@ def lay(K, grow=1.0, poster=False):
         first = lv_of(0 if s['at'][4] > 9000 or s['name'] == 'Great Lake' else 1)
         if not area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.')):
             area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.'), strict=False)
-    if D['wall']:
-        x, y, a = D['wall']['at'][:3]
-        spots = [(int(x + math.cos(a) * t), int(y + math.sin(a) * t)) for t in (0, -40, 40, -80, 80, -120, 120)]
-        area('wall', D['wall']['name'], spots, [a], 0, top, card('Great Wall of Aenor', slug='lore-great-wall'), strict=False, pad=6)
+    wall = D['wall']
+    if wall:                 # it runs on the range itself: its letters are laid out by extract.py
+        lets, size = wall['on'], wall['size']
+        for c, x, y, _ in lets:
+            take(0, lambda k: [((x - size * .6) * k, (y - size * .6) * k, (x + size * .6) * k, (y + size * .6) * k)])
+        mid = lets[len(lets) // 2]
+        labels.append(dict(t=wall['name'].upper(), n=wall['name'], k='wall', x=mid[1], y=mid[2], z=0, m=top, on=lets, size=size,
+                           **card('Great Wall of Aenor', slug='lore-great-wall')))
     seen = {l['n'] for l in labels}
     def place(p, first):
         if p['name'] in seen: return
