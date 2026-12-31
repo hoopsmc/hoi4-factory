@@ -93,7 +93,7 @@ export function start(books, art, updates) {
     .map(([m, s]) => books.find(b => b.key === m)?.entries.find(e => e.slug === s)).filter(Boolean);
   return `<div class="doors">${list(books, m => `<section class="door ${m.key}">
       <a class="dpic" href="${m.url}" tabindex="-1" aria-hidden="true">${art.img(pictures[m.key] || m.image, '', false)}</a>
-      <div><h2><a href="${m.url}">${esc(m.name)}</a></h2><p>${esc(m.text)}</p>
+      <div><h2><a href="${m.url}">${art.img(m.image, '', false)}${esc(m.name)}</a></h2><p>${esc(m.text)}</p>
       <ul>${list([...m.topics].sort((x, y) => y.entries.length - x.entries.length).slice(0, 6), t => `<li><a href="${t.url}">${esc(t.title)}<span>${t.entries.length}</span></a></li>`)}</ul>
       <p class="dgo"><a href="${m.url}">Enter ${arrow}</a><a href="${m.url}/all-articles">All ${n(m.entries.length)} articles</a></p></div>
     </section>`)}</div>

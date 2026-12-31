@@ -71,6 +71,7 @@
 .door.tools .dpic { background: #01102b; }
 .door > div { display: flex; flex-direction: column; flex: 1; padding: var(--space-4); }
 .door h2 { margin: 0 0 var(--space-2); }
+.door h2 img { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; vertical-align: -10px; margin-right: var(--space-2); }
 .door h2 a { text-decoration: none; color: var(--color-text-strong); }
 .door > div > p { color: var(--color-text-soft); font-size: var(--fs-card); margin-top: 0; }
 .door ul { list-style: none; padding: 0; margin: 0 0 var(--space-3); display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--space-3); }
