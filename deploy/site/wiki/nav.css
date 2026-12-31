@@ -234,3 +234,8 @@ body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { widt
   .wiki .wbar .cx-launch { width: 44px; height: 44px; transform: none !important; }
   .wiki .wbar .cx-panel { position: fixed; top: 72px; bottom: auto; right: 12px; width: min(380px, calc(100vw - 24px)); height: min(560px, calc(100vh - 90px)); }
 }
+@media (max-width: 760px) {
+  .wiki .wbar > :first-child:not(#search) { flex-basis: 100%; }
+  .wiki .wbar #search { flex-basis: 0; }
+  .wiki .wbar #search select { flex: none; max-width: none; }
+}
