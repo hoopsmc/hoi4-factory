@@ -1,18 +1,15 @@
 # HOI4 Factory
 
 <p align="center">
-  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website · Tools, downloads and tutorials"></a>
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
+  <a href="https://hoi4factory.app/wiki"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Documentation"></a>
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
+  <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/rAXesGcT2t"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20Community-7289da?logo=discord&logoColor=white"></a>
-  <a href="https://www.youtube.com/@ChaosRedux"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Chaos%20Redux-ff0000?logo=youtube&logoColor=white"></a>
   <a href="https://ko-fi.com/hoopsmccann"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20the%20Project-ff5e5b?logo=kofi&logoColor=white"></a>
   <a href="https://github.com/hoopsmc/hoi4-factory/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <a href="https://hoi4factory.app/wiki"><b>Factory wiki</b></a> · <a href="https://hoi4factory.app/wiki/tools">All guides</a> · <a href="#hoi4-factory-tools">Compare</a>
 </p>
 
 Create a Hearts of Iron IV mod in [Setup for the browser](https://hoi4factory.app/setup/) and download the project as a ZIP. To work directly in an existing mod folder, [download desktop Setup](https://hoi4factory.app/downloads).
@@ -21,11 +18,9 @@ Create a Hearts of Iron IV mod in [Setup for the browser](https://hoi4factory.ap
 
 The clip shows how to add Super Events and a second coding client. It shortens the waits and highlights the pointer.
 
-<p align="center">
-  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="Join the HOI4 Factory Discord"></a>
-</p>
-
 ## HOI4 Factory tools
+
+The wiki has a [guide to each tool](https://hoi4factory.app/wiki/tools).
 
 | Tool | What it does | How to get it |
 | --- | --- | --- |
