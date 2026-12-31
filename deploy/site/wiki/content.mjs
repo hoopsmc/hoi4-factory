@@ -30,7 +30,7 @@ export const mods = [
       ['countdown', 'Event timing'],
       ['chaos-meter', 'Chaos Meter']
     ],
-    text: 'Chaos Redux is an event mod for Hearts of Iron IV that can change the entire world of a campaign. Disasters, plagues, uprisings, strange weapons and stranger creatures strike anywhere on the map and leave lasting marks on countries, peoples, the land and the war itself. A global Chaos Meter rises with wars and deaths. With it events evolve into larger ones, join into clusters and can end in world endings that destroy the world.',
+    text: 'Chaos Redux is an event mod for Hearts of Iron IV that can change the entire world of a campaign. Disasters, plagues, uprisings, strange weapons and stranger creatures strike anywhere on the map and leave lasting marks on countries, peoples, the land and the war itself. A global Chaos Meter rises with wars and deaths. With it events evolve into larger ones, join into clusters and can end the world.',
     image: '/img/wiki/chaos-redux/cover.png', alt: 'A third eye on a red and gold Chaos Redux poster',
     card: {image: '/img/wiki/chaos-redux/card.jpg', alt: 'The super event Death in Chaos Redux, a full screen announcement over the world map'}
   },
@@ -47,7 +47,7 @@ export const mods = [
   }
 ];
 const keyPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const fields = new Set('slug title category subtopic summary body aliases related image alt caption updated status titles connections facts media'.split(' '));
+const fields = new Set('slug title category subtopic summary body aliases related image alt caption updated status titles connections icon art gallery facts media'.split(' '));
 const relationTypes = new Set(['requires','starts','follows','affects','prevents','unlocks','explains','mentions','related']);
 const label = (v) => typeof v === 'string' && v.trim() && v === v.trim();
 const clean = (s) => s.normalize('NFKD').replace(/\p{M}/gu, '');
@@ -65,12 +65,12 @@ function validate(row) {
   const {slug, updated, related = [], aliases = []} = row;
   for (const field of Object.keys(row)) {
     if (!fields.has(field)) throw Error(`Unknown field ${field}${slug ? ' on ' + slug : ''}`);
-    if (!['related','aliases','titles','connections','facts','media'].includes(field) && !label(row[field])) throw Error(`Invalid ${field} on ${slug}`);
+    if (!['related', 'aliases','titles','connections','gallery','facts','media'].includes(field) && !label(row[field])) throw Error(`Invalid ${field} on ${slug}`);
   }
   for (const field of ['slug', 'title', 'category', 'summary', 'body']) {
     if (!label(row[field])) throw Error(`Missing ${field} on ${slug}`);
   }
-  if (!keyPattern.test(slug) || ['topics', 'index'].includes(slug)) throw Error(`Invalid slug ${slug}`);
+  if (!keyPattern.test(slug) || ['topics', 'index', 'all-articles'].includes(slug)) throw Error(`Invalid slug ${slug}`);
   if (!Array.isArray(related) || !Array.isArray(aliases) || !aliases.every(label) ||
       !related.every(s => label(s) && keyPattern.test(s) && s !== slug)) throw Error(`Invalid references on ${slug}`);
   if (updated && (!/^\d{4}-\d\d-\d\d$/.test(updated) || !Number.isFinite(Date.parse(updated)) ||
@@ -94,6 +94,11 @@ export function pictures(dist) {
     return sizes.get(src);
   }
   const poster = src => src.replace(/\.(gif|mp4)$/i, '.jpg');
+  // A large picture may come with a small one for lists and tiles.
+  const small = src => {
+    const s = src.replace(/\.\w+$/, '-s.webp');
+    return existsSync(join(dist, s)) ? s : poster(src);
+  };
   function img(src, alt, lazy = true) {
     src = poster(src);
     const [w, h] = dimensions(src);
@@ -122,7 +127,8 @@ export function pictures(dist) {
     }
     return !anchor || blog.get(url).has(anchor);
   }
-  return {dimensions, img, figure, poster, checkArticle};
+  const has = src => existsSync(join(dist, src));
+  return {dimensions, img, figure, poster, small, checkArticle, has};
 }
 
 // Only visible names from the rendered prose. Omit URLs, attributes, code and image metadata.

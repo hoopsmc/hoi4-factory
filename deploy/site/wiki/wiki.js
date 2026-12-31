@@ -33,8 +33,13 @@ import {prepare, search} from '/search.mjs';
     for (const {e, part} of hits.slice(first, first + 30)) {
       const anchor = document.createElement('a');
       anchor.href = e.url + (part ? '#' + part.id : '');
+      if (e.thumb) {
+        const img = item('img', '');
+        img.src = e.thumb; img.alt = ''; img.loading = 'lazy';
+        anchor.append(img);
+      }
       const text = document.createElement('span');
-      text.append(item('small', [e.modName, e.category].filter(Boolean).join(' · ')),
+      text.append(item('small', [e.modName, e.category, e.subtopic].filter(Boolean).join(' · ')),
         item('strong', e.title + (part ? ' › ' + part.title : '')), e.summary);
       anchor.append(text);
       rows.append(anchor);
