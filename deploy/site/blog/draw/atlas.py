@@ -130,19 +130,22 @@ class Sheet(Drawing):
             self.y += h * 2 + 26
         return start, end
 
-    def routes(self, groups, *, destinations=None):
-        """A continuous route folds at the edges. On phones each row has two stops."""
+    def routes(self, groups, *, destinations=None, linked=True, apart=()):
+        """A continuous route folds at the edges. On phones each row has two stops.
+
+        linked=False numbers the groups without arrows between them, all read left to right.
+        apart names the groups whose boxes stand side by side without an arrow."""
         previous, reverse = None, False
         for number, (name, title, symbol, nodes) in enumerate(groups, 1):
             # Leave a gutter for the turn between two groups.
             if previous:
                 self.y += 25
             x = 0
-            limit = self.width - (85 if previous and reverse else 0)
+            limit = self.width - (85 if previous and reverse and linked else 0)
             z = 20 if self.phone else 25
             head = wrap(f"{number}   {title}", limit - 55, z)
             h = max(29, measure(head, z)[1])
-            if previous and not reverse:
+            if previous and not reverse and linked:
                 x = 75 if self.phone else 115
                 head = wrap(f"{number}   {title}", self.width - x - 50, z)
                 h = max(29, measure(head, z)[1])
@@ -151,7 +154,7 @@ class Sheet(Drawing):
             self.y += h + 14
             if isinstance(nodes[1], list):
                 start, end = self.fork(name, nodes, reverse)
-                if previous:
+                if previous and linked:
                     (_, y1), (_, y2) = self._between(previous, start, ("bottom", "top"))
                     turn = self.width - 37 if reverse else 37
                     self.arrow([(turn, y1), (turn, y2)], kind="file")
@@ -163,8 +166,8 @@ class Sheet(Drawing):
                 if i:
                     self.y += 34 if self.phone else 40
                 keys = [f"{name}.{j}" for j in range(i, i + len(chunk))]
-                self.row(keys, chunk, 32 if self.phone else 37, reverse, True)
-                if previous:
+                self.row(keys, chunk, 32 if self.phone else 37, reverse and linked, name not in apart)
+                if previous and (linked or i):
                     (x1, y1), (x2, y2) = self._between(previous, keys[0], ("bottom", "top"))
                     if not i:
                         # Both ports sit near the outside edge, clear of the group heading.

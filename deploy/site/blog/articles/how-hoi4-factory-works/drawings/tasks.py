@@ -1,0 +1,63 @@
+from atlas import Sheet, measure
+
+# rows: (nodes, side, linked). Nodes side by side, a side box for what goes wrong, linked=False draws no arrow into the row.
+TITLE, SYMBOL, ROWS = 'Admission', 'page', [([('you', 'Task', 'objective, mode, paths, budget')], None, True), ([('tool', 'One transaction', '')], None, True), ([('file', 'Grant', 'what, where, until'), ('file', 'Bundle', 'frozen, hashed'), ('file', 'Lease', 'generation')], None, True), ([('agent', 'Attempt', 'running')], None, True), ([('file', 'Task states', 'planned, ready, running, waiting_for_input, in_review, completed, blocked, cancelled')], None, False)]
+
+for phone in (False, True):
+    d = Sheet(__file__, phone)
+    d.label(TITLE, SYMBOL)
+    side_w = 124 if phone else 230
+    gap = 14 if phone else 30
+    has_side = any(side for _, side, _ in ROWS)
+    main_w = d.width - (side_w + 30 if has_side else 0)
+    before = []
+    for i, (nodes, side, linked) in enumerate(ROWS):
+        stack = phone and len(nodes) > 2
+        if before:
+            d.y += 40 if linked else 18
+        keys = [f"r{i}c{j}" for j in range(len(nodes))]
+        top = d.y
+        wide = main_w
+        left = (main_w - wide) / 2
+        if stack:
+            for j, node in enumerate(nodes):
+                d.y += 12 if j else 0
+                args, h = d.prepare(node, wide)
+                d.box(keys[j], left, d.y, wide, h, *args)
+                d.y += h
+        else:
+            w = (wide - (len(nodes) - 1) * gap) / len(nodes)
+            boxes = [d.prepare(n, w) for n in nodes]
+            h = max(h for _, h in boxes)
+            for j, (args, _) in enumerate(boxes):
+                d.box(keys[j], left + j * (w + gap), top, w, h, *args)
+            d.y = top + h
+        if before and linked:
+            a_keys, b_keys = before, (keys[:1] if stack else keys)
+            if len(a_keys) == len(b_keys):
+                pairs = list(zip(a_keys, b_keys))
+            elif len(a_keys) == 1:
+                pairs = [(a_keys[0], b) for b in b_keys]
+            else:
+                pairs = [(a, b_keys[0]) for a in a_keys]
+            for n, (a, b) in enumerate(pairs):
+                p, q = d._between(a, b, ("bottom", "top"))
+                if len(a_keys) != len(b_keys):
+                    share = (n + 1) / (len(pairs) + 1)
+                    if len(a_keys) == 1:
+                        x, _, w, _ = d.spots[a]
+                        p = (x + w * share, p[1])
+                    else:
+                        x, _, w, _ = d.spots[b]
+                        q = (x + w * share, q[1])
+                d.arrow([p, q])
+        if side:
+            args, h = d.prepare(side, side_w)
+            x, y, w, mh = d.spots[keys[-1]]
+            y = y + (mh - h) / 2
+            h = max(h, 0)
+            d.box(f"side{i}", d.width - side_w, y, side_w, h, *args, dash=True)
+            d.arrow([(x + w + 5, y + h / 2), (d.width - side_w - 5, y + h / 2)], kind=side[0], dash=True)
+            d.y = max(d.y, y + h)
+        before = keys[-1:] if stack else keys
+    d.save()
