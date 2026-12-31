@@ -1,0 +1,650 @@
+[
+  {
+    "slug": "black-friday",
+    "title": "Black Friday",
+    "summary": "A one-day worldwide sale lowers the price of eligible political, military and industrial purchases.",
+    "category": "Events",
+    "body": "[Event 26](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nBlack Friday is an event in Chaos Redux. A one-day worldwide sale lowers the price of eligible political, military and industrial purchases.\n\n## Requirements\n\nThe sale needs at least 200 [Chaos](/wiki/chaos-redux/chaos-meter). A selected event waits for the next in-game Friday, and it can open on the same day if that day is a Friday. The waiting period counts in seven-day steps, starting with 3 January 1936.\n\n## The sale\n\nEvery human player receives the report Black Friday Reaches the Ministries. Eligible purchases are 50% off until the next day. Requirements and cooldowns still apply, and discounted decision prices round up to at least 1.\n\nThe discount reaches laws, advisors, military staff, designers, officer corps spirits, doctrines, equipment and unit designs, command abilities, medals, commanders, embargoes and subject annexation, along with decisions that Chaos Redux prices through its own table. Peace conference demands to take states or make puppets are cheaper too.\n\nBase-game national decisions, guarantees, intelligence operations, license purchases, military industrial organisations, equipment upgrades, leader promotions, leader traits, preferred tactics and special projects keep their normal price.\n\n## Evolution\n\nWith Evolution I enabled and at least 600 Chaos, the discount is 75%. The rate is fixed when the sale opens.",
+    "aliases": [
+      "Event 26",
+      "026"
+    ],
+    "related": [
+      "chaos-meter",
+      "evolutions"
+    ],
+    "connections": {
+      "chaos-meter": "related",
+      "evolutions": "mentions",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-026-black-friday.png",
+    "alt": "Sepia picture of civilians and officers crowding a counter stacked with papers and crates",
+    "caption": "Event picture of Black Friday in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "acid-rain",
+    "title": "Acid Rain",
+    "summary": "Corrosive rain fronts cross the world region by region, killing civilians, damaging states and adding to air contamination.",
+    "category": "Events",
+    "body": "[Event 33](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nAcid Rain is an event in Chaos Redux. Corrosive rain fronts cross the world region by region, killing civilians, damaging states and adding to air contamination.\n\n## The rain\n\nAcid Rain is one of the major events. It can fire on its own or as part of the [Severe Natural Disasters cluster](/wiki/chaos-redux/cluster-disasters), and it needs at least 200 [Chaos](/wiki/chaos-redux/chaos-meter). The affected states are divided into seven regions. A front announces its next region about a week ahead, reaches 60 to 85% of that region on the first pass and covers the rest on the second.\n\nExposed states lose civilians, suffer supply, movement and attrition penalties and take damage to infrastructure, railways and factories. Damaged states keep one of three aftermath levels. The rain also adds contamination to the air, which stays after the weather clears.\n\n## Preparedness\n\nEach country has a Preparedness value from 0 to 100, raised by four permanent projects: shelters, protected water and food, medical capacity, and hardened transport and infrastructure. Five urgent actions answer warnings and forecasts, including evacuation of a single state. Four recovery decisions repair transport, contaminated land and industry and stand down the emergency apparatus. A world map shows the fronts, warnings and visited regions.\n\n## Evolutions\n\n| Evolution | Effect |\n|---|---|\n| Severe Storm Cells | Local severe storms, forecast nine days ahead |\n| Multiple Weather Fronts | A second and possibly a third front |\n| Global Acid Rain | One layer over every affected state, with superstorms |\n\nThe rain disperses after it has crossed the eligible states, and the global layer also ends in time.",
+    "aliases": [
+      "Event 33",
+      "033"
+    ],
+    "related": [
+      "cluster-disasters",
+      "chaos-meter",
+      "natural-disasters"
+    ],
+    "connections": {
+      "cluster-disasters": "related",
+      "chaos-meter": "mentions",
+      "natural-disasters": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-033-acid-rain.png",
+    "alt": "Sepia picture of people walking along a flooded street under a dark storm sky",
+    "caption": "Event picture of Acid Rain in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "great-depression",
+    "title": "Great Depression 2.0",
+    "summary": "An economic collapse strikes one country and is managed through a recovery doctrine, decisions and missions.",
+    "category": "Events",
+    "body": "[Event 35](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nGreat Depression 2.0 is an event in Chaos Redux. An economic collapse strikes one country and is managed through a recovery doctrine, decisions and missions.\n\n## The collapse\n\nA weighted major or player country is chosen. Its industrial centers close and it receives the crisis spirit and its own decision category. The crisis has one public measure, Depression Severity, from 0 to 100. An opening value lies between 58 and 74. The crisis passes through Panic and Contraction, Depression, Stabilization and Recovery, and a recovered country can relapse.\n\nThe event is the required member of the [Negative Economy cluster](/wiki/chaos-redux/cluster-negative-economy), with [The Great Embargo](/wiki/chaos-redux/great-embargo) as the optional one. A collapsing [Industrial Boom](/wiki/chaos-redux/industrial-boom) also starts it in the same country and passes its strained regions on.\n\n## Recovery doctrines\n\nThe six doctrines are Emergency Public Works, Rescue Strategic Industry, Stabilize Finance and Trade, Austerity and Retrenchment, Direct State Planning, and Let the Market Clear. Each has its own actions, costs, tradeoffs and lasting legacy. Projects in selected centers reopen closed industry, and banking decisions audit and recapitalize the banks. Actions cost a mix of political power, manpower, fuel, trains, convoys, support equipment, civilian factories, stability or war support.\n\n## Evolutions\n\n| Evolution | Effect |\n|---|---|\n| Financial Contagion | The crisis reaches exposed partners |\n| Social Collapse | Strikes, emergency rule and regional autonomy threaten the government |\n| The Second Great Depression | A worldwide contraction |",
+    "aliases": [
+      "Event 35",
+      "035"
+    ],
+    "related": [
+      "cluster-negative-economy",
+      "great-embargo",
+      "industrial-boom",
+      "chaos-meter"
+    ],
+    "connections": {
+      "cluster-negative-economy": "related",
+      "great-embargo": "related",
+      "industrial-boom": "affects",
+      "chaos-meter": "mentions",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-035-great-depression.png",
+    "alt": "Sepia picture of workers standing outside the closed gate of a factory",
+    "caption": "Event picture of Great Depression 2.0 in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "disease-in-divisions",
+    "title": "Disease in Divisions",
+    "summary": "A disease outbreak drains the organisation and strength of divisions on a front.",
+    "category": "Events",
+    "body": "[Event 41](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nDisease in Divisions is an event in Chaos Redux. A disease outbreak drains the organisation and strength of divisions on a front.\n\n## The outbreak\n\nThe event looks for a country at war with more than ten divisions. The outbreak hits land divisions in states along its borders, which lose organisation and strength. If the search finds no suitable neighbor, the divisions of the chosen country itself are struck instead.\n\n## The report\n\nAffected countries receive a report with one option, \"Contain the outbreak\". A news report follows two days later.",
+    "aliases": [
+      "Event 41",
+      "041"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-041-disease-in-divisions.png",
+    "alt": "Sepia picture of sick soldiers lying on cots in a muddy field hospital",
+    "caption": "Event picture of Disease in Divisions in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "massive-flood",
+    "title": "Massive Flood",
+    "summary": "A flood strikes every coastal state in the world at once.",
+    "category": "Events",
+    "body": "[Event 43](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nMassive Flood is an event in Chaos Redux. A flood strikes every coastal state in the world at once.\n\n## Damage\n\n| Target | Effect |\n|---|---|\n| Divisions in coastal states | Damage to organisation and strength, army and navy |\n| Military and civilian factories | Damage |\n| Infrastructure | Heavier damage |\n| Population | 5,000 manpower lost per coastal state |\n\n## The response\n\nA day later every country with a coast receives a report. Its only option, \"Move to higher ground\", costs 5% stability.",
+    "aliases": [
+      "Event 43",
+      "043"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "space-race",
+    "title": "Space Race",
+    "summary": "The great powers compete to be first into space by researching rocketry and electronics.",
+    "category": "Events",
+    "body": "[Event 44](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nSpace Race is an event in Chaos Redux. The great powers compete to be first into space by researching rocketry and electronics.\n\n## The race\n\nEvery major and player country joins. It is one of the major events. Countries gain space race points from radio, computing, fire control and rocket technologies, and the leader receives the spirit Leading the Space Race: 10% less consumer goods, 10% more factory efficiency, construction speed and resources, 0.5% weekly stability, 15% research speed and 0.2 political power.\n\n## Decisions\n\n| Decision | Base price | Effect |\n|---|---|---|\n| Fund a milestone | 20 political power | A one-use 20% research bonus for the next space technology |\n| Buy a technology bonus | 100 political power | Two 50% bonuses for electronics and rocketry |\n| Steal research | 100 political power | A 50% chance of an electronics bonus from a country that is ahead |\n| Launch | 50 political power | Ends the race |\n\nThe launch requires advanced rocket engines and an advanced computing machine, plus advanced fire control with Man the Guns and La Resistance.\n\n## The winner\n\nTwo days after the launch the winner receives Secrets of the Universe: 25% less consumer goods, 50% more factory efficiency and construction speed, 200% more resources, 0.5% weekly stability, 1 political power and 50% research speed.\n\n[Dr. Warren Kruger](/wiki/chaos-redux/brilliant-scientist) records the race if he is working for a participating country.",
+    "aliases": [
+      "Event 44",
+      "044"
+    ],
+    "related": [
+      "brilliant-scientist"
+    ],
+    "connections": {
+      "brilliant-scientist": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-044-space-race.png",
+    "alt": "Black and white picture of glowing clouds of gas and stars in space",
+    "caption": "Event picture of Space Race in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "old-great-bulgaria",
+    "title": "Old Great Bulgaria",
+    "summary": "Bulgaria announces that it will restore the borders of Old Great Bulgaria and claims its neighbors.",
+    "category": "Events",
+    "body": "[Event 48](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nOld Great Bulgaria is an event in Chaos Redux. Bulgaria announces that it will restore the borders of Old Great Bulgaria and claims its neighbors.\n\n## \"Announce our ambitions\"\n\nBulgaria gains cores on Romanian, Greek, Serbian, Macedonian, Albanian, Montenegrin, Hungarian, Transylvanian and Kosovo territory and a war goal against every owner. It receives a new name, 10 divisions of Warriors of the Old at its capital and 100% war support.\n\nThe spirit Old Great Bulgaria acts while the country is at war:\n\n| Effect | Value |\n|---|---|\n| Army speed | +10% |\n| Core attack | +30% |\n| Consumer goods | -25% |\n| Maximum factory efficiency and construction speed | +50% |\n| Local resources | +50% |\n| Weekly war support | +0.2% |\n| Political power | +0.5 |\n\n## Stepping back\n\nThe other option, \"We will not act like cowards\", costs 25% stability and 100% war support.",
+    "aliases": [
+      "Event 48",
+      "048",
+      "Warriors of the Old"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-048-old-great-bulgaria.png",
+    "alt": "Sepia picture of an old map of the Balkans with a compass",
+    "caption": "Event picture of Old Great Bulgaria in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "mass-panic",
+    "title": "Mass Panic",
+    "summary": "A prediction of colliding galaxies sends every civilian society into a panic that must be calmed before it destroys the government.",
+    "category": "Events",
+    "body": "[Event 49](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nMass Panic is an event in Chaos Redux. A prediction of colliding galaxies sends every civilian society into a panic that must be calmed before it destroys the government.\n\n## The prediction\n\nEvery country with a normal civilian society receives the report and the spirit for the coming collision, which lowers factory efficiency, construction speed, research speed and resources by 15%, weekly stability by 0.3% and political power by 0.15. It is one of the major events.\n\n## Calming the public\n\n| Decision | Price | Effect |\n|---|---|---|\n| Calm the people | 20 political power | 50 days with 50% more consumer goods, then the panic eases one step |\n| Send in a scientist | 50 political power, every 20 days | May ease or worsen the panic, even odds for players and 75% success for the AI |\n\nThe penalty eases from 15% to 10%, 5%, 2.5% and then disappears with the report Mass panic subsides.\n\n## Getting worse\n\nA mission runs for 150 days, and each failure moves the panic one step down. The worse levels reach 20% and 25% penalties and cost 1,000 manpower a week. The Mass Panic Critical report costs 5% stability and grants 100 political power. In the last stage, the penalty is 50%. A decision then kills the leader and installs an anarchist No Government state of Doomsdayers, which removes the army and locks division templates.\n\n[Dr. Warren Kruger](/wiki/chaos-redux/brilliant-scientist) records the panic for the country he works for.",
+    "aliases": [
+      "Event 49",
+      "049"
+    ],
+    "related": [
+      "brilliant-scientist"
+    ],
+    "connections": {
+      "brilliant-scientist": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "random-tech",
+    "title": "Random Tech",
+    "summary": "Every country receives one random technology that it is able to research.",
+    "category": "Events",
+    "body": "[Event 54](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nRandom Tech is an event in Chaos Redux. Every country receives one random technology that it is able to research.\n\n## The gift\n\nThe event draws from a list of 251 technologies, including artillery, support companies and trains. Each country keeps drawing until it lands on one it can research, and that technology is granted at once.\n\nThe report New technology has one option, \"Glory to science\". If [Dr. Warren Kruger](/wiki/chaos-redux/brilliant-scientist) is working for the country, the breakthrough is recorded for him too.",
+    "aliases": [
+      "Event 54",
+      "054",
+      "New technology"
+    ],
+    "related": [
+      "brilliant-scientist"
+    ],
+    "connections": {
+      "brilliant-scientist": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-054-random-tech.png",
+    "alt": "Sepia picture of scientists bent over instruments and blueprints in a laboratory",
+    "caption": "Event picture of Random Tech in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "random-trait",
+    "title": "Random Trait",
+    "summary": "Every country leader in the world gains one random leader trait.",
+    "category": "Events",
+    "body": "[Event 65](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nRandom Trait is an event in Chaos Redux. Every country leader in the world gains one random leader trait.\n\n## The traits\n\nThe pool holds more than 900 traits from the base game and its expansions, ranging from rulers' personal traits to advisor, chief of staff and naval chief traits. A trait can help or hurt its new owner. Some human traits are excluded for countries without a normal civilian society.\n\nEach country receives the report Leader trait with one option, \"Interesting\", which applies the trait.",
+    "aliases": [
+      "Event 65",
+      "065"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-065-random-trait.png",
+    "alt": "Drawing of a military medal with an eagle and a five pointed star",
+    "caption": "Event picture of Random Trait in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "generalissimo",
+    "title": "Generalissimo",
+    "summary": "One army leader of a major or player country becomes a Generalissimo with extreme skill and a long list of traits.",
+    "category": "Events",
+    "body": "[Event 67](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nGeneralissimo is an event in Chaos Redux. One army leader of a major or player country becomes a Generalissimo with extreme skill and a long list of traits.\n\n## The appointment\n\nA random army leader of a random major or player country receives the corps commander and field marshal roles, a skill of 10 in attack, defense, planning and logistics, a promotion and several dozen leader traits.\n\nThe owning country receives a report with the option \"Glorious day\". A world news report announces that the Generalissimo has proclaimed himself the greatest general in history.",
+    "aliases": [
+      "Event 67",
+      "067"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-067-generalissimo.png",
+    "alt": "Old photograph of five uniformed officers saluting in a row",
+    "caption": "Event picture of Generalissimo in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "zin",
+    "title": "ZIN",
+    "summary": "A small alien colony appears in one state and receives heavy bonuses and divine support when it goes to war.",
+    "category": "Events",
+    "body": "[Event 68](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nZIN is an event in Chaos Redux. A small alien colony appears in one state and receives heavy bonuses and divine support when it goes to war.\n\n## Arrival\n\nA random state outside the capitals becomes the country ZIN, with 6 divisions of Guardians of ZIN and 3 divisions of Cavalry of ZIN. The former owner receives the report An alien colony. The options are \"The risk is too high\", or \"Obliterate them, leaving only ashes\", which grants a war goal to annex ZIN.\n\n## The colony\n\nZIN's spirit gives 50% factory efficiency and construction speed, 100% local resources, 50,000 weekly manpower, 1 political power, 0.2% weekly stability and war support, 10% less supply use, 50% attack, defense and speed for irregular infantry and cavalry and 100% resistance to ideological drift. ZIN is not sought as an ally and cannot easily join factions.\n\n## War with ZIN\n\nWhile at war, ZIN raises 2 Servants of the Gods and 1 Spawn of the Gods divisions every day. Each enemy suffers the punishment of the gods: 20% less factory efficiency and construction speed, 50% less local resources, 10,000 weekly manpower lost, falling stability, war support and political power, 100% more air accidents and 50% less attack, defense and breakthrough against ZIN. A random owned state is also hit by a nuclear effect.\n\nEach month enemies receive The reckless wrath. \"It was a mistake\" ends the punishment with a white peace and cedes land to ZIN. \"Who are they\" keeps the war going and costs 10 political power. The punishment also ends if ZIN capitulates.",
+    "aliases": [
+      "Event 68",
+      "068"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-068-zin.png",
+    "alt": "Charcoal drawing of a square frame crossed by diagonal lines",
+    "caption": "Event picture of ZIN in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "boxer-rebellion",
+    "title": "Boxer Rebellion",
+    "summary": "China demands the return of its core territory from the countries that hold it.",
+    "category": "Events",
+    "body": "[Event 69](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nBoxer Rebellion is an event in Chaos Redux. China demands the return of its core territory from the countries that hold it.\n\n## China's choice\n\n| Option | Effect |\n|---|---|\n| \"The Middle Kingdom is ours\" | 25% war support, a news report and ultimatums to every holder of Chinese core land |\n| \"No\" | 15% less war support and stability, 5,000,000 manpower lost and a fascist civil war over 40% of the country |\n\nIn the civil war the rebel side gains 100% war support and sends the ultimatums itself.\n\n## The ultimatum\n\nA country has 10 days to answer. \"They have no authority\" adds 10% war support, and China or the rebels declare war for the cores. \"Cede the lands back to them\" costs 50 political power, gives 50 to the claimant and hands over the states.",
+    "aliases": [
+      "Event 69",
+      "069"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "persian-empire",
+    "title": "Persian Empire",
+    "summary": "Iran decides whether to restore the Persian Empire and claim the lands around it.",
+    "category": "Events",
+    "body": "[Event 71](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nPersian Empire is an event in Chaos Redux. Iran decides whether to restore the Persian Empire and claim the lands around it.\n\n## Restore the empire\n\n\"Yes\" adds 25% war support, changes the country's identity to unified Persia and gives it cores in Iran, Afghanistan, Iraq and the Turkish region and in nearby French, Italian and British territory. A news report is published and Persia receives war goals against the owners of the claimed states.\n\n## Refusal\n\n\"It's not worth it\" costs 20% war support and 20% stability and starts a neutral civil war covering half of the country.",
+    "aliases": [
+      "Event 71",
+      "071",
+      "Restore the Persian Empire"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-071-persian-empire.png",
+    "alt": "Sepia picture of a crowd and trucks below officials on the balcony of a tall building",
+    "caption": "Event picture of Persian Empire in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "ireland-reclaims-the-north",
+    "title": "Ireland Reclaims the North",
+    "summary": "Ireland decides whether to claim Northern Ireland from its holder.",
+    "category": "Events",
+    "body": "[Event 72](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nIreland Reclaims the North is an event in Chaos Redux. Ireland decides whether to claim Northern Ireland from its holder.\n\n## Ireland's choice\n\n\"Take the north\" adds 25% war support, gives Ireland a core on Northern Ireland, publishes a news report two days later and sends the holder an ultimatum. \"We are too unimportant to even exist\" costs 10% war support and 10% stability and starts a fascist civil war.\n\n## The holder's answer\n\n\"They want to be conquered\" adds 10% war support for the holder, and Ireland declares war. \"It's not worth a war\" costs 5% stability and transfers Northern Ireland.\n\n## Britain's later choice\n\nOnce Ireland controls Northern Ireland, Britain receives a further event after about 10 days. \"It's lost\" makes a white peace and leaves the state to Ireland. \"They shall be destroyed\" costs 15% war support and 50 political power.",
+    "aliases": [
+      "Event 72",
+      "072",
+      "Ireland Reclaims North"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-072-ireland-reclaims-the-north.png",
+    "alt": "Sepia picture of soldiers unloading crates from a truck on a wet road",
+    "caption": "Event picture of Ireland Reclaims the North in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "mongols-rise",
+    "title": "Mongols Rise",
+    "summary": "Mongolia may revive the legacy of the Khan and claim Europe, Asia and the Middle East.",
+    "category": "Events",
+    "body": "[Event 73](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nMongols Rise is an event in Chaos Redux. Mongolia may revive the legacy of the Khan and claim Europe, Asia and the Middle East.\n\n## \"Restore our glory\"\n\nMongolia turns to a non-aligned government without elections, leaves its faction, founds The Khanate, gains 25% war support and claims every state in Europe, Asia and the Middle East. Each controlled state raises 4 divisions of Glorious Genghis Khan's Cavalry, a template of 16 cavalry battalions.\n\nWhile at war, the Legacy of the Khan gives 25% factory efficiency and construction speed, 100% resources, 2,500 weekly manpower, 0.2% weekly stability and war support, 1 political power, 25% less supply use and 50% attack, defense and speed for cavalry.\n\nEach month the Khanate gains war goals against its neighbors in those regions and 2 more cavalry divisions at its capital.\n\n## \"Let history rest\"\n\nThe refusal costs 10% war support and 10% stability and starts a neutral civil war over 30% of the country.",
+    "aliases": [
+      "Event 73",
+      "073",
+      "Legacy of the Khan",
+      "The Khanate"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-073-mongols-rise.png",
+    "alt": "Sepia picture of a large body of mounted soldiers on a grass plain below mountains",
+    "caption": "Event picture of Mongols Rise in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "japanese-california",
+    "title": "Japan California",
+    "summary": "Japanese forces seize a foothold in California.",
+    "category": "Events",
+    "body": "[Event 74](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nJapan California is an event in Chaos Redux. Japanese forces seize a foothold in California.\n\n## The landing\n\nA Californian state passes to Japan together with 12 divisions of the Japanese California Division, each with 12 infantry and 4 support battalions.\n\nJapan receives a report whose option, \"Luck is on our side\", adds 10% war support. A news report announces the landing one day later.",
+    "aliases": [
+      "Event 74",
+      "074",
+      "Japanese California"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-074-japanese-california.png",
+    "alt": "Sepia picture of a boat entering a harbor beside a lighthouse",
+    "caption": "Event picture of Japan California in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "tannu-tuva-joins-a-faction",
+    "title": "Tannu Tuva Joins Allies",
+    "summary": "Tannu Tuva chooses whether to leave the Soviet side for another faction.",
+    "category": "Events",
+    "body": "[Event 75](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nTannu Tuva Joins Allies is an event in Chaos Redux. Tannu Tuva chooses whether to leave the Soviet side for another faction.\n\n## The choice\n\nTannu Tuva is asked Join a faction. Which invitations appear depends on the state of the world.\n\n| Option | Condition | Result |\n|---|---|---|\n| Join the [Holy Realm](/wiki/chaos-redux/holy-realm) | A Holy Realm country leads a faction | Tannu Tuva turns non-aligned and applies to that leader |\n| Join the Allies | No Holy Realm country leads a faction | Tannu Tuva turns democratic and applies to Britain |\n| \"Stay in Comintern\" | Always | Nothing changes |\n\nThe leader that receives the application can accept or refuse it.",
+    "aliases": [
+      "Event 75",
+      "075"
+    ],
+    "related": [
+      "holy-realm"
+    ],
+    "connections": {
+      "holy-realm": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "usa-weapons-test",
+    "title": "USA Tests Weapons",
+    "summary": "An American weapons test inside another country kills civilians and forces its government to answer.",
+    "category": "Events",
+    "body": "[Event 76](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nUSA Tests Weapons is an event in Chaos Redux. An American weapons test inside another country kills civilians and forces its government to answer.\n\n## The report\n\nThe affected country chooses one of two answers.\n\n| Option | Effect |\n|---|---|\n| \"Nothing we can do\" | 25 political power, 5% stability and 10,000 manpower lost, one state's arms factories, civilian factories and infrastructure damaged, a worse opinion of the United States |\n| \"They asked for it\" | 10% war support, 100 political power and a declaration of war on the United States |\n\nChoosing the first answer also gives the United States 50 army experience.",
+    "aliases": [
+      "Event 76",
+      "076"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "equipment-aid",
+    "title": "Equipment Aid",
+    "summary": "A major or player country sends its stockpile of one kind of equipment to an independent minor country.",
+    "category": "Events",
+    "body": "[Event 77](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nEquipment Aid is an event in Chaos Redux. A major or player country sends its stockpile of one kind of equipment to an independent minor country.\n\n## Choosing the recipient\n\nA country with a large enough stockpile is picked. It chooses one of three random minor countries that are independent and outside any faction.\n\n## Choosing the equipment\n\n| Category | Contents |\n|---|---|\n| Infantry Equipment | Infantry equipment, artillery, anti-air, anti-tank and support equipment |\n| Supply Equipment | Motorized equipment, trains and convoys |\n| Planes | Aircraft |\n| Tanks and Mechanized | Tanks, armored cars and mechanized equipment |\n| Advanced Military Equipment | Modern, super heavy and amphibious tanks and railway guns |\n\nThe whole stockpile of the listed types is sent. AI countries choose on their own.\n\nThe recipient receives a report about the delivery, its opinion of the sender rises sharply and a news report follows one day later.",
+    "aliases": [
+      "Event 77",
+      "077"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "border-war",
+    "title": "Border War",
+    "summary": "A border dispute between neighbors turns into a series of state border wars or a full declaration of war.",
+    "category": "Events",
+    "body": "[Event 78](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nBorder War is an event in Chaos Redux. A border dispute between neighbors turns into a series of state border wars or a full declaration of war.\n\n## The claim\n\nA country with a neighbor learns that the neighbor lays claim to land along the border. It has two answers.\n\n| Option | Effect |\n|---|---|\n| \"Announce our readiness\" | 10% war support, 50 political power, a news report and the border war five days later |\n| \"Just end them\" | 20% less war support, a base price of 100 political power and a declaration of war |\n\n## The fighting\n\n\"Engage\" starts border wars between the bordering state pairs, and the winner of each takes the state.\n\n| Result | Effect |\n|---|---|\n| Battle won | 20 political power and 2% war support |\n| Battle lost | 10 political power and 1% war support lost |\n| Battle cancelled | 1% war support lost |",
+    "aliases": [
+      "Event 78",
+      "078"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-078-border-war.png",
+    "alt": "Sepia picture of armed soldiers facing each other across rubble in the mountains",
+    "caption": "Event picture of Border War in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "the-master",
+    "title": "The Master",
+    "summary": "A country competes with stronger powers of hostile ideologies to draw one neutral minor into its camp.",
+    "category": "Events",
+    "body": "[Event 79](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe Master is an event in Chaos Redux. A country competes with stronger powers of hostile ideologies to draw one neutral minor into its camp.\n\n## The contest\n\nA minor country that is at peace, outside any faction and weaker in industry than the sponsor is chosen. The sponsor guarantees it, and major or stronger countries of opposing ideologies guarantee it too. The sponsor gains 50 political power from the report The Battle for a minor.\n\n## Decisions\n\n| Decision | Base price | Effect |\n|---|---|---|\n| Invest in the target | 20 political power | 10 attraction points and a better opinion |\n| Build in the target | 50 political power | 20 attraction points, one military and one civilian factory in the minor |\n| Ally with the target | 15 political power | Raises the sponsor's ideology there and can change its government |\n| Propaganda against rivals | 20 political power | A chance to take 10 points from a rival and gain 5 |\n\nBuilding requires an opinion of at least 50 and a shared ideology. The first country to reach 100 points makes the minor its puppet. Its wars end, the other guarantees are removed and a news report follows.",
+    "aliases": [
+      "Event 79",
+      "079",
+      "The Battle for a minor"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-079-the-master.png",
+    "alt": "Sepia picture of men in coats exchanging papers outside a gated building",
+    "caption": "Event picture of The Master in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "airship",
+    "title": "Airship",
+    "summary": "An American airship flies around the world, and a crash on foreign soil can start a war.",
+    "category": "Events",
+    "body": "[Event 80](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nAirship is an event in Chaos Redux. An American airship flies around the world, and a crash on foreign soil can start a war.\n\n## The voyage\n\nThe United States gains 5% stability, 5% war support and 100 political power, and other countries gain 10 political power from the announcement. The airship follows a route of strategic regions and moves one step each day for 120 steps. A country below it gains 10 political power, and 2% stability when it leaves safely.\n\n## Decisions\n\nEach costs 30 political power. A country can lower the risk of a crash, raise it for a neighbor or, except for the United States, shoot the airship down while it is overhead. A shootdown damages the state and costs 3,000 manpower.\n\n## Crash risk\n\nThe daily chance rises with a poor opinion of the United States, resistance, low stability, acid clouds or acid rain, warplanes in the region and anti-air battalions.\n\nA crash damages the state, costs the host 5,000 manpower, 50 political power and 5% stability and raises world tension. The United States then gains 10% war support and declares war on the host.\n\n## Safe return\n\nThe United States gains 200 political power and 20% stability, and other countries gain 20 political power and 2% stability.",
+    "aliases": [
+      "Event 80",
+      "080"
+    ],
+    "related": [
+      "acid-rain"
+    ],
+    "connections": {
+      "acid-rain": "mentions",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-080-airship.png",
+    "alt": "Black and white picture of an airship flying over a large city",
+    "caption": "Event picture of Airship in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "england-tax",
+    "title": "England Tax",
+    "summary": "Britain demands a tax from countries that are neither its allies nor its enemies.",
+    "category": "Events",
+    "body": "[Event 81](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nEngland Tax is an event in Chaos Redux. Britain demands a tax from countries that are neither its allies nor its enemies.\n\n## Britain's decision\n\n\"Impose taxes\" publishes a news report three days later and sends the demand abroad.\n\n## The answer\n\n| Option | Effect |\n|---|---|\n| \"Accept the tax\" | 50 political power and 5% stability lost, a one-year tax spirit with less political power gain, 20% more consumer goods and added trade and industry access for Britain |\n| \"Deny\" | 50 political power and 5% war support |\n\nWhen a country accepts, Britain gains 20 political power and 2% stability. When it refuses, Britain chooses between \"War\", which grants a war goal to annex, and \"Let them be\", which costs 20 political power and 2% stability and lodges a protest.",
+    "aliases": [
+      "Event 81",
+      "081"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "tech-sharing-group",
+    "title": "Tech Sharing Group",
+    "summary": "Britain, the Soviet Union, Germany and Japan each found a research group and invite the rest of the world.",
+    "category": "Events",
+    "body": "[Event 89](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nTech Sharing Group is an event in Chaos Redux. Britain, the Soviet Union, Germany and Japan each found a research group and invite the rest of the world.\n\n## The groups\n\nEach founder starts its own technology sharing group. Every other country receives an invitation and can join the one open to it, or answer \"Our technology is only for us\".\n\n| Founder | Group | Condition for joining |\n|---|---|---|\n| Britain | Commonwealth | Not at war |\n| Soviet Union | Comintern | None stated |\n| Germany | Axis | Not for countries with an Asian capital |\n| Japan | Japanese | Countries with an Asian capital |\n\nThe founder is told who joined and thinks better of the new member.\n\n## Dr. Warren Kruger\n\nIf [Dr. Warren Kruger](/wiki/chaos-redux/brilliant-scientist) works for the invited country, the answer changes his values. Joining raises exposure and project and independent capacity and lowers dependence and grievance. Refusing raises mandate, dependence, capacity and grievance.",
+    "aliases": [
+      "Event 89",
+      "089"
+    ],
+    "related": [
+      "brilliant-scientist"
+    ],
+    "connections": {
+      "brilliant-scientist": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "great-revolution",
+    "title": "The Great Revolution",
+    "summary": "A revolutionary state rises to lead the communist countries of the world and claim the Soviet Union.",
+    "category": "Events",
+    "body": "[Event 91](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nThe Great Revolution is an event in Chaos Redux. A revolutionary state rises to lead the communist countries of the world and claim the Soviet Union.\n\n## The revolution\n\nIt is one of the major events. A revolutionary country is created in a random state outside the capitals if it does not yet exist, with a faction of its own and claims on Soviet cores. Communist rebel countries merge into it, adding their land, leaders and troops and 5% war support and stability each. The [Communist Insurgency](/wiki/chaos-redux/communist-insurgency) spread ends.\n\n## The world's answer\n\nCountries that are not communist lose their communist-controlled states to the revolution, which declares war if land changed hands. Their option, \"Destroy communism for once and for all\", gives 5% war support and 50 political power.\n\n| Communist country's option | Effect |\n|---|---|\n| \"That's not our revolution\" | 5% war support lost |\n| \"Join the cause\" | 5% war support, 50 political power and membership of the revolutionary faction |",
+    "aliases": [
+      "Event 91",
+      "091",
+      "Great Revolution"
+    ],
+    "related": [
+      "communist-insurgency",
+      "soviet-collapse"
+    ],
+    "connections": {
+      "communist-insurgency": "affects",
+      "soviet-collapse": "related",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-091-great-revolution.png",
+    "alt": "Black and white picture of Lenin addressing a crowd with his arm raised",
+    "caption": "Event picture of The Great Revolution in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "greenland-sale",
+    "title": "Greenland Sale",
+    "summary": "Denmark decides whether to offer Greenland to the highest bidder.",
+    "category": "Events",
+    "body": "[Event 92](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nGreenland Sale is an event in Chaos Redux. Denmark decides whether to offer Greenland to the highest bidder.\n\n## Denmark's choice\n\n\"Put Greenland on sale\" gives Denmark 10% stability, and every major and player country receives an offer report with 10 political power. \"Keep Greenland\" costs 100 political power.\n\n## Buying the island\n\nWhile Denmark owns Greenland, an invited country can take the purchase decision for 250 political power. A running [Black Friday](/wiki/chaos-redux/black-friday) sale lowers the price. Denmark gains 250 political power, Greenland passes to the buyer and a news report follows. The offer then closes.",
+    "aliases": [
+      "Event 92",
+      "092"
+    ],
+    "related": [
+      "black-friday"
+    ],
+    "connections": {
+      "black-friday": "mentions",
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-092-greenland-sale.png",
+    "alt": "Sepia picture of a boat moored at a small northern harbor below snowy mountains",
+    "caption": "Event picture of Greenland Sale in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "portugal-galicia",
+    "title": "Portugal Galicia",
+    "summary": "Portugal decides whether to claim Galicia.",
+    "category": "Events",
+    "body": "[Event 93](/wiki/chaos-redux/event-log) · Once per campaign · [Disabled by default](/wiki/chaos-redux/settings)\n\nPortugal Galicia is an event in Chaos Redux. Portugal decides whether to claim Galicia.\n\n## Portugal's choice\n\n\"Take Galicia\" gives Portugal 10% war support, a core on Galicia and sends its owner an ultimatum. \"Forfeit\" costs 100 political power and 20% war support.\n\n## The owner's answer\n\n| Option | Effect |\n|---|---|\n| \"They will have to take it by force\" | 10% war support and 50 political power, and Portugal declares war |\n| \"We are not in a negotiable position\" | 50 political power and 10% war support lost, Galicia passes to Portugal and a news report follows |",
+    "aliases": [
+      "Event 93",
+      "093"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-093-portugal-galicia.png",
+    "alt": "Sepia old map of the region of Galicia with decorated title panels",
+    "caption": "Event picture of Portugal Galicia in Chaos Redux.",
+    "updated": "2026-12-31"
+  },
+  {
+    "slug": "occupation-revolt",
+    "title": "Occupation Revolt",
+    "summary": "The people of an exiled government rise and take their occupied land back.",
+    "category": "Events",
+    "body": "[Event 95](/wiki/chaos-redux/event-log) · Repeatable · [Disabled by default](/wiki/chaos-redux/settings)\n\nOccupation Revolt is an event in Chaos Redux. The people of an exiled government rise and take their occupied land back.\n\n## The revolt\n\nA random government in exile is chosen. Its occupier returns every controlled state that is a core of the exiled country. Each recovered state raises one Rebels division from the Revolt Division template of infantry, irregular infantry and cavalry.\n\n## The report\n\n\"Successful revolt\" gives 15% war support and 50 political power. A news report announces the uprising.",
+    "aliases": [
+      "Event 95",
+      "095"
+    ],
+    "related": [
+      "event-log"
+    ],
+    "connections": {
+      "event-log": "mentions",
+      "settings": "mentions"
+    },
+    "image": "/img/wiki/chaos-redux/event-095-occupation-revolt.png",
+    "alt": "Sepia picture of armed civilians moving along a road toward a stone bridge",
+    "caption": "Event picture of Occupation Revolt in Chaos Redux.",
+    "updated": "2026-12-31"
+  }
+]
