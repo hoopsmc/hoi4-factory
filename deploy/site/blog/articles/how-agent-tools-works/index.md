@@ -17,7 +17,7 @@ A mod is layered over the installed game, so one path can exist several times an
 
 The parts are followed in order: the layered file view that picks an owner for each path, the symbol index that records kind and location of each definition, the focus graph with its prerequisites and relative positions, the renderer that draws plaques from the game's sprites and font, the rewrite that compares a plan with the current file before saving, jobs that keep a long result when the client goes away, and mechanic tests.
 
-All of it works offline on [version 4.25.0](https://github.com/hoopsmc/hoi4-agent-tools/releases/tag/v4.25.0). What depends on the running engine stays unresolved, and only a game test settles it.
+The description follows [version 4.25.0](https://github.com/hoopsmc/hoi4-agent-tools/releases/tag/v4.25.0), which works offline. What depends on the running engine stays unresolved, and only a game test settles it.
 
 ::overview name="overview" alt="The route from a layered game and mod folder through the symbol index to inspection, drawing and checked edits. A worker can keep a long job alive. A mechanic test can leave a claim unresolved." caption="The working parts of [HOI4 Agent Tools 4.25.0](https://github.com/hoopsmc/hoi4-agent-tools/releases/tag/v4.25.0). Open a group to follow the files and messages through it."
 

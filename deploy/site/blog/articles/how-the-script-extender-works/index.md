@@ -1,6 +1,6 @@
 ---
 title: "Loader, battle hooks and ground painting in the HOI4 Script Extender"
-short: "The internals of the Script Extender DLL: how it admits a game build, carries a battle into mod script, paints flags onto the map, shares windows between mods and behaves after a load."
+short: "The internals of the Script Extender DLL: how it admits a game build, carries a battle into mod script, colours the ground from state flags, shares windows between mods and behaves after a load."
 date: 2026-12-29
 updated: 2026-12-31
 kind: article

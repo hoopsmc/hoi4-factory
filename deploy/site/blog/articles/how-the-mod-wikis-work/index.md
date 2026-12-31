@@ -16,7 +16,7 @@ The library holds collections. Each collection is one mod or the [tool suite](ht
 
 A mod's facts are spread over script, localisation and release notes, and a wiki edited by hand drifts and collects dead links. Here a page change is a commit that the build validates: an entry with a missing field or a link to nothing stops it. The parts are the entry format, prose with anchors and media, the link graph, the written pages, search, the index that agents and bots read, fingerprinted editions with export, and tests.
 
-The checks cover structure, not truth, so a page can describe a rule that has since been removed. The build does not know which events or units of a mod still lack a page, and search matches substrings without correcting spelling or finding synonyms.
+The checks cover links and fields, so a page that passes them can still describe a rule that has since been removed. The build does not know which events or units of a mod still lack a page, and search matches substrings without correcting spelling or finding synonyms.
 
 ::overview name="wiki" alt="Author files pass through loading, validation and a link pass, then become HTML pages, JSON indexes and an export" caption="The route from an entry file to a reader, a script and another host."
 

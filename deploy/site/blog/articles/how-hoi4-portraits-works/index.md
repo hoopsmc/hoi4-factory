@@ -13,9 +13,9 @@ coverAlt: "A badly faded photograph, the restored version and the painted Hearts
 
 [HOI4 ComfyUI Portrait Workflow](https://github.com/hoopsmc/comfyui-hoi4-portraits) is a set of node graphs that turn a photograph, or a text prompt, into a leader portrait in the painted style of Hearts of Iron IV. The image model is the distilled FLUX.2 Klein 9B. A LoRA, a small set of extra weights trained on one look, gives it the style. Each graph writes a 156×210 DDS file for a mod's `gfx/leaders/TAG/` folder.
 
-The photographs a mod has of its leaders are often small, faded or full length, while the game shows a tightly framed painted face on a tiny canvas. The four graphs split that work: an adaptive crop finds and frames the face, a two-pass Adonis restoration repairs the photograph, a style sampling graph paints it with the LoRA, and the last step removes the background and saves both sizes and the DDS. A batch mode runs a folder of pictures.
+A mod's photographs of its leaders are often poor scans or full-length shots, while the game shows a tightly framed painted face on a tiny canvas. There are four graphs. The source graph crops and frames the face, repairs the photograph with a two-pass Adonis restoration, paints it with the LoRA in three samples and saves both sizes and the DDS, and it can replace the background. A text to image graph starts from a prompt, a batch graph runs a folder of photographs and a processing-only graph restores without the style.
 
-A person still chooses. The repository advises one person, head and shoulders and a face at least about 200 pixels tall in the source, a group photograph can pick the wrong face, and restoration invents detail and colour that the original does not contain.
+The repository advises one person, head and shoulders and a face at least about 200 pixels tall in the source, a group photograph can pick the wrong face, and restoration invents detail and colour that the original does not contain.
 
 ::overview name="pipeline" alt="The source photo is framed, upscaled, restored, painted in the HOI4 style and saved in two sizes and as DDS" caption="The source workflow from photograph to file. Open a stage to follow it below. Gold marks a choice by a person, violet the model, blue a tool, grey a file and green the game."
 

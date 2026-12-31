@@ -13,11 +13,11 @@ coverAlt: "The Mac action journal from a new request to a verified, refused, dif
 
 This article describes how [HOI4 Live Tools](https://github.com/hoopsmc/HOI4-Live-Tools) works inside: the MCP server with which a coding agent observes a running Hearts of Iron IV, gives orders and tests mods. The [introduction to Live Tools](/blog/hoi4-live-tools) says what a modder or player can do with it. This one asks what each report actually proves.
 
-The difficulty is that a click is not a result. A reply can get lost after the game already acted, a window can show the right name while the country does something else, and a sent order repeated blindly happens twice.
+The difficulty is that a click does not show that an order worked. A reply can get lost after the game already acted, a window can show the right name while the country does something else, and a sent order repeated blindly happens twice.
 
 The system therefore separates sources by what they can prove: the game's state, the screen and the log files. An order goes through the normal interface, is checked against the game afterwards and is written to a journal that ends in verified, refused, different or uncertain. A test plan gives every claim its own verdict. A campaign plan runs on the game clock and supplies the work of the next hour. The same observations feed all three.
 
-The native action examples are for an Apple silicon Mac. The Windows server works differently, the platforms can check different things, and a passed claim holds only for what it names.
+The order examples come from an Apple silicon Mac. The Windows server works differently, the platforms can check different things, and a passed claim holds only for what it names.
 
 ::overview name="overview" alt="The Live Tools system from reading a running game through a focus order and its receipt. A test plan measures claims and a standing campaign plan supplies hourly work. Windows and Mac use different readers and controls." caption="The paths through Live Tools 1.6.0. Open the part that interests you. The test and the campaign run in separate sessions."
 
