@@ -58,7 +58,7 @@ async function start(root) {
   };
   const toScreen = (x, y) => [(x - c[0]) * s + W / 2, (y - c[1]) * s + H / 2];
   const toWorld = (X, Y) => [(X - W / 2) / s + c[0], (Y - H / 2) / s + c[1]];
-  const home = () => { s = Math.max(W / M.w, H / M.h); const p = M.labels.find(l => l.n === 'Parim'); c = W < H && p ? [p.x, p.y] : [M.w / 2, M.h / 2]; if (W < H) s = Math.max(W / M.w * 2.4, H / M.h * .7); bound(); };
+  const home = () => { s = Math.max(W / M.w, H / M.h); const p = M.labels.find(l => l.n === 'Parim'); c = W < H && p ? [p.x, p.y] : [M.w / 2, M.h / 2]; if (W < H) s = Math.max(W / M.w * 2.4, H / M.h); bound(); };
 
   // ---- tiles ----
   const tiles = new Map();
@@ -152,11 +152,13 @@ async function start(root) {
   }
   // a name on a range or a wood: it lies on the thing itself and grows with it, on one soft light
   function along(g, l, free) {
-    const size = clamp(l.size * s, 9, 34);
     const set = l.on.map(([ch, x, y, a]) => { const [X, Y] = toScreen(x, y); return { ch, X, Y, a }; });
+    // at least 11 pixels, but never longer than the thing it names
+    const run = set.reduce((n, p, i) => i ? n + Math.hypot(p.X - set[i - 1].X, p.Y - set[i - 1].Y) : 0, 0);
+    const size = clamp(Math.min(Math.max(l.size * s, 11), run / set.length / .7), 9, 34);
     if (set.every(p => p.X < -size || p.X > W + size || p.Y < -size || p.Y > H + size)) return;
     const boxes = set.map(p => [p.X - size * .45, p.Y - size * .45, p.X + size * .45, p.Y + size * .45]);
-    if (l.size * s < 7 || !free(boxes)) return;
+    if (l.size * s < 5 || !free(boxes)) return;
     hits.push({ l, boxes });
     g.save(); g.fillStyle = 'rgba(246,238,216,.28)';
     for (const r of [.95, .72, .52]) { g.beginPath(); for (const p of set) { g.moveTo(p.X + size * r, p.Y); g.arc(p.X, p.Y, size * r, 0, 7); } g.fill(); }
