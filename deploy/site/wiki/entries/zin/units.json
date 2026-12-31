@@ -83,10 +83,7 @@
    "units",
    "armies",
    "lore-men"
-  ],
-  "image": "/img/wiki/zin/units/zin_men_crossbowmen-counter.png",
-  "alt": "Counter icon of Crossbowmen",
-  "caption": "The unit icon of Crossbowmen from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-pikemen",
@@ -101,10 +98,7 @@
    "units",
    "armies",
    "lore-men"
-  ],
-  "image": "/img/wiki/zin/units/zin_men_pikemen-counter.png",
-  "alt": "Counter icon of Pikemen",
-  "caption": "The unit icon of Pikemen from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-hand-gunners",
@@ -191,10 +185,7 @@
    "units",
    "armies",
    "lore-men"
-  ],
-  "image": "/img/wiki/zin/units/zin_men_rangers-counter.png",
-  "alt": "Counter icon of Rangers",
-  "caption": "The unit icon of Rangers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-cavalry",
@@ -209,10 +200,7 @@
    "units",
    "armies",
    "lore-men"
-  ],
-  "image": "/img/wiki/zin/units/zin_men_cavalry-counter.png",
-  "alt": "Counter icon of Cavalry",
-  "caption": "The unit icon of Cavalry from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-horse-archers",
@@ -299,10 +287,7 @@
    "units",
    "armies",
    "lore-men"
-  ],
-  "image": "/img/wiki/zin/units/zin_men_temple_wardens-counter.png",
-  "alt": "Counter icon of Temple Wardens",
-  "caption": "The unit icon of Temple Wardens from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-mage-circle",
@@ -317,10 +302,7 @@
    "units",
    "armies",
    "lore-men"
-  ],
-  "image": "/img/wiki/zin/units/zin_men_mages-counter.png",
-  "alt": "Counter icon of Mage Circle",
-  "caption": "The unit icon of Mage Circle from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-elven-wardens",
@@ -389,10 +371,7 @@
    "units",
    "armies",
    "lore-forest-elves"
-  ],
-  "image": "/img/wiki/zin/units/zin_elves_rangers-counter.png",
-  "alt": "Counter icon of Forest Rangers",
-  "caption": "The unit icon of Forest Rangers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-spellweavers",
@@ -407,10 +386,7 @@
    "units",
    "armies",
    "lore-forest-elves"
-  ],
-  "image": "/img/wiki/zin/units/zin_elves_spellweavers-counter.png",
-  "alt": "Counter icon of Spellweavers",
-  "caption": "The unit icon of Spellweavers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-sun-guard",
@@ -479,10 +455,7 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ],
-  "image": "/img/wiki/zin/units/zin_orcs_goblins-counter.png",
-  "alt": "Counter icon of Goblin Skirmishers",
-  "caption": "The unit icon of Goblin Skirmishers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-war-shamans",
@@ -497,10 +470,7 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ],
-  "image": "/img/wiki/zin/units/zin_orcs_hexers-counter.png",
-  "alt": "Counter icon of War Shamans",
-  "caption": "The unit icon of War Shamans from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-goblin-trappers",
@@ -515,10 +485,7 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ],
-  "image": "/img/wiki/zin/units/zin_orcs_trappers-counter.png",
-  "alt": "Counter icon of Goblin Trappers",
-  "caption": "The unit icon of Goblin Trappers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-orc-raiders",
@@ -533,10 +500,7 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ],
-  "image": "/img/wiki/zin/units/zin_orcs_raiders-counter.png",
-  "alt": "Counter icon of Orc Raiders",
-  "caption": "The unit icon of Orc Raiders from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-ogre-brutes",
@@ -568,10 +532,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_abyss_folk-counter.png",
-  "alt": "Counter icon of Abyss-folk",
-  "caption": "The unit icon of Abyss-folk from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-troll-brutes",
@@ -619,10 +580,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_giants_hurlers-counter.png",
-  "alt": "Counter icon of Giant Hurlers",
-  "caption": "The unit icon of Giant Hurlers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-ent-grove",
@@ -687,10 +645,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_demons_firecallers-counter.png",
-  "alt": "Counter icon of Nether Sorcerers",
-  "caption": "The unit icon of Nether Sorcerers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-shachihata",
@@ -704,10 +659,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_demons_shachihata-counter.png",
-  "alt": "Counter icon of Shachihata",
-  "caption": "The unit icon of Shachihata from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-grave-host",
@@ -740,10 +692,7 @@
    "units",
    "armies",
    "lore-the-dead"
-  ],
-  "image": "/img/wiki/zin/units/zin_dead_gravecallers-counter.png",
-  "alt": "Counter icon of Grave Sorcerers",
-  "caption": "The unit icon of Grave Sorcerers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-grave-reapers",
@@ -758,10 +707,7 @@
    "units",
    "armies",
    "lore-the-dead"
-  ],
-  "image": "/img/wiki/zin/units/zin_dead_reapers-counter.png",
-  "alt": "Counter icon of Grave Reapers",
-  "caption": "The unit icon of Grave Reapers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-grave-riders",
@@ -794,10 +740,7 @@
    "units",
    "armies",
    "lore-the-dead"
-  ],
-  "image": "/img/wiki/zin/units/zin_dead_necromancers-counter.png",
-  "alt": "Counter icon of Red Necromancers",
-  "caption": "The unit icon of Red Necromancers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-eshbein",
@@ -830,10 +773,7 @@
    "units",
    "armies",
    "lore-the-dead"
-  ],
-  "image": "/img/wiki/zin/units/zin_zol_deathless_crews-counter.png",
-  "alt": "Counter icon of Black Ship Crews",
-  "caption": "The unit icon of Black Ship Crews from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-beasts-of-zol",
@@ -847,10 +787,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_beasts_pack-counter.png",
-  "alt": "Counter icon of Beasts of Zol",
-  "caption": "The unit icon of Beasts of Zol from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-catapults",
@@ -881,10 +818,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_siege_trebuchet-counter.png",
-  "alt": "Counter icon of Trebuchets",
-  "caption": "The unit icon of Trebuchets from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-bombard-battery",
@@ -898,10 +832,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_siege_bombard-counter.png",
-  "alt": "Counter icon of Bombard Battery",
-  "caption": "The unit icon of Bombard Battery from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-ballista-battery",
@@ -932,10 +863,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_siege_ram-counter.png",
-  "alt": "Counter icon of Battering Rams",
-  "caption": "The unit icon of Battering Rams from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-siege-towers",
@@ -949,10 +877,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_siege_tower-counter.png",
-  "alt": "Counter icon of Siege Towers",
-  "caption": "The unit icon of Siege Towers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-catapult-company",
@@ -966,10 +891,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_catapults-counter.png",
-  "alt": "Counter icon of Catapult Company",
-  "caption": "The unit icon of Catapult Company from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-bombard-company",
@@ -983,10 +905,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_bombards-counter.png",
-  "alt": "Counter icon of Bombard Company",
-  "caption": "The unit icon of Bombard Company from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-ballista-company",
@@ -1000,10 +919,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_ballistae-counter.png",
-  "alt": "Counter icon of Ballista Company",
-  "caption": "The unit icon of Ballista Company from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-scorpion-company",
@@ -1017,10 +933,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_scorpions-counter.png",
-  "alt": "Counter icon of Scorpion Company",
-  "caption": "The unit icon of Scorpion Company from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-scouts",
@@ -1034,10 +947,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_scouts-counter.png",
-  "alt": "Counter icon of Scouts",
-  "caption": "The unit icon of Scouts from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-sappers",
@@ -1051,10 +961,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_sappers-counter.png",
-  "alt": "Counter icon of Sappers",
-  "caption": "The unit icon of Sappers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-field-healers",
@@ -1068,10 +975,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_healers-counter.png",
-  "alt": "Counter icon of Field Healers",
-  "caption": "The unit icon of Field Healers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-heralds-and-beacons",
@@ -1085,10 +989,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_heralds-counter.png",
-  "alt": "Counter icon of Heralds and Beacons",
-  "caption": "The unit icon of Heralds and Beacons from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-quartermasters",
@@ -1102,10 +1003,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_quartermasters-counter.png",
-  "alt": "Counter icon of Quartermasters",
-  "caption": "The unit icon of Quartermasters from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-provosts",
@@ -1119,10 +1017,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_provosts-counter.png",
-  "alt": "Counter icon of Provosts",
-  "caption": "The unit icon of Provosts from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-armourers",
@@ -1136,10 +1031,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_armourers-counter.png",
-  "alt": "Counter icon of Armourers",
-  "caption": "The unit icon of Armourers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-wardens",
@@ -1153,10 +1045,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_wardens-counter.png",
-  "alt": "Counter icon of Wardens",
-  "caption": "The unit icon of Wardens from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-battle-mages",
@@ -1170,10 +1059,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_support_mages-counter.png",
-  "alt": "Counter icon of Battle Mages",
-  "caption": "The unit icon of Battle Mages from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-nether-warlocks",
@@ -1187,10 +1073,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_demons_warlocks-counter.png",
-  "alt": "Counter icon of Nether Warlocks",
-  "caption": "The unit icon of Nether Warlocks from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-orc-shamans",
@@ -1205,10 +1088,7 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ],
-  "image": "/img/wiki/zin/units/zin_orcs_shamans-counter.png",
-  "alt": "Counter icon of Orc Shamans",
-  "caption": "The unit icon of Orc Shamans from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-wardsingers",
@@ -1223,10 +1103,7 @@
    "units",
    "armies",
    "lore-forest-elves"
-  ],
-  "image": "/img/wiki/zin/units/zin_elves_wardsingers-counter.png",
-  "alt": "Counter icon of Wardsingers",
-  "caption": "The unit icon of Wardsingers from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-volgan-himself",
@@ -1240,10 +1117,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_volgan_presence-counter.png",
-  "alt": "Counter icon of Volgan Himself",
-  "caption": "The unit icon of Volgan Himself from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-a-great-spirit",
@@ -1257,10 +1131,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_great_spirit-counter.png",
-  "alt": "Counter icon of A Great Spirit",
-  "caption": "The unit icon of A Great Spirit from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-war-galley",
@@ -1291,10 +1162,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_ship_warship-counter.png",
-  "alt": "Counter icon of Warship",
-  "caption": "The unit icon of Warship from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-great-warship",
@@ -1308,10 +1176,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_ship_great_warship-counter.png",
-  "alt": "Counter icon of Great Warship",
-  "caption": "The unit icon of Great Warship from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-corsair",
@@ -1325,10 +1190,7 @@
   "related": [
    "units",
    "armies"
-  ],
-  "image": "/img/wiki/zin/units/zin_ship_raider-counter.png",
-  "alt": "Counter icon of Corsair",
-  "caption": "The unit icon of Corsair from the game files, enlarged."
+  ]
  },
  {
   "slug": "unit-griffin-riders",

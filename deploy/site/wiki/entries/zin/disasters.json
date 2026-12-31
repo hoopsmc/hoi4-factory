@@ -11,10 +11,7 @@
   "related": [
    "weather",
    "volcano-mount-ergo"
-  ],
-  "image": "/img/wiki/zin/disasters/overview.png",
-  "alt": "Event picture of a mountain pass used by the avalanche",
-  "caption": "An event picture of the great disasters."
+  ]
  },
  {
   "slug": "disaster-sea-storm",
@@ -28,10 +25,7 @@
   "related": [
    "great-disasters",
    "weather"
-  ],
-  "image": "/img/wiki/zin/disasters/storm.png",
-  "alt": "Event picture used for the sea storm",
-  "caption": "The event picture the game shows for the sea storm."
+  ]
  },
  {
   "slug": "disaster-drought",
@@ -45,10 +39,7 @@
   "related": [
    "great-disasters",
    "weather"
-  ],
-  "image": "/img/wiki/zin/disasters/drought.png",
-  "alt": "Event picture used for the drought and grass fire",
-  "caption": "The event picture the game shows for the drought and grass fire."
+  ]
  },
  {
   "slug": "disaster-hard-winter",
@@ -62,10 +53,7 @@
   "related": [
    "great-disasters",
    "weather"
-  ],
-  "image": "/img/wiki/zin/disasters/winter.png",
-  "alt": "Event picture used for the hard winter",
-  "caption": "The event picture the game shows for the hard winter."
+  ]
  },
  {
   "slug": "disaster-earthquake",
@@ -79,10 +67,7 @@
   "related": [
    "great-disasters",
    "weather"
-  ],
-  "image": "/img/wiki/zin/disasters/quake.png",
-  "alt": "Event picture used for the earthquake",
-  "caption": "The event picture the game shows for the earthquake."
+  ]
  },
  {
   "slug": "disaster-avalanche",
@@ -96,10 +81,7 @@
   "related": [
    "great-disasters",
    "weather"
-  ],
-  "image": "/img/wiki/zin/disasters/avalanche.png",
-  "alt": "Event picture used for the avalanche",
-  "caption": "The event picture the game shows for the avalanche."
+  ]
  },
  {
   "slug": "volcano-mount-ergo",
@@ -117,10 +99,7 @@
    "great-disasters",
    "boss-devil-of-mount-ergo",
    "hero-devil-of-ergo"
-  ],
-  "image": "/img/wiki/zin/disasters/ergo.png",
-  "alt": "Event picture of a burning mountain",
-  "caption": "An event picture the game uses for the volcano. It is not a screenshot of Mount Ergo."
+  ]
  },
  {
   "slug": "weather",
@@ -137,9 +116,6 @@
   "related": [
    "great-disasters",
    "magic"
-  ],
-  "image": "/img/wiki/zin/disasters/weather.png",
-  "alt": "Event picture of a wreck in a storm",
-  "caption": "An event picture of a storm from the game. It is not a screenshot of the weather system."
+  ]
  }
 ]
