@@ -114,6 +114,13 @@ function prepare(repo, md) {
       // The docs leave out the README's clips of an unreleased mod, which the privacy gate guards.
       s = s.replace(/<p>(?:(?!<\/p>)[\s\S])*?zin-map\.gif[\s\S]*?<\/p>\s*The \[[^\]]*article\][^\n]*\n/, "");
     }
+    // The same for the kit's README: its opening picture, its mod gallery and single cells of the 3D gallery.
+    if (repo.toLowerCase() === "agentic-hoi4-modding") s = s
+      .replace(/<p[^>]*>(?:(?!<\/p>)[\s\S])*?\/zin-(?:(?!<\/p>)[\s\S])*<\/p>\n*/g, "")
+      .replace(/^## Built with these tools\n[\s\S]*?(?=^## )/m, "")
+      .replace(/\s*<a href="#built-with-these-tools">[^<]*<\/a> \u00b7/, "")
+      .replace(/\s*<td(?:(?!<\/td>)[\s\S])*?\bzin\b(?:(?!<\/td>)[\s\S])*<\/td>/gi, "")
+      .replace(/\s*<tr>\s*<\/tr>/g, "");
     if (repo === "hoi4-script-extender") {
       s = s.replace(/<p>\s*<a [^>]*>\s*<img [^>]*\/docs\/images\/banner\.webp[^>]*>\s*<\/a>\s*<\/p>/,
         () => gameClip(`${SITE}/img/workshop/extender-scenes.gif`, `${SITE}/img/workshop/extender-still.webp`, 396, "A meteor hits Italy, Etna erupts, a light follows the mouse in darkness, an island rises and lightning strikes beside a walled city",
