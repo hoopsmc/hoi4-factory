@@ -42,7 +42,7 @@ export const mods = [
       ['agent-tools', 'Event previews'],
       ['live-tools', 'In-game testing']
     ],
-    text: 'The HOI4 Factory tools let AI coding agents and modders build Hearts of Iron IV mods from the first idea to the running game. They cover project setup, skills and checks for agents, maps, focus trees, events and windows, icons, portraits and 3D models, new abilities for mods, and testing in the running game. They are also the parts of HOI4 Factory, a platform in development where people and agents make a whole mod in one place.',
+    text: 'HOI4 Factory is a suite of tools with which AI coding agents and modders build Hearts of Iron IV mods from the first idea to the running game. It covers project setup, skills and checks for agents, maps, focus trees, events and windows, icons, portraits and 3D models, new abilities for mods, and testing in the running game.',
     image: '/img/wiki/tools/cover.png', alt: 'The HOI4 Factory mark, a blue gear with a white checkmark'
   }
 ];
