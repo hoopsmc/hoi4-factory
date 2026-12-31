@@ -18,7 +18,7 @@
       "evolutions": "mentions",
       "cluster-wars": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-004-random-war.png",
+    "image": "/img/wiki/chaos-redux/event-004-random-war.webp",
     "alt": "Two gloved hands holding a red and a blue light",
     "caption": "Event picture from the Random War event."
   },
@@ -39,7 +39,7 @@
       "chaos-meter": "mentions",
       "event-log": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-insurgency-evolutions.png",
+    "image": "/img/wiki/chaos-redux/picture-insurgency-evolutions.webp",
     "alt": "A crowd of strikers holding placards",
     "caption": "Event picture from the Communist Insurgency event."
   },

@@ -16,7 +16,7 @@ const longDate = new Intl.DateTimeFormat('en-GB', {dateStyle:'long', timeZone:'U
 const time = d => `<time datetime="${d}">${date.format(new Date(d))}</time>`;
 const wiki = {url:'/wiki', title:'Wiki'};
 const title = 'HOI4 Factory Wiki';
-const link = item => `<a href="${item.url}">${esc(item.title || item.name)}</a>`;
+const link = item => `<a href="${item.url}">${esc(item.shown || item.title || item.name)}</a>`;
 const canonical = url => `https://hoi4factory.app${url}`;
 const edition = mod => mod.source ? `<a href="${mod.source}">${esc(mod.build)}</a>` : esc(mod.build);
 const list = (items, render) => items.map(render).join('\n');
@@ -93,7 +93,7 @@ function rows(heading, entries, recent = false, origin, incoming = false) {
     const type = !incoming && origin?.mod === e.mod && origin.connections?.[e.slug];
     const target = incoming ? e.url + (e.sectionsByURL.get(origin.url) || '') :
       origin?.links.find(link => link.startsWith(e.url+'#')) || e.url;
-    return `<a href="${target}"><span><small>${esc(e.mod.name)} · ${esc(e.category)}${type ? ' · ' + type : ''}</small><strong>${esc(e.title)}</strong></span>${recent ? time(e.updated) : ''}${arrow}</a>`;
+    return `<a href="${target}"><span><small>${esc(e.mod.name)} · ${esc(e.category)}${type ? ' · ' + type : ''}</small><strong>${esc(e.shown)}</strong></span>${recent ? time(e.updated) : ''}${arrow}</a>`;
   })}</div></section>`;
 }
 
@@ -111,19 +111,18 @@ function updates(entries) {
   return rows('Recently updated', picked, true);
 }
 
-function article(e, art, bySlug) {
+function article(e, {box, lead, html, gallery}) {
   const status = e.status && !e.mod.build.startsWith(e.status) ? `<span class="btopic">${esc(e.status)}</span>` : '';
   const reviewed = e.updated && !e.mod.build.endsWith(longDate.format(new Date(e.updated)));
-  const {box, lead, gallery} = infobox(e, art, bySlug);
   const toc = e.headings.length > 2 ? `<nav class="wtoc" aria-label="On this page"><details open><summary>Contents</summary><ol>${list(e.headings, h => `<li><a href="#${h.id}">${esc(h.title)}</a></li>`)}</ol></details></nav>` : '';
   const back = e.back.filter(x => !e.near.includes(x)).sort((a,b) => Number(a.mod === e.mod) - Number(b.mod === e.mod));
   const more = back.length > 5 ? `<details class="wmore"><summary>${back.length - 5} more references</summary><div class="wgroup"><div>${list(back.slice(5),link)}</div></div></details>` : '';
   return `<article class="post">
-    <header class="phead"><h1>${esc(e.title)}</h1><p class="lead">${esc(e.summary)}</p>
+    <header class="phead"><h1>${esc(e.name)}</h1><p class="lead">${esc(e.summary)}</p>
       <div class="bmeta">${status}<span>${edition(e.mod)}</span>${reviewed ? `<span>Updated ${time(e.updated)}</span>` : ''}<span>${Math.ceil(e.body.split(/\s+/).length / 220)} min read</span></div>
     </header>
     <div class="agrid${box ? '' : ' nobox'}">${box}
-      <div class="atext">${toc}<div class="prosebody">${lead}${e.html}${gallery}</div></div>
+      <div class="atext">${toc}<div class="prosebody">${lead}${html}${gallery}</div></div>
     </div>
     <div class="wafter">
       ${rows('Related entries',e.near,false,e)}${rows('Links here',back.slice(0,5),false,e,true)}${more}
@@ -153,6 +152,9 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
     await save({url:mod.url, mod, title:`${mod.name} Wiki`, description:mod.text, body:portal(mod, art, atlas, updates(mod.entries))});
     const bySlug = new Map(mod.entries.map(e => [e.slug, e]));
     await write(`${mod.url}/tree.json`, JSON.stringify(tree(mod)));
+    // A part that moved into the info box leaves the contents and the search index too.
+    const boxes = new Map(entries.map(e => [e, infobox(e, art, bySlug)]));
+    for (const [e, {html}] of boxes) e.headings = e.headings.filter(h => html.includes(`id="${h.id}"`));
     await save({url:`${mod.url}/all-articles`, mod, title:`All articles | ${mod.name} Wiki`, description:`Every article of the ${mod.name} wiki by topic and from A to Z.`, body:fullIndex(mod)});
     const index = mod.entries.map(({url,title,titles,slug,category,subtopic,summary,aliases,updated,status,headings,terms,links,references,connections,topic,icon,image}) =>
       ({thumb:icon || (image && art.small(image)),mod:mod.key,build:mod.build,url,canonical:canonical(url),title,titles,slug,category,subtopic,topic:topic.key,summary,aliases,updated,status,headings,terms,links,references,connections}));
@@ -161,7 +163,7 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
       await save({url:topic.url, mod, topic, title:`${topic.title} | ${mod.name} Wiki`, description:`${topic.title} in ${mod.name}. ${count(topic.entries.length)}.`, body:topicPage(mod, topic, art)});
     }
     for (const entry of mod.entries) {
-      await save({url:entry.url, mod, topic:entry.topic, entry, title:entry.title, description:entry.summary, body:article(entry, art, bySlug)});
+      await save({url:entry.url, mod, topic:entry.topic, entry, title:entry.title, description:entry.summary, body:article(entry, boxes.get(entry))});
     }
     console.log(`wrote ${mod.url}, ${mod.topics.length} topics, ${count(mod.entries.length)}`);
   }

@@ -69,7 +69,10 @@
       "towers",
       "sieges",
       "armies"
-    ]
+    ],
+    "image": "/img/wiki/zin/towers/tower-watch-family-gate.webp",
+    "alt": "A stone gate tower with a tall iron-bound door",
+    "caption": "A family gate tower."
   },
   {
     "status": "In development",
@@ -80,9 +83,9 @@
     "subtopic": "Named towers",
     "summary": "The Black Towers of Yeldenne are a named tower of ZIN with a mage watch.",
     "body": "The Black Towers of Yeldenne are a named [tower](/wiki/zin/towers) of ZIN at the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne). They are a landmark that cannot be rebuilt elsewhere.\n\n## At the start {#start}\n\nThey stand at castle rank 3 with a [mage watch](/wiki/zin/tower-mages) already posted and paid for.\n\n## Their two works {#works}\n\nWith the holy crystal in the [Hall](/wiki/zin/heroes) the keepers can choose between **Seven Rooks**, enchanted rooks, and the **Green Ward**.\n\n## Failure {#failure}\n\nThe watch can be broken and unpaid keepers go home, as for any other tower.",
-    "image": "/img/wiki/zin/lore-castle-yeldenne.png",
-    "alt": "The Castle of Yeldenne",
-    "caption": "Picture of the Castle of Yeldenne from ZIN.",
+    "image": "/img/wiki/zin/towers/tower-black-towers-of-yeldenne.webp",
+    "alt": "A black stone tower with a thorned crown and snow on its ledges",
+    "caption": "One of the Black Towers of Yeldenne.",
     "related": [
       "towers",
       "tower-mages"

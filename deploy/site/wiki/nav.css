@@ -53,7 +53,6 @@
 /* Comic panels carry their caption at the top left, and portraits their face at the top. */
 .wpic img[src*="/comics/"] { object-position: left top; }
 .wpic img[src*="/heroes/"] { object-fit: contain; }
-.wpic.plain { display: grid; place-items: center; background: radial-gradient(circle at 50% 30%, rgba(139,109,255,.35), #0b1024 70%); font-size: var(--fs-h2); font-weight: var(--fw-semibold); text-align: center; }
 .wtbody { padding: var(--space-3) var(--space-3) var(--space-4); }
 .wtbody h3 { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-2); margin: 0 0 var(--space-1); }
 .wtbody h3 a { text-decoration: none; color: var(--color-text-strong); }
@@ -100,7 +99,6 @@
 .flaglist img { width: 41px; height: 26px; flex: none; }
 .iflag { margin: 0; padding: var(--space-3) var(--space-2) var(--space-2); text-align: center; }
 .iflag img { display: block; margin-inline: auto; }
-.wpic.plain .sign { width: 34%; height: 60%; fill: none; stroke: var(--color-violet); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }
 .textlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr)); gap: var(--space-2); list-style: none; padding: 0; margin: 0; }
 .textlist li { display: grid; }
 .textlist a { display: grid; align-content: start; gap: 4px; border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: var(--space-3); text-decoration: none; color: var(--color-text); background: var(--card-bg); }
@@ -181,6 +179,7 @@
   .wnav svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; }
   .wnav[open] > nav { position: fixed; z-index: 50; inset: 0 auto 0 0; width: min(380px, 86vw); max-height: none; background: #0b1022; border-right: 1px solid var(--color-line-accent); box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .6); }
   .wnav[open] > summary { position: fixed; z-index: 51; right: 16px; bottom: 16px; background: var(--color-violet); color: #0b0a1a; }
+  body:has(.wnav[open]) .cx-root { visibility: hidden; }
   .doors { grid-template-columns: minmax(0, 1fr); }
   .door { flex-direction: row; }
   .dpic { flex: 0 0 42%; aspect-ratio: auto; }
@@ -212,14 +211,25 @@
 .wtree[hidden], .wfound[hidden] { display: none; }
 @media (max-width: 1100px) { .wletters a { min-width: 34px; padding-block: 8px; font-size: var(--fs-card); } }
 
-/* The column stands the full height of the window and scrolls by itself. */
 .wtree .sign { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--color-violet); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; align-self: center; }
 .wtree .ttopic b { flex: 1; font-weight: inherit; }
-@media (min-width: 1101px) { .wnav > nav { height: calc(100vh - 104px); } }
-/* Tiles of a row end level: three links each, one below the other. */
-.wtbody p { min-height: 3em; }
-.wtbody ul { flex-direction: column; }
-.wpic { aspect-ratio: 16 / 9; }
+/* Heading, sentence and links of a row of tiles start on one line, however long the sentence is. */
+.wtile { display: grid; grid-template-rows: subgrid; grid-row: span 4; row-gap: 0; align-content: start; }
+.wtile.signed { grid-row: span 3; }
+.wtbody { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; align-content: start; }
+.wtbody ul { flex-direction: column; justify-content: flex-start; align-self: start; }
+.wtbody h3 .sign { width: 22px; height: 22px; margin-right: var(--space-2); vertical-align: -4px; fill: none; stroke: var(--color-violet); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+.tiles + .tiles { margin-top: var(--grid-gap); }
+.tiles.cols3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tiles.cols4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tiles.cols5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 1300px) { .tiles.cols3, .tiles.cols4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tiles.cols5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .tiles.cols3, .tiles.cols4, .tiles.cols5 { grid-template-columns: minmax(0, 1fr); } }
+.walso { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: var(--space-4) 0 0; font-size: var(--fs-card); }
+.walso strong { color: var(--color-violet); text-transform: uppercase; letter-spacing: .12em; font-size: var(--fs-sm); align-self: center; }
+/* Super event paintings are shown whole, in a frame of their own shape. */
+.wpic:has(img[src*="/art/"]), .wcard img[src*="/art/"] { aspect-ratio: 457 / 328; }
+.cards.painted { margin-bottom: var(--space-4); }
 /* The header keeps the line of the wiki below it. */
 body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { width: min(1540px, 100% - var(--wrap-gutter)); }
 .wiki .wpic img[data-whole], .wiki .wcard img[data-whole] { object-fit: contain !important; }
@@ -237,7 +247,10 @@ body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { widt
 @media (max-width: 760px) {
   .wiki .wbar > :first-child:not(#search) { flex-basis: 100%; }
   .wiki .wbar #search { flex: 1 1 0; min-width: 0; }
-  .wiki .wbar #search select { max-width: 44%; padding-inline-end: 4px; }
+  .wiki .wbar #search select { width: 104px; padding-inline: 6px 0; font-size: 13px; }
+  .wiki .wbar #search { gap: 6px; }
+  .wiki .wbar .wquery { padding-inline: 8px 4px; gap: 6px; }
+  .wiki .wbar .wquery input { font-size: 13px; }
   .wiki .wbar .wquery { flex: 1; min-width: 0; }
   .wiki .wbar .wquery input { min-width: 0; width: 100%; }
   .wiki .wbar .cx-root { margin-left: 0; }

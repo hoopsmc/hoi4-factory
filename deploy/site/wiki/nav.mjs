@@ -5,7 +5,7 @@ import { letter } from './content.mjs';
 export const slugKey = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'other';
 const list = (items, render) => items.map(render).join('');
 const ages = ['Before Aen', 'The First Age', 'The Second Age', 'The Third Age', 'The Fourth Age'];
-const a = (e, current) => `<a href="${e.url}"${e === current ? ' aria-current="page"' : ''}>${esc(e.title)}</a>`;
+const a = (e, current, text = e.name) => `<a href="${e.url}"${e === current ? ' aria-current="page"' : ''}>${esc(text)}</a>`;
 
 function ranges(entries) {
   const out = [];
@@ -69,6 +69,12 @@ export function arrange(mod) {
       if (!cluster.has(url)) cluster.set(url, c.title);
     }
   }
+  // Inside its own group a realm needs no "(realm)". Mixed lists keep it where another article has the same name.
+  const names = new Set(mod.entries.map(e => e.title));
+  for (const e of mod.entries) {
+    e.name = e.topic.key === 'realms' ? e.title.replace(/ \(realm\)$/, '') : e.title;
+    e.shown = names.has(e.name) ? e.title : e.name;
+  }
   mod.topics.sort((x, y) => rankOf(x) - rankOf(y) || x.title.localeCompare(y.title, 'en'));
   for (const topic of mod.topics) {
     let groups;
@@ -84,7 +90,7 @@ export function arrange(mod) {
   }
 }
 
-export const tree = mod => mod.topics.map(t => [t.key, t.title, t.groups.map(g => [g.key, g.name, g.entries.map(e => [e.slug, e.title])])]);
+export const tree = mod => mod.topics.map(t => [t.key, t.title, t.groups.map(g => [g.key, g.name, g.entries.map(e => [e.slug, e.name])])]);
 
 // Only the path to the present page is written into it. nav.js loads the rest from tree.json.
 export function sidebar(mod, topic, entry, here) {
@@ -117,7 +123,7 @@ export function sidebar(mod, topic, entry, here) {
 
 export function fullIndex(mod) {
   const az = Object.groupBy([...mod.entries].sort((x, y) => x.title.localeCompare(y.title, 'en', {numeric:true})), e => letter(e.title));
-  const names = items => `<ul>${list(items, e => `<li>${a(e)}</li>`)}</ul>`;
+  const names = (items, text = e => e.name) => `<ul>${list(items, e => `<li>${a(e, undefined, text(e))}</li>`)}</ul>`;
   return `<h1>All articles</h1>
     <p class="wlead">${mod.entries.length.toLocaleString('en')} articles of the ${esc(mod.name)} wiki, by topic and by name.</p>
     <div class="ixbar">
@@ -132,7 +138,7 @@ export function fullIndex(mod) {
     </section>
     <section id="a-to-z" class="ix"><h2>A to Z</h2>
       <p class="chips">${list(Object.keys(az), l => `<a href="#az-${l}">${l}</a>`)}</p>
-      ${list(Object.entries(az), ([l, items]) => `<section class="ixpart ixgroup" id="az-${l}"><h3>${l}</h3>${names(items)}</section>`)}
+      ${list(Object.entries(az), ([l, items]) => `<section class="ixpart ixgroup" id="az-${l}"><h3>${l}</h3>${names(items, e => e.shown)}</section>`)}
     </section>`;
 }
 
@@ -148,7 +154,7 @@ const groupTitle = (e) => {
 export function neighbours(e) {
   const items = e.group.entries;
   const i = items.indexOf(e);
-  const step = (x, label, cls) => x ? `<a class="${cls}" href="${x.url}"><small>${label}</small>${esc(x.title)}</a>` : '<span></span>';
+  const step = (x, label, cls) => x ? `<a class="${cls}" href="${x.url}"><small>${label}</small>${esc(x.name)}</a>` : '<span></span>';
   const bar = items.length > 1 ? `<nav class="wprev" aria-label="Previous and next">${step(items[i - 1], 'Previous', 'prev')}${step(items[i + 1], 'Next', 'next')}</nav>` : '';
   const box = items.length > 1 ? `<nav class="navbox" aria-label="${esc(groupTitle(e))}"><h2><a href="${e.group.url}">${esc(groupTitle(e))}</a></h2><ul>${list(items, x => `<li>${a(x, e)}</li>`)}</ul>
     <p>${list(e.mod.topics, t => `<a href="${t.url}">${esc(t.title)}</a>`)}</p></nav>` : '';
