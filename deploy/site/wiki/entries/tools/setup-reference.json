@@ -1,0 +1,80 @@
+[
+ {
+  "slug": "setup-new-and-imported-mods",
+  "title": "Setup • Create or import a mod",
+  "category": "Setup",
+  "summary": "The desktop app starts a new mod or reads an existing one, shows every file it will write and then installs the kit and tools.",
+  "aliases": [
+   "Create new mod",
+   "Import existing mod",
+   "Manage an existing project"
+  ],
+  "related": [
+   "setup-components-and-clients",
+   "setup-update-repair-undo",
+   "setup-web-edition"
+  ],
+  "image": "/blog/hoi4-agentic-setup/identity.webp",
+  "alt": "The Project identity screen for a sample mod with its folder, project ID, script prefix and the files to be created",
+  "caption": "The identity screen of a new mod. Every value can be edited before anything is written.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "setup-components-and-clients",
+  "title": "Setup • Coding clients, components and workflows",
+  "category": "Setup",
+  "summary": "What can be chosen during setup: coding clients, image services, skills and tools, and the optional workflows.",
+  "aliases": [
+   "Coding environments",
+   "Optional workflows",
+   "Install hoi4-imagegen"
+  ],
+  "related": [
+   "setup-new-and-imported-mods",
+   "modding-kit",
+   "kit-coding-clients"
+  ],
+  "image": "/blog/hoi4-agentic-setup/clients.webp",
+  "alt": "The Coding clients screen with Codex as the main client and Claude Code also ticked",
+  "caption": "One main client and any others. Each gets its own files.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "setup-update-repair-undo",
+  "title": "Setup • Update, repair, remove and undo",
+  "category": "Setup",
+  "summary": "How to bring a prepared mod to a newer package, restore damaged files, remove components and recover an interrupted installation.",
+  "aliases": [
+   "Update and repair",
+   "Remove components",
+   "Undo changes",
+   "Installation was interrupted"
+  ],
+  "related": [
+   "setup-new-and-imported-mods",
+   "setup-web-edition"
+  ],
+  "image": "/blog/hoi4-agentic-setup/maintain.webp",
+  "alt": "The Update and repair screen with the choices Update everything, Repair installation and Add or remove parts",
+  "caption": "Maintenance for a prepared mod.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "setup-web-edition",
+  "title": "Setup • Web edition",
+  "category": "Setup",
+  "summary": "The browser edition builds a ZIP with the setup for a new or existing mod, without installing an app.",
+  "aliases": [
+   "Web setup",
+   "Browser ZIP export"
+  ],
+  "related": [
+   "setup-new-and-imported-mods",
+   "setup-components-and-clients"
+  ],
+  "image": "/blog/hoi4-agentic-setup/parts.mp4",
+  "alt": "The web edition selecting workflow parts and coding clients",
+  "caption": "Parts and clients in the web edition. The 3D workflow needs the desktop app.",
+  "updated": "2026-12-31"
+ }
+]

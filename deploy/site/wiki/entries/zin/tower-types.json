@@ -1,0 +1,91 @@
+[
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-bowmen",
+    "title": "Bowmen watch",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Bowmen tower"
+    ],
+    "summary": "Bowmen is a tower crew in ZIN.",
+    "body": "The bowmen watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. A flight of arrows each day wears down ordinary hosts.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy speed falls by 8% | 21 |\n| 2 | Enemy speed falls by 10% | 28 |\n| 3 | Enemy speed falls by 12% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\nWith **Yew longbows** the blows of the tower are 35% harder. With **Covered walks** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-mages",
+    "title": "Mages watch",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Mages tower"
+    ],
+    "summary": "Mages is a tower crew in ZIN.",
+    "body": "The mages watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Spell bolts ignore steel and bite hardest against the dead and trolls.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy supplies fall by 8% | 21 |\n| 2 | Enemy supplies fall by 10% | 28 |\n| 3 | Enemy supplies fall by 12% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are magical.\n\n## Third rank choice {#upgrade}\n\nWith **Forked lightning** the blows of the tower are 35% harder. With **A warded well** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-stone-throwers",
+    "title": "Stone throwers watch",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Stone throwers tower"
+    ],
+    "summary": "Stone throwers is a tower crew in ZIN.",
+    "body": "The stone throwers watch is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Stones strike all enemy approaches at once, breaking up a massed attack.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy attrition rises by 5% | 21 |\n| 2 | Enemy attrition rises by 7% | 28 |\n| 3 | Enemy attrition rises by 8% | 35 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\nWith **Iron-bound stones** the blows of the tower are 35% harder. With **A covered magazine** the watch can fight 10 days longer against a small host.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-watch-family-gate",
+    "title": "Watch Family Gate",
+    "category": "Towers",
+    "subtopic": "Watch crews",
+    "aliases": [
+      "Watch Family Gate tower"
+    ],
+    "summary": "The Watch Family Gate is a tower crew in ZIN.",
+    "body": "The Watch Family Gate is one of the four crews that can hold a [tower](/wiki/zin/towers) in ZIN. Families live above the iron doors and hold the road.\n\n## Posting the watch {#cost}\n\nThe watch needs a castle, 250 people and 12 Authority, then 2 a month in coin where the realm has a treasury, otherwise in Authority.\n\n## Strength by rank {#ranks}\n\n| Castle rank | Effect on the land | Days of food under attack |\n| --- | --- | --- |\n| 1 | Enemy speed falls by 14%. Army defence rises by 4% | 28 |\n| 2 | Enemy speed falls by 18%. Army defence rises by 5% | 35 |\n| 3 | Enemy speed falls by 22%. Army defence rises by 6% | 42 |\n\nWhile the watch is attacked its blows fall daily, and they are physical.\n\n## Third rank choice {#upgrade}\n\n**Oil and Grate** pours oil through the grate every 7 days and strikes harder on the road. **Oath Shields** keeps 10 more days of food, and a host in the yard holds a massed attack to one ration a day.\n\n## Limits {#limits}\n\nFour enemy hosts eat through the food twice as fast. Troops in the land bring relief each week. The watch ends when the castle breaks or burns, or unpaid wages send it home. The masons must repair a broken castle before another watch can take the road.",
+    "related": [
+      "towers",
+      "sieges",
+      "armies"
+    ]
+  },
+  {
+    "status": "In development",
+    "updated": "2026-12-31",
+    "slug": "tower-black-towers-of-yeldenne",
+    "title": "The Black Towers of Yeldenne",
+    "category": "Towers",
+    "subtopic": "Named towers",
+    "summary": "The Black Towers of Yeldenne are a named tower of ZIN with a mage watch.",
+    "body": "The Black Towers of Yeldenne are a named [tower](/wiki/zin/towers) of ZIN at the [Castle of Yeldenne](/wiki/zin/lore-castle-yeldenne). They are a landmark that cannot be rebuilt elsewhere.\n\n## At the start {#start}\n\nThey stand at castle rank 3 with a [mage watch](/wiki/zin/tower-mages) already posted and paid for.\n\n## Their two works {#works}\n\nWith Glo in the [Hall](/wiki/zin/heroes) the keepers can choose between **Seven Rooks**, enchanted rooks, and the **Green Ward**.\n\n## Failure {#failure}\n\nThe watch can be broken and unpaid keepers go home, as for any other tower.",
+    "image": "/img/wiki/zin/lore-castle-yeldenne.png",
+    "alt": "The Castle of Yeldenne",
+    "caption": "Picture of the Castle of Yeldenne from ZIN.",
+    "related": [
+      "towers",
+      "tower-mages"
+    ]
+  }
+]

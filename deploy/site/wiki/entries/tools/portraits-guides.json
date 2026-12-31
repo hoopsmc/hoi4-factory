@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "portraits-install",
+  "title": "Portraits • Install locally, on Windows, RunPod or Cloud",
+  "category": "Portraits",
+  "summary": "Model variants, storage needs and the four ways to get the portrait workflows running in ComfyUI.",
+  "aliases": [
+   "FLUX.2 Klein",
+   "FP8",
+   "GGUF",
+   "install_workflows.py"
+  ],
+  "related": [
+   "portraits",
+   "portraits-workflows",
+   "portraits-output-and-problems"
+  ],
+  "image": "/img/wiki/tools/portraits-source-graph.png",
+  "alt": "The whole source workflow graph in ComfyUI with its coloured groups and comparison row",
+  "caption": "The source workflow canvas. Open the full image to read the nodes.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "portraits-workflows",
+  "title": "Portraits • Source, text, batch and processing workflows",
+  "category": "Portraits",
+  "summary": "The four graphs, their main controls, prompts and seeds.",
+  "aliases": [
+   "hoi4_portrait_source.json",
+   "hoi4_portrait_batch.json",
+   "Adonis restoration",
+   "hoi4_portrait style"
+  ],
+  "related": [
+   "portraits-install",
+   "portraits-output-and-problems"
+  ],
+  "image": "/img/wiki/tools/portraits-game-ready.png",
+  "alt": "Four painted leader portraits at game size",
+  "caption": "Game-size results shown in the workflow documentation.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "portraits-output-and-problems",
+  "title": "Portraits • Output files, DDS and common problems",
+  "category": "Portraits",
+  "summary": "Where the files go, their sizes and names, how to use the DDS in a mod and what to do when a run fails.",
+  "aliases": [
+   "156x210 DDS",
+   "gfx/leaders",
+   "portrait crop"
+  ],
+  "related": [
+   "portraits-workflows",
+   "portraits-install"
+  ],
+  "updated": "2026-12-31"
+ }
+]

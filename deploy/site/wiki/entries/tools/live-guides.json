@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "live-tools-install-and-check",
+  "title": "Live Tools • Install, register and check",
+  "category": "Live Tools",
+  "summary": "The installer for Windows and macOS, the doctor, client registration, test mode and update or removal.",
+  "aliases": [
+   "hoi4-live doctor",
+   "hoi4-live register",
+   "HOI4_TEST_MODE",
+   "install.ps1"
+  ],
+  "related": [
+   "live-tools",
+   "live-tools-windows-session-and-safety",
+   "live-tools-campaigns"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "live-tools-campaigns",
+  "title": "Live Tools • Campaigns and playbooks",
+  "category": "Live Tools",
+  "summary": "An agent plays a campaign on macOS under written rules, with a plan, a report and continuation across sessions.",
+  "aliases": [
+   "hoi4-live play",
+   "hoi4-strategist",
+   "FAIR",
+   "META",
+   "hoi4-live report"
+  ],
+  "related": [
+   "live-tools",
+   "live-tools-native-session-time-and-plans",
+   "live-tools-campaign-client"
+  ],
+  "image": "/blog/hoi4-live-tools/loop-orders.mp4",
+  "alt": "A recorded campaign where orders are given while a news window is open",
+  "caption": "An edited recording of an earlier campaign on macOS.",
+  "updated": "2026-12-31"
+ }
+]

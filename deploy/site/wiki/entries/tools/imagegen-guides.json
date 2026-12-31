@@ -1,0 +1,78 @@
+[
+ {
+  "slug": "imagegen-setup-and-providers",
+  "title": "Imagegen • Install, sign in and choose a provider",
+  "category": "Imagegen MCP",
+  "summary": "Installing the server and command line tool, checking the project, the ChatGPT sign-in and the other image providers.",
+  "aliases": [
+   "hoi4-imagegen login",
+   "hoi4-imagegen doctor",
+   "ChatGPT login"
+  ],
+  "related": [
+   "imagegen",
+   "imagegen-first-asset",
+   "imagegen-comfyui-portrait-batches"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "imagegen-first-asset",
+  "title": "Imagegen • From plan to installed icon",
+  "category": "Imagegen MCP",
+  "summary": "One focus icon from the free plan through generation, processing, checks and review to the DDS file and sprite entry.",
+  "aliases": [
+   "image_plan",
+   "approve plan",
+   "gfx_handoff"
+  ],
+  "related": [
+   "imagegen-asset-families",
+   "imagegen-processing-and-review",
+   "imagegen-style-packs-sets-and-reskins"
+  ],
+  "image": "/blog/hoi4-imagegen/game-icon.webp",
+  "alt": "A generated focus icon with a scroll, a sun emblem and a lantern, enlarged",
+  "caption": "A generated focus icon, shown enlarged.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "imagegen-style-packs-sets-and-reskins",
+  "title": "Imagegen • Style packs, sets, batches and reskins",
+  "category": "Imagegen MCP",
+  "summary": "Keeping one house style across families, making every icon of a focus tree together, reviewing a batch and reskinning game windows.",
+  "aliases": [
+   "style_pack",
+   "pack derive",
+   "hoi4.image_set",
+   "hoi4.image_reskin"
+  ],
+  "related": [
+   "imagegen-first-asset",
+   "imagegen-generation-and-batches"
+  ],
+  "image": "/blog/hoi4-imagegen/sheet-flag.webp",
+  "alt": "A contact sheet of a flag in several sizes beside vanilla reference flags",
+  "caption": "A contact sheet puts the result beside references.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "imagegen-comfyui-portrait-batches",
+  "title": "Imagegen • Portrait batches on ComfyUI and RunPod",
+  "category": "Imagegen MCP",
+  "summary": "One RunPod Pod makes leader portraits for a list and is terminated at the end. A local ComfyUI server is the other route.",
+  "aliases": [
+   "comfy batch",
+   "RunPod portraits",
+   "comfy use local"
+  ],
+  "related": [
+   "portraits",
+   "imagegen-setup-and-providers"
+  ],
+  "image": "/img/wiki/tools/portraits-game-ready.png",
+  "alt": "Four painted leader portraits at game size",
+  "caption": "Game-size portraits from the portrait workflow, shown in its public documentation.",
+  "updated": "2026-12-31"
+ }
+]

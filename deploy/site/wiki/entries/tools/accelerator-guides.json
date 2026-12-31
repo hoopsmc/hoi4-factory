@@ -1,0 +1,22 @@
+[
+ {
+  "slug": "accelerator-design-profiles-and-criteria",
+  "title": "Accelerator • Profiles, correctness checks and release form",
+  "category": "Engine Accelerator",
+  "summary": "The published design: two profiles, the test that decides whether an accelerated run may be trusted and how a future release is installed.",
+  "aliases": [
+   "safe profile",
+   "fast profile",
+   "correctness criteria",
+   "accelerator.json"
+  ],
+  "related": [
+   "accelerator",
+   "live-tools"
+  ],
+  "image": "/img/wiki/tools/card-correct.webp",
+  "alt": "Twelve monthly saves of the plain game and of the accelerated game are compared for equality",
+  "caption": "The planned comparison of one year of play from the same start.",
+  "updated": "2026-12-31"
+ }
+]

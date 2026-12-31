@@ -165,9 +165,12 @@ function directory(mod, topic, art) {
   const bySubject = sections.length ? `<section class="wsection"><h2>By subject</h2>${list(sections, ([name,items]) =>
     `<details class="wmore"><summary>${esc(name)} (${items.length})</summary><div class="wgroup"><div>${list(items,link)}</div></div></details>`)}</section>` : '';
   const groups = Object.groupBy(topic.entries, e => letter(e.title));
-  const alpha = topic.entries.length > 24;
+  // Topics that are mostly pictured show their art instead of a list of names.
+  const pictured = topic.entries.filter(e => e.image).length * 2 >= topic.entries.length;
+  const cards = pictured && topic.entries.length > 3;
+  const alpha = !cards && topic.entries.length > 24;
   const alphabet = Object.keys(groups);
-  const contents = alpha ? `<nav aria-label="Jump to letter" class="wletters">${list(alphabet, a => `<a href="#letter-${a}">${a}</a>`)}</nav>
+  const contents = cards ? `<div class="wgrid">${list(topic.entries, e => `<a href="${e.url}">${e.image ? art.img(e.image, e.alt) : '<span></span>'}<strong>${esc(e.title)}</strong></a>`)}</div>` : alpha ? `<nav aria-label="Jump to letter" class="wletters">${list(alphabet, a => `<a href="#letter-${a}">${a}</a>`)}</nav>
     ${list(alphabet, a => `<section id="letter-${a}" class="wgroup"><h2>${a}</h2><div>${list(groups[a], link)}</div></section>`)}`
     : `<div class="wrows">${list(topic.entries, e => `<a href="${e.url}"><span><strong>${esc(e.title)}</strong>${esc(e.summary)}</span>${arrow}</a>`)}</div>`;
   return `<div class="wrap"><div class="wline"><h1>${esc(topic.title)}</h1><span class="wmeta">${count(topic.entries.length)}</span></div>
