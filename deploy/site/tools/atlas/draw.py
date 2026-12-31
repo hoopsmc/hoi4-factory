@@ -15,6 +15,11 @@ fonts = {}
 def font(n, s): return fonts.get((n, s)) or fonts.setdefault((n, s), ImageFont.truetype(FONT[n], s))
 
 def chaikin(p, n=2, closed=True):
+    fine = []                 # long straight runs are cut first, so that smoothing rounds a corner and no more
+    for a, b in zip(p, p[1:] + p[:1] if closed else p[1:]):
+        m = int(math.dist(a, b) // 24) + 1
+        fine += [(a[0] + (b[0] - a[0]) * i / m, a[1] + (b[1] - a[1]) * i / m) for i in range(m)]
+    p = fine if closed else fine + [tuple(p[-1])]
     for _ in range(n):
         q = []
         for a, b in zip(p, p[1:] + p[:1] if closed else p[1:]):
@@ -178,6 +183,14 @@ class Sheet:
                 X, Y = (x + r.uniform(-2.5, 2.5) - s.x0) * s.k, (y + r.uniform(-1, 1) - s.y0) * s.k
                 d.line([(X, Y), (X + r.uniform(-.6, .6) * s.k, Y + r.uniform(3, 7) * s.k)], fill=INK, width=max(1, int(min(.45 * s.k, 1.6 * s.ss))))
 
+    def edge(s):
+        """the neat line of the chart: land which the world's edge cuts ends under a paper margin"""
+        d = ImageDraw.Draw(s.im)
+        for a, b, c in ((0, 13, INK), (0, 11, PAPER), (0, 4, INK), (0, 2.6, PAPER)):
+            (x0, y0), (x1, y1) = s.P([(0, 0), (W, H)])
+            w = b * s.k
+            for box in ((x0, y0, x1, y0 + w), (x0, y1 - w, x1, y1), (x0, y0, x0 + w, y1), (x1 - w, y0, x1, y1)): d.rectangle(box, fill=c)
+
     def finish(s):
         global GRAIN
         im = s.im.resize(s.size, Image.LANCZOS)
@@ -247,10 +260,12 @@ class Sheet:
             elif l['k'] == 'city': dot(3.4, fill=(246, 238, 214), outline=INK, width=int(1.3 * u)); dot(1, fill=INK)
             else: dot(2.4, fill=INK)
         for l in labels:
-            if 'on' in l: s.letters(l, unit); continue
+            if 'on' in l:
+                if l['z'] <= level: s.letters(l, unit)
+                continue
             if not vis(l): continue
             fn, size, track, _ = M['style'][l['k']]
-            f = font(fn, int(round(size * grow) * unit * ss))
+            f = font(fn, int(round(size * grow * l.get('f', 1)) * unit * ss))
             soft = l['k'] == 'land' and not l.get('solid')
             colour = SEAINK if l['k'] == 'sea' else (110, 46, 34) if l['k'] in ('realm', 'great', 'famous', 'wall') else (112, 88, 66) if soft else (92, 74, 56) if l['k'] == 'area' else INK
             halo = None if l['k'] == 'sea' or soft else (240, 231, 208)
@@ -311,7 +326,7 @@ def view(x0, y0, w, h, k, level, unit=1.0, layers=True):
     s = Sheet(x0, y0, w, h, k)
     s.terrain(); s.groves()
     if layers: s.realms(); s.roads(level)
-    s.mist(); s.cliffs(); s.signs()
+    s.mist(); s.cliffs(); s.signs(); s.edge()
     if layers: s.names(M['labels'], level, unit)
     return s.finish()
 
@@ -355,7 +370,7 @@ def save(im, path, q=80):
 def wide():
     """the whole world at 2000 pixels, with only the names which can be read at that size"""
     s = Sheet(0, 0, 2000, 1000, 2000 / W, 3)
-    s.terrain(); s.groves(); s.realms(); s.mist(); s.cliffs(); s.signs(); s.names(M['wide'], 0, 1.0, 1.0)
+    s.terrain(); s.groves(); s.realms(); s.mist(); s.cliffs(); s.signs(); s.edge(); s.names(M['wide'], 0, 1.0, 1.0)
     save(s.finish(), OUT + '/aoaz-web.webp', 86)
 
 if __name__ == '__main__':
@@ -381,7 +396,7 @@ if __name__ == '__main__':
         for tx in range(8):
             for ty in range(4):
                 s = Sheet((tx * 1024 - 96) / 3.2, (ty * 1024 - 96) / 3.2, 1216, 1216, 3.2)
-                s.terrain(); s.groves(); s.realms(); s.roads(1); s.mist(); s.cliffs(); s.signs(); s.names(M['poster'], 0, 1.0, M['grow'])
+                s.terrain(); s.groves(); s.realms(); s.roads(1); s.mist(); s.cliffs(); s.signs(); s.edge(); s.names(M['poster'], 0, 1.0, M['grow'])
                 full.paste(s.finish().crop((96, 96, 1120, 1120)), (tx * 1024, ty * 1024))
         full = furniture(full, 3.6)
         save(full, OUT + '/aoaz.webp', 84)

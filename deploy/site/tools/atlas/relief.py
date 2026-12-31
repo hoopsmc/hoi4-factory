@@ -57,7 +57,7 @@ def chain(line, rng, inner, base=14.0, rows=WALL, taper=.55, gaps=(), kind=None)
             x, y = float(p[0]), float(p[1]) + h * .32
             t += base * step * rng.uniform(.8, 1.2)
             if not (0 <= x < W and 0 <= y < H) or not inner[int(min(y, H - 1)), int(x)]: continue
-            if any(abs(x - a) < h * .8 + 22 and y - h * 1.05 < b + 8 and y > b - 8 for a, b in gaps): continue
+            if any(abs(x - a) < 48 and y - h * .85 < b + 8 and y > b - 8 for a, b in gaps): continue     # a notch, no wider
             out.append([kind or ('M' if h >= base * .72 else 'm'), round(x, 1), round(y, 1), round(float(h), 1)])
     return out
 

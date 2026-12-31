@@ -166,7 +166,7 @@
       "scenario-soviets": "mentions",
       "scenarios": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-independence.png",
+    "image": "/img/wiki/chaos-redux/picture-scenario-independence.webp",
     "alt": "People gathered at the door of a building",
     "caption": "Event picture from the Independence Wave event."
   },
@@ -206,7 +206,7 @@
       "world-endings": "mentions",
       "scenarios": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-hunger.png",
+    "image": "/img/wiki/chaos-redux/picture-scenario-hunger.webp",
     "alt": "A man on a truck addressing soldiers in a ruined street",
     "caption": "Event picture from the Cannibalism event."
   },
@@ -252,7 +252,7 @@
       "scenarios": "mentions",
       "cluster-abundance": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-muster.png",
+    "image": "/img/wiki/chaos-redux/picture-scenario-muster.webp",
     "alt": "A yard filled with vehicles and troops",
     "caption": "Event picture from the Soldiers from Nowhere event."
   },
@@ -338,7 +338,7 @@
       "chaos-meter",
       "scenario-fallout"
     ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-final-silence.png",
+    "image": "/img/wiki/chaos-redux/picture-scenario-final-silence.webp",
     "alt": "A large explosion cloud",
     "caption": "Event picture from the Holy Realm event."
   },
@@ -363,7 +363,7 @@
       "scenario-final-silence",
       "advanced-settings"
     ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-fallout.png",
+    "image": "/img/wiki/chaos-redux/picture-scenario-fallout.webp",
     "alt": "People at work on a ruined waterfront",
     "caption": "Event picture from the Fallout aftermath."
   }

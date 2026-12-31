@@ -19,7 +19,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-026-black-friday.png",
+    "image": "/img/wiki/chaos-redux/event-026-black-friday.webp",
     "alt": "Sepia picture of civilians and officers crowding a counter stacked with papers and crates",
     "caption": "Event picture of Black Friday in Chaos Redux.",
     "updated": "2026-12-31"
@@ -46,9 +46,9 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-033-acid-rain.png",
-    "alt": "Sepia picture of people walking along a flooded street under a dark storm sky",
-    "caption": "Event picture of Acid Rain in Chaos Redux.",
+    "image": "/img/wiki/chaos-redux/art/acid-rain.webp",
+    "alt": "Yellow rain falling on an industrial city",
+    "caption": "Super event art of Acid Rain.",
     "updated": "2026-12-31"
   },
   {
@@ -75,9 +75,9 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-035-great-depression.png",
-    "alt": "Sepia picture of workers standing outside the closed gate of a factory",
-    "caption": "Event picture of Great Depression 2.0 in Chaos Redux.",
+    "image": "/img/wiki/chaos-redux/art/great-depression.webp",
+    "alt": "Long lines of people beside an idle harbour",
+    "caption": "Super event art of Great Depression 2.0.",
     "updated": "2026-12-31"
   },
   {
@@ -97,7 +97,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-041-disease-in-divisions.png",
+    "image": "/img/wiki/chaos-redux/event-041-disease-in-divisions.webp",
     "alt": "Sepia picture of sick soldiers lying on cots in a muddy field hospital",
     "caption": "Event picture of Disease in Divisions in Chaos Redux.",
     "updated": "2026-12-31"
@@ -139,7 +139,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-044-space-race.png",
+    "image": "/img/wiki/chaos-redux/event-044-space-race.webp",
     "alt": "Black and white picture of glowing clouds of gas and stars in space",
     "caption": "Event picture of Space Race in Chaos Redux.",
     "updated": "2026-12-31"
@@ -162,9 +162,9 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-048-old-great-bulgaria.png",
-    "alt": "Sepia picture of an old map of the Balkans with a compass",
-    "caption": "Event picture of Old Great Bulgaria in Chaos Redux.",
+    "image": "/img/wiki/chaos-redux/art/old-great-bulgaria.webp",
+    "alt": "A crowd under banners with a golden lion",
+    "caption": "Super event art of Old Great Bulgaria.",
     "updated": "2026-12-31"
   },
   {
@@ -206,7 +206,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-054-random-tech.png",
+    "image": "/img/wiki/chaos-redux/event-054-random-tech.webp",
     "alt": "Sepia picture of scientists bent over instruments and blueprints in a laboratory",
     "caption": "Event picture of Random Tech in Chaos Redux.",
     "updated": "2026-12-31"
@@ -228,7 +228,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-065-random-trait.png",
+    "image": "/img/wiki/chaos-redux/event-065-random-trait.webp",
     "alt": "Drawing of a military medal with an eagle and a five pointed star",
     "caption": "Event picture of Random Trait in Chaos Redux.",
     "updated": "2026-12-31"
@@ -272,9 +272,6 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-068-zin.png",
-    "alt": "Charcoal drawing of a square frame crossed by diagonal lines",
-    "caption": "Event picture of ZIN in Chaos Redux.",
     "updated": "2026-12-31"
   },
   {
@@ -314,7 +311,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-071-persian-empire.png",
+    "image": "/img/wiki/chaos-redux/event-071-persian-empire.webp",
     "alt": "Sepia picture of a crowd and trucks below officials on the balcony of a tall building",
     "caption": "Event picture of Persian Empire in Chaos Redux.",
     "updated": "2026-12-31"
@@ -337,7 +334,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-072-ireland-reclaims-the-north.png",
+    "image": "/img/wiki/chaos-redux/event-072-ireland-reclaims-the-north.webp",
     "alt": "Sepia picture of soldiers unloading crates from a truck on a wet road",
     "caption": "Event picture of Ireland Reclaims the North in Chaos Redux.",
     "updated": "2026-12-31"
@@ -361,7 +358,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-073-mongols-rise.png",
+    "image": "/img/wiki/chaos-redux/event-073-mongols-rise.webp",
     "alt": "Sepia picture of a large body of mounted soldiers on a grass plain below mountains",
     "caption": "Event picture of Mongols Rise in Chaos Redux.",
     "updated": "2026-12-31"
@@ -384,7 +381,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-074-japanese-california.png",
+    "image": "/img/wiki/chaos-redux/event-074-japanese-california.webp",
     "alt": "Sepia picture of a boat entering a harbor beside a lighthouse",
     "caption": "Event picture of Japan California in Chaos Redux.",
     "updated": "2026-12-31"
@@ -426,7 +423,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/art/usa-weapons-test.webp",
+    "alt": "Observers watching a mushroom cloud over the sea",
+    "caption": "Super event art of USA Tests Weapons."
   },
   {
     "slug": "equipment-aid",
@@ -464,7 +464,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-078-border-war.png",
+    "image": "/img/wiki/chaos-redux/event-078-border-war.webp",
     "alt": "Sepia picture of armed soldiers facing each other across rubble in the mountains",
     "caption": "Event picture of Border War in Chaos Redux.",
     "updated": "2026-12-31"
@@ -487,7 +487,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-079-the-master.png",
+    "image": "/img/wiki/chaos-redux/event-079-the-master.webp",
     "alt": "Sepia picture of men in coats exchanging papers outside a gated building",
     "caption": "Event picture of The Master in Chaos Redux.",
     "updated": "2026-12-31"
@@ -510,7 +510,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-080-airship.png",
+    "image": "/img/wiki/chaos-redux/event-080-airship.webp",
     "alt": "Black and white picture of an airship flying over a large city",
     "caption": "Event picture of Airship in Chaos Redux.",
     "updated": "2026-12-31"
@@ -575,7 +575,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-091-great-revolution.png",
+    "image": "/img/wiki/chaos-redux/event-091-great-revolution.webp",
     "alt": "Black and white picture of Lenin addressing a crowd with his arm raised",
     "caption": "Event picture of The Great Revolution in Chaos Redux.",
     "updated": "2026-12-31"
@@ -598,7 +598,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-092-greenland-sale.png",
+    "image": "/img/wiki/chaos-redux/event-092-greenland-sale.webp",
     "alt": "Sepia picture of a boat moored at a small northern harbor below snowy mountains",
     "caption": "Event picture of Greenland Sale in Chaos Redux.",
     "updated": "2026-12-31"
@@ -620,7 +620,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-093-portugal-galicia.png",
+    "image": "/img/wiki/chaos-redux/event-093-portugal-galicia.webp",
     "alt": "Sepia old map of the region of Galicia with decorated title panels",
     "caption": "Event picture of Portugal Galicia in Chaos Redux.",
     "updated": "2026-12-31"
@@ -642,7 +642,7 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-095-occupation-revolt.png",
+    "image": "/img/wiki/chaos-redux/event-095-occupation-revolt.webp",
     "alt": "Sepia picture of armed civilians moving along a road toward a stone bridge",
     "caption": "Event picture of Occupation Revolt in Chaos Redux.",
     "updated": "2026-12-31"

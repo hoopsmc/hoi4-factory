@@ -362,6 +362,17 @@ function checkWiki(dist) {
       assert.equal(search(prepared,'Houses of the First Light')[0].e.slug,'lore-houses-first-light');
     }
     assert.ok(entries.length && entries.length === mod.count);
+    urls.add(`${mod.url}/all-articles`);
+    if (mod.key === 'zin') urls.add(`${mod.url}/map`);
+    // The tree holds every article once, and each article page marks its own place in it.
+    const tree = JSON.parse(read(`${mod.url}/tree.json`));
+    const inTree = tree.flatMap(([,,groups]) => groups.flatMap(([,,items]) => items.map(([slug]) => `${mod.url}/${slug}`)));
+    assert.deepEqual(inTree.sort(), entries.map(e => e.url).sort());
+    const all = read(`${mod.url}/all-articles.html`);
+    for (const e of entries) {
+      assert.ok(read(e.url + '.html').includes(`<a href="${e.url}" aria-current="page">`), `No place marked: ${e.url}`);
+      assert.ok(all.includes(`href="${e.url}"`), `Not in the full index: ${e.url}`);
+    }
     for (const entry of entries) {
       urls.add(entry.url);
       urls.add(`${mod.url}/topics/${entry.topic}`);

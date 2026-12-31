@@ -30,14 +30,7 @@
 .wbooks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-gap); margin-top: var(--space-4); }
 .wiki .bpic { aspect-ratio: 2 / 1; }
 .wbooks .bpic { aspect-ratio: 16 / 9; }
-.wfeature .bpic img[src^="/img/wiki/tools/"] { object-fit: contain; }
-.wiki .bpic.zin { --cover: url("/img/wiki/zin/cover.png"); }
-.wiki .bpic.chaos-redux { --cover: url("/img/wiki/chaos-redux/cover.png"); }
-.wiki .bpic:is(.zin,.chaos-redux) { position: relative; isolation: isolate; }
-.wiki .bpic:is(.zin,.chaos-redux)::before {
-  content: ""; position: absolute; inset: -18%; z-index: -1;
-  background: var(--cover) center / cover; filter: blur(20px) brightness(.65);
-}
+.wiki .bpic:is(.zin,.chaos-redux) { background: #05060c; }
 .wiki .bpic:is(.zin,.chaos-redux) img { object-fit: contain; object-position: center; }
 .wbooks .wline { margin: 0; }
 .wbooks .bbody { grid-template-rows: auto 1fr auto; }
@@ -131,5 +124,15 @@
 .wiki .bpic.tools img { object-fit: contain; object-position: center; padding: 5%; }
 .wgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--space-4) var(--space-3); }
 .wgrid a { display: grid; gap: var(--space-2); align-content: start; text-decoration: none; color: var(--color-text-strong); font-size: var(--fs-card); }
-.wgrid img, .wgrid span { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: top; border: 1px solid var(--color-line); border-radius: 8px; }
-.wfeature .bpic img[src*="/heroes/"] { object-position: top; }
+.wgrid img { width: 100%; height: auto; aspect-ratio: var(--tile, 1.5); object-fit: contain; background: var(--color-code); border: 1px solid var(--color-line); border-radius: 8px; }
+.wfeature img[data-whole] { object-fit: scale-down !important; padding: var(--space-3); }
+.wgrid img[data-whole] { object-fit: scale-down !important; }
+.wfeature.wtext { grid-template-columns: minmax(0,1fr); }
+.wnames { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0 var(--space-3); margin-top: var(--space-5); }
+.wnames a { padding: var(--space-3) 0; border-top: 1px solid var(--color-line); text-decoration: none; color: var(--color-text-strong); font-size: var(--fs-card); }
+
+/* Phone: the three collection cards stack, so the whole cover and the whole description have room. */
+@media (max-width: 600px) {
+  .wbooks .bcard { display: flex; flex-direction: column; }
+  .wiki .wbooks .bpic { position: relative; aspect-ratio: 16 / 9; }
+}

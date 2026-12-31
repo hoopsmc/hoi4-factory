@@ -1,6 +1,7 @@
 // The blog: every folder in articles/ is one article (index.md, pictures, drawings/). See README.md for the format.
 // build.mjs calls loadArticles and buildBlog. Without an article the site has no blog page, link or card.
 // BLOG_DRAFTS=<folder> adds the articles of that folder, for a preview of texts that are not public yet.
+import { whole } from '../whole.mjs';
 import { readFile, writeFile, readdir, mkdir, copyFile } from 'node:fs/promises';
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -309,7 +310,7 @@ export async function loadArticles() {
 
 const coverUrl = (a) => `/blog/${a.slug}/${a.cover}`;
 const meta = (a) => `<span class="btopic">${esc(a.topic)}</span><time datetime="${a.date}">${longDate(a.date)}</time><span>${a.minutes} min read</span>`;
-const card = (a, eager) => `<a class="bcard" href="/blog/${a.slug}"><span class="bpic"><img src="${coverUrl(a)}" width="${a.coverSize[0]}" height="${a.coverSize[1]}"${eager ? '' : ' loading="lazy"'} decoding="async" alt="${esc(a.coverAlt)}"></span><span class="bbody"><span class="bmeta">${meta(a)}</span><strong>${esc(a.title)}</strong><span class="bshort">${esc(a.short)}</span></span></a>`;
+const card = (a, eager) => `<a class="bcard" href="/blog/${a.slug}"><span class="bpic"><img src="${coverUrl(a)}" width="${a.coverSize[0]}" height="${a.coverSize[1]}"${eager ? '' : ' loading="lazy"'} decoding="async" alt="${esc(a.coverAlt)}"${whole(coverUrl(a)) ? ' data-whole' : ''}></span><span class="bbody"><span class="bmeta">${meta(a)}</span><strong>${esc(a.title)}</strong><span class="bshort">${esc(a.short)}</span></span></a>`;
 
 // The newest article on the home page
 export const homeCard = (articles) => (articles.length ? `<section class="hsec" aria-labelledby="h-blog"><div class="wrap">

@@ -28,7 +28,7 @@
     "subtopic": "Great enemies",
     "summary": "Smash is the troll king of Krokkum and a great enemy in ZIN. As tall as a ridge, he walks by night and breaks one castle at a time.",
     "body": "Smash is the troll king of Krokkum and a great enemy in ZIN. As tall as a ridge, he walks by night and breaks one castle at a time. The full encounter is in development.\n\n## Where and when {#where}\n\nThe encounter starts in Ugrum. He can rise from the Krokkum ring once his realm is at war, and at the latest after the start of 1751. It is checked monthly and the enemy can be brought down once in a campaign. It moves or acts every 10 days.\n\n## Strength {#strength}\n\n| Against it | Effect |\n| --- | --- |\n| Iron | Strong: it takes half |\n| Magic | Weak: it takes half again as much |\n\nIt strikes with iron. It is especially open to [fire](/wiki/zin/school-fire-and-blood) and [light](/wiki/zin/school-light-and-healing).\n\n## Attacks and warnings {#attacks}\n\n| Attack | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| Both Fists Go Up | 14 days | The castle land pulses red. Take companies and heroes out before the fists land. |\n\nSunlight turns him to stone. The stages follow how much of him has turned.\n\n## How to answer it {#answer}\n\nHe must be held in the open for three dawns. A bait castle draws him, a planted wood hides the way out and a company has to hold while each dawn counts. Each order below can be given once between two moves of the enemy.\n\n| Order | Authority | When | Result |\n| --- | --- | --- | --- |\n| Build a bait castle | 30 | No bait stands there and a company can build it. | He makes for that land. |\n| Plant a wood around it | 20 | The bait castle stands there without a wood. | With a company holding, each dawn counts. |\n\n## Reward {#reward}\n\nA relic of the fight goes to a player's company on the spot, otherwise to another company there, otherwise to the ruler of the land.\n\n## Failure {#failure}\n\nA marked land that is not cleared in time loses every division still standing in it, heroes there are stunned, a tower without a ward can fall and the land keeps a scar. A feint does no harm. His fall damages the infrastructure of the land where it happens.\n\n## Related {#related}\n\nThe general approach to such fights is described under [great enemies](/wiki/zin/bosses). [Heroes](/wiki/zin/heroes) and [towers](/wiki/zin/towers) carry many of the answers.",
-    "image": "/img/wiki/zin/enemies/boss-smash.png",
+    "image": "/img/wiki/zin/enemies/boss-smash.webp",
     "alt": "A giant green troll with iron cuffs leaning over a burning town wall by moonlight",
     "caption": "Portrait of King Smash from ZIN.",
     "related": [
@@ -90,7 +90,10 @@
       "lore-nether",
       "lore-burning-gate",
       "school-light-and-healing"
-    ]
+    ],
+    "image": "/img/wiki/zin/figures/boss-ulgoch.webp",
+    "alt": "Portrait of Ulgoch, King of Demons",
+    "caption": "Ulgoch, King of Demons, as painted for ZIN."
   },
   {
     "status": "In development",
@@ -123,7 +126,10 @@
       "lore-east-lands",
       "sign-fire",
       "school-light-and-healing"
-    ]
+    ],
+    "image": "/img/wiki/zin/enemies/boss-devil-of-mount-ergo.webp",
+    "alt": "A thin winged devil with curled horns",
+    "caption": "The Devil of Mount Ergo."
   },
   {
     "status": "In development",
@@ -138,7 +144,10 @@
       "bosses",
       "sign-water",
       "school-storm-and-tide"
-    ]
+    ],
+    "image": "/img/wiki/zin/enemies/boss-serpent-of-the-sea-of-monsters.webp",
+    "alt": "A coiled green sea serpent with orange fins",
+    "caption": "The Serpent of the Sea of Monsters."
   },
   {
     "status": "In development",
@@ -376,7 +385,10 @@
       "magic",
       "towers",
       "heroes"
-    ]
+    ],
+    "image": "/img/wiki/zin/enemies/mini-under-ice.webp",
+    "alt": "A pale segmented creature with heavy claws",
+    "caption": "The Under-Ice."
   },
   {
     "status": "In development",
@@ -392,7 +404,10 @@
       "magic",
       "towers",
       "heroes"
-    ]
+    ],
+    "image": "/img/wiki/zin/enemies/mini-mukrom-swarms.webp",
+    "alt": "A small winged creature with huge yellow eyes",
+    "caption": "One of a Mukrom swarm."
   },
   {
     "status": "In development",

@@ -6,7 +6,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
-from relief import spine, to_coast, chain, ridges, wave, resample, GREAT, THIN
+from relief import spine, to_coast, chain, ridges, wave, resample, letters, GREAT, THIN
 from ranges import RANGES, PASSES, GROUND
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
@@ -166,8 +166,15 @@ passes = []
 for name, shown in PASSES:
     at = state_at(name)
     if at is None: continue
-    cross = great_wall[np.argmin(((great_wall - at) ** 2).sum(1))]
-    passes.append((shown, [int(cross[0]), int(cross[1])]))
+    passes.append((shown, at))
+# each notch lies where the Wall's name has a space, the one nearest its land: two passes, never one hole
+lets = letters(resample(great_wall, 6, 30), 'GREAT WALL OF AENOR', 14, fill=.7, lo=.03, hi=.97)
+spaces = [((np.array(lets[i][1:3]) + lets[i + 1][1:3]) / 2) for i in (4, 8, 10)]
+for i, (shown, at) in enumerate(sorted(passes, key=lambda p: p[1][1])):
+    k = min(range(len(spaces)), key=lambda k: abs(spaces[k][1] - at[1]))
+    s = spaces.pop(k)
+    cross = great_wall[np.argmin(((great_wall - s) ** 2).sum(1))]
+    passes[[n for n, _ in passes].index(shown)] = (shown, [int(cross[0]), int(cross[1])])
 passes_at = [p for _, p in passes]
 def dist_to(line):
     q = resample(line, 4, 8)
@@ -335,7 +342,7 @@ for end in (great_wall[0], great_wall[-1]):
 signs.sort(key=lambda s: s[2])
 
 json.dump(dict(w=W, h=H, coast=coast, depth=depth, rivers=rivers, signs=signs, wash=wash, realms=realms,
-               regions=regions, seas=seas, places=places, roads=roads, wall=wall, ranges=ranges, ground=ground, cliffs=cliffs,
+               regions=regions, seas=seas, places=places, roads=roads, wall=wall, passes=passes, ranges=ranges, ground=ground, cliffs=cliffs,
                groves=groves, mist=mist, provinces=[pt(p) for p in range(NP)]),
           open(os.path.join(HERE, 'data.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False, default=float)
 open(os.path.join(HERE, '../../../../../zin-atlas-names-left-out.txt'), 'w', encoding='utf-8').write('\n'.join(sorted(left)))

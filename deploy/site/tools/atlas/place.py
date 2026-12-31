@@ -59,6 +59,22 @@ def on_crag(bs, k):
         n = crag[y1, x1] - crag[y0, x1] - crag[y1, x0] + crag[y0, x0]
         if n > .04 * max((x1 - x0) * (y1 - y0), 1): return True
     return False
+def raster(rings):
+    im = Image.new('L', (D['w'], D['h']), 0); d = ImageDraw.Draw(im)
+    for e, p in rings: d.polygon([tuple(q) for q in p], fill=1 if e else 0)
+    return np.asarray(im)
+LAND = raster(D['coast'])
+def clear_ground(bs, k, own):
+    """is the whole word on its own land, or the whole word on open water"""
+    H, W = LAND.shape
+    mine = sea = True
+    for b in bs:
+        x0, x1 = (int(min(max(v / k, 0), W - 1)) for v in (b[0], b[2]))
+        y0, y1 = (int(min(max(v / k, 0), H - 1)) for v in (b[1], b[3]))
+        land = LAND[y0:y1 + 1, x0:x1 + 1]
+        mine = mine and (own[y0:y1 + 1, x0:x1 + 1] & land).mean() >= .88
+        sea = sea and land.mean() <= .04
+    return mine or sea
 def on_line(bs, k, cut):
     """does a box (screen pixels at k) cover a border; cut shrinks the box to the letters themselves"""
     for b in bs:
@@ -111,9 +127,10 @@ def lay(K, grow=1.0, poster=False, wide=False):
     def style(kind):
         font, size, track, caps = STYLE[kind]
         return font, round(size * grow), track, caps
-    def area(kind, name, spots, angles, first, last, extra, strict=True, pad=3):
+    def area(kind, name, spots, angles, first, last, extra, strict=True, pad=3, own=None, size_at=1.0):
         font, size, track, caps = style(kind)
         if wide and kind == 'land': track = .25
+        size = round(size * size_at)
         text = name.upper() if caps else name
         bend = .05 if kind == 'sea' else .03
         w = width(font, size, text, track)
@@ -130,9 +147,9 @@ def lay(K, grow=1.0, poster=False, wide=False):
             for x, y in spots:
                 for a in angles:
                     bs = boxes(x, y, a, K[lv])
-                    if free(lv, bs, pad) and not on_crag(bs, K[lv]) and not (strict and on_line(bs, K[lv], .12)):
+                    if free(lv, bs, pad) and not on_crag(bs, K[lv]) and (own is None or clear_ground(bs, K[lv], own)) and not (strict and on_line(bs, K[lv], .12)):
                         take(lv, lambda k: boxes(x, y, a, k))
-                        labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=round(a, 2), bend=bend, z=lv, m=last, **extra))
+                        labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=round(a, 2), bend=bend, z=lv, m=last, **extra, **(dict(f=size_at) if size_at != 1 else {})))
                         return True
         return False
     def point(kind, name, x, y, first, sign, extra, cross=True):
@@ -168,18 +185,28 @@ def lay(K, grow=1.0, poster=False, wide=False):
         if not wide and not p.get('land') and (p.get('cap') or p['name'] in FAMOUS):
             x, y = p['at']; r = 4 * grow
             take(first_of(p), lambda k: [(x * k - r, y * k - r, x * k + r, y * k + r)])
+    for p in places:                     # a pass is named level with its notch, clear of the range
+        if p.get('mark') != 'pass': continue
+        _, size, track, _ = style('city')
+        lv, x, y = lv_of(1), p['at'][0] + 34, p['at'][1]
+        w = width('text', size, p['name'], track)
+        take(lv, lambda k: [(x * k, y * k - size * .6, x * k + w, y * k + size * .6)])
+        labels.append(dict(t=p['name'], n=p['name'], k='city', x=x, y=y, z=lv, m=top, dx=0, dy=round(-size * .62, 1), sign=False, **card(p['name'], 'A pass through the Great Wall of Aenor.')))
     # names which run on the thing itself are set first, so that every other name keeps clear of them
     def on_thing(name, line, size, ink=None, kind='wall', slug=None):
-        need = len(name) * size * .85
         length = sum(math.dist(a, b) for a, b in zip(line, line[1:]))
-        if length < need:                     # a short line: the name runs a little past both ends
-            (ax, ay), (bx, by) = line[0], line[-1]; grown = (need / length - 1) / 2
-            line = [[ax - (bx - ax) * grown, ay - (by - ay) * grown], *line, [bx + (bx - ax) * grown, by + (by - ay) * grown]]
+        z = 0
+        # a name is never longer than the thing: it grows smaller, then waits for a closer level or is left out
+        fit = (length + size) / (width('name', 100, name.upper(), .1) / 100)
+        if fit < size:
+            if (wide or poster) and fit * K[0] < 9.5: return
+            size = round(fit, 1)
+            z = next((i for i in range(N) if size * K[i] >= 9.5), top)
         lets = letters(line, name.upper(), size, fill=.62 if len(name) < 14 else .7, lo=.03, hi=.97)
         for c, x, y, _ in lets:
-            take(0, lambda k: [((x - size * .6) * k, (y - size * .6) * k, (x + size * .6) * k, (y + size * .6) * k)])
+            take(z, lambda k: [((x - size * .6) * k, (y - size * .6) * k, (x + size * .6) * k, (y + size * .6) * k)])
         mid = lets[len(lets) // 2]
-        labels.append(dict(t=name.upper(), n=name, k=kind, x=mid[1], y=mid[2], z=0, m=top, on=lets, size=size,
+        labels.append(dict(t=name.upper(), n=name, k=kind, x=mid[1], y=mid[2], z=z, m=top, on=lets, size=size,
                            **({'ink': ink} if ink else {}), **card(name, 'A part of the world of Aoaz.', slug)))
     for r in ([D['wall']] if D['wall'] else []) + D['ranges']:
         big = r['rank'] in ('great', 'wall')
@@ -197,10 +224,18 @@ def lay(K, grow=1.0, poster=False, wide=False):
         if wide:                          # more places to try, all within the land or close beside it
             x, y = reg['at'][:2]
             spots = spots[:400] + sorted(((x + dx, y + dy) for dx in range(-150, 151, 25) for dy in range(-120, 121, 20)), key=lambda q: math.dist(q, (x, y)))
-        area('land', reg['name'], spots[:600] if wide else spots[:160] or [reg['at'][:2]], [reg['at'][2], 0, reg['at'][2] / 2, -.3, .3], 0, 0 if poster else 1,
-             card(reg['name'], 'One of the lands of Aoaz.'), strict=False, pad=4 if wide else 12 * grow)
+        own = raster(region_rings.get(pretty(reg['name']), []))
+        x, y = reg['at'][:2]
+        ys, xs = np.nonzero(own[::8, ::8])
+        near = [(x + dx, y + dy) for dx in range(-260, 261, 20) for dy in range(-200, 201, 16)]
+        if len(xs): near.sort(key=lambda q: float(np.hypot(xs * 8 - q[0], ys * 8 - q[1]).min()) + math.dist(q, (x, y)) * .15)
+        for size_at in (1.0, .85, .72):
+            if area('land', reg['name'], spots[:500] + near, [reg['at'][2], 0, reg['at'][2] / 2, -.3, .3, -.6, .6], 0, 0 if poster else 1,
+                    card(reg['name'], 'One of the lands of Aoaz.'), strict=False, pad=6 if wide else 12, own=own, size_at=size_at): break
+        else: print('land without room:', reg['name'], 'wide' if wide else 'poster' if poster else 'atlas')
     for s in sorted(D['seas'], key=lambda s: -s['at'][4]):
         x, y, a = s['at'][:3]
+        if wide and not (s['at'][4] > 30000 or s['name'] == 'Great Lake'): continue
         spots = [(x + dx, y + dy) for dy in (0, -14, 14, -30, 30) for dx in (0, -30, 30, -60, 60)]
         first = lv_of(0 if s['at'][4] > 9000 or s['name'] == 'Great Lake' else 1)
         if not area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.')):

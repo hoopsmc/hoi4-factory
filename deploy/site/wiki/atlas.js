@@ -119,7 +119,7 @@ async function start(root) {
       if (l.on) { along(g, l, free); continue; }
       const [X, Y] = toScreen(l.x, l.y);
       if (X < -250 || X > W + 250 || Y < -100 || Y > H + 100) continue;
-      const [font, base, track] = M.style[l.k], size = base * grow;
+      const [font, base, track] = M.style[l.k], size = base * grow * (l.f || 1);
       g.font = `${size}px 'Atlas ${font === 'name' ? 'Name' : 'Text'}'`;
       const soft = l.k === 'land';
       const colour = l.k === 'sea' ? '#2c4a5c' : soft ? 'rgba(96,68,50,.66)' : ['realm', 'great', 'famous', 'wall'].includes(l.k) ? '#6e2e22' : l.k === 'area' ? '#5c4a38' : INK;
@@ -176,6 +176,16 @@ async function start(root) {
 
   // ---- frames: while the map moves the last painting is slid and stretched, then painted again ----
   let queued = 0, settle = 0, painted = null, stale = true;
+  // the neat line of the chart, over the realms which the world's edge cuts
+  function edge(g) {
+    const [x0, y0] = toScreen(0, 0), [x1, y1] = toScreen(M.w, M.h);
+    for (const [off, color] of [[13, '#403022'], [11, '#ece0c4'], [4, '#403022'], [2.6, '#ece0c4']]) {
+      const w = off * s;
+      g.fillStyle = color;
+      g.fillRect(x0, y0, x1 - x0, w); g.fillRect(x0, y1 - w, x1 - x0, w);
+      g.fillRect(x0, y0, w, y1 - y0); g.fillRect(x1 - w, y0, w, y1 - y0);
+    }
+  }
   function paint() {
     painted = { c: [...c], s };
     shot.width = canvas.width; shot.height = canvas.height;
@@ -187,6 +197,7 @@ async function start(root) {
     u.globalCompositeOperation = 'destination-out';
     u.translate(W / 2, H / 2); u.scale(s, s); u.translate(-c[0], -c[1]); u.fill(crags);
     g.drawImage(under, 0, 0, W, H);
+    edge(g);
     names(g); stale = false;
   }
   function frame() {

@@ -11,8 +11,10 @@ export function bundle(mod, art) {
       media.add(entry.image);
       media.add(art.poster(entry.image));
     }
-    const {slug,title,titles,summary,body,category,subtopic,aliases,related,connections,image,alt,caption,updated,status} = entry;
-    return {slug,title,titles,summary,body,category,subtopic,aliases,related,connections,image,alt,caption,updated,status};
+    for (const path of JSON.stringify([entry.icon,entry.art,entry.gallery,entry.media]).match(/\/(?:img|blog)\/[\w\/-]+\.(?:jpe?g|png|webp|gif|svg)/gi) || []) media.add(path);
+    for (const path of [...media]) if (path.startsWith('/img/')) media.add(art.small(path));
+    const {slug,title,titles,summary,body,category,subtopic,aliases,related,connections,image,alt,caption,updated,status,icon,art:wideArt,gallery,facts,media:pictures} = entry;
+    return {slug,title,titles,summary,body,category,subtopic,aliases,related,connections,image,alt,caption,updated,status,icon,art:wideArt,gallery,facts,media:pictures};
   });
   const {key,name,build,revision,source,image,alt,text} = mod;
   return {key,name,build,revision,source,image,alt,text,entries,media:[...media].sort()};
