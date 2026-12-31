@@ -111,7 +111,7 @@ export function pictures(dist) {
     const media = /\.gif$/i.test(image)
       ? `<button type="button" data-gif="${image}">${img(image, alt, lazy)}<span>Play</span></button>`
       : /\.mp4$/i.test(image)
-      ? `<video width="${w}" height="${h}" controls muted playsinline preload="none" poster="${poster(image)}" src="${image}" aria-label="${esc(alt)}"></video>`
+      ? `<video class="loop" width="${w}" height="${h}" controls muted loop playsinline preload="none" poster="${poster(image)}" data-poster="${poster(image)}" src="${image}" aria-label="${esc(alt)}"></video>`
       : `<a class="zoom" href="${image}" data-zoom>${img(image, alt, lazy)}</a>`;
     const full = poster(image) !== image ? 'Open full video' : 'Open full image';
     const original = `<a class="wfull" href="${image}" aria-label="${full}: ${esc(alt)}">${full}</a>`;
