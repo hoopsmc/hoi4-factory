@@ -1,0 +1,113 @@
+[
+ {
+  "slug": "script-extender-install-and-check",
+  "title": "Extender • Install, check and remove",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "Installing the optional module, reading its log, using feature triggers in a mod and turning it off again.",
+  "aliases": [
+   "winmm.dll",
+   "hse.log",
+   "hse_present",
+   "hse-disabled.txt"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-moments",
+   "script-extender-multiplayer"
+  ],
+  "image": "/blog/hoi4-script-extender/loop-closed.mp4",
+  "alt": "States along a front in Ethiopia change from red to blue as a script closes them",
+  "caption": "A recording of the running game. The script closes states along the front.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "script-extender-insertions",
+  "title": "Extender • Insertions into game files",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "A mod can change part of a window, script or shader file as the game reads it, without replacing the file.",
+  "aliases": [
+   "hse/insertions",
+   "window insertions",
+   "hse_feature_insertions"
+  ],
+  "related": [
+   "script-extender-install-and-check",
+   "script-extender-modules"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "script-extender-light-and-weather",
+  "title": "Extender • Light, snow, weather and cursor light",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "Flags that change how the map looks: coloured state light, snow lines, weather pictures and a light that follows the pointer.",
+  "aliases": [
+   "hse_ground_glow",
+   "hse_snow_line",
+   "hse_cursor_light"
+  ],
+  "related": [
+   "script-extender-world",
+   "script-extender-multiplayer"
+  ],
+  "image": "/blog/hoi4-script-extender/lazio-ash-frost.webp",
+  "alt": "Frost and ash tints over the land around Ancona in the game map",
+  "caption": "Ground tints seen from near.",
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "script-extender-land-in-stages",
+  "title": "Extender • Land that rises and sinks",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "A prepared chain of empty states can be raised from the sea or given back to it by events, decisions and focuses.",
+  "aliases": [
+   "Land in stages",
+   "Talvyr",
+   "hse_land_rise",
+   "hse_feature_land"
+  ],
+  "related": [
+   "script-extender-world",
+   "script-extender-install-and-check"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "script-extender-multiplayer",
+  "title": "Extender • Shared games and visual mode",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "What runs in multiplayer, what stays off and how a mod keeps working when only its pictures are active.",
+  "aliases": [
+   "hse-shared.txt",
+   "visual mode",
+   "multiplayer extender"
+  ],
+  "related": [
+   "script-extender-install-and-check",
+   "script-extender-light-and-weather"
+  ],
+  "updated": "2026-12-31"
+ },
+ {
+  "slug": "script-extender-modules",
+  "title": "Extender • Own modules, native parts and builds",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "For developers: how to add an ability in Rust, ship a native part for one mod or build a smaller extender.",
+  "aliases": [
+   "native parts",
+   "HSE_NATIVE",
+   "module.rs"
+  ],
+  "related": [
+   "script-extender-insertions",
+   "script-extender"
+  ],
+  "updated": "2026-12-31"
+ }
+]
