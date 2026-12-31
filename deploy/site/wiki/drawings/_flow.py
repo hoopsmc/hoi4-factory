@@ -45,7 +45,7 @@ def flow(name, rows, end=()):
                 x2 = min(max(x1, bx + 20), bx + cw - 20)
                 d.arrow([(x1, ay + ah + (30 if apart else 4)), (x2, by - 4)])
             if label and not apart:
-                d.text(W / 2 + 14, y - 34, label, 16, "#aab4d8")
+                d.text(W / 2 + 14, y - 34 - 10 * label.count("\n"), label, 16, "#aab4d8")
         previous, label, stop = keys, "", quiet
         y += h + 46
     d.save()

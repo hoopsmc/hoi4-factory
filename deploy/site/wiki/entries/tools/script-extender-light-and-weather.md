@@ -15,7 +15,7 @@ Write these in state scope, except the global snow line. Clear a flag with `clr_
 | Ten days of blowing snow | `set_state_flag = { flag = hse_weather_snowstorm value = 80 days = 10 }` |
 | Low mist | `set_state_flag = { flag = hse_weather_fog value = 50 }` |
 
-Light strengths run from 20 to 90 in steps of ten. Within a style the first colour wins in the order red, green, gold, blue, violet, white. Frost, ash, dark, red and blue use `hse_feature_ground`. Green uses `hse_feature_ground_glow`, weather `hse_feature_ground_weather`, pulse `hse_feature_ground_pulse`, snow line `hse_feature_ground_snowline`.
+Light strengths run from 20 to 90 in steps of ten. Within a style the first colour wins in the order red, green, gold, blue, violet, white. Frost, ash, dark, red and blue use `hse_feature_ground`. Green, violet and white use `hse_feature_ground_glow`. Gold uses `hse_feature_ground_gold`, which version 0.2.0 answers together with `hse_feature_ground_glow`. Weather uses `hse_feature_ground_weather`, pulse `hse_feature_ground_pulse`, snow line `hse_feature_ground_snowline`.
 
 ## Cursor light
 

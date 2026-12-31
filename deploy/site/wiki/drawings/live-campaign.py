@@ -5,7 +5,7 @@ flow("live-campaign", [
     [("file", "Run folder", "BRIEF.txt, plan in force")],
     "its line to the client",
     [("agent", "Agent plays, watched", "pause after 15 min without a call")],
-    "goal, date, disk or 45 min silent",
+    "goal, date, game memory\nor 45 min silent",
     [("game", "Run ends", "paused, saved by the game,", "report.md in the run folder")],
     "load the save, play --continue",
     [("tool", "Next segment", "same plan and memory,", "older save refused")],
