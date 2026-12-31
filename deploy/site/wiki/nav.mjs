@@ -36,6 +36,22 @@ function byName(entries, name, small) {
   return [...groups].sort(([x], [y]) => rank(x) - rank(y) || x.localeCompare(y, 'en')).map(([name, entries]) => ({name, entries}));
 }
 
+// Topics follow what a reader asks first: play, then the world, then its past. Others keep their order by name.
+const order = ['gameplay', 'tutorial', 'heroes', 'spells', 'units', 'towers', 'encounters', 'disasters', 'realms', 'peoples-and-origins', 'places', 'history', 'legends', 'mythology', 'comics',
+  'campaign', 'events', 'evolutions', 'clusters', 'scenarios', 'start-here', 'products', 'setup'];
+const rankOf = t => order.includes(t.key) ? order.indexOf(t.key) : order.length;
+
+// A small sign for each topic, drawn on a 24 grid.
+const signs = {
+  gameplay:'M8 5l11 7-11 7z', tutorial:'M3 8l9-4 9 4-9 4zM7 11v5c3 2 7 2 10 0v-5', heroes:'M4 18h16M5 15L4 7l5 4 3-6 3 6 5-4-1 8z',
+  spells:'M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z', units:'M5 19L19 5M14 5h5v5M5 5l14 14M5 10V5h5', towers:'M6 21V9h12v12M6 9V4h3v2h6V4h3v5M10 21v-5h4v5',
+  encounters:'M4 4c2 4 3 5 8 5s6-1 8-5c1 8-2 12-8 16C6 16 3 12 4 4zM9 12h1M14 12h1', disasters:'M13 2L5 14h6l-1 8 9-13h-6z',
+  realms:'M5 21V3h13l-3 4 3 4H5', 'peoples-and-origins':'M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-4 3-6 6-6s6 2 6 6M16 11a3 3 0 100-6M18 14c2 1 3 3 3 6',
+  places:'M3 20l6-11 4 6 3-4 5 9z', history:'M6 3h12M6 21h12M7 3c0 6 10 12 10 18M17 3c0 6-10 12-10 18', legends:'M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3zM9 9h5',
+  mythology:'M12 4v2M12 18v2M4 12h2M18 12h2M12 8a4 4 0 100 8 4 4 0 000-8z', comics:'M3 5h8v14H3zM13 5h8v6h-8zM13 13h8v6h-8z'
+};
+const sign = key => `<svg class="sign" viewBox="0 0 24 24" aria-hidden="true"><path d="${signs[key] || 'M5 4h14v16H5zM9 9h6M9 13h6'}"/></svg>`;
+
 /** Gives every topic its groups and every entry its group. */
 export function arrange(mod) {
   // Chaos Redux events are grouped by the first cluster page that links to them.
@@ -46,6 +62,7 @@ export function arrange(mod) {
       if (!cluster.has(url)) cluster.set(url, c.title);
     }
   }
+  mod.topics.sort((x, y) => rankOf(x) - rankOf(y) || x.title.localeCompare(y.title, 'en'));
   for (const topic of mod.topics) {
     let groups;
     if (mod.key === 'chaos-redux' && topic.key === 'events') {
@@ -74,7 +91,7 @@ export function sidebar(mod, topic, entry, here) {
         return `<li data-group="${g.key}"${on ? ' class="open"' : ''}><a class="tgroup" href="${g.url}">${esc(g.name)}<span>${g.entries.length}</span></a>${on ? items(g) : ''}</li>`;
       })}</ul>`;
     }
-    return `<li data-topic="${t.key}"${open ? ' class="open"' : ''}><a class="ttopic" href="${t.url}"${here === t.url ? ' aria-current="page"' : ''}>${esc(t.title)}<span>${t.entries.length}</span></a>${inner}</li>`;
+    return `<li data-topic="${t.key}"${open ? ' class="open"' : ''}><a class="ttopic" href="${t.url}"${here === t.url ? ' aria-current="page"' : ''}>${sign(t.key)}<b>${esc(t.title)}</b><span>${t.entries.length}</span></a>${inner}</li>`;
   });
   return `<aside class="wside">
     <details class="wnav" open data-tree="${mod.url}/tree.json" data-mod="${mod.url}">

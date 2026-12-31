@@ -1,10 +1,11 @@
 // The start page, one portal for each mod and the lists of each topic.
 import { esc } from '../blog/blog.mjs';
+import { whole } from '../whole.mjs';
 
 const list = (items, render) => items.map(render).join('');
 const n = x => x.toLocaleString('en');
 const arrow = '<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>';
-const Z = '/img/wiki/zin/', C = '/img/wiki/chaos-redux/', T = '/img/wiki/tools/', B = '/blog/how-zin-is-built/';
+const Z = '/img/wiki/zin/', P = '/img/wiki/zin/portal/', C = '/img/wiki/chaos-redux/', T = '/img/wiki/tools/', B = '/blog/how-zin-is-built/';
 
 // Each tile: title, pictures to try, one sentence, topic keys (counted and linked), chosen articles.
 export const portals = {
@@ -12,22 +13,22 @@ export const portals = {
     wide: [Z + 'comics-aenor-1748.png'],
     start: ['how-zin-plays', 'tutorial', 'lore-aoaz', 'lore-ages'],
     tiles: [
-      ['Heroes', [Z + 'heroes/hero-golden-king.png'], 'Named champions who lead hosts, hunt great enemies and grow in rank.', ['heroes'], ['heroes', 'hero-golden-king', 'hero-corin-aurar']],
-      ['Magic', [Z + 'comics/mirolon-1.png'], 'Schools, rune signs and battlefield strikes, each with its price.', ['spells'], ['magic', 'runes', 'strike-fireball']],
-      ['Great enemies and hunts', [B + 'giant.webp'], 'Titans, dragons and beasts that no line of foot can simply hold.', ['encounters'], ['bosses', 'boss-roka', 'boss-dragon-of-the-mountain']],
-      ['Realms', [Z + 'comics/lerendor-1.png'], 'Every country on the map, with its people, faith and overlord.', ['realms'], ['realm-aenor', 'realm-lerendor', 'realm-coldor', 'realm-gala']],
-      ['Armies', [Z + 'comics.png'], 'What can be raised, what it costs and how it fights.', ['units'], ['units', 'unit-levy', 'unit-archers', 'armies']],
-      ['Towers and sieges', [B + 'storm.jpg'], 'Watch crews, named towers and the taking of walled places.', ['towers'], ['towers', 'sieges', 'tower-bowmen']],
-      ['Peoples', [Z + 'comics/magical-1.png'], 'Men, elves, dwarves, orcs and the great folk, and where they come from.', ['peoples-and-origins'], ['lore-men', 'lore-forest-elves', 'lore-dragons']],
-      ['History and legends', [Z + 'comics/nazerun-1.png'], 'Four ages of the continent, its tales and its gods.', ['history', 'legends', 'mythology'], ['lore-ages', 'lore-aen', 'lore-volgan', 'lore-worship-of-twelve']],
-      ['Places', [Z + 'comics/gala-1.png'], 'Lands, cities, mountains and seas of Aoaz.', ['places'], ['lore-aoaz', 'lore-parim', 'lore-great-wall']],
+      ['How it plays', [B + 'realm.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay', 'tutorial'], ['how-zin-plays', 'tutorial', 'economy']],
+      ['Heroes', [P + 'heroes.webp'], 'Named champions who lead hosts and hunt great enemies.', ['heroes'], ['heroes', 'hero-golden-king', 'hero-corin-aurar']],
+      ['Magic', [P + 'magic.webp'], 'Schools, rune signs and battlefield strikes, each with its price.', ['spells'], ['magic', 'runes', 'strike-fireball']],
+      ['Armies', [P + 'armies.webp'], 'What can be raised, what it costs and how it fights.', ['units'], ['units', 'unit-levy', 'armies']],
+      ['Towers and sieges', [P + 'towers.webp'], 'Watch crews, named towers and the taking of walled places.', ['towers'], ['towers', 'sieges', 'tower-bowmen']],
+      ['Great enemies and hunts', [B + 'giant.webp'], 'Titans, dragons and beasts that no line of foot can hold.', ['encounters'], ['bosses', 'boss-roka', 'boss-dragon-of-the-mountain']],
+      ['Realms', [P + 'realms.webp'], 'Every country on the map, with its people, faith and overlord.', ['realms'], ['realm-aenor', 'realm-lerendor', 'realm-coldor']],
+      ['Peoples', [P + 'peoples.webp'], 'Men, elves, dwarves, orcs and the great folk.', ['peoples-and-origins'], ['lore-men', 'lore-forest-elves', 'lore-dragons']],
+      ['Places', [P + 'places.webp'], 'Lands, cities, mountains and seas of Aoaz.', ['places'], ['lore-aoaz', 'lore-parim', 'lore-great-wall']],
+      ['History and legends', [P + 'history.webp'], 'Four ages of the continent, its tales and its gods.', ['history', 'legends', 'mythology'], ['lore-ages', 'lore-aen', 'lore-volgan']],
       ['Comics', [Z + 'comics-coldor-1748.png'], 'The illustrated openings shown when a realm is chosen.', ['comics'], ['comics', 'comics-aenor-1748', 'comics-coldor-1748']],
-      ['How it plays', [B + 'realm.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay', 'tutorial'], ['how-zin-plays', 'tutorial', 'economy', 'trade']],
-      ['Great disasters', [Z + 'disasters/quake.png', Z + 'disasters/ergo.png'], 'Blows of land, sea and sky that are announced before they fall.', ['disasters'], ['great-disasters', 'disaster-drought']]
+      ['Great disasters', [Z + 'disasters/quake.png'], 'Blows of land, sea and sky, announced before they fall.', ['disasters'], ['great-disasters', 'disaster-drought', 'disaster-hard-winter']]
     ]
   },
   'chaos-redux': {
-    wide: [C + 'cover.png'],
+    wide: [C + 'card.jpg', C + 'cover.png'],
     start: ['how-chaos-redux-works', 'settings', 'event-log', 'chaos-meter'],
     tiles: [
       ['How the chaos works', [], 'The meter, the countdown and the conditions that decide what happens next.', ['campaign'], ['how-chaos-redux-works', 'chaos-meter', 'countdown']],
@@ -57,9 +58,16 @@ export function makeHelpers(mod, art) {
   return {bySlug, get, best};
 }
 
+const marked = img => img.replace('<img ', '<img data-whole ');
+// A tile fills its frame only with a picture cut for that shape. Any other one is shown whole.
+function tilePicture(art, src) {
+  const [w, h] = art.dimensions(art.poster(src));
+  const img = art.img(art.small(src), '');
+  return whole(src) || Math.abs(w / h / (16 / 9) - 1) > 0.08 ? marked(img) : img;
+}
 function tile(art, {href, picture, title, meta, text, links}) {
   return `<section class="wtile">
-    <a class="wpic${picture ? '' : ' plain'}" href="${href}" tabindex="-1" aria-hidden="true">${picture ? art.img(art.small(picture), '') : `<span>${esc(title)}</span>`}</a>
+    <a class="wpic${picture ? '' : ' plain'}" href="${href}" tabindex="-1" aria-hidden="true">${picture ? tilePicture(art, picture) : `<span>${esc(title)}</span>`}</a>
     <div class="wtbody"><h3><a href="${href}">${esc(title)}</a>${meta ? `<span>${meta}</span>` : ''}</h3><p>${esc(text)}</p>
     ${links.length ? `<ul>${list(links, e => `<li><a href="${e.url}">${esc(e.title)}</a></li>`)}</ul>` : ''}</div>
   </section>`;
@@ -88,7 +96,7 @@ export function portal(mod, art, atlas, updates) {
 }
 
 export function start(books, art, updates) {
-  const pictures = {zin:Z + 'comics-aenor-1748.png', 'chaos-redux':C + 'cover.png', tools:T + 'cover.png'};
+  const pictures = {zin:P + 'door.webp', 'chaos-redux':books.find(b => b.key === 'chaos-redux')?.card?.image || C + 'cover.png', tools:T + 'cover.png'};
   const featured = [['zin', 'hero-golden-king'], ['zin', 'boss-roka'], ['zin', 'lore-aen'], ['chaos-redux', 'zombie-outbreak'], ['chaos-redux', 'soviet-collapse'], ['tools', 'modding-workflow']]
     .map(([m, s]) => books.find(b => b.key === m)?.entries.find(e => e.slug === s)).filter(Boolean);
   return `<div class="doors">${list(books, m => `<section class="door ${m.key}">
@@ -103,7 +111,7 @@ export function start(books, art, updates) {
 
 export const card = (art, e, note = '') => {
   const src = e.image && wide(art, e.image) ? art.small(e.image) : e.icon;
-  return `<a class="wcard${/\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? art.img(src, '') : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.title)}</strong><em>${esc(e.summary)}</em></span></a>`;
+  return `<a class="wcard${/\/heroes\//.test(src || '') ? ' tall' : ''}" href="${e.url}">${src ? marked(art.img(src, '')) : ''}<span>${note ? `<small>${esc(note)}</small>` : ''}<strong>${esc(e.title)}</strong><em>${esc(e.summary)}</em></span></a>`;
 };
 
 export function topicPage(mod, topic, art) {

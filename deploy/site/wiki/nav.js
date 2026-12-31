@@ -62,7 +62,7 @@
     async function decorate(li) {
       const link = li.querySelector(':scope > a');
       const button = el('button', {type:'button', className:'twist'});
-      button.setAttribute('aria-label', 'Show ' + link.firstChild.textContent);
+      button.setAttribute('aria-label', 'Show ' + (link.querySelector('b') || link.firstChild).textContent);
       button.setAttribute('aria-expanded', li.classList.contains('open'));
       button.addEventListener('click', e => { e.stopPropagation(); set(li, !li.classList.contains('open')).catch(() => { location.href = link.href; }); });
       li.prepend(button);

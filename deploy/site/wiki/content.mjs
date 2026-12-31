@@ -30,7 +30,7 @@ export const mods = [
       ['countdown', 'Event timing'],
       ['chaos-meter', 'Chaos Meter']
     ],
-    text: 'Chaos Redux is an event mod for Hearts of Iron IV that can change the entire world of a campaign. Disasters, plagues, uprisings, strange weapons and stranger creatures strike anywhere on the map and leave lasting marks on countries, peoples, the land and the war itself. A global Chaos Meter rises with wars and deaths. With it events evolve into larger ones, join into clusters and can end in world endings that destroy the world.',
+    text: 'Chaos Redux is an event mod for Hearts of Iron IV that can change the entire world of a campaign. Disasters, plagues, uprisings, strange weapons and stranger creatures strike anywhere on the map and leave lasting marks on countries, peoples, the land and the war itself. A global Chaos Meter rises with wars and deaths. With it events evolve into larger ones, join into clusters and can end the world.',
     image: '/img/wiki/chaos-redux/cover.png', alt: 'A third eye on a red and gold Chaos Redux poster',
     card: {image: '/img/wiki/chaos-redux/card.jpg', alt: 'The super event Death in Chaos Redux, a full screen announcement over the world map'}
   },

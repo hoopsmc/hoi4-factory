@@ -85,7 +85,7 @@
 .wcard { display: flex; flex-direction: column; border: 1px solid var(--color-line); border-radius: var(--radius-md); background: var(--card-bg); overflow: hidden; text-decoration: none; color: var(--color-text); content-visibility: auto; contain-intrinsic-size: auto 260px; }
 .wcard:hover { border-color: var(--color-line-accent); background: var(--card-bg-hover); }
 .wcard img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; background: #0b1024; }
-.wcard.tall img { aspect-ratio: 4 / 5; object-fit: cover; object-position: top; }
+.wcard.tall img { aspect-ratio: 26 / 35; }
 .wcard > span { display: grid; gap: 4px; padding: var(--space-3); }
 .wcard small { color: var(--color-violet); text-transform: uppercase; letter-spacing: .1em; font-size: var(--fs-xs); }
 .wcard em { font-style: normal; font-size: var(--fs-sm); color: var(--color-muted-strong); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
@@ -188,3 +188,15 @@
   .wcard > span { padding: var(--space-2); }
   .ixbar { top: 56px; }
 }
+
+/* The column stands the full height of the window and scrolls by itself. */
+.wtree .sign { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--color-violet); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; align-self: center; }
+.wtree .ttopic b { flex: 1; font-weight: inherit; }
+@media (min-width: 1101px) { .wnav > nav { height: calc(100vh - 104px); } }
+/* Tiles of a row end level: three links each, one below the other. */
+.wtbody p { min-height: 3em; }
+.wtbody ul { flex-direction: column; }
+.wpic { aspect-ratio: 16 / 9; }
+/* The header keeps the line of the wiki below it. */
+body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { width: min(1540px, 100% - var(--wrap-gutter)); }
+.wiki .wpic img[data-whole], .wiki .wcard img[data-whole] { object-fit: contain !important; }
