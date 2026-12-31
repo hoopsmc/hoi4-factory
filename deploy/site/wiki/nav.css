@@ -74,6 +74,7 @@
 /* Words in a table column are not broken apart. */
 .wiki .prosebody th, .wiki .prosebody td { overflow-wrap: normal; }
 .wiki .prosebody td code { overflow-wrap: break-word; }
+@media (max-width: 700px) { .wiki .prosebody .ptable:not(.many) td:first-child { width: 38%; } .wiki .prosebody td + td code { overflow-wrap: anywhere; } }
 .door > div { display: flex; flex-direction: column; flex: 1; padding: var(--space-4); }
 .door h2 { margin: 0 0 var(--space-2); }
 .door h2 img { width: 40px; height: 40px; object-fit: cover; border-radius: 8px; vertical-align: -10px; margin-right: var(--space-2); }
