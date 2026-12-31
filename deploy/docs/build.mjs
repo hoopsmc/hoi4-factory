@@ -559,10 +559,21 @@ const staticPages = {
 </ul>`,
   },
   "hoi4-factory": {
-    lead: "A platform for making whole Hearts of Iron IV mods, from the first idea to the Workshop, where people and AI agents work on the same project. In development.",
-    body: `<p>HOI4 Factory is a platform for making Hearts of Iron IV mods, in development as a web app. One project in it holds a whole mod: its idea and plan, its files and their history, its pictures and models, the people and AI agents who work on it, every check that ran, and the way to the Steam Workshop. You work on the mod by describing what you want, by editing it in visual editors that look like the game, or by hand in the files. All three change the same ordinary mod files.</p>
-<p>The aim is to change how HOI4 mods are made and to set a new standard for it. Someone with an idea and no tools should be able to reach a playable mod, and an experienced team should be able to run a large one with the plan, the files and the tests in one place. The app is open source, but you cannot build a mod in it yet. The separate tools it is made from can be used today. They are free, work on your own computer and are described in these docs.</p>
-<p>This page describes the finished platform as it is intended, and much of it does not exist yet. The steps and parts below carry one of three marks, and <a href="#state">a list near the end</a> sorts everything by them:</p>
+    lead: "The upcoming all-in-one app that brings every tool together in one place, where people and AI agents build Hearts of Iron IV mods.",
+    body: `<p>HOI4 Factory is the free and open-source app this site is named after, and the product all of today's tools lead to: one app that brings them together, where people and AI agents build mods side by side. It is in development and has no release date yet. The tools below work today on their own, and a preview of the app is already online.</p>
+<h2 id="what-it-is-for">What it is for</h2>
+<p>HOI4 Factory will be one place, in your browser, where you and an AI agent build a real Hearts of Iron IV mod together. This is what it is being built to do. None of it can be used today.</p>
+<ul>
+<li><strong>Every tool in one app.</strong> It will build on HOI4 Agentic Setup to create, upload or import a mod, and on the HOI4 tools for focus trees, events, decisions and previews.</li>
+<li><strong>No coding client needed.</strong> The agent will run in the app itself. You will be able to use your own model API key or any OpenAI-compatible service.</li>
+<li><strong>Your mod stays yours.</strong> The source will be ordinary mod files with their Git history. You will be able to download it, push it to GitHub and carry on outside the app at any time.</li>
+<li><strong>Words, visuals or both.</strong> You will be able to describe a task in plain language or make a change in a visual preview. Both will lead to the same mod files.</li>
+<li><strong>Every change can be reviewed.</strong> The app will check what the agent changed, show it as a diff, say what was checked and what was not, and let you undo it.</li>
+<li><strong>Work together.</strong> You will be able to invite other people into a project, and each will work on their own branch.</li>
+</ul>
+<p>Map editing and more editors are planned for later.</p>
+<h2 id="marks">What the marks on this page mean</h2>
+<p>The sections below describe the finished platform as it is intended. The steps and parts in them carry one of three marks, and <a href="#state">a list near the end</a> sorts everything by them:</p>
 <div class="tw"><table>
 <tr><th>Mark</th><th>Meaning</th></tr>
 <tr><td><span class="st now">Today</span></td><td>Released or online. You can use it now.</td></tr>
@@ -573,7 +584,7 @@ const staticPages = {
 <h2 id="the-problem">The problem it solves</h2>
 <p>A HOI4 mod is made of many kinds of work that depend on each other. One new focus branch needs script for the focuses, events and ideas they start, icons, text in every language, and a sensible place in the tree. A new country also needs a map, history files, leaders, portraits and an army. Each kind has its own file format and usually its own program. The game often says little when something is wrong: a missing bracket or a misspelled name can switch off a whole file, and you find out after a restart, or from a player.</p>
 <p>AI coding agents can write much of this, but an agent alone does not solve it. It can invent script commands the game does not have, forget what was decided last week, or report something as finished that nobody has opened in the game. And when several people work on one mod, the plan sits in a chat, the art in a shared folder, the newest files on one person's computer and the knowledge in someone's head.</p>
-<p>HOI4 Factory puts the work into one process with one source, a shared memory and checks that run the same way for every change, whoever made it.</p>
+<p>The aim is to change how HOI4 mods are made and to set a new standard for it. Someone with an idea and no tools should be able to reach a playable mod, and an experienced team should be able to run a large one with the plan, the files and the tests in one place. HOI4 Factory puts the work into one process with one source, a shared memory and checks that run the same way for every change, whoever made it.</p>
 
 <h2 id="software-factory">What a software factory is</h2>
 <p>A software factory is a way of organising development as a repeatable process. An idea enters on one side, a tested release leaves on the other, and each stage between them has a defined input, a defined result and a check. AI agents do much of the work inside the stages. People decide what is made, settle questions of taste and approve the results. The process itself gets better too: a fault that is found once becomes a new check, which catches it if it comes back.</p>
@@ -621,7 +632,7 @@ ${drawing("factory-parts", "People and the agent work in the same three ways: by
 </table></div>
 <p>Four rules hold the parts together:</p>
 <ul>
-<li><strong>The mod files are the source of truth.</strong> The editors have no hidden format of their own. Dragging a focus rewrites its position in the focus file and leaves the rest as it was. You can open the same file in any editor, and leave the app with the complete mod and its history at any time.</li>
+<li><strong>The mod files are the source of truth.</strong> The editors have no hidden format of their own. Dragging a focus rewrites its position in the focus file and leaves the rest as it was.</li>
 <li><strong>People and agents use the same operations.</strong> When you move a focus and when the agent moves one, the app performs the same edit and runs the same checks. Work can pass from one to the other in the middle.</li>
 <li><strong>The model proposes and the app acts.</strong> The language model has no access of its own. It asks for an action, the app compares it with the permission of the task, carries it out and records the result. A task that is interrupted can continue without doing the same thing twice.</li>
 <li><strong>A picture is not a test.</strong> A picture drawn from the files, a script check, a calculation and an observation in the running game prove different things. The app says which of them exist and never counts one as another. A check that could not finish is shown as incomplete, not as passed.</li>
@@ -855,7 +866,7 @@ const CARDS = [
   ["hoi4-live-tools", "i-play", "Experimental. Test mods and play campaigns in the game."],
   ["hoi4-engine-accelerator", "i-gauge", "Experimental. Test faster game simulation."],
   ["chaosx-bot", "i-discord", "The community bot, in Discord and in the chat at the bottom."],
-  ["hoi4-factory", "i-sparkles", "In development. The platform for a whole mod, for people and agents."],
+  ["hoi4-factory", "i-sparkles", "Upcoming. Every tool together in one app."],
 ];
 const cardHtml = CARDS.filter(([slug]) => pages.some((p) => p.slug === slug)).map(([slug, icon, line]) => `<a class="card dcard" href="/${slug}/"><span class="ico"><svg class="icon" aria-hidden="true"><use href="#${icon}"/></svg></span><span class="txt"><h3>${esc(pages.find((p) => p.slug === slug).title)}</h3><p>${esc(line)}</p></span></a>`).join("");
 const SEARCH_JS = `<script>(function(){var inp=document.getElementById("dsearch-input"),list=document.getElementById("dsearch-list");if(!inp||!list)return;var idx=null,loading=false,act=-1,items=[];
