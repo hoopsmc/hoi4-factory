@@ -7,14 +7,14 @@ topic: Portraits
 order: 15
 next: hoi4-imagegen
 cover: cover.jpg
-coverAlt: "A black and white photograph, the restored version and the painted Hearts of Iron IV portrait"
+coverAlt: "A badly faded photograph, the restored version and the painted Hearts of Iron IV portrait"
 ---
 
 [HOI4 Portraits for ComfyUI](https://github.com/hoopsmc/comfyui-hoi4-portraits) is a set of node graphs that turn a photograph, or a text prompt, into a leader portrait in the painted style of Hearts of Iron IV. The image model is the distilled FLUX.2 Klein 9B. A LoRA, a small set of extra weights trained on one look, gives it the style. Each graph writes a 156×210 DDS file for a mod's `gfx/leaders/TAG/` folder.
 
 ::overview name="pipeline" alt="The source photo is framed, upscaled, restored, painted in the HOI4 style and saved in two sizes and as DDS" caption="The source workflow from photograph to file. Open a stage to follow it below. Gold marks a choice by a person, violet the model, blue a tool, grey a file and green the game."
 
-::figure src="douglas-hyde-before-after.webp" alt="Profile photograph of a man with a large moustache, the restored colour version and the painted portrait" caption="Source photograph, restoration and style result for Douglas Hyde, a published example from the repository. Source: photograph by Chancellor, from The Cabinet of Irish Literature (1903), on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Douglas_Hyde_by_Chancellor.jpg)."
+::figure src="faded-photo-to-portrait.webp" alt="A badly faded photograph of a man with a moustache, the restored colour version and the painted portrait" caption="A faded photograph, its restoration and the style result, a published example from the [repository](https://github.com/hoopsmc/comfyui-hoi4-portraits#portrait-results)."
 
 ## Four workflows
 
@@ -75,6 +75,8 @@ A red switch, **Use Adonis restoration**, turns the two passes off. The prepared
 A custom node caches the result. Its key is a SHA-256 over the upstream part of the graph, the file name and the bytes of the source image. As long as photo and restoration settings are unchanged, a new style run loads the restored image from ComfyUI's temporary folder and skips the twelve sampling steps.
 
 ::drawing name="restore" part="Restoration" alt="The prepared image becomes a reference for Adonis Base, whose output is the reference for Adonis Post, with a cache and a switch" caption="The two sampling passes, the cache and the switch."
+
+::figure src="douglas-hyde-before-after.webp" alt="Profile photograph of a man with a large moustache, the restored colour version and the painted portrait" caption="Source photograph, restoration and style result for Douglas Hyde, a published example from the repository. Source: photograph by Chancellor, from The Cabinet of Irish Literature (1903), on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Douglas_Hyde_by_Chancellor.jpg)."
 
 ## The style pass
 
