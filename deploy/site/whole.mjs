@@ -9,7 +9,7 @@ export const WHOLE = [
 ];
 export const whole = src => WHOLE.some(rule => rule.test(src));
 
-const card = /class="(?:[^"]* )?(?:bpic|shot|tpic)(?: [^"]*)?"[^>]*>\s*(?:<picture>\s*(?:<source[^>]*>\s*)*)?(<img [^>]*>)/g;
+const card = /class="(?:[^"]* )?(?:bpic|shot|tpic|wpic|wcard)(?: [^"]*)?"[^>]*>\s*(?:<picture>\s*(?:<source[^>]*>\s*)*)?(<img [^>]*>)/g;
 // Called by the build with every written page and the stylesheet.
 export function checkCards(html, page) {
   for (const [, img] of html.matchAll(card)) {
