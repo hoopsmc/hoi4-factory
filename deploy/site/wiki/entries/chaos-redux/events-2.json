@@ -141,9 +141,9 @@
       "scenario-independence": "related"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-006-independence-wave.webp",
-    "alt": "A crowd gathered before the steps of a public building",
-    "caption": "Event picture of Independence Wave in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/independence-wave.webp",
+    "alt": "Delegates of new states at a congress under their banners",
+    "caption": "The event picture of Independence Wave."
   },
   {
     "slug": "secret-alliance",
@@ -172,9 +172,9 @@
       "chaos-meter": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-011-secret-alliance.webp",
-    "alt": "Three people sorting cards and letters at a table",
-    "caption": "Event picture of Secret Alliance in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/secret-alliance.webp",
+    "alt": "Two men in hats exchange papers at night",
+    "caption": "The event picture of Secret Alliance."
   },
   {
     "slug": "africa-is-one",
@@ -243,9 +243,9 @@
       "scenario-hunger": "related"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-014-cannibalism.webp",
-    "alt": "Soldiers looking into a dugout",
-    "caption": "Event picture of Cannibalism in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/cannibalism.webp",
+    "alt": "A frightened crowd flees armed cannibals through a burning street",
+    "caption": "Super event art of Cannibalism."
   },
   {
     "slug": "utopia-manifesto",
@@ -271,9 +271,9 @@
       "settings",
       "chaos-meter"
     ],
-    "image": "/img/wiki/chaos-redux/event-015-utopia-manifesto.webp",
-    "alt": "A group of people reading a large book in a library",
-    "caption": "Event picture of Utopia Manifesto in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/utopia-manifesto.webp",
+    "alt": "Five people bent over the open manuscript",
+    "caption": "The event picture of Utopia Manifesto."
   },
   {
     "slug": "brilliant-scientist",
@@ -343,9 +343,9 @@
       "chaos-meter": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-017-faction-comes-calling.webp",
-    "alt": "A cabinet meeting around a long table",
-    "caption": "Event picture of A Faction Comes Calling in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/faction-comes-calling.webp",
+    "alt": "Officials and soldiers meet at a border post",
+    "caption": "The event picture of A Faction Comes Calling."
   },
   {
     "slug": "resources-found",
@@ -380,9 +380,9 @@
       "world-endings": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-018-resources-found.webp",
-    "alt": "Engineers beside a drilling tower",
-    "caption": "Event picture of Resources Found in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/resources-found.webp",
+    "alt": "A creature climbs out of a deep mine among soldiers",
+    "caption": "Super event art of Resources Found."
   },
   {
     "slug": "soldiers-from-nowhere",
@@ -414,9 +414,9 @@
       "scenario-muster": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-019-soldiers-from-nowhere.webp",
-    "alt": "Troops and vehicles assembled at a railway station",
-    "caption": "Event picture of Soldiers from Nowhere in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/soldiers-from-nowhere.webp",
+    "alt": "Glowing ghostly soldiers cross a railway line",
+    "caption": "The event picture of Soldiers from Nowhere."
   },
   {
     "slug": "black-plague",
@@ -450,9 +450,9 @@
       "chemical-biological-weapons-convention": "related"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-020-black-plague.webp",
-    "alt": "A rat-covered yard beside a ruined street",
-    "caption": "Event picture of Black Plague in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/black-plague.webp",
+    "alt": "The coronation of the Rat King",
+    "caption": "Super event art of Black Plague."
   },
   {
     "slug": "random-civil-war",
@@ -481,9 +481,9 @@
       "cluster-wars": "related"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-021-random-civil-war.webp",
-    "alt": "Soldiers and civilians beside a railway line",
-    "caption": "Event picture of Random Civil War in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/random-civil-war.webp",
+    "alt": "Soldiers hold a railway station behind sandbags",
+    "caption": "The event picture of Random Civil War."
   },
   {
     "slug": "concentration-camps",
@@ -542,9 +542,9 @@
       "evolutions": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-023-soviet-nuclear-bombs.webp",
-    "alt": "People in coats around a large spherical device",
-    "caption": "Event picture of Soviet Nuclear Bombs in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/soviet-nuclear-bombs.webp",
+    "alt": "Soldiers watch a nuclear explosion on the horizon",
+    "caption": "Super event art of Soviet Nuclear Bombs."
   },
   {
     "slug": "video-game-in-sweden",
@@ -572,9 +572,9 @@
       "evolutions": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-024-video-game-in-sweden.webp",
-    "alt": "Men around a plotting table with relay equipment",
-    "caption": "Event picture of Video Game in Sweden in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/video-game-in-sweden.webp",
+    "alt": "Officers and operators around a game table and computing machines",
+    "caption": "The event picture of Video Game in Sweden."
   },
   {
     "slug": "antarctic-alien-technology",
@@ -665,9 +665,9 @@
       "resources-found": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-029-riches-found.webp",
-    "alt": "A crowded mining camp with carts",
-    "caption": "Event picture of Riches Found in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/riches-found.webp",
+    "alt": "Prospectors pan for gold in a mountain stream",
+    "caption": "The event picture of Riches Found."
   },
   {
     "slug": "time-traveler",
@@ -733,9 +733,9 @@
       "world-endings": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-031-random-terror.webp",
-    "alt": "A guarded city street with sandbags",
-    "caption": "Event picture of Random Terror in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/random-terror.webp",
+    "alt": "People before a bombed public building",
+    "caption": "Super event art of Random Terror."
   },
   {
     "slug": "missiles",
@@ -835,9 +835,9 @@
       "zombie-outbreak": "related"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-036-chemical-biological-weapons-convention.webp",
-    "alt": "Delegates examining gas masks at a conference table",
-    "caption": "Event picture of Chemical and Biological Weapons Convention in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/chemical-biological-weapons-convention.webp",
+    "alt": "Delegates examine gas masks at a conference table",
+    "caption": "The event picture of Chemical and Biological Weapons Convention."
   },
   {
     "slug": "mysterious-people",
@@ -865,9 +865,9 @@
       "chaos-meter": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-037-mysterious-people.webp",
-    "alt": "A crowded village street",
-    "caption": "Event picture of Mysterious People in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/mysterious-people.webp",
+    "alt": "A crowd of newcomers with bundles and carts in a town square",
+    "caption": "The event picture of Mysterious People."
   },
   {
     "slug": "malta-crusaders",
@@ -932,9 +932,9 @@
       "world-endings": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-039-murder-mystery.webp",
-    "alt": "An office desk with a sealed envelope",
-    "caption": "Event picture of Murder Mystery in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/art/murder-mystery.webp",
+    "alt": "Guards seal off a government building under the banner of the assassins",
+    "caption": "Super event art of Murder Mystery."
   },
   {
     "slug": "lawrence-of-arabia",
@@ -962,9 +962,9 @@
       "chaos-meter": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-040-lawrence-of-arabia.webp",
-    "alt": "Delegates in Arab and European dress at a table",
-    "caption": "Event picture of Lawrence of Arabia in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/lawrence-of-arabia.webp",
+    "alt": "T. E. Lawrence in Arab dress",
+    "caption": "The event picture of Lawrence of Arabia."
   },
   {
     "slug": "equipment-from-heavens",
@@ -994,8 +994,8 @@
       "boom": "mentions"
     },
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/event-042-equipment-from-heavens.webp",
-    "alt": "A field covered in crates and equipment",
-    "caption": "Event picture of Equipment from Heavens in Chaos Redux."
+    "image": "/img/wiki/chaos-redux/event/equipment-from-heavens.webp",
+    "alt": "Tanks come down on parachutes in a field",
+    "caption": "The event picture of Equipment from Heavens."
   }
 ]

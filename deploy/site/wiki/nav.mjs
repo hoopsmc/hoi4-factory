@@ -1,8 +1,12 @@
 // The tree of a mod (topic, group, article), the full index, group boxes and previous/next.
+import { readFileSync } from 'node:fs';
 import { esc } from '../blog/blog.mjs';
 import { letter } from './content.mjs';
 
 export const slugKey = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'other';
+// Chaos Redux clusters hold only a third of the events, so the event list is grouped by kind.
+const kind = new Map(Object.entries(JSON.parse(readFileSync(new URL('./chaos-redux-event-kinds.json', import.meta.url), 'utf8')))
+  .flatMap(([name, slugs]) => slugs.map(slug => [slug, name])));
 const list = (items, render) => items.map(render).join('');
 const ages = ['Before Aen', 'The First Age', 'The Second Age', 'The Third Age', 'The Fourth Age'];
 const a = (e, current, text = e.name) => `<a href="${e.url}"${e === current ? ' aria-current="page"' : ''}>${esc(text)}</a>`;
@@ -61,14 +65,6 @@ export const sign = key => `<svg class="sign" viewBox="0 0 24 24" aria-hidden="t
 
 /** Gives every topic its groups and every entry its group. */
 export function arrange(mod) {
-  // Chaos Redux events are grouped by the first cluster page that links to them.
-  const cluster = new Map();
-  for (const c of mod.entries.filter(e => e.category === 'Clusters')) {
-    for (const link of c.links) {
-      const url = link.split('#')[0];
-      if (!cluster.has(url)) cluster.set(url, c.title);
-    }
-  }
   // Inside its own group a realm needs no "(realm)". Mixed lists keep it where another article has the same name.
   const names = new Set(mod.entries.map(e => e.title));
   for (const e of mod.entries) {
@@ -79,7 +75,7 @@ export function arrange(mod) {
   for (const topic of mod.topics) {
     let groups;
     if (mod.key === 'chaos-redux' && topic.key === 'events') {
-      groups = byName(topic.entries, e => cluster.get(e.url) || 'Other events');
+      groups = byName(topic.entries, e => kind.get(e.url.split('/').at(-1)) || 'Other events');
     } else if (topic.entries.some(e => e.subtopic)) {
       groups = byName(topic.entries, e => e.subtopic, topic.key === 'heroes' ? 3 : 0);
     } else groups = [];

@@ -233,11 +233,13 @@
 .walso { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: var(--space-4) 0 0; font-size: var(--fs-card); }
 .walso strong { color: var(--color-violet); text-transform: uppercase; letter-spacing: .12em; font-size: var(--fs-sm); align-self: center; }
 /* Super event paintings are shown whole, in a frame of their own shape. */
-.wpic:has(img[src*="/art/"]), .wcard img[src*="/art/"] { aspect-ratio: 457 / 328; }
-.cards.painted { margin-bottom: var(--space-4); }
+.wpic:has(img[src*="/art/"]), .wcard img[src*="/art/"], .cards:not(.featured):has(img[src*="/art/"]) .wcard img { aspect-ratio: 457 / 328; }
+/* The game stores its event pictures small. They stand whole at their own size, never blown up. */
+.wiki .wcard img[src*="/event/"], .wiki .wpic img[src*="/event/"], .wiki .wgrid img[src*="/event/"] { object-fit: scale-down !important; padding: 4px; }
+.cards + .textlist, .cards + .flaglist { margin-top: var(--space-3); }
 /* The header keeps the line of the wiki below it. */
 body:has(main.wiki) header.site > .wrap, body:has(main.wiki) footer .wrap { width: min(1540px, 100% - var(--wrap-gutter)); }
-.wiki .wpic img[data-whole], .wiki .wcard img[data-whole] { object-fit: contain !important; }
+.wiki .wpic img[data-whole]:not([src*="/event/"]), .wiki .wcard img[data-whole]:not([src*="/event/"]) { object-fit: contain !important; }
 
 /* The round chat button stays off the text: in the right margin on wide screens, in the header on narrow ones. */
 @media (min-width: 1101px) { .wiki .wrap, .wiki .wframe { width: min(1540px, 100% - 160px); } }

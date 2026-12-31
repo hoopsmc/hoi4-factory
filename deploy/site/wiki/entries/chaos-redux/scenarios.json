@@ -59,9 +59,9 @@
       "scenario-clones": "related",
       "cluster-liberations": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-soviets.png",
-    "alt": "Delegates signing documents at a long table",
-    "caption": "Event picture from the Soviet Collapse event."
+    "image": "/img/wiki/chaos-redux/art/scenario-soviets.webp",
+    "alt": "Crowds around and on top of a train at the end of the Soviet Union",
+    "caption": "Super event art of Soviet Collapse."
   },
   {
     "slug": "scenario-africa",
@@ -105,9 +105,9 @@
       "world-endings": "related",
       "fury": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-fury.png",
-    "alt": "Soldiers gathering at a railway station",
-    "caption": "Event picture from the Fury event."
+    "image": "/img/wiki/chaos-redux/art/scenario-fury.webp",
+    "alt": "An armed crowd with a flag before burning buildings",
+    "caption": "Super event art of The World in Fury."
   },
   {
     "slug": "scenario-death",
@@ -126,9 +126,9 @@
       "scenarios",
       "world-endings"
     ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-death.png",
-    "alt": "Empty houses on a dark coast",
-    "caption": "Event picture from the Death event."
+    "image": "/img/wiki/chaos-redux/art/scenario-death.webp",
+    "alt": "A drowned and ruined coast under dark clouds",
+    "caption": "Super event art of Death."
   },
   {
     "slug": "scenario-disasters",
@@ -147,9 +147,9 @@
       "scenarios": "mentions",
       "disaster-evolutions": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-disasters.png",
-    "alt": "A damaged camp among palms on a coast",
-    "caption": "Event picture from the Natural Disasters event."
+    "image": "/img/wiki/chaos-redux/art/scenario-disasters.webp",
+    "alt": "Burning rocks fall on a city at night",
+    "caption": "Super event art of Disaster Barrage."
   },
   {
     "slug": "scenario-independence",
@@ -166,9 +166,9 @@
       "scenario-soviets": "mentions",
       "scenarios": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-independence.webp",
-    "alt": "People gathered at the door of a building",
-    "caption": "Event picture from the Independence Wave event."
+    "image": "/img/wiki/chaos-redux/game/scenario-independence.webp",
+    "alt": "A row of small new countries in the Caucasus",
+    "caption": "New countries on the map of the Caucasus."
   },
   {
     "slug": "scenario-coalition",
@@ -206,9 +206,9 @@
       "world-endings": "mentions",
       "scenarios": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-hunger.webp",
-    "alt": "A man on a truck addressing soldiers in a ruined street",
-    "caption": "Event picture from the Cannibalism event."
+    "image": "/img/wiki/chaos-redux/art/scenario-hunger.webp",
+    "alt": "Soldiers and searchlights drive back the armed cannibals",
+    "caption": "Super event art of The Hunger Lines."
   },
   {
     "slug": "scenario-plague",
@@ -252,9 +252,9 @@
       "scenarios": "mentions",
       "cluster-abundance": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-muster.webp",
-    "alt": "A yard filled with vehicles and troops",
-    "caption": "Event picture from the Soldiers from Nowhere event."
+    "image": "/img/wiki/chaos-redux/event/scenario-muster.webp",
+    "alt": "A row of transparent soldiers stands among real ones",
+    "caption": "An event picture of The Unbidden Muster."
   },
   {
     "slug": "scenario-missiles",
@@ -292,9 +292,9 @@
       "scenarios": "mentions",
       "world-endings": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-global-jihad.png",
-    "alt": "People working in a dim operations room",
-    "caption": "Event picture from the Random Terror event."
+    "image": "/img/wiki/chaos-redux/art/scenario-global-jihad.webp",
+    "alt": "A bright figure appears before a gathering in a great hall",
+    "caption": "Super event art of Global Jihad."
   },
   {
     "slug": "scenario-assassins",
@@ -315,9 +315,9 @@
       "scenarios": "mentions",
       "world-endings": "related"
     },
-    "image": "/img/wiki/chaos-redux/picture-scenario-assassins.png",
-    "alt": "A guarded public building hung with mourning flags",
-    "caption": "Event picture from the Murder Mystery event."
+    "image": "/img/wiki/chaos-redux/art/scenario-assassins.webp",
+    "alt": "A gloved hand beside an ornate box in a dark council chamber",
+    "caption": "Super event art of Assassin Network."
   },
   {
     "slug": "scenario-final-silence",
@@ -338,9 +338,9 @@
       "chaos-meter",
       "scenario-fallout"
     ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-final-silence.webp",
-    "alt": "A large explosion cloud",
-    "caption": "Event picture from the Holy Realm event."
+    "image": "/img/wiki/chaos-redux/art/scenario-final-silence.webp",
+    "alt": "A golden Buddha with a finger on the lips",
+    "caption": "Super event art of Final Silence."
   },
   {
     "slug": "scenario-fallout",
@@ -363,8 +363,8 @@
       "scenario-final-silence",
       "advanced-settings"
     ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-fallout.webp",
-    "alt": "People at work on a ruined waterfront",
-    "caption": "Event picture from the Fallout aftermath."
+    "image": "/img/wiki/chaos-redux/event/scenario-fallout.webp",
+    "alt": "Salvagers in a dead city after the strike",
+    "caption": "An event picture of Fallout."
   }
 ]

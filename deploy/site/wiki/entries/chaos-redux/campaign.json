@@ -371,9 +371,6 @@
     "category": "Campaign",
     "body": "A super event is a full-screen illustrated announcement in Chaos Redux, with a headline and an accompanying account. The announcement for [Death](/wiki/chaos-redux/death) can mark a crisis while there is still a campaign to fight. The later [Last Shores](/wiki/chaos-redux/world-endings) branch follows its own conditions.\n\nCtrl+Shift+E opens History and [Evolutions](/wiki/chaos-redux/evolutions), which show the countries involved and the stage reached. Setting the volume to zero under [Miscellaneous](/wiki/chaos-redux/advanced-settings) silences future announcements. The crisis still plays out.",
     "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/super_event_announcement.jpg",
-    "alt": "Death super event with a large illustration and quotation",
-    "caption": "The illustrated announcement for Death.",
     "related": [
       "advanced-settings",
       "death",
@@ -387,7 +384,10 @@
       "evolutions": "mentions",
       "advanced-settings": "mentions",
       "how-chaos-redux-works": "related"
-    }
+    },
+    "image": "/img/wiki/chaos-redux/game/super-events.webp",
+    "alt": "The super event window of the Anti-Zombie League",
+    "caption": "The super event of the Anti-Zombie League."
   },
   {
     "slug": "world-endings",

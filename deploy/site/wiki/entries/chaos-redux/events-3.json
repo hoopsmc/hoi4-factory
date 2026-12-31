@@ -19,10 +19,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-026-black-friday.webp",
-    "alt": "Sepia picture of civilians and officers crowding a counter stacked with papers and crates",
-    "caption": "Event picture of Black Friday in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/black-friday.webp",
+    "alt": "Shoppers crowd a store full of crates",
+    "caption": "The event picture of Black Friday."
   },
   {
     "slug": "acid-rain",
@@ -75,10 +75,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
+    "updated": "2026-12-31",
     "image": "/img/wiki/chaos-redux/art/great-depression.webp",
-    "alt": "Long lines of people beside an idle harbour",
-    "caption": "Super event art of Great Depression 2.0.",
-    "updated": "2026-12-31"
+    "alt": "Idle cranes and shipyards under a grey sky",
+    "caption": "Super event art of Great Depression 2.0."
   },
   {
     "slug": "disease-in-divisions",
@@ -97,10 +97,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-041-disease-in-divisions.webp",
-    "alt": "Sepia picture of sick soldiers lying on cots in a muddy field hospital",
-    "caption": "Event picture of Disease in Divisions in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/disease-in-divisions.webp",
+    "alt": "Sick soldiers fill a field hospital",
+    "caption": "The event picture of Disease in Divisions."
   },
   {
     "slug": "massive-flood",
@@ -139,10 +139,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-044-space-race.webp",
-    "alt": "Black and white picture of glowing clouds of gas and stars in space",
-    "caption": "Event picture of Space Race in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/space-race.webp",
+    "alt": "A rocket rises above the edge of the Earth",
+    "caption": "The event picture of Space Race."
   },
   {
     "slug": "old-great-bulgaria",
@@ -206,9 +206,6 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-054-random-tech.webp",
-    "alt": "Sepia picture of scientists bent over instruments and blueprints in a laboratory",
-    "caption": "Event picture of Random Tech in Chaos Redux.",
     "updated": "2026-12-31"
   },
   {
@@ -228,9 +225,6 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-065-random-trait.webp",
-    "alt": "Drawing of a military medal with an eagle and a five pointed star",
-    "caption": "Event picture of Random Trait in Chaos Redux.",
     "updated": "2026-12-31"
   },
   {
@@ -311,10 +305,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-071-persian-empire.webp",
-    "alt": "Sepia picture of a crowd and trucks below officials on the balcony of a tall building",
-    "caption": "Event picture of Persian Empire in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/persian-empire.webp",
+    "alt": "A crowd before a palace balcony in Iran",
+    "caption": "The event picture of Persian Empire."
   },
   {
     "slug": "ireland-reclaims-the-north",
@@ -334,10 +328,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-072-ireland-reclaims-the-north.webp",
-    "alt": "Sepia picture of soldiers unloading crates from a truck on a wet road",
-    "caption": "Event picture of Ireland Reclaims the North in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/ireland-reclaims-the-north.webp",
+    "alt": "Irish soldiers and a lorry cross a stone bridge",
+    "caption": "The event picture of Ireland Reclaims the North."
   },
   {
     "slug": "mongols-rise",
@@ -358,10 +352,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-073-mongols-rise.webp",
-    "alt": "Sepia picture of a large body of mounted soldiers on a grass plain below mountains",
-    "caption": "Event picture of Mongols Rise in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/mongols-rise.webp",
+    "alt": "A Mongol rider looks down on a restored capital",
+    "caption": "The event picture of Mongols Rise."
   },
   {
     "slug": "japanese-california",
@@ -381,10 +375,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-074-japanese-california.webp",
-    "alt": "Sepia picture of a boat entering a harbor beside a lighthouse",
-    "caption": "Event picture of Japan California in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/japanese-california.webp",
+    "alt": "A Japanese invasion fleet off the coast of California",
+    "caption": "The event picture of Japan California."
   },
   {
     "slug": "tannu-tuva-joins-a-faction",
@@ -464,10 +458,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-078-border-war.webp",
-    "alt": "Sepia picture of armed soldiers facing each other across rubble in the mountains",
-    "caption": "Event picture of Border War in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/border-war.webp",
+    "alt": "Soldiers watch a border stone through field glasses",
+    "caption": "The event picture of Border War."
   },
   {
     "slug": "the-master",
@@ -487,9 +481,6 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-079-the-master.webp",
-    "alt": "Sepia picture of men in coats exchanging papers outside a gated building",
-    "caption": "Event picture of The Master in Chaos Redux.",
     "updated": "2026-12-31"
   },
   {
@@ -598,10 +589,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-092-greenland-sale.webp",
-    "alt": "Sepia picture of a boat moored at a small northern harbor below snowy mountains",
-    "caption": "Event picture of Greenland Sale in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/greenland-sale.webp",
+    "alt": "A boat in a Greenland harbour below snowy mountains",
+    "caption": "The event picture of Greenland Sale."
   },
   {
     "slug": "portugal-galicia",
@@ -620,10 +611,10 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-093-portugal-galicia.webp",
-    "alt": "Sepia old map of the region of Galicia with decorated title panels",
-    "caption": "Event picture of Portugal Galicia in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/portugal-galicia.webp",
+    "alt": "An old map of Galicia",
+    "caption": "The event picture of Portugal Galicia."
   },
   {
     "slug": "occupation-revolt",
@@ -642,9 +633,9 @@
       "event-log": "mentions",
       "settings": "mentions"
     },
-    "image": "/img/wiki/chaos-redux/event-095-occupation-revolt.webp",
-    "alt": "Sepia picture of armed civilians moving along a road toward a stone bridge",
-    "caption": "Event picture of Occupation Revolt in Chaos Redux.",
-    "updated": "2026-12-31"
+    "updated": "2026-12-31",
+    "image": "/img/wiki/chaos-redux/event/occupation-revolt.webp",
+    "alt": "Armed citizens and a crowd fill the square of a freed city",
+    "caption": "The event picture of Occupation Revolt."
   }
 ]
