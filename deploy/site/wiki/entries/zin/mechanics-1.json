@@ -71,7 +71,7 @@
     "slug": "raids",
     "title": "Raids and counterraids",
     "category": "Gameplay",
-    "summary": "A raid depends on a valid target, a protected route and a party still able to strike on arrival.",
+    "summary": "Raids in ZIN are expeditions against a single target that require no declaration of war. A raid depends on a valid target, a protected route and a party still able to strike on arrival.",
     "aliases": [
       "Dusk Ride",
       "Dusk Standard",
@@ -84,11 +84,11 @@
       "economy",
       "trade"
     ],
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "image": "/blog/how-zin-is-built/coast.webp",
     "alt": "Harbour piers below a walled city where a river runs inland",
     "caption": "Ports offer raiders two kinds of prize. A damaged harbour costs its owner access, while stolen convoys can serve the attacker.",
     "status": "In development",
-    "body": "A raid sends a party against a particular target without requiring a declaration of war. The prize depends on the target. A granary loses the grain stored there. A harbour may suffer damage or surrender two convoys and twelve coins. A goblin company undermining a settlement can deepen that warren and add to the wider Brood. Local tunnel depth and the size of the Brood are separate.\n\n### How long is the commitment?\n\nThe Dusk Ride from Aenor to Torn Weald takes 40 people and six days. The order rests for 90 days. The return of the riders and the next date the court can send them are therefore quite far apart. Other targets have their own terms.\n\nA party can leave with a field hero. The appointment reserves that person, even while you inspect someone else in the [Hall](/wiki/zin/heroes). A leader overtaken by a stun, a change of court or the loss of their host can no longer carry out the order.\n\n### What can the defender do?\n\nThe watch costs ten Authority. A ward or a tower can also stop the attack. Compare what is actually at risk with what it costs to protect it. Three grain in a full growing season are easier to replace than three grain in an isolated city on the eve of winter.\n\n### Who keeps a trophy?\n\nThe first winning realm on the Dusk Ride receives the Dusk Standard once. It can stay in the Hall or go to a rider. A mounted bearer leading a repulsed expedition brings eight more people home. Owning the Standard is only the first step. Who carries it and who leads the next party determine whether it helps.\n\nA Dusk Ride has returned in play with 38 of the original 40 people. That is one result of the encounter. It gives no fixed loss rate for another departure."
+    "body": "A raid is an expedition that sends a party against a particular target without requiring a declaration of war. The prize depends on the target. A granary loses the grain stored there. A harbour may suffer damage or surrender two convoys and twelve coins. A goblin company undermining a settlement can deepen that warren and add to the wider Brood. Local tunnel depth and the size of the Brood are separate.\n\n### Duration and recovery {#how-long-is-the-commitment}\n\nThe Dusk Ride from Aenor to Torn Weald takes 40 people and six days. The order rests for 90 days. The return of the riders and the next date the court can send them are therefore quite far apart. Other targets have their own terms.\n\nA party can leave with a field hero. The appointment reserves that person, even while another hero is being inspected in the [Hall](/wiki/zin/heroes). A leader overtaken by a stun, a change of court or the loss of their host can no longer carry out the order.\n\n### Defence against raids {#what-can-the-defender-do}\n\nThe watch costs ten Authority. A ward or a tower can also stop the attack. The cost of protection stands against what is actually at risk. Three grain in a full growing season are easier to replace than three grain in an isolated city on the eve of winter.\n\n### Trophies {#who-keeps-a-trophy}\n\nThe first winning realm on the Dusk Ride receives the Dusk Standard once. It can stay in the Hall or go to a rider. A mounted bearer leading a repulsed expedition brings eight more people home. Owning the Standard is only the first step. Who carries it and who leads the next party determine whether it helps.\n\nA Dusk Ride has returned in play with 38 of the original 40 people. That is one result of the encounter. It gives no fixed loss rate for another departure."
   }
 ]
