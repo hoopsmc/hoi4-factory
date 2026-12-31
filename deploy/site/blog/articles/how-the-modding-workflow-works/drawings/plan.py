@@ -8,13 +8,13 @@ draw(__file__, "tracks", "From a source to a testable promise", [
     ("The chosen direction supplies a test", [
         ("file", "vision.md", "V-1 links a monthly change to a choice"),
         ("agent", "A visible result", "show why the Veil moved and what Lift costs"),
-        ("file", "ledger.json", "refer to V-1 from the feature")]),
+        ("file", "ledger.json", "name V-1 and one player choice to try")]),
     ("What could change the plan", [
         ("tool", "Map preview", "draw a proposed coast"),
         ("bad", "Different geography", "a port or capital would move"),
         ("you", "Ledger checkpoint", "settle the land before writing history")]),
     ("Three records that survive the chat", [
-        ("file", "brief.md", "what to build first"),
+        ("file", "brief.md", "the living design document"),
         ("file", "canon.md", "which proposals are established"),
         ("file", "decisions.md", "who settled an open choice")])
 ], "island")

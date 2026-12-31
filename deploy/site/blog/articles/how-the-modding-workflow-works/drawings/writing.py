@@ -13,8 +13,10 @@ draw(__file__, "flow", "From map files to two writers", [
      ("agent", "Event writer", "define that id and the choices it offers")],
     [("file", "Focus text", "own the branch and its localisation keys"),
      ("file", "Event text", "own the event file and its option names")],
+    ("file", "Mod wiki", "each handoff names changed pages, or why none"),
     ("agent", "Join shared files once", "combine the blocks and match references to definitions"),
     ("tool", "Check the group", "check.py quick, renders and hoi4.mod_health"),
+    ("agent", "Completion auditor", "is the player’s choice worth playing?"),
     [("game", "All references resolve", "keep the evidence for the ledger"),
      ("bad", "Missing event", "return the finding to the event writer")]
 ], symbol="island")
