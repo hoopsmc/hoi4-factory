@@ -116,7 +116,7 @@ function prepare(repo, md) {
     }
     // The same for the kit's README: its opening picture, its mod gallery and single cells of the 3D gallery.
     if (repo.toLowerCase() === "agentic-hoi4-modding") s = s
-      .replace(/<p[^>]*>(?:(?!<\/p>)[\s\S])*?\/zin-(?:(?!<\/p>)[\s\S])*<\/p>\n*/g, "")
+      .replace(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*?\/zin-(?:(?!<\/p>)[\s\S])*<\/p>\n*/g, "")
       .replace(/^## Built with these tools\n[\s\S]*?(?=^## )/m, "")
       .replace(/\s*<a href="#built-with-these-tools">[^<]*<\/a> \u00b7/, "")
       .replace(/\s*<td(?:(?!<\/td>)[\s\S])*?\bzin\b(?:(?!<\/td>)[\s\S])*<\/td>/gi, "")
