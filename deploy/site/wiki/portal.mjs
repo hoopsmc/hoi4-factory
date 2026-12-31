@@ -33,7 +33,7 @@ export const portals = {
     start: ['how-chaos-redux-works', 'settings', 'event-log', 'chaos-meter'],
     tiles: [
       ['How the chaos works', [C + 'chaos_meter_history.jpg'], 'The meter, the countdown and the conditions that decide what happens next.', ['campaign'], ['how-chaos-redux-works', 'chaos-meter', 'countdown']],
-      ['Events', [C + 'event_logs_events_details.jpg'], 'Every event, grouped by the cluster it belongs to.', ['events'], ['zombie-outbreak', 'holy-realm', 'soviet-collapse', 'independence-wave']],
+      ['Events', [C + 'portal-events.webp'], 'Every event, grouped by the cluster it belongs to.', ['events'], ['zombie-outbreak', 'holy-realm', 'soviet-collapse', 'independence-wave']],
       ['Evolutions', [C + 'abnormal_disaster_path.jpg'], 'How a running crisis turns into a worse one.', ['evolutions'], ['war-contagion', 'insurgency-evolutions', 'disaster-evolutions']],
       ['Clusters', [C + 'cluster_details.jpg'], 'Families of events that are drawn together.', ['clusters'], ['cluster-wars', 'cluster-peace', 'cluster-disasters']],
       ['Super events', [C + 'super_event_announcement.jpg'], 'Full screen announcements that mark turning points of the world.', [], ['super-events']],
