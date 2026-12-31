@@ -58,10 +58,7 @@
       "scenarios": "mentions",
       "scenario-clones": "related",
       "cluster-liberations": "related"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-soviets.png",
-    "alt": "Delegates signing documents at a long table",
-    "caption": "Event picture from the Soviet Collapse event."
+    }
   },
   {
     "slug": "scenario-africa",
@@ -104,10 +101,7 @@
       "scenario-coalition": "related",
       "world-endings": "related",
       "fury": "related"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-fury.png",
-    "alt": "Soldiers gathering at a railway station",
-    "caption": "Event picture from the Fury event."
+    }
   },
   {
     "slug": "scenario-death",
@@ -125,10 +119,7 @@
       "death",
       "scenarios",
       "world-endings"
-    ],
-    "image": "/img/wiki/chaos-redux/picture-scenario-death.png",
-    "alt": "Empty houses on a dark coast",
-    "caption": "Event picture from the Death event."
+    ]
   },
   {
     "slug": "scenario-disasters",
@@ -146,10 +137,7 @@
       "cluster-disasters": "mentions",
       "scenarios": "mentions",
       "disaster-evolutions": "related"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-disasters.png",
-    "alt": "A damaged camp among palms on a coast",
-    "caption": "Event picture from the Natural Disasters event."
+    }
   },
   {
     "slug": "scenario-independence",
@@ -165,10 +153,7 @@
     "connections": {
       "scenario-soviets": "mentions",
       "scenarios": "mentions"
-    },
-    "image": "/img/wiki/chaos-redux/art/scenario-independence.webp",
-    "alt": "New states on the map of the Caucasus",
-    "caption": "New states on the map of the Caucasus"
+    }
   },
   {
     "slug": "scenario-coalition",
@@ -285,10 +270,7 @@
       "event-log": "mentions",
       "scenarios": "mentions",
       "world-endings": "related"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-global-jihad.png",
-    "alt": "People working in a dim operations room",
-    "caption": "Event picture from the Random Terror event."
+    }
   },
   {
     "slug": "scenario-assassins",
@@ -308,10 +290,7 @@
       "cluster-intelligence": "mentions",
       "scenarios": "mentions",
       "world-endings": "related"
-    },
-    "image": "/img/wiki/chaos-redux/picture-scenario-assassins.png",
-    "alt": "A guarded public building hung with mourning flags",
-    "caption": "Event picture from the Murder Mystery event."
+    }
   },
   {
     "slug": "scenario-final-silence",
@@ -353,9 +332,6 @@
       "scenario-missiles",
       "scenario-final-silence",
       "advanced-settings"
-    ],
-    "image": "/img/wiki/chaos-redux/art/scenario-fallout.webp",
-    "alt": "The map after the strike",
-    "caption": "The map after the strike"
+    ]
   }
 ]

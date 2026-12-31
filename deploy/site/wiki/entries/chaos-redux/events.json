@@ -82,10 +82,7 @@
       "settings": "mentions",
       "mysterious-man": "mentions",
       "cluster-anomalies": "related"
-    },
-    "image": "/img/wiki/chaos-redux/event-047-boom.webp",
-    "alt": "A large explosion cloud",
-    "caption": "Event picture of BOOM in Chaos Redux."
+    }
   },
   {
     "slug": "great-embargo",
@@ -394,10 +391,7 @@
       "settings": "mentions",
       "border-fortifications": "mentions",
       "collaboration": "related"
-    },
-    "image": "/img/wiki/chaos-redux/art/allies-backstab.webp",
-    "alt": "Delegates breaking up around a long conference table",
-    "caption": "Super event art of Allies Backstab."
+    }
   },
   {
     "slug": "subject-independence",
@@ -904,9 +898,6 @@
       "Event 27",
       "027"
     ],
-    "image": "/img/wiki/chaos-redux/chaos_warfare_doctrine.jpg",
-    "alt": "Chaos Warfare in the doctrine interface",
-    "caption": "The cost of adopting Chaos Warfare is shown before confirmation.",
     "related": [
       "cluster-breakthroughs"
     ],

@@ -261,10 +261,7 @@
       "event-log",
       "settings",
       "chaos-meter"
-    ],
-    "image": "/img/wiki/chaos-redux/flags/utopia-manifesto.webp",
-    "alt": "Flag of the Closed Island, one of the states of the manifesto",
-    "caption": "Flag of the Closed Island, one of the states of the manifesto"
+    ]
   },
   {
     "slug": "brilliant-scientist",
@@ -922,10 +919,7 @@
       "evolutions": "mentions",
       "chaos-meter": "mentions"
     },
-    "updated": "2026-12-31",
-    "image": "/img/wiki/chaos-redux/flags/lawrence-of-arabia.webp",
-    "alt": "Flag of the Arab Federation",
-    "caption": "Flag of the Arab Federation"
+    "updated": "2026-12-31"
   },
   {
     "slug": "equipment-from-heavens",
