@@ -14,7 +14,7 @@ The users are hobbyist modders. Prefer simple features over enterprise practice:
 | Pull requests, CI, releases, the kit, Setup and Agent Tools repositories | [GitHub and releases](docs/07-developer-workflow/GITHUB-AND-RELEASES.md) |
 | A new machine | [Developer setup](docs/07-developer-workflow/DEVELOPER-SETUP.md) |
 | A mod, tool, feature or release that changes what people can do | [HOI4 Factory Wiki](deploy/site/wiki/README.md) |
-| A repeated workflow | The skills in `.claude/skills/`. `validate-stage` holds the definition of done and the review of visual work |
+| A repeated workflow | Use the matching skills in `.claude/skills/` or `.agents/skills/` and helper profiles in `.claude/agents/`. `validate-stage` holds the definition of done and the review of visual work |
 
 ## Commands and formats
 
@@ -27,9 +27,9 @@ scripts/linux-tests.sh -p factory-server --test setup_gates   # tests that need 
 web/scripts/docker-npm.sh run check              # browser client
 scripts/py.sh <script>                           # Python 3.11+ on both machines
 scripts/py.sh scripts/validate_package.py --root . --working-tree
-scripts/py.sh scripts/sync_skills.py --check     # --write after editing CLAUDE.md, a skill or a worker
+scripts/py.sh scripts/sync_skills.py --check     # --write after editing AGENTS.md, a skill or a worker
 ```
-- Edit CLAUDE.md, never AGENTS.md, which is its generated copy. Skill sources are `docs/07-developer-workflow/skill-workflows/<name>/BODY.md`.
+- Edit AGENTS.md. The sync script writes the one-line import in CLAUDE.md. Skill sources are `docs/07-developer-workflow/skill-workflows/<name>/BODY.md`.
 - The validator rejects semicolons and em dashes in Markdown outside code fences, inline code included.
 - Do not run `cargo fmt` on a crate, because the code is not rustfmt-clean. Format only your own new files with `rustfmt --edition 2024 <file>`.
 - Text files are LF. On Windows pass `-c core.autocrlf=false` to every Git command that checks out or commits another repository or a fixture, and write files from Python with `newline="\n"`.
