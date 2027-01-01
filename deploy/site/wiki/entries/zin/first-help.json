@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "problems",
+    "title": "Why can I not ...?",
+    "category": "Gameplay",
+    "summary": "Short answers for grey buttons, missing windows and things that do not happen.",
+    "body": "This page gives short answers to \"why can I not ...\". Start here when a button is grey, missing or does nothing. In the game, hold the pointer over a grey button first: its tooltip names the failing condition.\n\n## The game will not start or looks wrong {#start}\n\n- The map is black: your game is older than the version ZIN needs. Update it in Steam.\n- Odd windows, missing art or a crash at the start: switch every other mod off in the playset.\n- A friend cannot join: compare the four signs after the version number in the main menu.\n- An old save will not load: start a new campaign.\n\nSee [Installing and starting ZIN](/wiki/zin/install-zin).\n\n## I cannot cast a spell {#spells}\n\n- The picture is grey: too little mana or arms, the spell is resting, or your casters are silenced.\n- No land lights up: no enemy hosts are within reach, or you are at peace with no hunt.\n- There is no spell bar: trolls, goblins, dwarf goblins, small folk and beasts of the forest work no spells.\n- The rune table will not speak: it rests, you lack Stored Essence or Authority, or your casters are silenced.\n- A sign is missing: your peoples do not know it. Send scholars.\n\nSee [The spell bar](/wiki/zin/spell-bar) and [The Rune Table](/wiki/zin/runes).\n\n## I cannot get peace or war {#war}\n\n- Raid or Declare War does nothing: you already lead a war, a truce binds you, or the realm is a great enemy.\n- The other side refuses peace: you ask more than they will give. Wait, take more land or ask less.\n- The war ended on its own: one side was worn out or collapsed, or the aim was held long enough.\n- The War Table is missing: check that Named wars is on in the house rules.\n\nSee [The War Table and peace](/wiki/zin/war-table) and [Settings, dates and keys](/wiki/zin/settings-and-calendar).\n\n## A siege will not move {#sieges}\n\n- The city does not starve: one neighbour still belongs to the defender, or an open harbour halves the drain.\n- A way of assault is missing: you lack the engine, the helper or the men.\n- Your own siege costs too much: the camp loses men every week. Offer terms.\n\nSee [Besieging and relieving a city](/wiki/zin/sieges).\n\n## A raid cannot be sent {#raids}\n\n- Send is grey: your company is on the road or still recovering, or you cannot reach the target.\n- The raid failed: a watch was out, or a ward or tower stood there.\n\nSee [Raids and counterraids](/wiki/zin/raids).\n\n## I cannot change my court or marry {#court}\n\n- A seat is grey: you lack Authority, or a condition in the tooltip fails.\n- There is no marry button: your realm has no such offer.\n- The other court refuses: try again when its opinion of you is higher.\n\nSee [The court](/wiki/zin/court) and [Marriage, heirs and succession](/wiki/zin/succession).\n\n## I cannot order a formation or find a doctrine {#battle}\n\n- There is no Form order: no doctrine or trait of yours teaches it, or The Art of Battle is set to Plain Battles.\n- The order is grey: you lack Orders, or the general was drilled in the last 30 days.\n- A doctrine is missing: it belongs to another people.\n\nSee [Doctrines and formations of war](/wiki/zin/doctrines).\n\n## I am short of something {#stores}\n\n- Workshops are slow: Provisions run short. Trade for grain or build Granaries.\n- The purse is red: wages or debt exceed receipts. Take the early levy, borrow or disband hosts.\n- A decision or law is grey: you lack Authority or a condition fails.\n\nSee [The top bar and its values](/wiki/zin/top-bar) and [Coin, harvests and army supplies](/wiki/zin/economy).",
+    "aliases": [
+      "Common problems",
+      "Troubleshooting",
+      "Why is it grey",
+      "FAQ"
+    ],
+    "related": [
+      "install-zin",
+      "spell-bar",
+      "war-table"
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "glossary",
+    "title": "ZIN glossary",
+    "category": "Gameplay",
+    "summary": "The ZIN words that differ from Hearts of Iron IV, each with its page.",
+    "body": "This glossary lists the ZIN words that differ from Hearts of Iron IV. Each word links to the page that explains it. For the same list read from the base game side, see [ZIN for players of Hearts of Iron IV](/wiki/zin/for-hoi4-players).\n\n| Word | Meaning | Read |\n| --- | --- | --- |\n| Aoaz | The continent ZIN is played on. | [page](/wiki/zin/lore-aoaz) |\n| Armoury | Military factory. | [page](/wiki/zin/top-bar) |\n| Authority | Political power. | [page](/wiki/zin/top-bar) |\n| Beacon Tower | Radar station. | [page](/wiki/zin/towers) |\n| Book of Deeds | The record of your reign, shown when the age ends. | [page](/wiki/zin/reign-end) |\n| Calm | Stability. | [page](/wiki/zin/top-bar) |\n| Chronicle | The record of what happened in the world. | [page](/wiki/zin/counsel) |\n| Coin | The money of your purse, apart from Authority. | [page](/wiki/zin/economy) |\n| Counsel | The button beneath the clock that opens help and the Book. | [page](/wiki/zin/counsel) |\n| Court of Whispers | The spy service. | [page](/wiki/zin/spies) |\n| Craft | Building and gear capacity on the top bar. | [page](/wiki/zin/top-bar) |\n| Deep Crucible | The building that takes the place of the nuclear reactor. | [page](/wiki/zin/for-hoi4-players) |\n| Depot | Supply hub. | [page](/wiki/zin/economy) |\n| Essence Still | Synthetic refinery. | [page](/wiki/zin/for-hoi4-players) |\n| Eyrie | Air base. | [page](/wiki/zin/for-hoi4-players) |\n| Gathering Dark | A value from 0 to 100 that shows how near the age is to its last war. | [page](/wiki/zin/top-bar) |\n| Guild Workshop | Civilian factory. | [page](/wiki/zin/top-bar) |\n| Hall of Heroes | The window with your seats and heroes. | [page](/wiki/zin/heroes) |\n| Harbour | Naval base. | [page](/wiki/zin/trade) |\n| Heartland | The lands of Aenor and its allies on the first day, with Parim. | [page](/wiki/zin/reign-end) |\n| High Road | Railway. | [page](/wiki/zin/for-hoi4-players) |\n| Host | An army unit, the division of the base game. | [page](/wiki/zin/armies) |\n| Levies | Manpower. | [page](/wiki/zin/top-bar) |\n| Mana | The store for spells, 0 to 100, at the left of the spell bar. | [page](/wiki/zin/spell-bar) |\n| Merchant Fleets | Convoys. | [page](/wiki/zin/trade) |\n| Orders | Command power. | [page](/wiki/zin/doctrines) |\n| Provisions | What your people and workshops eat, made from grain. | [page](/wiki/zin/economy) |\n| Road | Infrastructure. | [page](/wiki/zin/economy) |\n| Rune Table | Where signs are laid together to work a rune. | [page](/wiki/zin/runes) |\n| Scorpion Towers | Anti-air building. | [page](/wiki/zin/towers) |\n| Shipwright | Dockyard. | [page](/wiki/zin/trade) |\n| Stone Fort | Land fort. | [page](/wiki/zin/sieges) |\n| Stored Essence | Fuel, also spent on great spells. | [page](/wiki/zin/top-bar) |\n| Supply | Gear in store and in use. | [page](/wiki/zin/top-bar) |\n| Valour | Army, navy and air experience. | [page](/wiki/zin/doctrines) |\n| War Table | The window where wars are aimed and ended. | [page](/wiki/zin/war-table) |\n| Watch | The crew and guard of a tower or post. | [page](/wiki/zin/towers) |\n| Will to War | War support. | [page](/wiki/zin/top-bar) |\n\n## In the first year {#first-year}\n\nLearn Authority, Calm, Levies, Craft, Provisions and Coin first. They decide what you can do in the first months.\n\n## What goes wrong {#what-goes-wrong}\n\nCoin and Authority are two different stores. A price in one cannot be paid with the other. Mana is a third store and is not on the top bar.",
+    "aliases": [
+      "Words",
+      "Terms",
+      "Dictionary"
+    ],
+    "related": [
+      "for-hoi4-players",
+      "top-bar"
+    ],
+    "updated": "2027-01-01"
+  },
+  {
+    "slug": "for-hoi4-players",
+    "title": "ZIN for players of Hearts of Iron IV",
+    "category": "Gameplay",
+    "summary": "What is the same, renamed, new and gone compared with the base game.",
+    "body": "This page is for players who know Hearts of Iron IV. It says what works the same, what has a new name and what is gone or new. ZIN is a total conversion with its own map, peoples, armies and history.\n\n## What is the same {#same}\n\nYou play one country in real time with pause. You take national focuses, research, build, raise armies, draw front lines, set up supply and join factions. Battles, width, terrain and supply follow the base game engine, with ZIN units and numbers.\n\n## What is renamed {#renamed}\n\n| Base game | ZIN |\n| --- | --- |\n| Political power | Authority |\n| Stability | Calm |\n| War support | Will to War |\n| Manpower | Levies |\n| Command power | Orders |\n| Army, navy and air experience | Army, Fleet and Sky Valour |\n| Fuel | Stored Essence |\n| Division | Host |\n| Convoys | Merchant Fleets |\n| Civilian factory | Guild Workshop |\n| Military factory | Armoury |\n| Dockyard | Shipwright |\n| Infrastructure | Road |\n| Railway | High Road |\n| Supply hub | Depot |\n| Naval base | Harbour |\n| Air base | Eyrie |\n| Land fort | Stone Fort |\n| Anti-air | Scorpion Towers |\n| Radar | Beacon Tower |\n| Synthetic refinery | Essence Still |\n| Nuclear reactor | Deep Crucible |\n\n## What is new {#new}\n\n- A purse of coin, beside Authority. See [Coin, harvests and army supplies](/wiki/zin/economy).\n- A [spell bar](/wiki/zin/spell-bar) with mana, and the [Rune Table](/wiki/zin/runes).\n- [Heroes](/wiki/zin/heroes) with seats, abilities and deaths.\n- [Towers](/wiki/zin/towers), [sieges](/wiki/zin/sieges) of walled cities and [raids](/wiki/zin/raids).\n- The [War Table](/wiki/zin/war-table), where wars have a named aim.\n- [Great enemies](/wiki/zin/bosses), [hunts](/wiki/zin/minibosses) and [dragons](/wiki/zin/dragons-and-eggs).\n- A [court](/wiki/zin/court), [marriage and heirs](/wiki/zin/succession).\n\n## What is gone or replaced {#gone}\n\nThe base game countries, map, history, focus trees and events are replaced. Economy and muster laws keep their effects under new names. A war you lead through the War Table ends by terms you choose there. No paid expansion is needed.\n\n## In the first year {#first-year}\n\nDo not play the opening like the base game. Read the [first ten days](/wiki/zin/first-days), watch the purse as well as Authority and keep one war at a time. The [glossary](/wiki/zin/glossary) lists each new word.\n\n## What goes wrong {#wrong}\n\n- You wait for political power to pay wages: wages are paid in coin.\n- You look for mana on the top bar: it is on the spell bar.\n- You run out of workshops' output: watch Provisions.",
+    "aliases": [
+      "Differences from vanilla",
+      "Vanilla differences",
+      "HOI4 differences"
+    ],
+    "related": [
+      "glossary",
+      "first-days"
+    ],
+    "updated": "2027-01-01"
+  }
+]
