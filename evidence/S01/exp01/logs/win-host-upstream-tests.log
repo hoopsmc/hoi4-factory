@@ -327,7 +327,7 @@
    Compiling unicode-normalization v0.1.25
    Compiling rand_xorshift v0.4.0
    Compiling rand v0.9.5
-   Compiling hoi4-mod-setup v0.6.3 (C:\Users\klimp\Documents\Projects\hoi4-factory\.work\HOI4-Mod-Setup\src-tauri)
+   Compiling hoi4-mod-setup v0.6.3 (.work\HOI4-Mod-Setup\src-tauri)
    Compiling filetime v0.2.29
    Compiling toml v0.8.2
    Compiling minisign-verify v0.2.5
@@ -339,9 +339,9 @@
    Compiling keyring v3.6.3
    Compiling chrono v0.4.45
    Compiling webview2-com v0.38.2
-   Compiling hoi4-setup-core v0.1.0 (C:\Users\klimp\Documents\Projects\hoi4-factory\.work\HOI4-Mod-Setup\crates\hoi4-setup-core)
+   Compiling hoi4-setup-core v0.1.0 (.work\HOI4-Mod-Setup\crates\hoi4-setup-core)
     Finished `test` profile [unoptimized + debuginfo] target(s) in 6m 11s
-     Running unittests src\lib.rs (C:/Users/klimp/Documents/Projects/hoi4-factory/.work/exp01/target-win\debug\deps\hoi4_mod_setup-8b58167161408001.exe)
+     Running unittests src\lib.rs (.work/exp01/target-win\debug\deps\hoi4_mod_setup-8b58167161408001.exe)
 
 running 153 tests
 test commands::lifecycle_tests::offline_lifecycle::live_gptimage_installer_from_verified_source ... ignored, real GPTImage dependencies require an explicit committed package checkout
