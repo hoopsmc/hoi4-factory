@@ -11,6 +11,18 @@ Tick **3D models workflow** in Setup, then check with `py -3.13 .tools/3d_pipeli
 3. The agent writes a card. It can run through Tripo Studio MCP, your Chrome through Claude in Chrome, the website by hand or the Tripo Agentic Canvas.
 4. The agent picks clips, converts to `.mesh`, `.anim` and textures with Blender, runs checks and has a separate reviewer look at map and close size.
 
+## Tripo
+
+Tripo makes the 3D model from your approved picture. Create an account there, connect it once, and let the agent show you the price in credits before it starts. The unit for the game is made afterwards in Blender, on your own computer.
+
+You find the link to Tripo at the bottom of this page, under **Referral links**. It is a referral link: we get a bonus when you sign up through it. You can also go to the site directly.
+
+## Meshy
+
+Meshy is another service for the same step, from a picture to a 3D model. You need only one of the two. Setup and the steps on this page are written for Tripo first.
+
+You find the link to Meshy at the bottom of this page, under **Referral links**. It is a referral link: we get a bonus when you sign up through it. You can also go to the site directly.
+
 ## Pipeline
 
 ![A picture becomes a preset with a credit cap, a Tripo or Meshy model, Blender game files, checks and a separate review](/img/wiki/tools/flow-kit-3d.png "From picture to unit, with the script of each step.")
