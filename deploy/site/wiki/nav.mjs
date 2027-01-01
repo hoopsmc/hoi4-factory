@@ -7,6 +7,14 @@ export const slugKey = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCa
 // Chaos Redux clusters hold only a third of the events, so the event list is grouped by kind.
 const kind = new Map(Object.entries(JSON.parse(readFileSync(new URL('./chaos-redux-event-kinds.json', import.meta.url), 'utf8')))
   .flatMap(([name, slugs]) => slugs.map(slug => [slug, name])));
+// What a ZIN player is doing decides the order of the gameplay and tutorial articles, a new one stands last until it is sorted in.
+const play = JSON.parse(readFileSync(new URL('./zin-gameplay-groups.json', import.meta.url), 'utf8'));
+const inPlayOrder = (key, entries) => {
+  const left = new Map(entries.map(e => [e.slug, e]));
+  const take = slugs => slugs.flatMap(slug => { const e = left.get(slug); left.delete(slug); return e ? [e] : []; });
+  const groups = Object.entries(play[key]).map(([name, slugs]) => ({name, entries:take(slugs)}));
+  return [...groups, {name:'More', entries:[...left.values()]}].filter(g => g.entries.length);
+};
 const list = (items, render) => items.map(render).join('');
 const ages = ['Before Aen', 'The First Age', 'The Second Age', 'The Third Age', 'The Fourth Age'];
 const a = (e, current, text = e.name) => `<a href="${e.url}"${e === current ? ' aria-current="page"' : ''}>${esc(text)}</a>`;
@@ -76,6 +84,8 @@ export function arrange(mod) {
     let groups;
     if (mod.key === 'chaos-redux' && topic.key === 'events') {
       groups = byName(topic.entries, e => kind.get(e.url.split('/').at(-1)) || 'Other events');
+    } else if (mod.key === 'zin' && play[topic.key]) {
+      groups = inPlayOrder(topic.key, topic.entries);
     } else if (topic.entries.some(e => e.subtopic)) {
       groups = byName(topic.entries, e => e.subtopic, topic.key === 'heroes' ? 3 : 0);
     } else groups = [];

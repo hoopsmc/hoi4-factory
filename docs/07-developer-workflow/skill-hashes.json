@@ -35,15 +35,15 @@
     {
       "name": "capture-engineering-lessons",
       "source": "docs/07-developer-workflow/skill-workflows/capture-engineering-lessons/BODY.md",
-      "body_sha256": "bc52b4837a377b17a83e8aec18061b5314c82d2ba4b8eab401ded3d6831038ce",
+      "body_sha256": "46c8033a6499582eda3553efb527340c45b4cfda160dd05f9bba4fe05440e05b",
       "generated": [
         {
           "path": ".claude/skills/capture-engineering-lessons/SKILL.md",
-          "sha256": "7586505dcb9d2273eb860a06a6bfdd4541d9cb4c8203f20cfe110861a6811d4c"
+          "sha256": "7012256259b6cf1bacde2d45525579b75803f8c3ca28f273f1e6acfa74b439fa"
         },
         {
           "path": ".codex/skills/capture-engineering-lessons/SKILL.md",
-          "sha256": "7586505dcb9d2273eb860a06a6bfdd4541d9cb4c8203f20cfe110861a6811d4c"
+          "sha256": "7012256259b6cf1bacde2d45525579b75803f8c3ca28f273f1e6acfa74b439fa"
         },
         {
           "path": ".codex/skills/capture-engineering-lessons/agents/openai.yaml",
@@ -51,7 +51,7 @@
         },
         {
           "path": ".agents/skills/capture-engineering-lessons/SKILL.md",
-          "sha256": "7586505dcb9d2273eb860a06a6bfdd4541d9cb4c8203f20cfe110861a6811d4c"
+          "sha256": "7012256259b6cf1bacde2d45525579b75803f8c3ca28f273f1e6acfa74b439fa"
         },
         {
           "path": ".agents/skills/capture-engineering-lessons/agents/openai.yaml",

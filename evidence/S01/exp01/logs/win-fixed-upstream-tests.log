@@ -1,4 +1,4 @@
-   Compiling hoi4-mod-setup v0.6.3 (C:\Users\klimp\Documents\Projects\hoi4-factory\.work\exp01\setup-fixed\src-tauri)
+   Compiling hoi4-mod-setup v0.6.3 (.work\exp01\setup-fixed\src-tauri)
 warning: function `session_generation` is never used
    --> src-tauri\src\account_cli.rs:177:15
     |
@@ -9,7 +9,7 @@ warning: function `session_generation` is never used
 
 warning: `hoi4-mod-setup` (lib test) generated 1 warning
     Finished `test` profile [unoptimized + debuginfo] target(s) in 2m 27s
-     Running unittests src\lib.rs (C:/Users/klimp/Documents/Projects/hoi4-factory/.work/exp01/target-win-fixed\debug\deps\hoi4_mod_setup-af7f3db9682e2470.exe)
+     Running unittests src\lib.rs (.work/exp01/target-win-fixed\debug\deps\hoi4_mod_setup-af7f3db9682e2470.exe)
 
 running 165 tests
 test safe_fs::io_error_tests::io_classification_is_independent_of_localized_error_text ... ok

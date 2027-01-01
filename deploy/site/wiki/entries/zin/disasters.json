@@ -112,22 +112,5 @@
   "image": "/img/wiki/zin/near/volcano-mount-ergo.webp",
   "alt": "Map of the Smoking Teeth",
   "caption": "The Smoking Teeth on the map of Aoaz."
- },
- {
-  "slug": "weather",
-  "title": "Weather in Aoaz",
-  "category": "Disasters",
-  "summary": "Weather in ZIN is the rain, mud, snow and sandstorms of Aoaz, shaped by the climate of each region and by the ground.",
-  "body": "Weather in ZIN is the rain, mud, snow and sandstorms of Aoaz, shaped by the climate of each region and by the ground. The same storm front that leaves a plain in mud can cover the hills beside it in snow, and never brings snow to a desert or a jungle.\n\n## Ground\n\n| Ground | More likely | Less likely or never | Temperature |\n| --- | --- | --- | --- |\n| Mountains | snow and blizzards much more, heavy rain slightly | less mud, no sandstorms | 7 °C colder |\n| Hills | snow and blizzards | slightly less mud and fewer sandstorms | 3 °C colder |\n| Forest | mud, slightly more light rain and snow | slightly fewer blizzards, no sandstorms | 1 °C colder |\n| Plains | mud | | |\n| Marsh | mud more than anywhere else | no sandstorms | 1 °C colder |\n| Desert | sandstorms much more | less rain and mud, no snow or blizzards | |\n| Jungle | rain and mud | no snow, blizzards or sandstorms | 5 °C warmer |\n| Towns and cities | | fewer snow and blizzards | 2 °C warmer |\n\nThe climate of the region comes first, so hills in a warm land see no snow in summer.\n\n## In a campaign\n\nA winter attack over hills in a cold land is likely to meet snow, though less often than one over mountains. Plains, forests and marshes turn to mud after rain, while mountains and deserts drain and stay passable. Sandstorms stay in the deserts. The combat effects and the length of each spell of weather are those of the base game.\n\n## Weather and disasters\n\nThe [great disasters](/wiki/zin/great-disasters) are separate events with their own marks. Spells that call storms are listed with the [strikes](/wiki/zin/magic).",
-  "status": "In development",
-  "updated": "2026-12-31",
-  "subtopic": "Weather",
-  "aliases": [
-   "Weather"
-  ],
-  "related": [
-   "great-disasters",
-   "magic"
-  ]
  }
 ]

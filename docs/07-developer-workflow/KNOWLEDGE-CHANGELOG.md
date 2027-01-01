@@ -2,6 +2,10 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.146, 2027-01-01, contributor instructions
+
+- AGENTS.md now holds the shared rules. The sync script generates the CLAUDE.md import and checks that the source has content. This replaces the file direction in ADR-024.
+
 ## 0.2.145, 2026-12-30, wiki maintenance
 
 - The contributor guide and release checklist route changes to the [wiki article guide](../../deploy/site/wiki/README.md). A feature change can invalidate a cost, a command example or an illustration on another page. Check related entries and their sources when the feature changes and again at release.

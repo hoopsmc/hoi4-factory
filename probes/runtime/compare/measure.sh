@@ -9,7 +9,7 @@ mkdir -p "$OUT"
 for c in ${ORDER:-thin async-openai}; do
   T="$OUT/target-$c"
   rm -rf "$T"
-  (cd "$c" && cargo tree -e normal --prefix none --target x86_64-pc-windows-msvc | sed 's/ (\*)//' | sort -u > "$OUT/tree-$c.txt")
+  (cd "$c" && cargo tree -e normal --prefix none --target x86_64-pc-windows-msvc | sed -E 's/ \(\*\)//; s/ \((\/|[A-Za-z]:[\\/]).*\)$//' | sort -u > "$OUT/tree-$c.txt")
   s=$(date +%s.%N)
   (cd "$c" && CARGO_TARGET_DIR="$T" cargo build --release -j 12 > "$OUT/build-$c.log" 2>&1); rc=$?
   e=$(date +%s.%N)

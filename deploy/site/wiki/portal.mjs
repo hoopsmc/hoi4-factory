@@ -14,7 +14,7 @@ export const portals = {
     wide: [P + 'parim.webp'],
     start: ['how-zin-plays', 'tutorial', 'lore-aoaz', 'lore-ages'],
     tiles: [
-      ['How it plays', [P + 'play.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay', 'tutorial'], ['how-zin-plays', 'tutorial', 'economy']],
+      ['How it plays', [P + 'play.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay'], ['how-zin-plays', 'economy', 'war-table']],
       ['Heroes', [P + 'heroes.webp'], 'Named champions who lead hosts and hunt great enemies.', ['heroes'], ['heroes', 'hero-golden-king', 'hero-corin-aurar']],
       ['Magic', [P + 'magic.webp'], 'Schools, rune signs and battlefield strikes, each with its price.', ['spells'], ['magic', 'runes', 'strike-fireball']],
       ['Armies', [P + 'armies.webp'], 'What can be raised, what it costs and how it fights.', ['units'], ['units', 'unit-levy', 'armies']],

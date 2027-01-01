@@ -12,6 +12,7 @@ pub const ROOT_MARKER: &str = ".factory-root-id";
 
 #[derive(Debug, Clone, Serialize)]
 pub struct Workspace {
+    #[serde(skip_serializing)]
     pub root: PathBuf,
     pub identity: String,
 }

@@ -9,6 +9,7 @@ SHA-256 and symlink target. Added and removed unapproved paths are failures.
 mtime and inode changes are reported as metadata, never hidden.
 """
 import json
+import os
 import sys
 
 
@@ -26,7 +27,9 @@ def main():
     after = json.load(open(after_path, encoding="utf-8"))
     b, a = before["entries"], after["entries"]
     result = {
-        "before": before_path, "after": after_path, "approved_prefixes": prefixes,
+        "before": os.path.relpath(before_path, os.path.dirname(os.path.abspath(out_path))).replace(os.sep, "/"),
+        "after": os.path.relpath(after_path, os.path.dirname(os.path.abspath(out_path))).replace(os.sep, "/"),
+        "approved_prefixes": prefixes,
         "unapproved": {"changed": [], "mode_changed": [], "added": [], "removed": [], "metadata_only": []},
         "approved": {"changed": [], "added": [], "removed": []},
         "all": {"added_files": [], "added_dirs": [], "removed": [], "content_changed": []},

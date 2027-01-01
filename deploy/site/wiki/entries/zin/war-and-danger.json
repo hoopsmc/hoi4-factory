@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "war-table",
+    "title": "The War Table and peace",
+    "category": "Gameplay",
+    "summary": "The War Table is where you raid, declare a war with a named aim, read its score and end it on terms.",
+    "body": "The War Table is where you raid, declare a war with a named aim, and make peace. Open Decisions, find the category The War Table and press Open the War Table. It works while the game rule Wars with a purpose is set to Named wars. With As of old, wars are fought until one side is conquered.\n\n## Starting a war {#start}\n\nOutside a war the window is headed Against Whom Shall We March. Use Previous and Next to move between the realms you can reach: your neighbours and realms you hold a cause against. Your own allies and the realms sworn to you do not appear there. The window shows your cause, the aim, and whether their hosts are weaker than yours, a match or stronger. Change the Aim picks land, tribute, amends for a wrong done or the freedom of a realm they hold sworn.\n\nA war without a cause costs you 5% Calm and the good will of your neighbours. Causes come from what happens: a raid you suffered, an old right to a land, a border quarrel, an insult, or those a neighbour holds sworn. Forge a Claim writes one for 75 Authority. A cause lapses after 10 years.\n\nBelow the aim stands the price of the war: each month adds 3 weariness, 5 against a realm that does not border you, more with your dead, and a truce binds you after the peace. Declare War then asks once. **Yes, Declare War** begins the war and cannot be taken back. **Not Yet** goes back, and nothing is declared.\n\n| Button | What it does | Truce afterwards |\n| --- | --- | --- |\n| Raid | A clash at the border without a declaration. Over within about a month. The winner gains 25 Authority | 180 days |\n| Declare War for land | A border war for the land named | 3 years |\n| Declare War for another aim | A limited war | 5 years |\n\nA raid here is not the same as the expeditions in [raids and counterraids](/wiki/zin/raids). A truce stops a new war with that realm. Great enemies never make terms.\n\n## Reading a war {#score}\n\nWhile you are at war, the window shows:\n\n- **War score**, from -100 to 100, seen from your side. It rises when you hold the aim, when the enemy gives ground, when you win battles and inflict more losses than you take. If the attacker still holds nothing after six months, the score drifts against the attacker.\n- **Weariness** of both sides, up to 100. Every month of war adds to it, faster far from home and with heavy losses.\n- **Days the aim has been held**, out of 60.\n- What they would give up to today, and what you would take no less than.\n\nA ruler or great hero taken or killed moves the score by 30 against the side that lost him.\n\n## Ending a war {#peace}\n\nYou end a war by offering terms. Press one of the four offer buttons. If you are the attacker they read Demand All, Demand a Part, White Peace and We Pay. If you are the defender they read Yield All, Yield a Part, White Peace and They Pay. Look first at the line that says what the other side would take today: an offer within it is accepted. After an offer you must wait about three months before a new one. When an offer comes to you, press Accept or Refuse.\n\n| Terms | What changes hands |\n| --- | --- |\n| The whole demand | The land, the freedom of the sworn realm, or tribute for two years. For amends: 100 Authority and some Calm move to the winner |\n| A part of the demand | One land when two were named, otherwise tribute for a year |\n| A white peace | Nothing |\n| The one who began it pays | The attacker loses 100 Authority and 5% Calm, the defender gains 75 Authority |\n\nWhen a war begins, a message names who declares it, what they fight for and by what right. When it ends, a message says why, who holds the land that was fought over, how many lands each side has left and how long the truce lasts.\n\nA war also ends without an offer:\n\n- The whole aim is held for 60 days. The demand is met.\n- One side is more than halfway to surrender. The other side wins.\n- Either side reaches 100 weariness. Peace is made on what the score shows.\n\n## Widen the War {#great-war}\n\nWiden the War turns a border war or limited war into a great war. It costs you 10% Calm, adds 30 to your weariness and 10 to theirs, and neighbours may join the side with the better cause. No terms are heard after that. It ends only when one side is conquered. A computer enemy can widen a war too.\n\n## In the first year\n\nRead the comparison of hosts before you declare. Raid first when you want spoil without a long war. For a war of land, march to the named land and hold it: 60 days of holding wins without any bargaining. Keep an eye on your weariness and on your [coin and grain](/wiki/zin/economy). Your [armies](/wiki/zin/armies) and [heroes](/wiki/zin/heroes) decide the score.\n\n## What goes wrong\n\n**Raid or Declare War does nothing.** You already lead a war, a truce binds you, or that realm is a great enemy.\n\n**The offer is refused.** Their line shows less than you asked. Wait, take more land or offer a smaller term.\n\n**The war ended though you did not offer peace.** One side was worn out or collapsed, or the aim was held long enough. The message that follows names the reason.\n\n**You cannot find the window.** Human rulers see the category only when Named wars is on. Check [Settings, dates and keys](/wiki/zin/settings-and-calendar).\n\nSee also [diplomacy, oaths and leagues](/wiki/zin/diplomacy) and [besieging and relieving a city](/wiki/zin/sieges).",
+    "aliases": [
+      "War Table",
+      "Peace",
+      "White peace",
+      "Declare war",
+      "Peace terms",
+      "War score",
+      "Weariness"
+    ],
+    "updated": "2027-01-01",
+    "related": [
+      "armies",
+      "diplomacy",
+      "sieges",
+      "reign-end"
+    ]
+  },
+  {
+    "slug": "reign-end",
+    "title": "How a reign ends",
+    "category": "Gameplay",
+    "summary": "Your reign ends when your realm capitulates, is annexed or is driven into exile, and you aim for your realm goals and the end of the age.",
+    "body": "This page says what loses the game and what counts as winning. The record of your reign is the Book of Deeds, found in Decisions under The Last Pages.\n\n## What ends your reign {#loss}\n\n| Event | Result |\n| --- | --- |\n| Your realm capitulates | Your reign ends |\n| Your realm is annexed | Your reign ends |\n| Your government is driven into exile | Your reign ends |\n| A rising of your own people beats you in the field | Your reign ends only if your seat is lost or you hold no more than half of your lands |\n\nAenor is the exception for capitulation and exile: with one land left it survives. When your reign ends, a page covers the screen and says that the last standard has fallen, or who took the gates. Press Esc for the game menu and load a save. In multiplayer the other players continue.\n\nThe death of your ruler is not the end of the reign. See [Marriage, heirs and succession](/wiki/zin/succession).\n\n## Warnings before the end {#warnings}\n\nA message comes when war first reaches you, and another when the danger grows. Treat them as time to act: pull your [armies](/wiki/zin/armies) home, man your [towers](/wiki/zin/towers), relieve a [besieged city](/wiki/zin/sieges), or offer terms at the [War Table](/wiki/zin/war-table).\n\n## What counts as winning {#winning}\n\nNo single button wins ZIN. You set your aim from two things.\n\n**Goals of your realm.** Open Crown and Council and press Roots and Sign to read the realm page. Large realms have great goals there with steps, an ending and a lasting national spirit. The nine featured realms have three each, other large realms one.\n\n**The end of the age.** The game measures once a month who holds the Heartland, the lands of Aenor and its allies on the first day, together with Parim. A great power that keeps its victory for 12 months in a row ends the age. One failed month starts the count again. Each great power of the story has its own condition. A late war for the crown also lets another realm or league end it: once no great power holds a quarter of the Heartland, it needs 60% of the Heartland or half of the Middle Lands for 12 months. If no one does this by 1 Glernaen 1770 (January), the age closes unfinished. A story pace setting moves that date.\n\n## After the age ends {#after}\n\nThe Book of Deeds opens with your record: home lands held, lands retaken, battles won, realms subdued, great spells and towns. Press Into the Fifth Age to return to your realm and keep playing. The deeds stay in the book.\n\n## In the first year\n\nYou cannot win the age this early. Keep your seat, avoid a war you cannot finish, and start one step of a realm goal. Choose a realm with the help of [Choosing your first realm](/wiki/zin/choosing-a-realm).\n\n## What goes wrong\n\n**Your reign ended after a short war.** Capitulation counts at once. Make peace while you still hold your seat.\n\n**You lost to rebels.** They held your seat or half of your lands. Fight a rising early.\n\n**Nothing says you won.** A goal gives a national spirit and a Chronicle entry, not an end screen. Only the end of the age opens the Book of Deeds.",
+    "aliases": [
+      "Game over",
+      "Defeat",
+      "Victory",
+      "How to win",
+      "Book of Deeds",
+      "The Last Pages",
+      "Fifth Age",
+      "Losing"
+    ],
+    "updated": "2027-01-01",
+    "related": [
+      "war-table",
+      "towers",
+      "succession",
+      "armies"
+    ]
+  },
+  {
+    "slug": "doctrines",
+    "title": "Doctrines and formations of war",
+    "category": "Gameplay",
+    "summary": "Great doctrines, branches and the formations of your generals decide how your hosts fight.",
+    "body": "Doctrines are the ways your realm has learned to fight. You pick them in the doctrine screen, as in Hearts of Iron IV, which has three pages: Doctrine of the Host for land, Sea Doctrine and Doctrine of the Winged. Formations are orders you give to a general on the field.\n\n## Great doctrines and branches {#great}\n\nYou pick one great doctrine on a page, then one branch in each of its tracks. The land tracks are Foot, Siege, Mounted and Kin, and Command. Each choice costs 100 experience. A branch then grows with mastery, and its third reward needs 150. Which doctrines you see depends on your people.\n\n| Great doctrine | For | What it gives |\n| --- | --- | --- |\n| The Shield Wall | Men | Army defence +10%, dig in +2 |\n| Horse and Lance | Men | Army speed +5%, cavalry attack +10% |\n| The Great Muster | Men, orcs | Recruitable people +15%, faster reinforcement |\n| The Old Ways | Elves | Less terrain penalty, more army experience |\n| The Sun Guard | Sun elves | Army defence +15%, organisation +5% |\n| Blood and Warband | Orcs, trolls | Army attack +10%, night attack +10% |\n| Strength of the Wild | Giants, ents, yeti, trolls | Army defence +10%, attrition -10% |\n| Nether Fury | Demons | Army attack +10%, morale +10% |\n\nOthers belong to dwarves, goblins and single peoples, and there are three sea and two sky doctrines. Realms of [Aenor](/wiki/zin/realm-aenor) and the other old crowns lean to the Shield Wall.\n\nA branch such as Shield and Spear, Archer Screens, Siege Parks, War Councils or Hold the Line changes how a host fights. Many of them add a move that your hosts can use in battle.\n\n## Formations {#formations}\n\nA general holds one formation. Choose the general and give the order Form. It is offered when your realm follows a doctrine that teaches it, or the general has earned it and has skill above 2. It costs 0.05 Orders for each battalion under him, and he takes no other for 30 days. It lasts until you give a new one. The game rule The Art of Battle must be set to The Full Art.\n\nEach formation gives two moves, one for attack and one for defence. Some formations beat others.\n\n| Formation | Beats | Loses to |\n| --- | --- | --- |\n| Shield Wall | Horde | Archers Behind Stakes |\n| Spear Hedge | Wedge | Loose Line |\n| Wedge | Loose Line | Spear Hedge |\n| Loose Line | Spear Hedge | Wedge |\n| Archers Behind Stakes | Shield Wall | Horde |\n| Horde | Archers Behind Stakes | Shield Wall |\n| Square | Riders on the Wings | Ambush |\n| Riders on the Wings | Ambush | Square |\n| Ambush | Square | Riders on the Wings |\n\nThe others are Crescent, Column, Siege Ring, Warded Circle, Grave Tide, Wing Pairs and Last Stand. Read the order's text: it says which moves it brings, which troops they need and who undoes them.\n\n## In the first year\n\nTake a great doctrine when you have 100 army experience. Then take a Foot branch, which shapes most battles. Give your main general a formation that answers the enemy you expect. Change it only between battles. See [armies](/wiki/zin/armies) for what beats what among troops.\n\n## What goes wrong\n\n**There is no Form order.** No doctrine or trait of yours teaches it, or The Art of Battle is set to Plain Battles.\n\n**The order is grey.** You lack Orders, or the general was drilled in the last 30 days.\n\n**The move does not appear.** The battle draws moves by chance, and the troops that a move needs must be there.\n\n**A doctrine is missing.** It belongs to another people.",
+    "aliases": [
+      "Doctrine",
+      "Great doctrine",
+      "Formations",
+      "The Art of Battle",
+      "Shield Wall",
+      "Wedge",
+      "Spear Hedge",
+      "Form"
+    ],
+    "updated": "2027-01-01",
+    "related": [
+      "armies",
+      "war-table",
+      "sieges",
+      "units"
+    ]
+  },
+  {
+    "slug": "dragons-and-eggs",
+    "title": "Dragons and eggs",
+    "category": "Gameplay",
+    "summary": "Aenor can raise a dragon from an egg, and many regions face wild dragon raids that you answer with Authority, hosts or heroes.",
+    "body": "Dragons in ZIN are beasts that raid your lands, great enemies, or, for [Aenor](/wiki/zin/realm-aenor), an egg you can raise. A wild dragon raid shows up in Decisions and on the map, with answers you can pay for. Aenor's own dragon has its own window.\n\n## Aenor's egg {#egg}\n\nAbout two months into the game a letter says that a charcoal burner has warmed an egg in his kiln. Only Aenor gets it. Your choice decides where it grows up.\n\n| First choice | Cost | Result |\n| --- | --- | --- |\n| Bring it to Parim | 30 Authority | Less wild, but the court wants a part |\n| Leave it in the woods | Nothing | Wilder, and its mother may find it |\n| Sell it to the dragon keepers | You gain 500 gold | The egg leaves for good |\n\nMore letters follow. You choose how to warm the egg and who raises the hatchling. A hero's blood makes it much less wild. The keeper's gifts make it cheaper to feed and quicker to heal. The soldiers make it hit harder but much wilder. It hatches about half a year after the start, flies around day 250 and is full grown about two years in.\n\n## Commanding your dragon {#orders}\n\nIn Decisions, open The Dragon of Aenor and then the dragon's window. It shows health, hunger, wildness and the days to the next stage. Once it flies it can:\n\n- burn an enemy host\n- drive off a wild beast\n- guard a land for a month\n- visit a neighbour and bring home gold or arms\n\nAfter an order it rests 60 days, or 40 if the soldiers raised it. Feed it: after six hungry months it may refuse an order or burn your own land. A wildness above 2 brings the same risk even when fed. At no health it dies for good. Six months without a new wound give one back.\n\n## Wild dragons {#wild}\n\nSeveral kinds of smaller dragons hunt in their own regions from 1748. Each raid offers answers. Some hide what the beast wants, some drive it away, and driving needs a hero, hosts or engines. The price is Authority.\n\n| Kind | Region, by a first land | Example answer | Authority |\n| --- | --- | --- | --- |\n| Fire-Eagles | Otaul | Hide the herds | 20 |\n| Rime Drakes (cold months) | Ruvheulgard | Drive the Rime Drake off | 25 |\n| Cinder Drakes | Hillix | Bring the Cinder Drake down | 40 |\n| Nether Wyrms (cold months) | Dumorr | Strike the wyrm at dawn | 25 |\n| War Drakes (with a war) | Zirgilak | Kill the handler | 40 |\n| Red Land Serpents | Pordoce | Ground it with nets | 30 |\n| Sand Sails | Sun Desert | Strike the sleeper first | 20 |\n| Mist Wyverns (cold months) | The Last Tower | Call the scouts in | 5 |\n\nThe great named dragons are a different danger. Their warnings and dates are under [Great enemies](/wiki/zin/bosses).\n\n## In the first year\n\nAs Aenor, decide early whether you want the dragon, because feeding and orders cost you. Keep Authority in reserve for a raid. Keep a [hero](/wiki/zin/heroes) or two hosts near lands that a drake can reach. [Towers](/wiki/zin/towers) with a Harpoon Drum can drag a flyer down.\n\n## What goes wrong\n\n**No egg letter.** You are not Aenor.\n\n**An answer is grey.** You lack Authority, or the hero, hosts or engines it asks for.\n\n**The dragon burned your own land.** It was hungry, chained or wild. Feed it and keep it calm.\n\n**It will not take an order.** It is resting, lent to the Warden, or still an egg or young.",
+    "aliases": [
+      "Dragon",
+      "Dragon egg",
+      "The Dragon of Aenor",
+      "Drake",
+      "Wyrm",
+      "Fire-Eagles",
+      "Rime Drakes",
+      "Cinder Drakes"
+    ],
+    "updated": "2027-01-01",
+    "related": [
+      "bosses",
+      "heroes",
+      "towers",
+      "realm-aenor"
+    ]
+  }
+]

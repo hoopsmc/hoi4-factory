@@ -4,6 +4,18 @@ ZIN is in development. Rules and numbers describe the December 2026 build and ma
 
 ![Aenor and its neighbours around a sea with long ridges to the east](/blog/how-zin-is-built/world.webp "The political map in a running campaign. Ridges and coastlines decide where armies can pass.")
 
+## The loop of a campaign {#loop}
+
+You act as one realm. Computer rulers run every other realm and act all the time. The story and its great enemies act on their own dates.
+
+What repeats: the harvest fills the stores, coin comes in and wages fall due each month, hosts are raised and moved, a war is aimed, fought and ended at the [War Table](/wiki/zin/war-table), and news brings the next danger.
+
+What is scarce: Authority, coin, grain, Levies, gear, mana and the time of your heroes. Spending one on a tower, a spell or a raid leaves less for the rest.
+
+What ends a reign: your realm capitulates, is annexed or is driven into exile, or a rising takes your seat. See [How a reign ends](/wiki/zin/reign-end).
+
+For your first evening read [Installing and starting ZIN](/wiki/zin/install-zin), [Choosing your first realm](/wiki/zin/choosing-a-realm) and [The first ten days and the first year](/wiki/zin/first-days).
+
 ## What the player controls {#what-do-i-spend-my-time-doing}
 
 The player controls a realm, not a single character. That covers its national focuses, research, army doctrine, formations, treasury, grain, the seats in its [Hall of Heroes](/wiki/zin/heroes), its towers and its dealings with other courts. Orders can be given while the game is paused. While time runs, fields ripen, soldiers draw pay, computer rulers act and the story moves.
@@ -37,8 +49,6 @@ Grain belongs to the land and wagons belong to the realm. A normal harvest yield
 
 [The population](/wiki/zin/people-and-faith) has its own reasons to stay or leave. Farmers react to a shortage of bread, craftsmen depend on safe roads and foreign families are exposed to limits on worship. Each family that leaves means fewer hands for the fields and fewer recruits. The army therefore depends on the economy twice, through pay and through people.
 
-![Harbour piers below a walled city where a river runs inland](/blog/how-zin-is-built/coast.webp "A coastal city. An open harbour slows the loss of siege stores.")
-
 [Trade](/wiki/zin/trade) gives both sides something to protect. An escort on a pirate route costs three coins, while an unguarded cargo can cost four coins and the goods, and close the route for 21 days.
 
 ## Armies and terrain {#what-makes-a-good-army}
@@ -46,8 +56,6 @@ Grain belongs to the land and wagons belong to the realm. A normal harvest yield
 A host is effective only if its weapons can reach and harm the enemy. Pikes stop a mounted charge. Crossbows backed by ballistae can pierce a troll's hide. Riders who reach exposed engines can destroy their crews. Flying enemies call for archers, engines, towers or spells.
 
 Protection against steel and protection against magic are separate values, so the choice of attack depends on the target. Width limits how many formations can fight at once, and a second approach admits more of an army while opening a second supply route. Snow, sand and fog change the value of particular troops. Computer rulers read neighbouring formations and pick counters.
-
-![A giant with a fish club stands beside a walled town on the shore](/blog/how-zin-is-built/giant.webp "A giant on the campaign map, recorded in the game.")
 
 Mercenary companies can be hired to fill a gap. Each has a signing price and a wage every four weeks, so they trade treasury for training time.
 
@@ -63,19 +71,17 @@ Heroes connect several systems. They can lead a [raid](/wiki/zin/raids), shelter
 
 ## Magic {#when-is-a-spell-worth-spending}
 
-[Battlefield strikes](/wiki/zin/magic) hit a chosen land. They belong to schools such as Iron and Siege, Frost, Root or Storm and Tide, and which schools a realm can use depends on its peoples and study. Each strike has a price, a share of physical and magical damage and a recovery period for the caster. The land struck is protected for a separate short time.
+[Battlefield strikes](/wiki/zin/magic) hit a chosen land. They belong to schools such as Iron and Siege, Frost, Root or Storm and Tide, and which schools a realm can use depends on its peoples and study. Each strike costs mana, a share of physical and magical damage and a recovery period for the caster. The land struck is protected for a separate short time.
 
 The [Rune Table](/wiki/zin/runes) is a second kind of magic. Three signs set the deed, the way it works and the price the realm pays. Some patterns produce named weapons.
 
 ![The Rune Table in play with two signs on the rim](/blog/how-zin-is-built/table.webp "The Rune Table in a running campaign.")
 
-Magic draws on the same resources as other choices. A strike spends Authority and sometimes arms, and a damaged road hinders whichever army uses it next.
+Magic draws on the same resources as other choices. A strike spends mana and sometimes arms, and a damaged road hinders whichever army uses it next.
 
 ## Towers, gates and sieges {#how-do-towers-hold-territory}
 
 A [tower](/wiki/zin/towers) is a fortification in one land with a crew that fights from it. It takes construction time, people to staff it and wages in peace as well as war. It can hold a road while the field army is elsewhere. At particular crossings, and with HOI4 Script Extender, a staffed gate can close the road until three divisions concentrate against it for 21 days.
-
-![The snowy crest of the Great Wall above a green valley](/blog/how-zin-is-built/ridge.mp4 "The Great Wall is a mountain range. Its passes are where gates matter.")
 
 A [city siege](/wiki/zin/sieges) starts when a hostile neighbour threatens the walls and no safe land route remains. The attacker can wait, offer terms, storm or tunnel. The defender can ration, sally, seek relief or yield.
 
@@ -100,8 +106,6 @@ The campaign map holds things that are not countries. Courts search for champion
 A [miniboss](/wiki/zin/minibosses) threatens one place and has a habit that can be turned against it. The creature under the ice, for example, can be drawn out with an empty iron sledge, at the cost of a broken crossing. Rewards can change where a hero is most useful.
 
 A [great enemy](/wiki/zin/bosses) threatens a whole front. In the design for [Volgan](/wiki/zin/lore-volgan), warnings precede each attack and give time to move troops, protect a tower or send a hero to interrupt it. Concentrating an army for a stronger attack also places it in greater danger. These encounters are in development.
-
-![Lightning by a river throws stones into the air near a city](/blog/how-zin-is-built/storm.mp4 "A demonstration of a ground effect in the game.")
 
 ## Victory and defeat {#how-do-i-win-and-what-can-i-lose}
 

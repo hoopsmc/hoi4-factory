@@ -186,7 +186,6 @@
   "postgres": "17.6 (Debian 17.6-2.pgdg12+1)",
   "probe": "journal",
   "workspace": {
-    "identity": "45c1cc7e84ce99ff0cc8fb7b34d1f0b104a01233fec624e94e4c5f6aea123b74",
-    "root": "\\\\?\\C:\\Users\\klimp\\AppData\\Local\\Temp\\hoi4-factory-s01-runtime\\journal\\root"
+    "identity": "45c1cc7e84ce99ff0cc8fb7b34d1f0b104a01233fec624e94e4c5f6aea123b74"
   }
 }
