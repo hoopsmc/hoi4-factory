@@ -132,6 +132,7 @@ export function portal(mod, art, atlas, updates) {
     <nav class="starthere" aria-label="Start here"><strong>Start here</strong>${list(get(p.start), e => `<a href="${e.url}">${esc(e.title)} ${arrow}</a>`)}<a href="${mod.url}/all-articles">All ${n(mod.entries.length)} articles ${arrow}</a></nav>
     ${world && art.has(world.image) ? `<a class="world" href="${world.url}">${art.img(world.image, world.alt)}<span><strong>The world map</strong>Zoom into the lands and open any realm ${arrow}</span></a>` : ''}
     <h2 class="sr">Main topics</h2>${tileRows(art, items, p.columns)}
+    {{>discord}}
     ${updates}${mod.key === 'zin' ? `<p><a class="wopen" href="/blog/how-zin-is-built">ZIN development ${arrow}</a></p>` : ''}`;
 }
 

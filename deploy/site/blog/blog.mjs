@@ -398,6 +398,7 @@ ${html}
 </div>
 </div>
 </article>
+<div class="wrap jend">{{>discord}}</div>
 ${near.length ? `<section class="hsec" aria-labelledby="h-more"><div class="wrap"><h2 id="h-more">Read next</h2><div class="blist">${near.slice(0, 3).map((x) => card(x)).join('')}</div></div></section>` : ''}`);
 }
 

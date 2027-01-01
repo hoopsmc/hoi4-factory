@@ -969,8 +969,26 @@ section.first:has(+ .hsec) { padding-bottom: 0; }
 .acct li a, .acct li button { display: block; width: 100%; padding: var(--space-2) var(--space-3); border: 0; background: none; color: var(--color-text-soft); text-align: left; text-decoration: none; font: inherit; font-size: var(--fs-md); border-radius: var(--radius-sm); cursor: pointer; }
 .acct li a:hover, .acct li button:hover, .acct li a:focus-visible, .acct li button:focus-visible { background: var(--color-surface-hover); color: var(--color-text-strong); }
 @media (max-width: 1200px) { .acct summary .aname, .acct summary .chev { display: none; } .acct summary { padding: 0 3px; } }
-.hdiscord { display: inline-flex; align-items: center; justify-content: center; flex: none; width: var(--btn-h-small); height: var(--btn-h-small); border: var(--border-w) solid var(--color-line); border-radius: var(--radius-md); color: var(--color-text-soft); }
-.hdiscord:hover { color: var(--color-text-strong); border-color: var(--color-line-strong); background: var(--color-surface-hover); }
+.hdiscord { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); flex: none; min-width: var(--btn-h-small); height: var(--btn-h-small); padding: 0 var(--space-3); border-radius: var(--radius-md); background: var(--color-discord); color: var(--color-accent-text); font-weight: var(--fw-semibold); text-decoration: none; }
+.hdiscord:hover { background: var(--color-discord-hover); color: var(--color-accent-text); }
+@media (max-width: 1200px) { .hdiscord { padding: 0; } .hdiscord .dtxt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+/* The large Discord card, one component for every page (_discord.html). */
+.joinus { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-5); padding: var(--space-5); border-radius: var(--radius-lg); background: linear-gradient(120deg, #4650d8, var(--color-discord) 55%, #7c5cff); color: var(--color-accent-text); text-decoration: none; }
+.joinus:hover { color: var(--color-accent-text); filter: brightness(1.08); }
+.joinus:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+main a.joinus span .icon { color: inherit; }
+.jmark { color: var(--color-accent-text); }
+.jmark .icon { display: block; width: 72px; height: 72px; }
+.jtext { display: grid; gap: var(--space-1); }
+.jtext strong { color: var(--color-accent-text); font-size: var(--fs-h2); line-height: 1.2; }
+.jtext > span { max-width: 44rem; font-size: var(--fs-md); line-height: 1.5; }
+.jgo { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--btn-h-big); padding: var(--space-3) var(--space-5); border-radius: var(--radius-md); background: #fff; color: #323a9e; font-size: var(--fs-btn-big); font-weight: var(--fw-semibold); white-space: nowrap; }
+.jgo .icon { width: 20px; height: 20px; }
+.jend, .wafter > .joinus, .wmain .joinus { margin-block: var(--space-6); }
+.gridcards.three { margin-top: var(--grid-gap); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 800px) { .gridcards.three { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .joinus { grid-template-columns: auto minmax(0, 1fr); gap: var(--space-4); } .jgo { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .jmark .icon { width: 48px; height: 48px; } .jtext { display: contents; } .jtext > span { grid-column: 1 / -1; } }
 .hdiscord:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .hdiscord .icon { width: 20px; height: 20px; }
 .m-discord { display: none; }
