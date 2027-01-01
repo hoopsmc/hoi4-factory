@@ -1,24 +1,26 @@
 [
  {
   "slug": "tutorial-muster",
-  "title": "Tutorial: The muster, in earnest",
+  "title": "Tutorial: The first watch",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The muster, in earnest\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The muster, in earnest\n\nLesson 2. Decisions, **The Golden Court's Treasury**, **Fill the Granaries**. **Feeding the Host**: load the wagons at Parim. After the purse refills, **Fund the Frontier Companies**. Reward: a fed frontier company and grain at Parim.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How to put bowmen in a tower, buy grain and load the wagons, in the tutorial lesson \"The first watch\".",
+  "body": "Chief Rukk's trolls stand before Paleron. The first watch follows [the opening at Parim](/wiki/zin/tutorial-parim) in [the Aenor tutorial](/wiki/zin/tutorial) and shows what a [tower](/wiki/zin/towers) does and what an army eats.\n\n## A crew for the tower\n\nPress **Bowmen** before you start time. They cost 12 Authority and 250 men, and they shoot at the trolls on the road beside Paleron. If time runs with an empty tower, the trolls take Paleron and you begin again.\n\nThe crew also earns you two coins a month.\n\n## Grain before soldiers\n\nOpen Decisions, then the Treasury, and press **Fill the Granaries** for 40 gold. If the purse is short, wait for the monthly income. Another company would leave you with two hungry ones.\n\nGrain in the barn feeds nobody on the march. Under **Feeding the Host** press **Load the wagons** in Parim, so that the watch has its four meals with it. [Economy](/wiki/zin/economy) explains the whole chain.\n\nThe bowmen, the wagons and the gold that is left go with you into the next lesson.",
   "aliases": [
-   "The muster, in earnest"
+   "The first watch"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "towers",
+   "economy"
   ],
   "updated": "2027-01-01"
  },
  {
   "slug": "tutorial-camera",
-  "title": "Tutorial: Eyes and hours",
+  "title": "Tutorial: Moving the view and the clock",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"Eyes and hours\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## Eyes and hours\n\nLesson 3. Press Space to let a day pass. Press plus until all five marks are lit. Minus slows. Find the named land with the mouse wheel and send a host there. Press **Show me** to jump to Parim. Reward: control of time and view.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "A short exercise from an earlier edition of the tutorial: moving the view and the clock.",
+  "body": "This exercise comes from an earlier edition of [the Aenor tutorial](/wiki/zin/tutorial), where it was called Eyes and hours. It works the same way in a campaign.\n\n## The exercise\n\nPress Space to let a day pass. Press plus until all five marks are lit. Minus slows. Find the named land with the mouse wheel and send a host there. Press **Show me** to jump to Parim.",
   "aliases": [
    "Eyes and hours"
   ],
@@ -31,41 +33,49 @@
   "slug": "tutorial-bells",
   "title": "Tutorial: The silent bell",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The silent bell\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The silent bell\n\nLesson 4. Decisions, **Unrest in the Realm**: answer one grievance. Press the gold ring and open the Court. Reward: a loyal district whose road watch carries letters.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How unrest, the court, secret orders, focuses, laws and realm goals work, in the tutorial lesson \"The silent bell\".",
+  "body": "The bell called for men and nobody came. The silent bell is the lesson of [the Aenor tutorial](/wiki/zin/tutorial) about ruling: you find out why the people stay home and put it right.\n\n## Reading pace\n\n**Show me** opens the settings. Under **Comic Pace** choose **By page** or **By panel**. **World News** makes the reports quieter.\n\n## Why nobody came\n\n| Trouble | Where in Decisions | Order | Price |\n| --- | --- | --- | --- |\n| Carters fear the road | **People of the Land** | **Set a watch on the road** in Parim, for four months | 15 Authority |\n| Officers sold their weapons | **The Golden Court** | **Open the Ledgers of the Court**, 30 days. Corruption falls by six, stability by one point | 75 Authority |\n| The armoury is locked | **Secret orders**, **Thieves' guild** | **Open the armoury**, for two hundred hidden arms | 15 Authority |\n| The march is hungry | **Unrest in the Realm** | **Open the purse** or **Send Grain and Silver** | 60 Authority |\n| The village barn is empty | **The Harvest** | **Lay in 3 grain** | 8 gold |\n\nBelow a mood of forty the craftsmen grow restless. The thieves want something for their help: at seventy-five influence their demands begin to cost you stability. A hearing cools tempers, but it sends no food.\n\n## Setting a course\n\nPress the great flag. Choose a focus and press **Start Focus**. Then fill an empty seat under the portraits, or change a law, and read its price in Authority first.\n\nA longer aim stands under **Goals of the Realm**. **Send the envoys to Lerendor** costs 50 Authority and takes 60 days. It secures the first part of a passage through the strait.\n\n[People and faith](/wiki/zin/people-and-faith) and [the court](/wiki/zin/court) go further into both halves of this lesson. The guild keeps its influence and the pact stays.",
   "aliases": [
    "The silent bell"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "people-and-faith",
+   "court",
+   "settings-and-calendar"
   ],
   "updated": "2027-01-01"
  },
  {
   "slug": "tutorial-seal",
-  "title": "Tutorial: The broken seal",
+  "title": "Tutorial: Who opened the way",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The broken seal\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The broken seal\n\nLesson 5. **Show me**, then open the first stop on the Stranger's road. Press the book right of the great seal to open the [Chronicle](/wiki/zin/counsel). Reward: a confirmed report, and the habit of checking how old news is.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How reports age, and how to use listeners, ravens, guards and hounds, in the tutorial lesson \"Who opened the way\".",
+  "body": "Someone left a sign on the gatepost. This lesson of [the Aenor tutorial](/wiki/zin/tutorial) is about news: how old it is, who brings it, and who listens at your own court. The rules behind it are in [Spies](/wiki/zin/spies).\n\n## Two dates on a letter\n\nLet time run until the post comes and press **Read the letter**. A report carries the day something happened and the day it reached you. Wait three days, then compare the reports on the right and trust the newest. An old one sends help to the wrong place.\n\n## Eyes abroad, a guard at home\n\n- **Post listeners**, under **Support** and **More**, costs 50 Authority and places an agent at the reported court. A foreign guard can catch him.\n- **Train ravens** lets you count marching hosts once war breaks out.\n- **Recall agent** brings the listener home. Then press **Post a guard** to watch your own gate.\n- **Train hounds** helps to catch foreign agents and protects the post.\n\nThe same agent cannot be abroad and at your gate. Recall the guard before you send a listener out again.\n\n## The Chronicle\n\nPages that reached your court stay in the [Chronicle](/wiki/zin/counsel). **Replay the page** shows one again, and Space moves to the next picture.\n\n## Help on the road\n\nOpen **Support** at the latest stop of the Stranger's road. Under **More** you can send gifts for 200 arms, or guard the relic for 12 Authority a year. Look at the newest report before you choose.\n\nYour court keeps the guard, the ravens and the hounds.",
   "aliases": [
-   "The broken seal"
+   "Who opened the way"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "spies",
+   "counsel"
   ],
   "updated": "2027-01-01"
  },
  {
   "slug": "tutorial-march",
-  "title": "Tutorial: Boots on the road",
+  "title": "Tutorial: The second charge",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"Boots on the road\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## Boots on the road\n\nLesson 6. Left click a host, right click the named land, press Space. Send [Sir Corin](/wiki/zin/hero-corin-aurar) there the same way. Drag a box round your hosts, press the plus and name a general. Press his face and send at least three hosts to one land. Reward: a hero in the field and a general over your hosts.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How formations, tactics, a hero and a spell work together at a river crossing, in the tutorial lesson \"The second charge\".",
+  "body": "The river covers the left of the escort, and the right lies open to Rukk's trolls. The second charge is the field battle of [the Aenor tutorial](/wiki/zin/tutorial). [Armies](/wiki/zin/armies) and [the War Table](/wiki/zin/war-table) hold the rules.\n\n## Before the charge\n\n1. Select your general and right click Paleron. Bring Sir Corin and two hosts.\n2. Press **Form Shield Wall** on the general's order bar. It costs 0.05 Orders per battalion, and the badge appears beside his face.\n3. After thirty days of drill the men can change. Compare the tactics under each formation and choose **Spear Hedge**. It favours Hedge of Pikes, which counters a charge. The general may still draw another tactic.\n\n## At the crossing\n\nPress Corin and use **Shelter** at Paleron. It slows the trolls by a quarter while the tower shoots. Wait until [Rain of Arrows](/wiki/zin/strike-rain-of-arrows) has recovered and strike the crossing with the branch you kept. March straight afterwards, before the trolls recover: general first, Corin with him.\n\nIf the trolls get past the tower, bring Corin back under the bows before the next charge.\n\n## After the battle\n\nUnder **The Last Pages** press **Read the deeds of Aenor** to see your hosts in the field and the battles won. Then open **Unrest in the Realm** and press **Send Grain and Silver** for 60 Authority. The march fed your army, and a grievance left alone becomes a rising.\n\nWinning one ford does not end the war. Read its aim again before you go deeper.",
   "aliases": [
-   "Boots on the road"
+   "The second charge"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "armies",
+   "war-table",
+   "strike-rain-of-arrows"
   ],
   "updated": "2027-01-01"
  },
@@ -73,13 +83,16 @@
   "slug": "tutorial-cargo",
   "title": "Tutorial: The last cargo",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The last cargo\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The last cargo\n\nLesson 7. **Show me**, then let days run and watch the storm on the Wall. Press the gold ring, open Commerce and bring in one good. It takes a works crew. Reward: delivered supplies for your smith.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How to read the map names and the clock, wait out a storm, guard a caravan and buy from a trader, in the tutorial lesson \"The last cargo\".",
+  "body": "One purse has to pay the merchant and the guard, and a storm stands over the Wall. The last cargo is the lesson of [the Aenor tutorial](/wiki/zin/tutorial) about [trade](/wiki/zin/trade) and [weather](/wiki/zin/weather).\n\n## Names and time\n\nTurn on the names of the lands and find Hearthgate under the storm. Space starts and stops time. Plus and minus beside the date make it faster or slower.\n\n## Waiting for the pass\n\nThe pass is shut for ten days. Under **Aid on the Road** you can use the time:\n\n- **Lend a cutter** ties up six convoys for half a year.\n- **Hire pilots** costs 18 Authority and has to be done before the next weekly bell.\n\nPress **Dispatch** once the storm is over.\n\n## The caravan\n\nFind the merchant in the purse. On **High Roads** press **Escort**. The guards cost three coins. A toll brings four more, if the wagon gets through. Close the window with Esc and let two weekly bells pass.\n\n## Buying seed\n\nOn **Traders** press **Seed grain** for eight coins. Haggling can save two of them, or lose you the merchant. Buy the seed before anything else. Parim then yields four more Grain for ninety days.\n\nLent cutters come back after 180 days.",
   "aliases": [
    "The last cargo"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "trade",
+   "weather",
+   "economy"
   ],
   "updated": "2027-01-01"
  },
@@ -87,25 +100,26 @@
   "slug": "tutorial-iron",
   "title": "Tutorial: The smith's wager",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The smith's wager\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The smith's wager\n\nLesson 8. Open Study and give every free desk a craft. Open Works and give every free crew a task. Reward: a better equipped host.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How studies, doctrines, buildings, guilds and master smiths prepare an army, in the tutorial lesson \"The smith's wager\".",
+  "body": "The escort needs better arms before the trolls arrive. In this lesson of [the Aenor tutorial](/wiki/zin/tutorial) the scholars, the builders and the smiths all work towards the same day.\n\n## Study\n\n**House of Letters** in Decisions holds the carter's book. Press **Read** under Qaadu, and the next study in Scholarship goes twice as fast. Then press the gold ring, open **Study** and give every empty desk a craft.\n\nIf a craft is closed, press **Help** and follow the line back. In the lesson Great Engines waits for Counterweight Trebuchets on the siege branch.\n\n## The foot\n\nSpend army experience under **Doctrines**, **Land**, **The Shield Wall**, **Foot** on **Shield and Spear**. Infantry then digs in faster. [Doctrines](/wiki/zin/doctrines) shows all branches.\n\n## Works and guilds\n\nOpen **Works** and give every free crew a building. If you lose the land, you lose the workshop on it.\n\nA **Smiths' Guild** order in The Works costs 60 Authority and takes 60 days. Choose between cheaper arms and finer edges, because the choice holds for every line the guild serves. **Fund smiths** puts two hundred funds into the guild's own tree.\n\n## A master's piece\n\nUnder **The Master Smiths** press **Commission** on Kelmorn. He takes 600 arms for three months, and if you call them back early you get only half. A workshop has to stand the whole time. **Work a month** brings the piece to the Hall, and your captains gain ten experience.\n\n## The last lesson of the bow\n\nGreat Engines opens a choice for [Rain of Arrows](/wiki/zin/strike-rain-of-arrows) under **Spells of War**:\n\n| Path | Effect |\n| --- | --- |\n| **Pinning Rain** | Holds the men on the land you strike |\n| **Black Feathers** | Blocks the roads around it |\n\nYou keep only one. Think of the ground where you expect to fight, then try it on the named fort.",
   "aliases": [
    "The smith's wager"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "doctrines",
+   "economy",
+   "strike-rain-of-arrows"
   ],
   "updated": "2027-01-01"
  },
  {
   "slug": "tutorial-ford",
-  "title": "Tutorial: The second charge",
+  "title": "Tutorial: Attacking a fort from two sides",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The second charge\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The second charge\n\nLesson 9. Decisions, **War Table**: read the aim of the war. **Show me**, bring hosts beside the fort and right click it, from two sides if you can. Reward: one more host at the last breach.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
-  "aliases": [
-   "The second charge"
-  ],
+  "summary": "A short exercise from an earlier edition of the tutorial: attacking a fort from two sides.",
+  "body": "This exercise comes from an earlier edition of [the Aenor tutorial](/wiki/zin/tutorial), where it was called The second charge. It works the same way in a campaign.\n\n## The exercise\n\nDecisions, **War Table**: read the aim of the war. **Show me**, bring hosts beside the fort and right click it, from two sides if you can.",
+  "aliases": [],
   "related": [
    "tutorial"
   ],
@@ -115,13 +129,16 @@
   "slug": "tutorial-beacon",
   "title": "Tutorial: A light on the pass",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"A light on the pass\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## A light on the pass\n\nLesson 10. Open Works and place a land fort in Paleron. In Decisions, open Castles, set the watch there and choose its crew. Press Space and keep a host beside the [tower](/wiki/zin/towers). Reward: an upgraded tower.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How to raise a fort, found a great castle, crew a second tower and build a wonder, in the tutorial lesson \"A light on the pass\".",
+  "body": "A castle holds the pass, a tower guards the road and a hall serves the city. This lesson of [the Aenor tutorial](/wiki/zin/tutorial) builds all three.\n\n## The castle at Paleron\n\nOpen construction, press **land fort** and raise the strongest fort at Paleron by one level. Then open Decisions, **Castles**, and press **Great Castle at Paleron**. It costs 250 coins and 100 Authority and keeps five workshops busy for 360 days. Leave the bowmen in their tower while it grows.\n\n## A watch for Parim\n\nChoose one crew for the capital, either of them for 12 Authority and 250 men:\n\n- [Watch Family Gate](/wiki/zin/tower-watch-family-gate) holds the door.\n- [Stone throwers](/wiki/zin/tower-stone-throwers) reach the road.\n\nSet two coins a month aside to keep them.\n\n## A wonder of your own\n\n1. Under **Works of the People** press **Survey the other seats**. It is free and shows up to four sites.\n2. Press **Build the wonder** for the Hall of the Hundred Hearths at Parim. It costs 60 Authority and takes the guild for five years.\n3. Press **Pay one year** until the doors open, and answer the building reports.\n\nEach wonder can stand only once in the world, so no rival can begin yours now. A house costs one coin a month and a wonder two. A city under siege cannot break ground, and if you lose the land before opening day the work falls.\n\nThe castle, both watches and the hall stay. [Towers](/wiki/zin/towers) lists every kind of crew.",
   "aliases": [
    "A light on the pass"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "towers",
+   "tower-watch-family-gate",
+   "tower-stone-throwers"
   ],
   "updated": "2027-01-01"
  },
@@ -144,24 +161,27 @@
  },
  {
   "slug": "tutorial-wings",
-  "title": "Tutorial: A shadow over the watch",
+  "title": "Tutorial: One flight left",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"A shadow over the watch\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## A shadow over the watch\n\nLesson 12. Move beside the fort, right click it and let days run. Decisions, **Spells of War**: cast [Rain of Arrows](/wiki/zin/strike-rain-of-arrows) on the fort. Armour stops part of it. Cast [Sun Lance](/wiki/zin/strike-sun-lance) on the same fort. Only a ward stops it. Press the rune left of the great seal and lay one sign on the [Rune Table](/wiki/zin/runes). **Show me**, then let an hour pass to see a dragon fly. Reward: a learned spell and a defended watch.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How to learn, aim, cancel and cast Rain of Arrows, in the tutorial lesson \"One flight left\".",
+  "body": "More trolls have taken a road the tower cannot reach. In this lesson of [the Aenor tutorial](/wiki/zin/tutorial) you learn your first spell, [Rain of Arrows](/wiki/zin/strike-rain-of-arrows), and cast it from the [spell bar](/wiki/zin/spell-bar).\n\n## Learn and aim\n\n1. Press **Rain of Arrows**. A bow appears beside your mana at the top.\n2. Pause and press the bow. The lands you can strike light up.\n3. Right click a land in the list to look at it.\n\n## Changing your mind\n\nPress the same bow again to put the spell away. You pay nothing until you loose, so the mana stays. An aim you leave open ends by itself after thirty days.\n\n## Loose\n\nPress the bow, then the bow sign on the land the order names. Keep 300 arms and up to 20 mana ready. Mana comes back every day, but the bow has its own count of days to rest before the next flight.\n\nThe spell stays on your bar for the rest of the tutorial.",
   "aliases": [
-   "A shadow over the watch"
+   "One flight left"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "spell-bar",
+   "magic",
+   "strike-rain-of-arrows"
   ],
   "updated": "2027-01-01"
  },
  {
   "slug": "tutorial-goal",
-  "title": "Tutorial: What the crown is for",
+  "title": "Tutorial: The first focus and the first law",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"What the crown is for\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## What the crown is for\n\nLesson 13. Press the great flag and begin one focus. Under the great flag, change one law or seat one counsellor. It costs Authority. Reward: a court with an undertaking.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "A short exercise from an earlier edition of the tutorial: the first focus and the first law.",
+  "body": "This exercise comes from an earlier edition of [the Aenor tutorial](/wiki/zin/tutorial), where it was called What the crown is for. It works the same way in a campaign.\n\n## The exercise\n\nPress the great flag and begin one focus. Under the great flag, change one law or seat one counsellor. It costs Authority.",
   "aliases": [
    "What the crown is for"
   ],
@@ -174,13 +194,16 @@
   "slug": "tutorial-oath",
   "title": "Tutorial: A guest at the gate",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"A guest at the gate\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## A guest at the gate\n\nLesson 14. In Decisions, answer the Council with your vote. Press the great flag, open Diplomacy and look at the [Worshipdom](/wiki/zin/realm-worshipdom). Reward: an allied route.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How leagues, council votes, oaths and passage through foreign land work, in the tutorial lesson \"A guest at the gate\".",
+  "body": "A column of the [Worshipdom](/wiki/zin/realm-worshipdom) waits at your gate while Grant moves to cut the road. This lesson of [the Aenor tutorial](/wiki/zin/tutorial) is about promises between realms. [Diplomacy](/wiki/zin/diplomacy) lists them all.\n\n## Who belongs to whom\n\nPress the last key of the top bar to open your league. The Worshipdom has no seat in it. Its guarantee and its passage stand separately, in Diplomacy.\n\n- **Passage** lets your hosts march freely through the land.\n- **A guarantee** binds the one who gives it when the other is attacked.\n\n## The Council\n\nUnder **Council of the Realms** press **Guard the High Roads**, then **Aye** or **Nay**. A tie keeps the old law. The patrol takes 500 people for a year. Vote before the fourth week ends, or the seal falls without you.\n\n## A sworn peace\n\n**Swear peace** binds both houses for three years and brings a hostage to your court. Even a raid breaks your word and costs five years of trust. While the guest is with you, breaking it costs 30 Authority more.\n\nUnder **The Word of a House** you can **Return the hostage**. You give up your surety, and the peace still holds. If it is kept to the last day, each house gains 30 Authority.\n\n## The circle of mages\n\n**Raise the circle** forms 600 mages with 1,200 arms. Their magic goes through troll hide where steel fails, but a club breaks them quickly, so keep a line host in front. Take both to the broken road, win the ground and stay until the column is through. Keep one road free outside Parim for your hosts.",
   "aliases": [
    "A guest at the gate"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "diplomacy",
+   "armies",
+   "realm-worshipdom"
   ],
   "updated": "2027-01-01"
  },
@@ -188,13 +211,16 @@
   "slug": "tutorial-gate",
   "title": "Tutorial: Before the last gate",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"Before the last gate\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## Before the last gate\n\nLesson 15. **Show me**, compare price and upkeep, press **Hire the host**. Surround the fort and choose a [siege](/wiki/zin/sieges) order in Decisions. Change it when the wall breaks. Reward: a relieved stronghold.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How to hire a Free Company, play fate cards, take a fortress and offer terms, in the tutorial lesson \"Before the last gate\".",
+  "body": "Rukk sits behind walls and takes a goat from every grain cart. This lesson of [the Aenor tutorial](/wiki/zin/tutorial) is a [siege](/wiki/zin/sieges) from the first ring to the peace terms.\n\n## Hired swords\n\nOpen **Free Companies** in Decisions, choose **Guard** and press **Hire the host**. Compare the price with the monthly wage first, and dismiss the company when you no longer need it.\n\n## Spoils of War\n\n**Show me** opens your fate cards. **Play** the card Spoils of War for 120 arms. If all five places are full, **Fold** a card you can spare. After a card is played, the next has to wait fourteen days.\n\n## The siege\n\nKeep your host outside the walls and let a week pass between orders.\n\n| Stage | Your choice |\n| --- | --- |\n| The ring | **Cut off flour** starves the town. **Build works** brings engines but risks a sortie. |\n| Under the wall | **Drive a mine** brings stones down unless the watch hears it. **Foul the wells** helps when water runs short. |\n| The way in | **Use the gap** costs 2,500 men. **Use ladders** costs 4,000 and avoids shields that wait in the gap. |\n| The gate | **Spare them** costs 25 Authority. **Sound the horn** takes the gate by storm, and a sack costs order at home. |\n\nIf the gate still holds, right click it with your army.\n\n## Afterwards\n\nSend the hired guard to the captured gate and keep enough gold for its next wage. Look at your support on the Stranger's road: selling the relic ends its yearly cost and brings 45 Authority, but loses 20 trust.\n\nAt the bottom left of the [War Table](/wiki/zin/war-table) press **Demand All** or **Demand a Part**. An agreement binds both sides to a truce. If Grant refuses, ask again when the score is better.",
   "aliases": [
    "Before the last gate"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "sieges",
+   "war-table",
+   "units"
   ],
   "updated": "2027-01-01"
  },
@@ -202,13 +228,15 @@
   "slug": "tutorial-ash",
   "title": "Tutorial: The line of ash",
   "category": "Tutorial",
-  "summary": "The tutorial lesson \"The line of ash\" at Parim: what to press and what you get.",
-  "body": "This is a lesson of [the Aenor tutorial](/wiki/zin/tutorial). It opens from the menu at Parim, and a won lesson leads into the next one.\n\n## The line of ash\n\nLesson 16. **Show me**, then march onto the torn land and hold it. Open the Chronicle and read what you did. Reward: the end of the story. **Keep practising** stays here, **Return to menu** leaves.\n\n## If the lesson fails\n\nA lost battle offers the same start again at no cost. Every lesson can be passed over. Read [how a lesson works](/wiki/zin/tutorial) and [the first ten days](/wiki/zin/first-days) for the real campaign.",
+  "summary": "How to hold the pass in the last battle of the tutorial, and what to do next in your own campaign.",
+  "body": "The line of ash is the last lesson of [the Aenor tutorial](/wiki/zin/tutorial). It asks for everything you learned, and it gives fewer hints.\n\n## What you need\n\n- Three roads in your hands, Parim among them\n- Food and arrows for the bowmen at Paleron\n- Sir Corin, rested, with **Shelter** ready\n- A second host beside him, and an escort for the cart\n- Arms and mana for one flight of [Rain of Arrows](/wiki/zin/strike-rain-of-arrows)\n\nIf you kept the dragon, set it to **Guard** at the front.\n\n## Holding the pass\n\nRight click to send the escort to the cart and hold Paleron with Corin and the second host. When the order changes, bring the escort in as well. Three hosts under Shelter keep the pass while the cart goes through. If Grant still fights, strike with the flight you chose in [the smith's lesson](/wiki/zin/tutorial-iron).\n\nThen let time run, keep the breach shut and stay until the seam closes.\n\nIf you lose, rest Corin and supply the tower before the next try. It costs nothing.\n\n## Your own reign\n\nAt the end press **Read the deeds of Aenor** under **The Last Pages** and bring back the number of hosts still standing. Then start a **New Game** as Aenor and begin with three things:\n\n1. Press your flag at the top left and start a focus.\n2. Press the book with a quill and give a desk a craft.\n3. Press the trowel and stones and order a building.\n\n[The first days](/wiki/zin/first-days) leads you on from there.",
   "aliases": [
    "The line of ash"
   ],
   "related": [
-   "tutorial"
+   "tutorial",
+   "first-days",
+   "towers"
   ],
   "updated": "2027-01-01"
  },
