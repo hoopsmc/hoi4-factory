@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
 from relief import spine, to_coast, chain, ridges, wave, resample, letters, GREAT as GREAT_ROWS, THIN
-from ranges import RANGES, PASSES, GROUND
+from ranges import RANGES, PASSES, GROUND, FULL, LEAD
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
 ENTRIES = os.path.join(HERE, '../../wiki/entries/zin')
@@ -189,7 +189,7 @@ for name, rank, base, line in RANGES:
     rows = GREAT_ROWS if rank == 'great' else THIN
     peaks_ += chain(q, r, inner, base=base, rows=rows, taper=.6, kind='h' if rank == 'hills' else None)
     taken.append((dist_to(q), base * (2.0 if rank == 'great' else 1.5)))
-    if name and public(name): ranges.append(dict(name=name, rank=rank, base=base, line=resample(q, 6, 40).round(1).tolist()))
+    if name and public(name, name in FULL): ranges.append(dict(name=name, rank=rank, base=base, line=resample(q, 6, 40).round(1).tolist()))
 free = lambda x, y: all(d(x, y) > w for d, w in taken)
 peaks_ += [s for s in ridges(mount, inner, rng) if free(s[1], s[2])]
 wall_signs = chain(great_wall, np.random.default_rng(1748), inner, base=23, rows=GREAT_ROWS, taper=1.0, gaps=passes_at)
@@ -336,7 +336,7 @@ for shown, at in passes:          # a pass the wiki names, marked in its gap
         roads.append([5, [[at[0] - 34, at[1] + 3], [at[0], at[1]], [at[0] + 34, at[1] - 2]]])
     else: left.add(shown)
 wall = dict(name='Great Wall of Aenor', rank='wall', base=15, line=resample(great_wall, 6, 30).round(1).tolist()) if public('Great Wall of Aenor') else None
-ground = [dict(name=n, kind=k, line=l) for n, k, l in GROUND if public(n)]
+ground = [dict(name=n, kind=k, line=l, **({'lead': LEAD[n]} if n in LEAD else {})) for n, k, l in GROUND if public(n)]
 # the two ends of the Wall fall to the sea in cliffs
 cliffs = []
 for end in (great_wall[0], great_wall[-1]):

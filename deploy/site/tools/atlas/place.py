@@ -27,6 +27,8 @@ def width(font, size, text, track):
 STYLE = dict(land=('name', 19, .8, 1), sea=('text', 17, .22, 0), wall=('name', 19, .5, 1), realm=('name', 13, .16, 1),
              seat=('name', 21, .03, 0), great=('name', 18, .24, 1), capital=('name', 14, .02, 0), city=('text', 13, 0, 0), town=('text', 12, 0, 0), area=('text', 12, .08, 0), famous=('name', 14, .04, 0))
 TRACK = dict(wall=.07, great=.06, mid=.04, hills=.03, wood=.03, water=.03, fen=.03, desert=.08)
+# the realms the wiki offers for a first campaign (choosing-a-realm), in its order
+PLAYED = ['aenor', 'coldor', 'noris', 'lerendor', 'buldor', 'gala', 'lyralora', 'worshipdom', 'corogon', 'kingson']
 FAMOUS = ['Parim', 'Golden Court', "Volgan's Vez", 'Bloody Forest', 'Tornado Isles', 'Gala', 'Selen', 'Great Lake', 'Castle of Yeldenne', 'Dragon Mountain', 'Dardan']
 
 class Grid:
@@ -73,9 +75,17 @@ def clear_ground(bs, k, own):
         x0, x1 = (int(min(max(v / k, 0), W - 1)) for v in (b[0], b[2]))
         y0, y1 = (int(min(max(v / k, 0), H - 1)) for v in (b[1], b[3]))
         land = LAND[y0:y1 + 1, x0:x1 + 1]
-        mine = mine and (own[y0:y1 + 1, x0:x1 + 1] & land).mean() >= .88
+        mine = mine and (own[y0:y1 + 1, x0:x1 + 1] & land).mean() >= .94
         sea = sea and land.mean() <= .04
     return mine or sea
+def open_water(bs, k, pad=4):
+    """no box of the word, widened by pad map units, touches land"""
+    H, W = LAND.shape
+    for b in bs:
+        x0, x1 = (int(min(max(v, 0), W - 1)) for v in (b[0] / k - pad, b[2] / k + pad))
+        y0, y1 = (int(min(max(v, 0), H - 1)) for v in (b[1] / k - pad, b[3] / k + pad))
+        if LAND[y0:y1 + 1, x0:x1 + 1].any(): return False
+    return True
 def on_line(bs, k, cut):
     """does a box (screen pixels at k) cover a border; cut shrinks the box to the letters themselves"""
     for b in bs:
@@ -129,9 +139,9 @@ def lay(K, grow=1.0, poster=False, wide=False):
     def style(kind):
         font, size, track, caps = STYLE[kind]
         return font, round(size * grow), track, caps
-    def area(kind, name, spots, angles, first, last, extra, strict=True, pad=3, own=None, size_at=1.0):
+    def area(kind, name, spots, angles, first, last, extra, strict=True, pad=3, own=None, size_at=1.0, wet=False):
         font, size, track, caps = style(kind)
-        if wide and kind == 'land': track = .25
+        if kind == 'land': track = .3
         size = round(size * size_at)
         text = name.upper() if caps else name
         bend = .05 if kind == 'sea' else .03
@@ -149,7 +159,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
             for x, y in spots:
                 for a in angles:
                     bs = boxes(x, y, a, K[lv])
-                    if free(lv, bs, pad) and (pad == 0 or not on_crag(bs, K[lv], .005 if kind == 'land' else .04)) and (own is None or clear_ground(bs, K[lv], own)) and not (strict and on_line(bs, K[lv], .12)):
+                    if free(lv, bs, pad) and (pad == 0 or not on_crag(bs, K[lv], .005 if kind == 'land' else .04)) and (own is None or clear_ground(bs, K[lv], own)) and (not wet or open_water(bs, K[lv])) and not (strict and on_line(bs, K[lv], .12)):
                         take(lv, lambda k: boxes(x, y, a, k))
                         labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=round(a, 2), bend=bend, z=lv, m=last, **extra, **(dict(f=size_at) if size_at != 1 else {})))
                         return True
@@ -174,9 +184,13 @@ def lay(K, grow=1.0, poster=False, wide=False):
         return False
     pretty = lambda n: n.lower().replace(' ', '_')
     places = sorted(D['places'], key=lambda p: (p['name'] in FAMOUS, p.get('cap', False), p['v']), reverse=True)
+    chief = [next((p for p in places if p.get('cap') and p.get('realm', '') == key), None) for key in PLAYED]
+    for key, p in zip(PLAYED, chief):
+        if not p: print('no capital found:', key)
+    largest = {r['key'] for r in sorted((r for r in D['realms'] if r['name']), key=lambda r: -r['at'][4])[:20]}
     def first_of(p):
         n = p['name']
-        if n == 'Parim': return 0
+        if n == 'Parim' or p in chief: return 0
         if n == 'Golden Court': return lv_of(2)
         if n in FAMOUS: return lv_of(0 if n == 'Gala' else 1)
         if p.get('mark') == 'pass': return lv_of(1)
@@ -195,7 +209,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
         take(lv, lambda k: [(x * k, y * k - size * .6, x * k + w, y * k + size * .6)])
         labels.append(dict(t=p['name'], n=p['name'], k='city', x=x, y=y, z=lv, m=top, dx=0, dy=round(-size * .62, 1), sign=False, **card(p['name'], 'A pass through the Great Wall of Aenor.')))
     # names which run on the thing itself are set first, so that every other name keeps clear of them
-    def on_thing(name, line, size, rank, ink=None, slug=None):
+    def on_thing(name, line, size, rank, ink=None, slug=None, lead=None):
         """the name runs along the thing itself; renderers set the letters by their real widths"""
         path = reading(line, 60)
         run = [0]
@@ -236,7 +250,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
         for lv in range(z, N):
             for b in set_at(0, K[lv]): things[lv].add(b)
         labels.append(dict(t=name.upper(), n=name, k='wall', r=rank, x=path[len(path) // 2][0], y=path[len(path) // 2][1], z=z, m=top,
-                           path=path, size=size, **({'ink': ink} if ink else {}), **card(name, 'A part of the world of Aoaz.', slug)))
+                           path=path, size=size, **({'ink': ink} if ink else {}), **({'lead': lead} if lead else {}), **card(name, 'A part of the world of Aoaz.', slug)))
     # type size in map units by rank: still overview, poster, atlas
     SIZE = dict(wall=(31, 23, 21), great=(25, 19, 17), mid=(16, 12, 11.5), hills=(14, 11, 10))
     column = 0 if wide else 1 if poster else 2
@@ -247,7 +261,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
         on_thing(r['name'], r['line'], SIZE[r['rank']][column], r['rank'], slug='lore-great-wall' if r['rank'] == 'wall' else None)
     for g in D['ground']:
         on_thing(g['name'], g['line'], 18 if wide else 13 if poster else 11, 'hills' if g['kind'] == 'hills' else g['kind'],
-                 ink=dict(wood=(30, 54, 22), water=(36, 66, 84), fen=(36, 66, 84)).get(g['kind'], (104, 58, 18)))
+                 ink=dict(wood=(30, 54, 22), water=(36, 66, 84), fen=(36, 66, 84)).get(g['kind'], (104, 58, 18)), lead=g.get('lead'))
     for reg in D['regions']:
         spots = inside(region_rings.get(pretty(reg['name']), []), reg['at'], 14) if pretty(reg['name']) in region_rings else []
         if wide:                          # more places to try, all within the land or close beside it
@@ -259,21 +273,51 @@ def lay(K, grow=1.0, poster=False, wide=False):
         near = [(x + dx, y + dy) for dx in range(-260, 261, 20) for dy in range(-200, 201, 16)]
         if len(xs): near.sort(key=lambda q: float(np.hypot(xs * 8 - q[0], ys * 8 - q[1]).min()) + math.dist(q, (x, y)) * .15)
         for size_at in (1.0, .85, .72):
-            if area('land', reg['name'], spots[:500] + near, [0, reg['at'][2] / 2, -.3, .3, reg['at'][2], -.6, .6], 0, 0 if poster else 1,
+            if area('land', reg['name'], spots[:500] + near, [0, -.15, .15, -.3, .3, -.5, .5], 0, 0 if poster else 1,
                     card(reg['name'], 'One of the lands of Aoaz.'), strict=False, pad=6 if wide else 12, own=own, size_at=size_at): break
         else: print('land without room:', reg['name'], 'wide' if wide else 'poster' if poster else 'atlas')
-    for s in sorted(D['seas'], key=lambda s: -s['at'][4]):
-        x, y, a = s['at'][:3]
-        if wide and not (s['at'][4] > 30000 or s['name'] == 'Great Lake'): continue
-        spots = [(x + dx, y + dy) for dy in (0, -14, 14, -30, 30) for dx in (0, -30, 30, -60, 60)]
-        first = lv_of(0 if s['at'][4] > 9000 or s['name'] == 'Great Lake' else 1)
-        if not area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.')):
-            area('sea', s['name'], spots, [a, 0, a / 2], first, top, card(s['name'], 'A water of Aoaz.'), strict=False)
+    def seas():
+        for s in sorted(D['seas'], key=lambda s: -s['at'][4]):
+            x, y, a = s['at'][:3]
+            if wide and not (s['at'][4] > 30000 or s['name'] == 'Great Lake'): continue
+            # the nearest open water first, up to well clear of the middle of the sea
+            spots = sorted(((x + dx, y + dy) for dx in range(-150, 151, 15) for dy in range(-105, 106, 15)),
+                           key=lambda q: math.hypot(q[0] - x, (q[1] - y) * 1.5))
+            first = lv_of(0 if s['at'][4] > 9000 or s['name'] == 'Great Lake' else 1)
+            c = card(s['name'], 'A water of Aoaz.')
+            if not any(area('sea', s['name'], spots, [a, 0, a / 2], first, top, c, strict=strict, own=None, wet=True, size_at=q)
+                       for strict in (True, False) for q in (1.0, .85, .72)):
+                print('sea without open water:', s['name'], 'wide' if wide else 'poster' if poster else 'atlas')
+    left = []
+    def realm_names(only=None):
+        for r in sorted(D['realms'], key=lambda r: -r['at'][4]):
+            if not r['name'] or (only is not None and r['key'] not in only): continue
+            slug = 'realm-' + r['key'].replace('_', '-')
+            kind = 'great' if r['at'][4] > 14000 else 'realm'
+            font, size, track, _ = style(kind)
+            w = width(font, size, r['name'].upper(), track)
+            first = 0 if r['key'] in largest else lv_of(next((i for i in (1, 2, 3) if i < N and w < r['at'][3] * K[i] * 1.2), 3))
+            spots = inside(r['rings'], r['at'], 3)[:60] or [r['at'][:2]]
+            angles = [r['at'][2], 0, r['at'][2] / 2, -.45, .45]
+            c = card(r['name'], slug=slug if slug in entries else None)
+            if not area(kind, r['name'], spots, angles, first, top, c):
+                # a narrow land: its name may then lie over its own border, but still over no other name
+                if area(kind, r['name'], spots[:20], angles, top, top, c, strict=False, pad=2): continue
+                # every realm is named somewhere: in smaller letters, anywhere on its land
+                wider = inside(r['rings'], r['at'], 2)[:400] or [r['at'][:2]]
+                if not any(area('realm', r['name'], wider, angles + [-1.1, 1.1, 1.57], top, top, c, strict=False, pad=0, size_at=q)
+                           for q in (.85, .7)): left.append(r['name'])
     if wide:
-        for l in labels: l['solid'] = 1
+        realm_names(largest)
         for p in places:
             if p['name'] == 'Parim': point('seat', 'Parim', *p['at'], 0, True, card('Parim'))
+        for p in chief:
+            if p and p['name'] != 'Parim': point('capital', p['name'], *p['at'], 0, True, card(p['name']))
+        seas()
+        for l in labels:
+            if l['k'] != 'land': l['solid'] = 1
         return labels, []
+    seas()
     seen = {l['n'] for l in labels}
     def place(p, first):
         if p['name'] in seen: return
@@ -287,24 +331,9 @@ def lay(K, grow=1.0, poster=False, wide=False):
                  cross=not poster or kind in ('seat', 'capital', 'famous')): seen.add(p['name'])
     for p in places:
         if p['name'] in FAMOUS: place(p, first_of(p))
-    left = []
-    for r in sorted(D['realms'], key=lambda r: -r['at'][4]):
-        if not r['name']: continue
-        slug = 'realm-' + r['key'].replace('_', '-')
-        kind = 'great' if r['at'][4] > 14000 else 'realm'
-        font, size, track, _ = style(kind)
-        w = width(font, size, r['name'].upper(), track)
-        first = lv_of(next((i for i in (1, 2, 3) if i < N and w < r['at'][3] * K[i] * 1.2), 3))
-        spots = inside(r['rings'], r['at'], 3)[:60] or [r['at'][:2]]
-        angles = [r['at'][2], 0, r['at'][2] / 2, -.45, .45]
-        c = card(r['name'], slug=slug if slug in entries else None)
-        if not area(kind, r['name'], spots, angles, first, top, c):
-            # a narrow land: its name may then lie over its own border, but still over no other name
-            if area(kind, r['name'], spots[:20], angles, top, top, c, strict=False, pad=2): continue
-            # every realm is named somewhere: in smaller letters, anywhere on its land
-            wider = inside(r['rings'], r['at'], 2)[:400] or [r['at'][:2]]
-            if not any(area('realm', r['name'], wider, angles + [-1.1, 1.1, 1.57], top, top, c, strict=False, pad=0, size_at=q)
-                       for q in (.85, .7)): left.append(r['name'])
+    for p in chief:
+        if p: place(p, 0)
+    realm_names()
     for p in places:
         if p.get('cap'): place(p, first_of(p))
     for p in places: place(p, first_of(p))

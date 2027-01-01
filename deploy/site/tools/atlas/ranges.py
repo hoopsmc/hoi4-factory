@@ -42,6 +42,10 @@ RANGES = [
     ('Wely Mountains', MID, 11, [(1470, 472), (1492, 447), (1525, 458)]),
     ('Fair Mountains', MID, 9, [(1430, 424), (1458, 414), (1488, 412)]),
 ]
+# the wiki writes these short ("Herlitz"), the map gives the full name
+FULL = ('Herlitz Mountains', 'Wely Mountains')
+# a water too small to carry its name: where the water is, the name stands beside it on the line given for it
+LEAD = {'Soun Lake': (1200, 562)}
 PASSES = [('The Kingson Pass Wood', 'Kingson Pass'), ('The Tolling Pass', 'The Tolling Pass')]
 # woods, deserts, hill countries and waters whose names are written on them: name, line
 GROUND = [
@@ -78,7 +82,7 @@ GROUND = [
     ('Evian Sea', 'water', [(1482, 464), (1503, 459), (1523, 455)]),
     ('Semi Sea', 'water', [(1678, 550), (1696, 550), (1714, 550)]),
     ('Sun Lake', 'water', [(311, 1249), (329, 1249), (347, 1249)]),
-    ('Soun Lake', 'water', [(1180, 560), (1200, 562), (1222, 564)]),
+    ('Soun Lake', 'water', [(1105, 604), (1135, 604), (1165, 604)]),
     ('Great River', 'water', [(1537, 762), (1560, 751), (1583, 740)]),
     ('Giant River', 'water', [(1343, 561), (1367, 570), (1391, 579)]),
     ('Grey River', 'water', [(426, 538), (425, 537), (429, 540), (434, 540), (436, 539), (438, 541), (448, 561), (450, 561), (452, 563), (454, 566), (454, 566)]),

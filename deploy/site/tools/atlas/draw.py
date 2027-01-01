@@ -328,7 +328,13 @@ def _letters(s, l, unit):
         if edge: s.im.paste(edge, box, ImageChops.subtract(band(px * 1.24 + 2.2 * s.ss), body))
         s.im.paste(PARCH, box, body.point(lambda v: v * 72 // 100))
     colour = tuple(l.get('ink', (74, 20, 12)))
-    glow = Image.new('L', s.im.size, 0); inks = []
+    inks = []
+    if l.get('lead'):
+        d = ImageDraw.Draw(s.im)
+        a = s.P([l['lead']])[0]; b = s.P([(l['x'], l['y'])])[0]
+        b = (b[0], b[1] - px * .7 if a[1] < b[1] else b[1] + px * .7)
+        d.line([a, b], fill=colour, width=max(s.ss, int(px * .08)))
+        r = max(2 * s.ss, px * .18); d.ellipse([a[0] - r, a[1] - r, a[0] + r, a[1] + r], fill=colour)
     run, side = 0, int(px * 3)
     for c, w in zip(l['t'], adv):
         x, y, a = at(run + (w - LOOK[l['r']][0] * px) / 2); run += w

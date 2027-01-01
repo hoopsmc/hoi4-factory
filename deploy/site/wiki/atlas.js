@@ -193,6 +193,11 @@ async function start(root) {
       line(); g.strokeStyle = 'rgba(249,242,222,.45)'; g.lineWidth = size * 1.5; g.stroke();
     }
     const colour = l.ink ? `rgb(${l.ink})` : '#4a140c';
+    if (l.lead) {      // a water too small for its name: a line leads from it
+      const [ax, ay] = toScreen(...l.lead), [bx, by] = toScreen(l.x, l.y);
+      g.beginPath(); g.moveTo(ax, ay); g.lineTo(bx, by + (ay < by ? -.7 : .7) * size); g.lineWidth = 1.2; g.strokeStyle = colour; g.stroke();
+      g.beginPath(); g.arc(ax, ay, 2.5, 0, 7); g.fillStyle = colour; g.fill();
+    }
     let at = 0;
     const set = letters.map((ch, i) => { const t = at + (adv[i] - track * size) / 2; at += adv[i]; return { ch, xy: point(t), a: turn(t) }; });
     const each = draw => { for (const c of set) { g.save(); g.translate(...c.xy); g.rotate(c.a); draw(c.ch); g.restore(); } };
