@@ -140,7 +140,7 @@ def _write_settings(settings: dict, home: Optional[Path]) -> None:
 	path = _settings_path(home)
 	path.parent.mkdir(parents=True, exist_ok=True)
 	temp = path.with_suffix(".tmp")
-	temp.write_text(json.dumps(settings, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
+	temp.write_bytes((json.dumps(settings, indent=2, sort_keys=True) + "\n").encode("utf-8"))
 	os.replace(temp, path)
 
 
@@ -482,7 +482,7 @@ def _read_lines(path: Path) -> List[dict]:
 def _write_lines(path: Path, rows: List[dict]) -> None:
 	path.parent.mkdir(parents=True, exist_ok=True)
 	temp = path.with_suffix(".tmp")
-	temp.write_text("".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows), encoding="utf-8", newline="\n")
+	temp.write_bytes("".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows).encode("utf-8"))
 	os.replace(temp, path)
 
 
