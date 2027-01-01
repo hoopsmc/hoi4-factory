@@ -127,7 +127,7 @@ const catalog = [
 }));
 
 function toolRows() {
-  const steam = { setup: '3864302265', kit: '3867462908', live: '3867477522', portraits: '3867476968', blender: '3867467431', hse: '3864353188' };
+  const steam = { setup: '3864302265', kit: '3867462908', tools: '3867540837', live: '3867477522', portraits: '3867476968', blender: '3867467431', hse: '3864353188' };
   return catalog.map(({ key, docs, icon, name, purpose, version }) => {
     const links = [`<a href="https://docs.hoi4factory.app/${docs}/" aria-label="${esc(name)} documentation">Docs</a>`];
     if (articles.some(a => a.slug === docs)) links.push(`<a href="/blog/${docs}" aria-label="Read the article about ${esc(name)}">Article</a>`);

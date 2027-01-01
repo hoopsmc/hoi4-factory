@@ -11,7 +11,15 @@ Tick **3D models workflow** in Setup, then check with `py -3.13 .tools/3d_pipeli
 3. The agent writes a card. It can run through Tripo Studio MCP, your Chrome through Claude in Chrome, the website by hand or the Tripo Agentic Canvas.
 4. The agent picks clips, converts to `.mesh`, `.anim` and textures with Blender, runs checks and has a separate reviewer look at map and close size.
 
+## Tripo
+
+Tripo makes the 3D model from your approved picture. Create an account there, connect it once, and let the agent show you the price in credits before it starts. The unit for the game is made afterwards in Blender, on your own computer.
+
 ::service name="tripo" alt="A reference picture of a tank beside the finished 3D model" text="Builds the 3D model, the skeleton and ready-made motions from your picture. The workflow uses it by default."
+
+## Meshy
+
+Meshy is another service for the same step, from a picture to a 3D model. You need only one of the two. Setup and the steps on this page are written for Tripo first.
 
 ::service name="meshy" alt="A walking robot as a 3D model and the same robot firing on the game map" text="The second generator the workflow supports, for a model from the same picture."
 

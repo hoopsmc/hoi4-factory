@@ -198,7 +198,7 @@ const BLOCKS = {
   service: (a, ctx) => {
     if (!SERVICES[a.name]) throw new Error(`${ctx.slug}: unknown service ${a.name}`);
     const [name, href] = SERVICES[a.name];
-    return `<aside class="service" id="${a.name}" aria-label="${name}"><a href="${esc(href)}" target="_blank" rel="noopener sponsored"><img src="/img/services/${a.name}.webp" width="1600" height="600" loading="lazy" decoding="async" alt="${esc(a.alt)}"><span class="sbody"><span class="stext"><strong>${name}</strong><span>${esc(a.text)}</span></span><span class="btn primary big">Open ${name}</span></span></a><p>Referral link. Signing up through it supports this work.</p></aside>`;
+    return `<aside class="service"${ctx.toc.some(t => t.id === a.name) ? '' : ` id="${a.name}"`} aria-label="${name}"><a href="${esc(href)}" target="_blank" rel="noopener sponsored"><img src="/img/services/${a.name}.webp" width="1600" height="600" loading="lazy" decoding="async" alt="${esc(a.alt)}"><span class="sbody"><span class="stext"><strong>${name}</strong><span>${esc(a.text)}</span></span><span class="btn primary big">Open ${name}</span></span></a><p>Referral link: we get a bonus when you sign up through it.</p></aside>`;
   },
   figure: (a, ctx) => `<figure class="fig ${a.size || 'wide'}">${media(ctx, a.src, a.alt)}${caption(a.caption, ctx)}</figure>`,
   pair: (a, ctx) => `<figure class="fig wide pair"><div class="cols"><div>${media(ctx, a.left, a.leftAlt)}<span class="plabel">${esc(a.leftLabel)}</span></div><div>${media(ctx, a.right, a.rightAlt)}<span class="plabel">${esc(a.rightLabel)}</span></div></div>${caption(a.caption, ctx)}</figure>`,
