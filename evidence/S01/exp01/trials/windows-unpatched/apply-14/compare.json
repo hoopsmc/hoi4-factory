@@ -1,6 +1,6 @@
 {
- "before": "C:/Users/klimp/Documents/Projects/hoi4-factory/.work/exp01/runs-win/unpatched/apply-14/before.json",
- "after": "C:/Users/klimp/Documents/Projects/hoi4-factory/.work/exp01/runs-win/unpatched/apply-14/after.json",
+ "before": "before.json",
+ "after": "after.json",
  "approved_prefixes": [
   "exp01_setup/managed",
   "exp01_setup/replace-me.txt",

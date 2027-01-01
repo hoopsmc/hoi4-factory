@@ -940,6 +940,6 @@
    "stdout": "1 .M N... 100644 100644 100644 4406f25d6079db59aa75274148435e362844b6b6 4406f25d6079db59aa75274148435e362844b6b6 README.md\n1 M. N... 100644 100644 100644 139958890cdbee81d76b2625f0bb66cb30be2196 18d69e828bc2c112c112a4b320d827c4fd20fbee localisation/english/exp01_synthetic_l_english.yml\n? gfx/exp01_scratch.tmp\n? notes/untracked-idea.txt\n"
   }
  },
- "root": "C:\\Users\\klimp\\Documents\\Projects\\hoi4-factory\\.work\\exp01\\runs-win\\fixed\\apply-1\\workspaces\\acct-a\\project",
+ "root": "workspaces/acct-a/project",
  "tool": "probes/setup/inventory.py"
 }

@@ -4,9 +4,9 @@ aws-lc-sys v0.46.0
 base64 v0.23.1
 bitflags v2.13.2
 bytes v1.12.1
-compare-thin v0.0.0 (C:\Users\klimp\Documents\Projects\hoi4-factory\probes\runtime\compare\thin)
+compare-thin v0.0.0
 displaydoc v0.2.7 (proc-macro)
-factory-agent v0.0.0 (C:\Users\klimp\Documents\Projects\hoi4-factory\crates\agent)
+factory-agent v0.0.0
 form_urlencoded v1.2.2
 futures-channel v0.3.34
 futures-core v0.3.34

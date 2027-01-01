@@ -398,13 +398,14 @@ case "$cmd" in
     asked=$(date +%s)
     log_take() { printf '%s\t%s\t%s\t%s\n' "$asked" "$(date +%s)" "$1" "$what" 2>/dev/null >> "$dir/takes.log"; return 0; }
     mine=""
-    ticket=""; grp=""
+    ticket=""; grp=""; previous=""
+    notice="$dir/wait-$$.txt"
+    trap 'rm -f "$notice" "$notice.tmp"; if [ -n "$ticket" ]; then rm -f "$ticket"; fi' EXIT
     if [ "$excl" -eq 0 ]; then
       survey "$what"; grp=$own_grp
       if [ -n "$grp" ]; then
         mkdir -p "$dir/$grp-wait"; ticket="$dir/$grp-wait/$$"
         tstart=$(date +%s); echo "$tstart" > "$ticket"
-        trap 'rm -f "$ticket"' EXIT
       fi
     fi
     while :; do
@@ -452,7 +453,17 @@ case "$cmd" in
         if [ -n "$mine" ]; then rm -f "$hold"; fi
         log_take gave-up; echo "TIMEOUT after ${max}s: $reason"; exit 3
       fi
-      [ $((waited % 300)) -eq 0 ] && echo "waiting: $reason"
+      holders=$(list | tr -d '\r' | tr '\n' ';')
+      case "$reason" in
+        *memory*|*RAM*|*disk*) key="resources $holders" ;;
+        *) key="$reason $holders" ;;
+      esac
+      if [ "$previous" != "$key" ]; then
+        previous=$key
+        message="waiting: $reason${holders:+ - ${holders%;}}"
+        printf '%s\n' "$message"
+        printf '%s\n' "$message" > "$notice.tmp" && mv -f "$notice.tmp" "$notice" || :
+      fi
       sleep "$poll_s"; waited=$((waited + poll_s))
     done ;;
   release)
