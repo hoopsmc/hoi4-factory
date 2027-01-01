@@ -116,7 +116,7 @@ async function start(root) {
       const point = 'dx' in l;
       if (l.z > level || level > l.m || (point ? !opt.places : !opt.names && l.k !== 'sea')) continue;
       if (l.k === 'land' && opt.tint === 'peoples') continue;
-      if (l.on) { along(g, l, free); continue; }
+      if (l.path) { along(g, l, free); continue; }
       const [X, Y] = toScreen(l.x, l.y);
       if (X < -250 || X > W + 250 || Y < -100 || Y > H + 100) continue;
       const [font, base, track] = M.style[l.k], size = base * grow * (l.f || 1);
@@ -150,20 +150,55 @@ async function start(root) {
       }
     }
   }
-  // a name on a range or a wood: it lies on the thing itself and grows with it, on one soft light
+  // a name on a range, wood or water: bold letters along it, a great range's name on a parchment ribbon
+  const LOOK = { wall: [.07, '#7a2618', 14], great: [.06, '#7a2618', 13], mid: [.04, null, 12], hills: [.03, null, 11], wood: [.03, null, 11], water: [.03, null, 11], fen: [.03, null, 11], desert: [.08, null, 11] };
   function along(g, l, free) {
-    const set = l.on.map(([ch, x, y, a]) => { const [X, Y] = toScreen(x, y); return { ch, X, Y, a }; });
-    // at least 11 pixels, but never longer than the thing it names
-    const run = set.reduce((n, p, i) => i ? n + Math.hypot(p.X - set[i - 1].X, p.Y - set[i - 1].Y) : 0, 0);
-    const size = clamp(Math.min(Math.max(l.size * s, 11), run / set.length / .7), 9, 34);
-    if (set.every(p => p.X < -size || p.X > W + size || p.Y < -size || p.Y > H + size)) return;
-    const boxes = set.map(p => [p.X - size * .45, p.Y - size * .45, p.X + size * .45, p.Y + size * .45]);
-    if (l.size * s < 5 || !free(boxes)) return;
+    const [track, rim, least] = LOOK[l.r];
+    const p = l.path.map(([x, y]) => toScreen(x, y));
+    if (p.every(([X, Y]) => X < -300 || X > W + 300 || Y < -300 || Y > H + 300)) return;
+    const size = clamp(l.size * s, least, 34);
+    g.font = `500 ${size}px 'Atlas Text'`;
+    const letters = [...l.t], adv = letters.map(ch => span(g, ch) + track * size), total = adv.reduce((a, b) => a + b, 0) - track * size;
+    const run = [0];
+    for (let i = 1; i < p.length; i++) run.push(run[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]));
+    const length = run.at(-1);
+    if (l.r !== 'wall' && total > length * (l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
+    const off = (length - total) / 2;
+    // a point t pixels into the word, which is centred on the line and carried straight on past its ends
+    const point = t => {
+      t += off; let i = 0;
+      while (i < p.length - 2 && run[i + 1] <= t) i++;
+      const u = (t - run[i]) / (run[i + 1] - run[i] || 1);
+      return [p[i][0] + (p[i + 1][0] - p[i][0]) * u, p[i][1] + (p[i + 1][1] - p[i][1]) * u];
+    };
+    const turn = t => { const h = Math.max(total / 14, 2), a = point(t - h), b = point(t + h); return Math.atan2(b[1] - a[1], b[0] - a[0]); };
+    const spine = Array.from({ length: 33 }, (_, i) => point(total * i / 32));
+    const boxes = spine.filter((_, i) => i % 2 === 0).map(([X, Y]) => [X - size * .5, Y - size * .5, X + size * .5, Y + size * .5]);
+    if (!free(boxes)) return;
     hits.push({ l, boxes });
-    g.save(); g.fillStyle = 'rgba(246,238,216,.28)';
-    for (const r of [.95, .72, .52]) { g.beginPath(); for (const p of set) { g.moveTo(p.X + size * r, p.Y); g.arc(p.X, p.Y, size * r, 0, 7); } g.fill(); }
-    g.font = `${size}px 'Atlas Name'`; g.fillStyle = l.ink ? `rgb(${l.ink})` : '#541a12';
-    for (const p of set) { g.save(); g.translate(p.X, p.Y); g.rotate(p.a); g.fillText(p.ch, 0, 0); g.restore(); }
+    g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+    const line = () => { g.beginPath(); for (const [X, Y] of spine) g.lineTo(X, Y); };
+    if (rim) {
+      line(); g.strokeStyle = 'rgba(249,242,222,.3)'; g.lineWidth = size * 2; g.stroke();
+      // the ribbon's outline, so that the ridge shows through its body
+      const h = size * .66, side = k => spine.map(([X, Y], i) => { const a = turn(total * i / 32); return [X - Math.sin(a) * h * k, Y + Math.cos(a) * h * k]; });
+      const head = turn(total), tail = turn(0);
+      g.beginPath();
+      for (const q of side(1)) g.lineTo(...q);
+      g.arc(...spine.at(-1), h, head + Math.PI / 2, head - Math.PI / 2, true);
+      for (const q of side(-1).reverse()) g.lineTo(...q);
+      g.arc(...spine[0], h, tail - Math.PI / 2, tail + Math.PI / 2, true);
+      g.closePath(); g.fillStyle = 'rgba(249,242,222,.76)'; g.fill(); g.strokeStyle = rim; g.lineWidth = 1.3; g.stroke();
+    } else {
+      line(); g.strokeStyle = 'rgba(249,242,222,.45)'; g.lineWidth = size * 1.5; g.stroke();
+    }
+    const colour = l.ink ? `rgb(${l.ink})` : '#4a140c';
+    let at = 0;
+    const set = letters.map((ch, i) => { const t = at + (adv[i] - track * size) / 2; at += adv[i]; return { ch, xy: point(t), a: turn(t) }; });
+    const each = draw => { for (const c of set) { g.save(); g.translate(...c.xy); g.rotate(c.a); draw(c.ch); g.restore(); } };
+    if (!rim) { g.strokeStyle = PAPER; g.lineWidth = size * .28; each(ch => g.strokeText(ch, 0, 0)); }
+    g.fillStyle = colour; g.strokeStyle = colour; g.lineWidth = size * .045;
+    each(ch => { g.strokeText(ch, 0, 0); g.fillText(ch, 0, 0); });
     g.restore();
   }
   function dot(g, kind, X, Y, grow) {

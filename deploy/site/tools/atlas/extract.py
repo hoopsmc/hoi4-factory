@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
-from relief import spine, to_coast, chain, ridges, wave, resample, letters, GREAT, THIN
+from relief import spine, to_coast, chain, ridges, wave, resample, letters, GREAT as GREAT_ROWS, THIN
 from ranges import RANGES, PASSES, GROUND
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
@@ -186,13 +186,13 @@ peaks_, ranges, cores = [], [], np.zeros((H, W), bool)
 for name, rank, base, line in RANGES:
     r = np.random.default_rng(int(line[0][0]) * 31 + int(line[0][1]))
     q = wave(line, r, base * .45)
-    rows = GREAT if rank == 'great' else THIN
+    rows = GREAT_ROWS if rank == 'great' else THIN
     peaks_ += chain(q, r, inner, base=base, rows=rows, taper=.6, kind='h' if rank == 'hills' else None)
     taken.append((dist_to(q), base * (2.0 if rank == 'great' else 1.5)))
     if name and public(name): ranges.append(dict(name=name, rank=rank, base=base, line=resample(q, 6, 40).round(1).tolist()))
 free = lambda x, y: all(d(x, y) > w for d, w in taken)
 peaks_ += [s for s in ridges(mount, inner, rng) if free(s[1], s[2])]
-wall_signs = chain(great_wall, np.random.default_rng(1748), inner, base=15, taper=1.0, gaps=passes_at)
+wall_signs = chain(great_wall, np.random.default_rng(1748), inner, base=23, rows=GREAT_ROWS, taper=1.0, gaps=passes_at)
 peaks_ += wall_signs
 for x, y in scatter(blur(tmap == 3) & ~mount, 26): signs.append(['h', x, y, round(4 + float(rng.random()) * 1.5, 1)])
 woods = blur((tmap == 1) | (tmap == 7) | ((trees > 0) & (trees < 16) & land)) & ~mount

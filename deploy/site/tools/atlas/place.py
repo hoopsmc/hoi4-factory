@@ -2,12 +2,12 @@
 Two layouts from one rule set: the four zoom levels of the atlas and the still poster. A name keeps its screen size
 at every zoom, so one that is free at the level it first appears stays free further in. Names never touch each
 other, and realm, place and water names never lie on a border or a coast while there is room for them elsewhere."""
-import os, re, json, glob, math, collections
+import os, re, json, glob, math, collections, bisect
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage as ndi
 HERE = os.path.dirname(os.path.abspath(__file__))
-from relief import letters
+from relief import reading
 D = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))
 entries = {}
 for f in glob.glob(os.path.join(HERE, '../../wiki/entries/zin/*.json')):
@@ -26,6 +26,7 @@ def width(font, size, text, track):
 # kind: font, size, tracking, capitals
 STYLE = dict(land=('name', 19, .8, 1), sea=('text', 17, .22, 0), wall=('name', 19, .5, 1), realm=('name', 13, .16, 1),
              seat=('name', 21, .03, 0), great=('name', 18, .24, 1), capital=('name', 14, .02, 0), city=('text', 13, 0, 0), town=('text', 12, 0, 0), area=('text', 12, .08, 0), famous=('name', 14, .04, 0))
+TRACK = dict(wall=.07, great=.06, mid=.04, hills=.03, wood=.03, water=.03, fen=.03, desert=.08)
 FAMOUS = ['Parim', 'Golden Court', "Volgan's Vez", 'Bloody Forest', 'Tornado Isles', 'Gala', 'Selen', 'Great Lake', 'Castle of Yeldenne', 'Dragon Mountain', 'Dardan']
 
 class Grid:
@@ -194,44 +195,59 @@ def lay(K, grow=1.0, poster=False, wide=False):
         take(lv, lambda k: [(x * k, y * k - size * .6, x * k + w, y * k + size * .6)])
         labels.append(dict(t=p['name'], n=p['name'], k='city', x=x, y=y, z=lv, m=top, dx=0, dy=round(-size * .62, 1), sign=False, **card(p['name'], 'A pass through the Great Wall of Aenor.')))
     # names which run on the thing itself are set first, so that every other name keeps clear of them
-    def on_thing(name, line, size, ink=None, kind='wall', slug=None):
-        length = sum(math.dist(a, b) for a, b in zip(line, line[1:]))
+    def on_thing(name, line, size, rank, ink=None, slug=None):
+        """the name runs along the thing itself; renderers set the letters by their real widths"""
+        path = reading(line, 60)
+        run = [0]
+        for a, b in zip(path, path[1:]): run.append(run[-1] + math.dist(a, b))
+        length = run[-1]
+        em = width('text', 100, name.upper(), TRACK[rank]) / 100      # the word's length in type sizes
         z = 0
-        # a name is never longer than the thing: it grows smaller, then waits for a closer level or is left out
-        fit = length * .92 / (width('name', 100, name.upper(), .06) / 100)
+        # a name may overshoot a short thing a little; longer, it grows smaller, then waits for a closer level
+        fit = max(length, 60) * 1.25 / em
         if fit < size:
-            if (wide or poster) and fit * K[0] < (11 if ink else 9.5): return
-            size = round(fit, 1)
-            z = next((i for i in range(N) if size * K[i] >= 9.5), top)
-        def set_at(off):
-            moved = [(x, y + off * size) for x, y in line]
-            lets = letters(moved, name.upper(), size, fill=.62 if len(name) < 14 else .7, lo=.03, hi=.97)
-            return lets, lambda k: [((x - size * .45) * k, (y - size * .45) * k, (x + size * .45) * k, (y + size * .45) * k) for c, x, y, _ in lets]
-        lets, boxes = set_at(0)
-        if kind == 'wall' and slug != 'lore-great-wall':      # two things' names never run into each other
-            # beside its own line first, then from a closer level
-            found = next(((lv, o) for lv in range(z, N) for o in (0, 1.3, -1.3, 2.6, -2.6)
-                          if not any(things[lv].hit(b, 0) for b in set_at(o)[1](K[lv]))), None)
+            size = max(fit, size * .8)
+            z = next((i for i in range(N) if size * K[i] >= 9), top)
+        size = round(size, 1)
+        tall = .8 if rank in ('wall', 'great', 'mid', 'hills') else .6
+        def set_at(off, k):
+            """boxes of the word at k screen pixels per unit, shifted off its line by off type sizes"""
+            px = max(size * k, 10) / k
+            total = em * px
+            def point(t):
+                i = min(max(bisect.bisect_right(run, t) - 1, 0), len(path) - 2)
+                u = (t - run[i]) / ((run[i + 1] - run[i]) or 1)
+                return path[i][0] + (path[i + 1][0] - path[i][0]) * u, path[i][1] + (path[i + 1][1] - path[i][1]) * u
+            n = max(int(total / px), 2)
+            out = []
+            for i in range(n + 1):
+                x, y = point((length - total) / 2 + total * i / n)
+                y += off * size
+                out.append(((x - px * tall) * k, (y - px * tall) * k, (x + px * tall) * k, (y + px * tall) * k))
+            return out
+        off = 0
+        if rank not in ('wall', 'great'):      # two things' names never run into each other
+            found = next(((lv, o) for lv in range(z, N) for o in (0, 1.6, -1.6, 3.2, -3.2)
+                          if not any(things[lv].hit(b, 0) for b in set_at(o, K[lv]))), None)
             if not found: print('name without room:', name, 'wide' if wide else 'poster' if poster else 'atlas'); return
-            z = found[0]; lets, boxes = set_at(found[1])
-        take(z, boxes)
+            z, off = found
+        path = [[x, round(y + off * size, 1)] for x, y in path]
+        take(z, lambda k: set_at(0, k))
         for lv in range(z, N):
-            for b in boxes(K[lv]): things[lv].add(b)
-        mid = lets[len(lets) // 2]
-        labels.append(dict(t=name.upper(), n=name, k=kind, x=mid[1], y=mid[2], z=z, m=top, on=lets, size=size,
-                           **({'ink': ink} if ink else {}), **card(name, 'A part of the world of Aoaz.', slug)))
-    for r in ([D['wall']] if D['wall'] else []) + D['ranges']:
-        big = r['rank'] in ('great', 'wall')
-        if wide: size = 24 if r['rank'] == 'wall' else 25 if big else 17
-        elif poster: size = 17 if big else 11
-        else: size = 14 if big else 10
-        if wide and r['rank'] in ('hills',): continue
-        if wide and not big and r['name'] in ('Boldor Mountains', 'Drak Mountains', 'Herrodon Mountains', 'Dusty Mountains', 'Neridor Mountains'): continue
-        line = r['line']
-        on_thing(r['name'], line, size, slug='lore-great-wall' if r['rank'] == 'wall' else None)
+            for b in set_at(0, K[lv]): things[lv].add(b)
+        labels.append(dict(t=name.upper(), n=name, k='wall', r=rank, x=path[len(path) // 2][0], y=path[len(path) // 2][1], z=z, m=top,
+                           path=path, size=size, **({'ink': ink} if ink else {}), **card(name, 'A part of the world of Aoaz.', slug)))
+    # type size in map units by rank: still overview, poster, atlas
+    SIZE = dict(wall=(31, 23, 21), great=(25, 19, 17), mid=(16, 12, 11.5), hills=(14, 11, 10))
+    column = 0 if wide else 1 if poster else 2
+    order = dict(wall=0, great=1, mid=2, hills=3)
+    for r in sorted(([D['wall']] if D['wall'] else []) + D['ranges'], key=lambda r: order[r['rank']]):
+        if wide and r['rank'] == 'hills': continue
+        if wide and r['rank'] == 'mid' and r['name'] in ('Boldor Mountains', 'Drak Mountains', 'Herrodon Mountains', 'Dusty Mountains', 'Neridor Mountains'): continue
+        on_thing(r['name'], r['line'], SIZE[r['rank']][column], r['rank'], slug='lore-great-wall' if r['rank'] == 'wall' else None)
     for g in D['ground']:
-        on_thing(g['name'], g['line'], 22 if wide else 13 if poster else 11,
-                 ink=dict(wood=(34, 58, 26), water=(44, 74, 92), fen=(44, 74, 92)).get(g['kind'], (112, 66, 24)))
+        on_thing(g['name'], g['line'], 18 if wide else 13 if poster else 11, 'hills' if g['kind'] == 'hills' else g['kind'],
+                 ink=dict(wood=(30, 54, 22), water=(36, 66, 84), fen=(36, 66, 84)).get(g['kind'], (104, 58, 18)))
     for reg in D['regions']:
         spots = inside(region_rings.get(pretty(reg['name']), []), reg['at'], 14) if pretty(reg['name']) in region_rings else []
         if wide:                          # more places to try, all within the land or close beside it

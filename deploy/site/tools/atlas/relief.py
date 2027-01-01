@@ -112,6 +112,14 @@ def letters(line, text, size, fill=.9, lo=.04, hi=.96):
         out.append([c, round(float(q[k][0]), 1), round(float(q[k][1]), 1), round(float(np.arctan2(d[1], d[0])), 3)])
     return out
 
+def reading(line, smooth):
+    """a thing's line as its name runs on it: smoothed, left to right, a line near upright upward"""
+    q = resample(line, 6.0, smooth)
+    v = q[-1] - q[0]
+    lean = v[0] / (np.hypot(*v) or 1)
+    if lean < -.3 or (abs(lean) <= .3 and v[1] > 0): q = q[::-1]
+    return q.round(1).tolist()
+
 def to_coast(line, inner):
     """a range which runs from coast to coast: carry both ends on in their own direction until the water"""
     q = resample(line, 2.0, 25).tolist()
