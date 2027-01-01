@@ -1,0 +1,62 @@
+{
+ "First evening": [
+  "how-zin-plays",
+  "install-zin",
+  "choosing-a-realm",
+  "first-days",
+  "top-bar",
+  "for-hoi4-players"
+ ],
+ "Help and settings": [
+  "problems",
+  "glossary",
+  "counsel",
+  "settings-and-calendar"
+ ],
+ "Ruling your realm": [
+  "court",
+  "succession",
+  "economy",
+  "trade",
+  "people-and-faith",
+  "reign-end"
+ ],
+ "War": [
+  "war-table",
+  "armies",
+  "doctrines",
+  "sieges",
+  "raids",
+  "spell-bar"
+ ],
+ "Other realms": [
+  "diplomacy",
+  "spies"
+ ],
+ "Dangers and the wild": [
+  "bosses",
+  "minibosses",
+  "dragons-and-eggs",
+  "weather",
+  "man-from-the-ice"
+ ],
+ "Tutorial": [
+  "tutorial",
+  "tutorial-parim",
+  "tutorial-muster",
+  "tutorial-camera",
+  "tutorial-bells",
+  "tutorial-seal",
+  "tutorial-march",
+  "tutorial-cargo",
+  "tutorial-iron",
+  "tutorial-ford",
+  "tutorial-beacon",
+  "tutorial-tracks",
+  "tutorial-wings",
+  "tutorial-goal",
+  "tutorial-oath",
+  "tutorial-gate",
+  "tutorial-ash"
+ ]
+}
