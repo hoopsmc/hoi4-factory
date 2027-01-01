@@ -16,18 +16,6 @@ What ends a reign: your realm capitulates, is annexed or is driven into exile, o
 
 For your first evening read [Installing and starting ZIN](/wiki/zin/install-zin), [Choosing your first realm](/wiki/zin/choosing-a-realm) and [The first ten days and the first year](/wiki/zin/first-days).
 
-## The loop of a campaign {#loop}
-
-You act as one realm. Computer rulers run every other realm and act all the time. The story and its great enemies act on their own dates.
-
-What repeats: the harvest fills the stores, coin comes in and wages fall due each month, hosts are raised and moved, a war is aimed, fought and ended at the [War Table](/wiki/zin/war-table), and news brings the next danger.
-
-What is scarce: Authority, coin, grain, Levies, gear, mana and the time of your heroes. Spending one on a tower, a spell or a raid leaves less for the rest.
-
-What ends a reign: your realm capitulates, is annexed or is driven into exile, or a rising takes your seat. See [How a reign ends](/wiki/zin/reign-end).
-
-For your first evening read [Installing and starting ZIN](/wiki/zin/install-zin), [Choosing your first realm](/wiki/zin/choosing-a-realm) and [The first ten days and the first year](/wiki/zin/first-days).
-
 ## What the player controls {#what-do-i-spend-my-time-doing}
 
 The player controls a realm, not a single character. That covers its national focuses, research, army doctrine, formations, treasury, grain, the seats in its [Hall of Heroes](/wiki/zin/heroes), its towers and its dealings with other courts. Orders can be given while the game is paused. While time runs, fields ripen, soldiers draw pay, computer rulers act and the story moves.

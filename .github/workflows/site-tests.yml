@@ -1,0 +1,32 @@
+name: Website tests
+
+# Builds the website with its wiki and blog and runs its tests on every pull request that touches
+# them, so a page that cannot be built never reaches main. Nothing is deployed and no secret is read.
+on:
+  pull_request:
+    paths: ["deploy/site/**", "deploy/tool-release.mjs", ".github/workflows/site-tests.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: Build the website
+        env:
+          SITE_OFFLINE: "1"
+        run: node deploy/site/build.mjs
+      - name: Test the website
+        run: node --test deploy/site/site.node-test.mjs
