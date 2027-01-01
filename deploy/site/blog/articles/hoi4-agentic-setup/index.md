@@ -2,7 +2,7 @@
 title: "HOI4 Agentic Setup, the app that prepares a mod for a coding agent"
 short: "A desktop app and web edition that creates or imports a Hearts of Iron IV mod, adds the modding kit and tools, connects them to your coding client and keeps them updated."
 date: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-01
 kind: article
 topic: Agentic Setup
 order: 8
@@ -15,7 +15,7 @@ coverAlt: "Setup complete for the example mod Atlantis Rising, with Open in Code
 
 Without it, a modder creates the mod folder, copies the instructions, skills and offline wiki of the [modding kit](/blog/agentic-hoi4-modding-kit), installs tool servers and writes an entry for each into the configuration file of the coding client. The app does this in order: it finds the game and the mod, asks which client and which workflows you want, can let a setup assistant suggest project details, shows every change for review and then writes it. Importing only reads the folder, and a later update asks about files that both you and the new version changed.
 
-It connects [Agent Tools](/blog/hoi4-agent-tools), [Imagegen](/blog/hoi4-imagegen), [Live Tools](/blog/hoi4-live-tools), the [Script Extender](/blog/hoi4-script-extender) and the 3D models workflow. Since [version 1.1.0](https://github.com/hoopsmc/HOI4-Mod-Setup/releases/tag/v1.1.0), **Install tools** on the Home screen also installs Agent Tools, Imagegen, Live Tools and the Script Extender without a mod, an assistant or a sign-in, and updates and removes them. A web edition prepares a ZIP in the browser and installs nothing. It has no Git setup, 3D workflow or Live Tools.
+It connects [Agent Tools](/blog/hoi4-agent-tools), [Imagegen](/blog/hoi4-imagegen), [Live Tools](/blog/hoi4-live-tools), the [Script Extender](/blog/hoi4-script-extender), the [HOI4 ComfyUI Portrait Workflow](/blog/how-hoi4-portraits-works), the Super Events workflow and the 3D models workflow. Since [version 1.1.0](https://github.com/hoopsmc/HOI4-Mod-Setup/releases/tag/v1.1.0), **Install tools** on the Home screen also installs Agent Tools, Imagegen, Live Tools and the Script Extender without a mod, an assistant or a sign-in, and updates and removes them. A web edition prepares a ZIP in the browser and installs nothing. It has no Git setup, 3D workflow or Live Tools.
 
 Setup does not write the mod and cannot sign you in to the client, most of which need a paid plan or API credit. The builds are not code-signed, so Windows and macOS warn on first start. A finished install has no undo button, and on Intel Macs Agent Tools and the 3D workflow are left out.
 
@@ -23,7 +23,7 @@ Setup does not write the mod and cannot sign you in to the client, most of which
 
 You want to ask a coding agent for a focus tree. Before the first useful answer it needs a mod folder the launcher can see, instructions that name your mod and your game folder, the skills of the kit, an offline wiki, a tool server that reads HOI4 script, a second one if it should draw, and an entry for each of them in the file your AI client reads.
 
-You can do that by hand. The kit's [manual setup](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/main/docs/manual-setup.md) lists six numbered steps for Claude Code, and then one more section for every other client. HOI4 Agentic Setup is the app that does those steps, shows you what it is about to write, and can undo, update and repair it later. It works for a new mod and for one you have been building for years.
+You can do that by hand. The kit's [manual setup](https://github.com/hoopsmc/Agentic-HOI4-Modding/blob/main/docs/manual-setup.md) lists six numbered steps for Claude Code, and then one more section for every other client. HOI4 Agentic Setup is the app that does those steps, shows you what it is about to write, can undo an unfinished install, and updates or repairs a finished one later. It works for a new mod and for one you have been building for years.
 
 ::drawing name="byhand" alt="Six manual steps on the left, four steps in the app on the right" caption="The kit's manual setup for Claude Code beside the same job in the app. Approving the tool server in your client stays yours in both."
 
@@ -35,7 +35,7 @@ The app walks through your project, the components, optional workflows, Git and 
 
 ::figure src="identity.webp" alt="The suggested project ID, prefix, tags and files on the identity screen" caption="In the desktop app, check the folder and script prefix for the example mod Atlantis Rising. The list below shows what Setup will create." size="text"
 
-Then you tick your coding clients and the parts you want. The kit, HOI4 Agent Tools and hoi4-imagegen are the usual set. 3D models, Super Events, ComfyUI portraits, HOI4 Live Tools and the [HOI4 Script Extender](/blog/hoi4-script-extender) are optional, and the last two are experimental. The extender is for the desktop app on Windows and works only with the open beta 1.20.3.0.bb4c (9926). Setup 1.0.6 offers Script Extender 0.2.0, including the camera and lighting features. You can also [install it separately](/downloads#d-hse). Back up your saves first, because what a mod changed in a save stays there.
+Then you tick your coding clients and the parts you want. The kit, HOI4 Agent Tools and hoi4-imagegen are the usual set. 3D models, Super Events, ComfyUI portraits, HOI4 Live Tools and the [HOI4 Script Extender](/blog/hoi4-script-extender) are optional, and the last two are experimental. The extender is for the desktop app on Windows and works only with the open beta 1.20.3.0.bb4c (9926). Setup 1.1.0 offers Script Extender 0.2.0, including the camera and lighting features. You can also [install it separately](/downloads#d-hse). Back up your saves first, because what a mod changed in a save stays there.
 
 ::figure src="parts.mp4" alt="Ticking the Super Events workflow and adding Codex as a second client" caption="Web edition, same recording session: one more workflow, one more client. The 3D workflow is greyed out here because it needs the desktop app."
 
