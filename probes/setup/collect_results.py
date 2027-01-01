@@ -64,8 +64,17 @@ for name, path in sets.items():
                      "sha256": hashlib.sha256(open(dest, "rb").read()).hexdigest(), "modes": by_mode}
 
 for log in os.listdir(os.path.join(work, "logs")):
-    if log.endswith((".log", ".err", ".sha256")):
-        shutil.copyfile(os.path.join(work, "logs", log), os.path.join(ev, "logs", log))
+    if not log.endswith((".log", ".err", ".sha256")):
+        continue
+    if log.startswith("win-") and (not log.endswith(".log") or log == "win-host-tests.log"):
+        continue
+    with open(os.path.join(work, "logs", log), "rb") as source:
+        data = source.read()
+    prefix = os.fsencode(os.path.abspath(root))
+    for separator in (b"/", b"\\"):
+        data = data.replace(prefix.replace(os.fsencode(os.sep), separator) + separator, b"")
+    with open(os.path.join(ev, "logs", log), "wb") as target:
+        target.write(data)
 
 with open(os.path.join(ev, "trials", "summary.json"), "w", encoding="utf-8") as handle:
     json.dump(summary, handle, indent=1, sort_keys=True)
