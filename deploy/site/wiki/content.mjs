@@ -146,9 +146,10 @@ function namedTerms(html) {
 }
 
 // Wiki entries use the site's prose renderer. Keep blog file directives and arbitrary URLs out.
+// The one exception is ::service, whose addresses are fixed in the renderer.
 function prose(entry, art) {
   const {body, slug} = entry;
-  if (/(?:^|\n)(?:>\s*)*::|\{\{/.test(body)) throw Error(`Invalid markup on ${slug}`);
+  if (/(?:^|\n)(?:>\s*)*::(?!service name=)|\{\{/.test(body)) throw Error(`Invalid markup on ${slug}`);
   // The blog normally defers links to future posts. Wiki links must resolve in this build.
   const ctx = {slug, toc: [], slugs: new Set([...body.matchAll(/\/blog\/([\w-]+)/g)].map(m => m[1]))};
   const source = body.replace(/\r/g, '');
@@ -179,7 +180,7 @@ function prose(entry, art) {
   const references = new Set();
   const sectionsByURL = new Map();
   let current = '';
-  for (const [, heading, link] of html.matchAll(/<h[23] id="([^"]*)"|<a href="([^"]+)"/g)) {
+  for (const [, heading, link] of html.replace(/<aside class="service"[\s\S]*?<\/aside>/g, "").matchAll(/<h[23] id="([^"]*)"|<a href="([^"]+)"/g)) {
     if (heading) {
       current = '#' + heading;
       continue;

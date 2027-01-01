@@ -15,13 +15,13 @@ Tick **3D models workflow** in Setup, then check with `py -3.13 .tools/3d_pipeli
 
 Tripo makes the 3D model from your approved picture. Create an account there, connect it once, and let the agent show you the price in credits before it starts. The unit for the game is made afterwards in Blender, on your own computer.
 
-You find the link to Tripo at the bottom of this page, under **Referral links**. It is a referral link: we get a bonus when you sign up through it. You can also go to the site directly.
+::service name="tripo" alt="A reference picture of a tank beside the finished 3D model" text="Builds the 3D model, the skeleton and ready-made motions from your picture. The workflow uses it by default."
 
 ## Meshy
 
 Meshy is another service for the same step, from a picture to a 3D model. You need only one of the two. Setup and the steps on this page are written for Tripo first.
 
-You find the link to Meshy at the bottom of this page, under **Referral links**. It is a referral link: we get a bonus when you sign up through it. You can also go to the site directly.
+::service name="meshy" alt="A walking robot as a 3D model and the same robot firing on the game map" text="The second generator the workflow supports, for a model from the same picture."
 
 ## Pipeline
 
