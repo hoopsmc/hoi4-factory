@@ -49,6 +49,9 @@
     "slug": "bosses",
     "title": "Great enemies and their warnings",
     "category": "Gameplay",
+    "image": "/img/wiki/zin/win-bosses.webp",
+    "alt": "A warning that the ice breaks in 14 days, with a sea monster tearing at a sledge",
+    "caption": "A warning of a great enemy under the ice.",
     "summary": "Great enemies are bosses that threaten a whole front. Each comes with a sign, and the first can appear in 1748.",
     "aliases": [
       "Bosses",
