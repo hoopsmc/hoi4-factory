@@ -127,6 +127,7 @@ function article(e, {box, lead, html, gallery}) {
       <div class="atext">${toc}<div class="prosebody">${e.slug === 'lore-aoaz' && e.mod.key === 'zin' ? atlasBlock(true) : ''}${lead}${html}${gallery}</div></div>
     </div>
     <div class="wafter">
+      {{>discord}}
       ${rows('Related entries',e.near,false,e)}${rows('Links here',back.slice(0,5),false,e,true)}${more}
       ${neighbours(e)}
       <div class="wline">${link(e.topic)}<a href="#main">Back to top ↑</a></div>
