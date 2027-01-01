@@ -4,7 +4,7 @@
 
 Set `RUNPOD_API_KEY`, then write a list.
 
-::service name="runpod" alt="RunPod" text="Rents the graphics card that draws the batch. The run starts a Pod, collects the portraits and stops it."
+::service name="runpod" alt="Four leader portraits painted by the portrait workflow" text="Rents the graphics card that draws the batch. The run starts a Pod, collects the portraits and stops it."
 
 ```json
 {
