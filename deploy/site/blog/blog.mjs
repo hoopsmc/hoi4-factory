@@ -187,7 +187,19 @@ function fence(info, code) {
 
 const NOTES = { NOTE: 'Note', TIP: 'Tip', LIMIT: 'Limit', FAULT: 'What went wrong' };
 
+// The services the tools really use. Each card has its own address (#runpod) and the site's one referral link for it.
+const SERVICES = {
+  runpod: ['RunPod', 'https://runpod.io/?ref=9t44ghaf'],
+  tripo: ['Tripo', 'https://studio.tripo3d.ai/?utm_source=creator_invite&utm_medium=linkcopy&utm_campaign=referral_landing_page&invite_code=WZ7AIS&uid=2251799817726814'],
+  meshy: ['Meshy', 'https://www.meshy.ai/?utm_source=meshy&utm_medium=referral-program&utm_content=PDYWQV&share_type=invite-friends'],
+};
+
 const BLOCKS = {
+  service: (a, ctx) => {
+    if (!SERVICES[a.name]) throw new Error(`${ctx.slug}: unknown service ${a.name}`);
+    const [name, href] = SERVICES[a.name];
+    return `<aside class="service" id="${a.name}" aria-label="${name}"><a href="${esc(href)}" target="_blank" rel="noopener sponsored"><img src="/img/services/${a.name}.webp" width="1600" height="600" loading="lazy" decoding="async" alt="${esc(a.alt)}"><span class="sbody"><span class="stext"><strong>${name}</strong><span>${esc(a.text)}</span></span><span class="btn primary big">Open ${name}</span></span></a><p>Referral link. Signing up through it supports this work.</p></aside>`;
+  },
   figure: (a, ctx) => `<figure class="fig ${a.size || 'wide'}">${media(ctx, a.src, a.alt)}${caption(a.caption, ctx)}</figure>`,
   pair: (a, ctx) => `<figure class="fig wide pair"><div class="cols"><div>${media(ctx, a.left, a.leftAlt)}<span class="plabel">${esc(a.leftLabel)}</span></div><div>${media(ctx, a.right, a.rightAlt)}<span class="plabel">${esc(a.rightLabel)}</span></div></div>${caption(a.caption, ctx)}</figure>`,
   row: (a, ctx) => {

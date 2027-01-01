@@ -11,6 +11,10 @@ Tick **3D models workflow** in Setup, then check with `py -3.13 .tools/3d_pipeli
 3. The agent writes a card. It can run through Tripo Studio MCP, your Chrome through Claude in Chrome, the website by hand or the Tripo Agentic Canvas.
 4. The agent picks clips, converts to `.mesh`, `.anim` and textures with Blender, runs checks and has a separate reviewer look at map and close size.
 
+::service name="tripo" alt="Tripo" text="Builds the 3D model, the skeleton and ready-made motions from your picture. The workflow uses it by default."
+
+::service name="meshy" alt="Meshy" text="The second generator the workflow supports, for a model from the same picture."
+
 ## Pipeline
 
 ![A picture becomes a preset with a credit cap, a Tripo or Meshy model, Blender game files, checks and a separate review](/img/wiki/tools/flow-kit-3d.png "From picture to unit, with the script of each step.")

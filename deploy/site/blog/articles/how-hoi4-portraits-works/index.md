@@ -141,7 +141,11 @@ The batch graph reads `*.png`, `*.jpg`, `*.jpeg` and `*.webp` from a folder insi
 
 ## Running it
 
-On Windows the installer (the `windows-x64.exe` file in the [latest release](https://github.com/hoopsmc/comfyui-hoi4-portraits/releases/latest)) detects the GPU, offers to install portable ComfyUI if it is missing, installs the node packs and downloads the chosen models. On RunPod the public template [HOI4 Portraits ComfyUI](https://console.runpod.io/deploy?template=b9ubvqo5do&ref=9t44ghaf) starts ComfyUI with the workflows installed. It needs a GPU with 16 GB or more and a `COMFYUI_PASSWORD` of 12 or more characters, defaults to GGUF Q8_0 and keeps nothing after the Pod is removed. Sign up through the [RunPod referral link](https://runpod.io/?ref=9t44ghaf) if you have no account. An existing ComfyUI takes the manual route:
+On Windows the installer (the `windows-x64.exe` file in the [latest release](https://github.com/hoopsmc/comfyui-hoi4-portraits/releases/latest)) detects the GPU, offers to install portable ComfyUI if it is missing, installs the node packs and downloads the chosen models. On RunPod the public template [HOI4 Portraits ComfyUI](https://console.runpod.io/deploy?template=b9ubvqo5do&ref=9t44ghaf) starts ComfyUI with the workflows installed. It needs a GPU with 16 GB or more and a `COMFYUI_PASSWORD` of 12 or more characters, defaults to GGUF Q8_0 and keeps nothing after the Pod is removed. Sign up through the [RunPod referral link](https://runpod.io/?ref=9t44ghaf) if you have no account.
+
+::service name="runpod" alt="RunPod" text="Rents a graphics card by the second, so the portrait workflow runs without one of your own."
+
+An existing ComfyUI takes the manual route:
 
 ```sh From the cloned repository
 python scripts/install_workflows.py --comfyui-root /path/to/ComfyUI

@@ -37,6 +37,7 @@ coverAlt: "What the picture shows"
 | `::row src="a.webp, b.webp, c.webp" alt="... \| ... \| ..." caption="..."` | Several small pictures in a row, one alt text for each |
 | `::drawing name="loop" alt="..." caption="..."` | A drawing from `drawings/`. With `loop.steps.json` it is clicked through |
 | `:::sides caption="..."` then two code blocks, then `:::` | What was asked and what came back, beside each other |
+| `::service name="runpod" alt="..." text="..."` | A large card for `runpod`, `tripo` or `meshy`, marked as a referral link, at the address `#runpod`. Only where the service is used, once per page |
 | `::youtube id="..." title="..."` | A video |
 | `> [!NOTE]`, `[!TIP]`, `[!LIMIT]`, `[!FAULT]` | A box. FAULT is headed "What went wrong" |
 
