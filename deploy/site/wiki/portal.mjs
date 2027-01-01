@@ -13,6 +13,8 @@ export const portals = {
   zin: {
     wide: [P + 'parim.webp'],
     start: ['how-zin-plays', 'tutorial', 'lore-aoaz', 'lore-ages'],
+    // Read in this order on the first evening of a campaign.
+    first: ['install-zin', 'choosing-a-realm', 'first-days', 'tutorial', 'top-bar', 'counsel', 'spell-bar', 'towers', 'war-table', 'reign-end', 'heroes', 'problems', 'glossary', 'for-hoi4-players'],
     tiles: [
       ['How it plays', [P + 'play.webp'], 'Court, economy, supply and the other systems of a campaign.', ['gameplay', 'tutorial'], ['how-zin-plays', 'tutorial', 'economy']],
       ['Heroes', [P + 'heroes.webp'], 'Named champions who lead hosts and hunt great enemies.', ['heroes'], ['heroes', 'hero-golden-king', 'hero-corin-aurar']],
@@ -130,6 +132,7 @@ export function portal(mod, art, atlas, updates) {
   return `<header class="whero${mod.key === 'zin' ? '' : ' contain'}">${art.img(banner, '', false)}
       <div><span class="eyebrow">${esc(mod.build)}</span><h1>${esc(mod.name)}</h1><p>${esc(mod.text)}</p></div></header>
     <nav class="starthere" aria-label="Start here"><strong>Start here</strong>${list(get(p.start), e => `<a href="${e.url}">${esc(e.title)} ${arrow}</a>`)}<a href="${mod.url}/all-articles">All ${n(mod.entries.length)} articles ${arrow}</a></nav>
+    ${p.first ? `<section class="firstrun"><h2>First evening</h2><ol>${list(get(p.first), e => `<li><a href="${e.url}">${esc(e.title)}</a></li>`)}</ol></section>` : ''}
     ${world && art.has(world.image) ? `<a class="world" href="${world.url}">${art.img(world.image, world.alt)}<span><strong>The world map</strong>Zoom into the lands and open any realm ${arrow}</span></a>` : ''}
     <h2 class="sr">Main topics</h2>${tileRows(art, items, p.columns)}
     ${updates}${mod.key === 'zin' ? `<p><a class="wopen" href="/blog/how-zin-is-built">ZIN development ${arrow}</a></p>` : ''}`;
