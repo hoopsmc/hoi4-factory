@@ -118,6 +118,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
     """K: screen pixels per map unit at each level; grow: factor on every type size"""
     N = len(K); top = N - 1
     taken = [Grid(64) for _ in K]
+    things = [Grid(64) for _ in K]      # names written along a range, wood or water
     labels = []
     lv_of = lambda v: 0 if poster else v
     def free(lv, bs, pad): return not any(taken[lv].hit(b, pad) for b in bs)
@@ -147,7 +148,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
             for x, y in spots:
                 for a in angles:
                     bs = boxes(x, y, a, K[lv])
-                    if free(lv, bs, pad) and not on_crag(bs, K[lv], .005 if kind == 'land' else .04) and (own is None or clear_ground(bs, K[lv], own)) and not (strict and on_line(bs, K[lv], .12)):
+                    if free(lv, bs, pad) and (pad == 0 or not on_crag(bs, K[lv], .005 if kind == 'land' else .04)) and (own is None or clear_ground(bs, K[lv], own)) and not (strict and on_line(bs, K[lv], .12)):
                         take(lv, lambda k: boxes(x, y, a, k))
                         labels.append(dict(t=text, n=name, k=kind, x=x, y=y, a=round(a, 2), bend=bend, z=lv, m=last, **extra, **(dict(f=size_at) if size_at != 1 else {})))
                         return True
@@ -182,7 +183,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
         return lv_of(1 if p['v'] >= 30 else 2 if p['v'] >= 8 else 3)
     # the marks of the greater places are reserved first, so that no name is set on top of one
     for p in places:
-        if not wide and not p.get('land') and (p.get('cap') or p['name'] in FAMOUS):
+        if not wide and not p.get('land') and not p.get('game') and (p.get('cap') or p['name'] in FAMOUS):
             x, y = p['at']; r = 4 * grow
             take(first_of(p), lambda k: [(x * k - r, y * k - r, x * k + r, y * k + r)])
     for p in places:                     # a pass is named level with its notch, clear of the range
@@ -202,9 +203,20 @@ def lay(K, grow=1.0, poster=False, wide=False):
             if (wide or poster) and fit * K[0] < (11 if ink else 9.5): return
             size = round(fit, 1)
             z = next((i for i in range(N) if size * K[i] >= 9.5), top)
-        lets = letters(line, name.upper(), size, fill=.62 if len(name) < 14 else .7, lo=.03, hi=.97)
-        for c, x, y, _ in lets:
-            take(z, lambda k: [((x - size * .6) * k, (y - size * .6) * k, (x + size * .6) * k, (y + size * .6) * k)])
+        def set_at(off):
+            moved = [(x, y + off * size) for x, y in line]
+            lets = letters(moved, name.upper(), size, fill=.62 if len(name) < 14 else .7, lo=.03, hi=.97)
+            return lets, lambda k: [((x - size * .45) * k, (y - size * .45) * k, (x + size * .45) * k, (y + size * .45) * k) for c, x, y, _ in lets]
+        lets, boxes = set_at(0)
+        if kind == 'wall' and slug != 'lore-great-wall':      # two things' names never run into each other
+            # beside its own line first, then from a closer level
+            found = next(((lv, o) for lv in range(z, N) for o in (0, 1.3, -1.3, 2.6, -2.6)
+                          if not any(things[lv].hit(b, 0) for b in set_at(o)[1](K[lv]))), None)
+            if not found: print('name without room:', name, 'wide' if wide else 'poster' if poster else 'atlas'); return
+            z = found[0]; lets, boxes = set_at(found[1])
+        take(z, boxes)
+        for lv in range(z, N):
+            for b in boxes(K[lv]): things[lv].add(b)
         mid = lets[len(lets) // 2]
         labels.append(dict(t=name.upper(), n=name, k=kind, x=mid[1], y=mid[2], z=z, m=top, on=lets, size=size,
                            **({'ink': ink} if ink else {}), **card(name, 'A part of the world of Aoaz.', slug)))
@@ -218,7 +230,8 @@ def lay(K, grow=1.0, poster=False, wide=False):
         line = r['line']
         on_thing(r['name'], line, size, slug='lore-great-wall' if r['rank'] == 'wall' else None)
     for g in D['ground']:
-        on_thing(g['name'], g['line'], 22 if wide else 13 if poster else 11, ink=(34, 58, 26) if g['kind'] == 'wood' else (112, 66, 24))
+        on_thing(g['name'], g['line'], 22 if wide else 13 if poster else 11,
+                 ink=dict(wood=(34, 58, 26), water=(44, 74, 92), fen=(44, 74, 92)).get(g['kind'], (112, 66, 24)))
     for reg in D['regions']:
         spots = inside(region_rings.get(pretty(reg['name']), []), reg['at'], 14) if pretty(reg['name']) in region_rings else []
         if wide:                          # more places to try, all within the land or close beside it
@@ -271,7 +284,11 @@ def lay(K, grow=1.0, poster=False, wide=False):
         c = card(r['name'], slug=slug if slug in entries else None)
         if not area(kind, r['name'], spots, angles, first, top, c):
             # a narrow land: its name may then lie over its own border, but still over no other name
-            if not area(kind, r['name'], spots[:20], angles, top, top, c, strict=False, pad=2): left.append(r['name'])
+            if area(kind, r['name'], spots[:20], angles, top, top, c, strict=False, pad=2): continue
+            # every realm is named somewhere: in smaller letters, anywhere on its land
+            wider = inside(r['rings'], r['at'], 2)[:400] or [r['at'][:2]]
+            if not any(area('realm', r['name'], wider, angles + [-1.1, 1.1, 1.57], top, top, c, strict=False, pad=0, size_at=q)
+                       for q in (.85, .7)): left.append(r['name'])
     for p in places:
         if p.get('cap'): place(p, first_of(p))
     for p in places: place(p, first_of(p))

@@ -1,6 +1,7 @@
 """Reads the ZIN map data and writes data.json: coasts, rivers, relief signs, realms, roads and places as vectors.
 Usage: python extract.py <ZIN checkout> [--crop x0,y0,x1,y1]. Coordinates are half the bitmap size (2560 x 1280).
-Only names which the public wiki entries already use are written; the rest go to names-left-out.txt."""
+Towns and seas carry every name the game shows; other names only when the public wiki uses them.
+The rest go to names-left-out.txt."""
 import sys, os, re, glob, json, math, collections
 import numpy as np
 from PIL import Image, ImageDraw
@@ -17,8 +18,9 @@ z = lambda *p: os.path.join(ZIN, *p)
 read = lambda p: open(p, encoding='utf-8-sig').read()
 pages = ''.join(read(f) for f in glob.glob(os.path.join(ENTRIES, '*.*')))
 left = set()
-def public(n):
-    ok = bool(n) and n in pages and not any(s in n for s in SECRET)
+def public(n, shown=False):
+    """shown: the game itself writes the name on its map"""
+    ok = bool(n) and (shown or n in pages) and not any(s in n for s in SECRET)
     if n and not ok: left.add(n)
     return ok
 
@@ -271,7 +273,7 @@ for f in glob.glob(z('map/strategicregions/*.txt')):
     sr.setdefault(n, []).extend(int(x) for x in re.search(r'provinces\s*=\s*\{([^}]*)\}', t)[1].split())
 for n, provs in sr.items():
     sea = [p for p in provs if p < NP and kind[p] != 1]
-    if not sea or not n or not public(n): continue
+    if not sea or not n or not public(n, True): continue
     flag = np.zeros(NP, bool); flag[sea] = True
     b = boxed(flag[pid])
     if b: seas.append(dict(name=n, at=centre(b[0], b[1])))
@@ -299,9 +301,10 @@ for i, s in states.items():
     top = max(s['vps'], key=lambda v: v[1], default=None)
     for p, v in s['vps']:
         n = loc.get(f'VICTORY_POINTS_{p}')
-        if not n or n in have or not public(n): continue
+        if not n or n in have or not public(n, True): continue
         have.add(n)
-        places.append(dict(name=n, at=pt(p), v=v, cap=bool(cap and (p, v) == top), realm=owner and owner['key']))
+        places.append(dict(name=n, at=pt(p), v=v, cap=bool(cap and (p, v) == top), realm=owner and owner['key'],
+                           **({} if n in pages else {'game': True})))
     sn = loc.get(f'STATE_{i}')
     if sn and sn not in have and s['provs'] and public(sn):
         have.add(sn)
@@ -313,6 +316,7 @@ for i, s in states.items():
 def add(name, at, v):
     if public(name) and name not in have: have.add(name); places.append(dict(name=name, at=[int(at[0]), int(at[1])], v=v, realm=None))
 byname = {p['name']: p['at'] for p in places}
+if 'Delbiz Grasslands' not in have: add('Delbiz Grasslands', (2105, 736), 0); places[-1]['land'] = True      # the wiki's name of Fosoco's land
 add('Golden Court', (byname['Parim'][0] + 6, byname['Parim'][1] + 5), 25)          # the palace district of Parim
 yav = next((i for i, k in inv.items() if bytag.get(k, {}).get('name') == 'Yavieth'), None)
 if yav:                                                                              # the highest ground of Yavieth
