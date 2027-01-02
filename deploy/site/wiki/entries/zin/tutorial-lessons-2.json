@@ -1,0 +1,176 @@
+[
+ {
+  "slug": "tutorial-release",
+  "title": "Tutorial: The keys of Izesul",
+  "category": "Tutorial",
+  "summary": "How Aenor gives an old house its land back and gains a sworn ally, in the tutorial lesson \"The keys of Izesul\".",
+  "body": "Keeper Doraven of Izesul wears the key to sixty granaries, and Aenor holds his land as its own. He asks for his house back and offers its bread. The lesson shows how one realm lets another go and keeps its friendship.\n\n## Give the house its land\n\n1. Press your flag in the top left corner. In **Politics** press **Occupied territories**.\n2. Find Izesul and press **Free a Realm**.\n3. Tick **Release as a vassal**, then confirm.\n\nThe tick is the heart of the lesson. Without it Izesul stands free, owes Aenor nothing, and the lesson asks you to try again. With it Doraven swears. Aenor loses the men it could raise there directly and gains a realm that feeds Parim and fights beside it.\n\n## Read the oath\n\nPress **Show me**, open **Diplomacy** and choose Izesul. A bar tells how far its freedom has grown. It rises when you ask little and help much, and sinks when you take much. At its far end the house may leave you. At the near end you may take its land back whole.\n\n## Guard the granaries\n\nTheir walls are yours to defend now. Select a host in Parim, press **Show me**, and right click Izesul. Let time run with Space until the host stands at their door.\n\n## What you keep\n\nIzesul stays as a sworn realm, and its keeper answers to Parim. In a campaign, free a people where you cannot hold the land yourself. [Diplomacy](/wiki/zin/diplomacy) has the other bonds between realms.",
+  "aliases": [
+   "The keys of Izesul",
+   "Izesul tutorial"
+  ],
+  "related": [
+   "tutorial",
+   "diplomacy",
+   "realm-aenor",
+   "tutorial-league"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-levy",
+  "title": "Tutorial: The days they owe",
+  "category": "Tutorial",
+  "summary": "How the villages of Aenor are called to arms and sent home in time, in the tutorial lesson \"The days they owe\".",
+  "body": "Grant is over the border, and Aenor's hosts are too few for every road. The villages owe days under arms, but only so many. [The levy](/wiki/zin/levy) has the rules for every kind of call.\n\n## Call the levy bands\n\nPress the gavel, first in the top row, for your **Decisions**. Under **The Levy** press **Call the Levy Bands**. It costs 25 Authority.\n\nThe bands cost no upkeep and come at once. They fight worse than a trained host. A mission now counts the days they owe. Held past those days, they lose heart and walk home on their own.\n\n## Send them home\n\nWhen peace is made, go back to **The Levy** and press **Send the Levy Home**. Fields left alone at sowing and harvest fail, so give the men back the moment the danger is past.\n\n## When to call in a campaign\n\nA levy closes a gap for some weeks: a border without a host, a city whose relief is still marching. It can be called again only after half a year. Do not plan an attack with it.",
+  "aliases": [
+   "The days they owe"
+  ],
+  "related": [
+   "tutorial",
+   "levy",
+   "armies"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-runes",
+  "title": "Tutorial: Three signs in order",
+  "category": "Tutorial",
+  "summary": "How to open the Rune Table, speak a small work and find a great one by listening, in the tutorial lesson \"Three signs in order\".",
+  "body": "The stone cutters of Aenor have opened a table older than Parim. Three signs laid in order make a work, and the order decides what it does. [Runes](/wiki/zin/runes) lists the signs and the works.\n\n## Find the table\n\nPress the rune seal left of the large one. The Rune Table opens with its ring and the signs you know. A realm holds only what it has learned from a people, a battle or a rite. In a campaign the left seal opens the Book instead: go to its **Spells** chapter and press **Open the Rune Table**.\n\nThe ring has three places.\n\n| Place | What the sign says |\n| --- | --- |\n| first | the deed |\n| second | the way |\n| third | who pays |\n\n## Speak a small work\n\nPress **Stone**, then **Frost**, then **Water**, then **Speak it**. Stone sets a watch on a land, Frost makes it last a season longer, and Water sends the bill to your traders. Nothing is paid yet.\n\nNow name the land. Open **Decisions**, and under **The Rune Table** press **Let the Small Work Settle** on one of your lands, the one where you expect the blow. Enemies there march slower and wear away. The watch stands for five months.\n\nIf the table asks for an enemy's land, another sign stood first. Start again with Stone.\n\n## Listen to the stone\n\nGreat works are written down nowhere. Press **Night**, then **Wind**, then **Stone**, and **Speak it**. The stone hums, because two of the three belong to one great work and stand in their right places.\n\nChange the third sign to **Silence** and speak again. This is **The Quiet Road**. A great work costs 500 Essence and rests the table for a year.\n\n## Listening in a campaign\n\nEach hum is half an answer. Keep the two signs that hummed and change the third. The black stones in which a great enemy keeps his life are broken here as well, or he is shut in by a circle.",
+  "aliases": [
+   "Three signs in order",
+   "Rune Table tutorial"
+  ],
+  "related": [
+   "tutorial",
+   "runes",
+   "magic",
+   "tutorial-gathering"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-fleet",
+  "title": "Tutorial: Guard the cogs",
+  "category": "Tutorial",
+  "summary": "How Aenor replaces lost trade ships, lays a warship and sends a fleet to guard them, in the tutorial lesson \"Guard the cogs\".",
+  "body": "Two cogs of grain left the quay alone, and neither came home. Aenor has galleys lying at Dardan without an order. [Fleets and trade by sea](/wiki/zin/fleets) holds the rules.\n\n## Replace the lost cogs\n\nPress the anvil, eighth in the top row, for **Craft**. Add a Work Line for **Merchant Cogs** and give it one shipwright. Press Space.\n\nEvery cargo over water rides in a Merchant Cog, and a sunk cog is gone. Without spare cogs your hosts cannot sail and your trade stops.\n\n## Lay a war hull\n\nStay in **Craft**. Add a Work Line for **War Galleys** and give it every shipwright who is still idle. Galleys screen and escort. Warships strike harder and cost far more. A hull takes months, so it must be laid before the war.\n\n## Send the fleet out\n\nPress **Show me**, then the ship counter at Dardan. Press **Patrol** and then the sea off the harbour. Press Space.\n\nA fleet in harbour guards nothing. Once the galleys are out, give one fleet **Guard Merchant Fleets**, which stays beside the cogs, and send another to **Raid Merchant Fleets** against an enemy.",
+  "aliases": [
+   "Guard the cogs"
+  ],
+  "related": [
+   "tutorial",
+   "fleets",
+   "unit-war-galley",
+   "tutorial-cargo"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-host",
+  "title": "Tutorial: A host must eat",
+  "category": "Tutorial",
+  "summary": "How to bring a starving host back to its bread, build a road for it and break off a lost fight, in the tutorial lesson \"A host must eat\".",
+  "body": "A captain writes from the outer march that his men are boiling their belts. No grain cart can reach them on that road. [Supply](/wiki/zin/supply) explains how bread travels.\n\n## Bring them off the march\n\nOpen **Supply** at the bottom right. Press **Show me**, select the hungry host and right click Parim. Press Space.\n\nA host draws its food along roads from a depot. Too far out it loses men every day and fights at half its strength. Look at the supply map before any march, and do not crowd more hosts into a land than its road can feed.\n\n## Lay a road\n\nPress the trowel on stones, seventh in the top row, for **Works**. Press **Road**, then the bare march. Let time run at the fastest speed until the road is through. It serves every host that follows. A depot farther out lengthens the reach of a whole front.\n\n## Read a fight, then leave it\n\n1. Send a host from Paleron at the trolls.\n2. Press the crossed blades on the map to see the fight.\n3. Read two bars. The green one is order, which comes back with rest. The other is strength, which costs men and arms.\n4. While the trolls still stand, march every host there back to Parim.\n\nIf the trolls give way first, there was nothing to escape from, and you try again. You lose men in this fight and keep the host. A host that fights on with no order left breaks, and one that is cut off is lost whole.",
+  "aliases": [
+   "A host must eat"
+  ],
+  "related": [
+   "tutorial",
+   "supply",
+   "armies",
+   "tutorial-march"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-ranks",
+  "title": "Tutorial: A host of our own",
+  "category": "Tutorial",
+  "summary": "How to draw your own kind of host, arm it, raise it and try it against trolls, in the tutorial lesson \"A host of our own\".",
+  "body": "The smith's arms lie in the yard, and no host of Aenor can use them. A troll walks through line infantry. This lesson builds ranks that hold it and shoot it. [Shaping a host](/wiki/zin/host-design) goes deeper.\n\n## Plate for the front rank\n\nPress the anvil, eighth in the top row, for **Craft**. Add a Work Line for **Plate and Mail**, give it three workshops and press Space. Heavy Infantry will not muster without plate, so the line comes first. It grows faster the longer it runs.\n\n## Draw the ranks\n\n1. Press the horn, tenth in the top row, for **Muster**.\n2. Press **Host Designer** and copy **Line Host**.\n3. Add two [Heavy Infantry](/wiki/zin/unit-heavy-infantry) and a [Ballista Company](/wiki/zin/unit-ballista-company).\n4. Save.\n\nHeavy foot holds the troll, while archers and the ballista bring it down. Each new rank costs Army Experience, which comes from fighting and drill. More ranks hit harder and take more room on the road. A support company takes none.\n\n## Raise it\n\nPress the plus beside your new host, then Space. Past a fifth of its drill press **Deploy** and choose Parim. A host called early fights worse, so in a campaign let it drill as long as the enemy allows.\n\n## Prove it\n\nRukk's trolls sit on the road above Paleron. Select the new host, press **Show me**, right click the trolls and press Space. If the host is lost, another waits at Parim when you try again. When a host of yours loses in a campaign, open its roll and change what failed. Every host raised on it then draws the new gear.",
+  "aliases": [
+   "A host of our own"
+  ],
+  "related": [
+   "tutorial",
+   "host-design",
+   "armies",
+   "tutorial-wards"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-wards",
+  "title": "Tutorial: Iron and sorcery",
+  "category": "Tutorial",
+  "summary": "How companies guard against iron and against magic, and how to put wardens into a host, in the tutorial lesson \"Iron and sorcery\".",
+  "body": "Every company has two guards, one against iron and one against magic. Each is strong, normal or weak. Riders who laugh at swords may die before a single sorcerer.\n\n## Put wardens in the line\n\nPress the horn, tenth in the top row, for **Muster**. Press **Host Designer**, copy **Line Host**, add two [Temple Wardens](/wiki/zin/unit-temple-wardens) and save.\n\n| Company | What it is for |\n| --- | --- |\n| Temple Wardens | strong guard against magic |\n| Heavy Infantry | strong guard against iron |\n| Mages | strike with magic itself |\n| Crossbows | answer trolls |\n\n## Raise the warded host\n\nA shape on the roll fights nobody. Press the plus beside it, then Space. At a fifth of the drill press **Deploy**, then Parim.\n\n## Choosing in a campaign\n\nRead what the enemy strikes with before the fight, then choose who stands in front. No company answers everything, so mix your hosts. The page of each [company](/wiki/zin/armies) shows both of its guards.",
+  "aliases": [
+   "Iron and sorcery"
+  ],
+  "related": [
+   "tutorial",
+   "armies",
+   "host-design",
+   "unit-temple-wardens",
+   "tutorial-ranks"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-earth",
+  "title": "Tutorial: Earth before the charge",
+  "category": "Tutorial",
+  "summary": "How waiting hosts dig stakes and a camp, and how a beaten general recovers, in the tutorial lesson \"Earth before the charge\".",
+  "body": "Trolls will come down the open side of Paleron, and no wall stands there. A host with a day to spare can make the ground fight for it. [Field works](/wiki/zin/field-works) lists every people's works with their effects.\n\n## Drive the stakes\n\nOpen **Decisions** with the gavel, first in the top row. Under **Field Works** press **Plan field works**, then **Stakes and Ditch**. Press Space.\n\nThree hosts that wait in a land can dig it in. Stakes slow the charge and stiffen the defence. They stay while you hold the land. An enemy who takes it finds them gone.\n\n## Make a camp of it\n\nPress **Plan field works** again if the choice has closed, then the order for a **Camp**. It costs camp gear and takes twice as long as the stakes. A camp feeds and rests the host that holds it. A wooden fort would come next.\n\n## Read your captain\n\nPress **Show me**, select the hosts there, give them a general and press his face.\n\n| State | What brings it on | What it does |\n| --- | --- | --- |\n| **Shaken** | one defeat | he leads worse |\n| **Broken** | a second defeat | his men run early |\n\nOne victory mends him. Give a broken captain an easy fight, or let him rest. Banners taken in battle lift your people's will to fight.",
+  "aliases": [
+   "Earth before the charge"
+  ],
+  "related": [
+   "tutorial",
+   "field-works",
+   "armies",
+   "tutorial-march"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-threewars",
+  "title": "Tutorial: Three ways to war",
+  "category": "Tutorial",
+  "summary": "How a raid, a war with an aim and a great war differ, fought one after another in the tutorial lesson \"Three ways to war\".",
+  "body": "Grant's trolls have crossed twice, and the captains want blood. You can raid him, fight him for one land, or fight until one side is gone. This is a practice war: at its end it is taken back. [The War Table](/wiki/zin/war-table) holds the rules for a campaign.\n\n| | Raid | War with an aim | Great war |\n| --- | --- | --- | --- |\n| How it starts | press **Raid**, no declaration | choose an aim, then **Declare War** | **Widen the War** |\n| What it brings | 25 Authority on success, no land | what the aim names | everything or nothing |\n| How it ends | within four months | the land held for 60 days, terms, or weariness | one side is conquered |\n| What it risks | a lost raid costs 3% Will to War and gives him a cause | weariness, garrisons | order at home, and neighbours may march |\n\n## First, a raid\n\nOpen **Decisions** with the gavel and press **Open the War Table**. Every realm in reach stands here with your cause against it and the strength of its hosts. Press **Next** until Grant stands there, then press **Raid**.\n\nClose the table and let time run at the fastest speed. When the raid is over, a truce of half a year follows, and nothing on the map has changed hands.\n\n## A war with an aim\n\nOpen the table again and choose Grant. Press **Change the Aim** until it reads land, then **Declare War** and **Yes**. The table now shows a score for each side and how weary each has grown.\n\n1. Select your general. Draw a front line on Grant's border and an offensive line past the land you want.\n2. Wait a little. A plan that is allowed to ripen gives a bonus.\n3. Press the arrow. The hosts attack along your line.\n\n## Hold what was taken\n\nPress the taken land, then its occupation law, and choose **The Iron Hand**. A strange land resists, and every law needs a garrison of men and arms. A hard law quells the land and teaches only fear. **The Light Hand** wins obedience but guards poorly. [Taken lands and sworn realms](/wiki/zin/occupied-lands) compares them.\n\n## Make them sign\n\nOpen the table and press **Demand a Part**. Terms end a war with the land in your hand. If they refuse, fight on and offer again in three months. A truce then binds both sides for years.\n\n## The war with no end\n\nPress **Widen the War**. A great war knows no terms. The great enemies of Aoaz fight no other kind with you. Then press **End the practice war**. In a reign nothing takes a great war back.",
+  "aliases": [
+   "Three ways to war"
+  ],
+  "related": [
+   "tutorial",
+   "war-table",
+   "armies",
+   "occupied-lands",
+   "tutorial-raid"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "tutorial-league",
+  "title": "Tutorial: Two courts, one table",
+  "category": "Tutorial",
+  "summary": "How to invite a realm into your league, visit it and tie a royal house by marriage, in the tutorial lesson \"Two courts, one table\".",
+  "body": "Many courts sit in Aenor's league, and the Dark is still stronger. One more neighbour can join, and a royal house can be tied to yours by blood. Which courts these are depends on your game, so the cards name them.\n\n## Ask them to join\n\nPress the sealed letter, third in the top row, for **Diplomacy**. Choose the court the card names and press **Invite to the League**.\n\nMembers march on each other's roads and answer when one of them is attacked. A court joins only if it trusts you. Each member is a border you need not watch, and a war you may be called into.\n\n## Visit them\n\nSelect a host in Parim, press **Show me** and right click their seat. Press Space. Without the league or a right of passage that road would be closed.\n\n## Tie two houses\n\nOpen **Decisions** with the gavel. Under **The Court** press **Seek a Match** with the house the card names, then take their yes.\n\nA royal match makes two houses kin. Kin call each other to war, and an heir of theirs may one day claim your crown. When they call, march or send silver. If you do neither, you lose the tie and your good name.",
+  "aliases": [
+   "Two courts, one table"
+  ],
+  "related": [
+   "tutorial",
+   "leagues",
+   "diplomacy",
+   "succession",
+   "tutorial-oath"
+  ],
+  "updated": "2027-01-02"
+ }
+]
