@@ -1,0 +1,928 @@
+[
+  {
+    "slug": "tower-beacon-tower",
+    "title": "Beacon Tower",
+    "category": "Towers",
+    "summary": "Beacon Tower, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Beacon Tower is a watch of men with a great fire basket on its roof. It hardly fights. What it brings is people: the fire calls the farmers of the valley to your colours.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | recovery of our hosts +10% |\n| Second | 28 days | recovery of our hosts +10%, our supplies +10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Muster Fire\n\nFrom the second rank the watch can do this once in 30 days. The fire calls the farmers of the valley to our colours. It costs 5 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Muster Fire** | Farmers of the valley come out as a free levy. | our defence +15% | The last work calls 2000 men to our colours. |\n| **Blinding Blaze** | Archers and flyers coming on are dazzled. | march of the enemy -15% | The last work makes hostile hosts here crawl for two weeks. |\n\n## Advice\n\nBuild it behind the first line, where the hosts rest. It is the cheapest way to fill ranks in a long defence. Alone at the border it falls to the first engine.",
+    "aliases": [
+      "Beacon Tower",
+      "Muster Fire",
+      "Muster Fire",
+      "Blinding Blaze"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-crossbow-loft",
+    "title": "Crossbow Loft",
+    "category": "Towers",
+    "summary": "Crossbow Loft, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Crossbow Loft is a wooden gallery full of crossbows on top of a stone foot. Its bolts fall on anything that comes down the road, and they fall hard.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +4% |\n| Second | 28 days | losses of the enemy on the march +4%, our defence +6% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Pick Off the Captains\n\nFrom the second rank the watch can do this once in 30 days. Marksmen take the banner bearers. The enemy loses Orders. It costs 3 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Green Bolts** | Fen venom keeps the wounded weakening as they march. | losses of the enemy on the march +10% | The last work strikes every host on our borders. |\n| **Far Eyes** | Patient marksmen pick off captains and banner bearers. | recovery of our hosts +15% | The last work takes 40 Orders from the enemy inside. |\n\n## Advice\n\nGive it a [field work](/wiki/zin/field-works) or a host in front, because siege stones break it quickly. Far Eyes is the better choice against armies led by a strong general.",
+    "aliases": [
+      "Crossbow Loft",
+      "Pick Off the Captains",
+      "Green Bolts",
+      "Far Eyes"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-lamp-house",
+    "title": "Lamp House",
+    "category": "Towers",
+    "summary": "Lamp House, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Lamp House is a temple tower with a great lamp and a bell. At the sound of the bell routed men turn and stand again. It harms plain soldiers very little and the dead very much.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | recovery of our hosts +20% |\n| Second | 28 days | recovery of our hosts +20%, our supplies +10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Open the Healing Hall\n\nFrom the second rank the watch can do this once in 30 days. The wounded walk again and the stores are shared out. It costs no food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Dawn Flash** | A burst of light crumbles the dead around the walls. | losses of the enemy on the march +12% | The last work tears into every host here and next door. |\n| **Mercy Ward** | Fallen defenders are carried in and walk out again. | our defence +18% | The last work puts 15 more days of food in the stores. |\n\n## Advice\n\nSet it where your hosts fight for months, for no other tower restores order as fast. Against the dead take Dawn Flash, in every other war Mercy Ward.",
+    "aliases": [
+      "Lamp House",
+      "Open the Healing Hall",
+      "Dawn Flash",
+      "Mercy Ward"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-thunder-pot",
+    "title": "Thunder Pot",
+    "category": "Towers",
+    "summary": "Thunder Pot, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Thunder Pot is a squat tower with a powder mortar in its throat. The shell flies high and bursts behind the front rank. It is at home in Hrodost in the Middle Lands.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +7% |\n| Second | 28 days | losses of the enemy on the march +7%, supplies of the enemy -5% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Fire the Great Shell\n\nFrom the second rank the watch can do this once in 30 days. One shell tears into every host in the land and on its borders. It costs 7 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Earthshaker** | A huge shell stuns a host and cracks works. | march of the enemy -18% | The last work breaks the order of the host inside. |\n| **Scatter Fire** | Many small bombs leave the road burning. | losses of the enemy on the march +14% | The last work wears the enemy down in this land for two weeks. |\n\n## Advice\n\nIt wants crowded targets: a pass, a bridge, a siege camp. Keep food in the watch, because its great shell costs seven days of it.",
+    "aliases": [
+      "Thunder Pot",
+      "Fire the Great Shell",
+      "Earthshaker",
+      "Scatter Fire"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-harpoon-drum",
+    "title": "Harpoon Drum",
+    "category": "Towers",
+    "summary": "Harpoon Drum, a tower that only dwarves can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Harpoon Drum is the dwarves' answer to everything that flies. A barbed bolt on a chain drags a dragon or griffin down to where axes can reach it.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -10% |\n| Second | 28 days | march of the enemy -10%, our defence +8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Pin the Vanguard\n\nFrom the second rank the watch can do this once in 30 days. Rune bolts nail the first host in the land to the ground. It costs 5 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Rune Barbs** | Rune barbs hold even spirits and great demons fast. | march of the enemy -20% | The last work breaks the order of the host inside. |\n| **Twin Throwers** | Two shots pierce a whole file. | losses of the enemy on the march +12% | The last work strikes every host on our borders. |\n\n## Advice\n\nPlace it below an eyrie or on the road of a great beast. Against a host on foot its value is the slow march it forces on him.",
+    "aliases": [
+      "Harpoon Drum",
+      "Pin the Vanguard",
+      "Rune Barbs",
+      "Twin Throwers"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-copper-mast",
+    "title": "Copper Mast",
+    "category": "Towers",
+    "summary": "Copper Mast, a tower that only dwarves can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Copper Mast is a tower of the dwarf heights with copper rings on a tall pole. Lightning gathers in the rings and leaps from host to host.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +5% |\n| Second | 28 days | losses of the enemy on the march +5%, march of the enemy -8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Loose the Long Chain\n\nFrom the second rank the watch can do this once in 30 days. One stroke leaps across every host on the borders. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Long Chain** | One bolt crosses a whole column. | losses of the enemy on the march +14% | The last work strikes every host on our borders. |\n| **Sky Call** | One great strike falls on a flyer or a great beast. | our defence +16% | The last work tears into every host here and next door. |\n\n## Advice\n\nIt is strongest at a crossroads, since its stroke reaches the hosts on every border. Mail does not help against it, because the harm is magical.",
+    "aliases": [
+      "Copper Mast",
+      "Loose the Long Chain",
+      "Long Chain",
+      "Sky Call"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-chain-tower",
+    "title": "Chain Tower",
+    "category": "Towers",
+    "summary": "Chain Tower, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Chain Tower guards a harbour or a strait. Its great chain lies under the water and is wound up when ships come. On land it slows a host more than almost any other tower.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -20% |\n| Second | 28 days | march of the enemy -20%, supplies of the enemy -8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Raise a Wreck\n\nFrom the second rank the watch can do this once in 30 days. The hook drags up a drowned hold full of arms. It costs 5 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Wrecker's Hook** | A grapnel arm drags one ship onto the rocks. | losses of the enemy on the march +10% | The last work brings in 600 arms. |\n| **Burning Chain** | Pitch on the chain sets the trapped fleet alight. | losses of the enemy on the march +14% | The last work tears into every host here and next door. |\n\n## Advice\n\nBuild it in the harbour the enemy must use. Raise a Wreck brings five hundred arms each time, so let it work in peace too.",
+    "aliases": [
+      "Chain Tower",
+      "Raise a Wreck",
+      "Wrecker's Hook",
+      "Burning Chain"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-alchemists-still",
+    "title": "Alchemist's Still",
+    "category": "Towers",
+    "summary": "Alchemist's Still, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Alchemist's Still stands in the guild yards of the West Lands. It pours a brew over the road that turns the first ranks to gilded stone for some days.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -14% |\n| Second | 28 days | march of the enemy -20% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Sell a Golden Rank\n\nFrom the second rank the watch can do this once in 30 days. The statues on the road go to the melting pot. It costs 3 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Golden Rank** | Statues worth much coin when broken. | our supplies +20% | The last work brings 40 Authority. |\n| **Stone Hedge** | Statues stand far longer and close the road. | our defence +20% | The last work makes our hosts here far harder to move for two weeks. |\n\n## Advice\n\nIt pays for itself: Sell a Golden Rank brings coin for three days of food. Choose Stone Hedge on a road that has to stay shut.",
+    "aliases": [
+      "Alchemist's Still",
+      "Sell a Golden Rank",
+      "Golden Rank",
+      "Stone Hedge"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-hush-post",
+    "title": "Hush Post",
+    "category": "Towers",
+    "summary": "Hush Post, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Hush Post is a tower of silence. No caster, singer or herald near it can work, and no order is heard. It belongs to the witch finder towns of the North Lands.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | recovery of our hosts +8% |\n| Second | 28 days | recovery of our hosts +8%, supplies of the enemy -10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Steal Their Voices\n\nFrom the second rank the watch can do this once in 30 days. No order is heard. Enemy hosts crawl for two weeks. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Stolen Voices** | One enemy spell is thrown back where it came from. | our defence +16% | The last work keeps every great blow off the castle for two weeks. |\n| **Deaf Road** | Marching hosts cannot hear orders and halt. | march of the enemy -20% | The last work makes hostile hosts here crawl for two weeks. |\n\n## Advice\n\nUse it against armies with mages or singers. Against plain spears it is only a wall. Stolen Voices also keeps great blows off the castle for two weeks.",
+    "aliases": [
+      "Hush Post",
+      "Steal Their Voices",
+      "Stolen Voices",
+      "Deaf Road"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-mirage-well",
+    "title": "Mirage Well",
+    "category": "Towers",
+    "summary": "Mirage Well, a tower that only men can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Mirage Well belongs to the desert realms of the East Lands. The enemy sees a host in the haze that is not there and marches off to meet it.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -12% |\n| Second | 28 days | march of the enemy -12%, our supplies +10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Raise the Haze\n\nFrom the second rank the watch can do this once in 30 days. Riders stand in the mirage and the foe cannot find our line. It costs 5 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Drinking Sands** | Quicksand swallows wagons and engines. | supplies of the enemy -18% | The last work destroys 500 arms of the enemy inside. |\n| **Riders of the Haze** | Riders come out of the mirage and are real. | our defence +16% | The last work teaches our army war. |\n\n## Advice\n\nHidden cisterns feed your own hosts, which makes it good in dry land even without a war. Drinking Sands is the choice against engines.",
+    "aliases": [
+      "Mirage Well",
+      "Raise the Haze",
+      "Drinking Sands",
+      "Riders of the Haze"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-shepherds-folly",
+    "title": "Shepherd's Folly",
+    "category": "Towers",
+    "summary": "Shepherd's Folly, a tower that only elves can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "Shepherd's Folly is an elven tower with one round window. The company that stands before it becomes a flock of sheep for a while, banners and all.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -12% |\n| Second | 28 days | march of the enemy -12%, recovery of our hosts +8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Turn Them to Sheep\n\nFrom the second rank the watch can do this once in 30 days. The host inside the land wanders home bleating. It costs 14 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Great Flock** | Even ogres and knights turn to sheep. | march of the enemy -18% | The last work sends the host inside walking home. |\n| **Unmaking Glass** | Their mail turns to wool. | losses of the enemy on the march +10% | The last work destroys 500 arms of the enemy inside. |\n\n## Advice\n\nIts deed sends the host inside the land home, which ends a siege at once. It costs fourteen days of food, so keep the stores full for that day.",
+    "aliases": [
+      "Shepherd's Folly",
+      "Turn Them to Sheep",
+      "Great Flock",
+      "Unmaking Glass"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-singing-bough-watch",
+    "title": "Singing Bough Watch",
+    "category": "Towers",
+    "summary": "Singing Bough Watch, a tower that only elves can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Singing Bough Watch grows rather than stands: a grove whose song makes a host forget why it came. It is at home in Lyralora.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -15% |\n| Second | 28 days | march of the enemy -15%, recovery of our hosts +10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Sing the Lullaby\n\nFrom the second rank the watch can do this once in 30 days. The besiegers forget why they came. Their will to fight falls. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Lullaby** | The camp falls asleep and your riders may walk in. | supplies of the enemy -15% | The last work saps the enemy realm's will to fight. |\n| **Root Wardens** | Tall figures of bark climb down and hold the road. | our defence +18% | The last work makes our hosts here far harder to move for two weeks. |\n\n## Advice\n\nKeep fire away from it. Lullaby is the quiet way to win, since it takes from the will of the whole enemy realm.",
+    "aliases": [
+      "Singing Bough Watch",
+      "Sing the Lullaby",
+      "Lullaby",
+      "Root Wardens"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-mukrom-roost",
+    "title": "Mukrom Roost",
+    "category": "Towers",
+    "summary": "Mukrom Roost, a tower that only elves can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Mukrom Roost houses tamed winged beasts from the night caves. They snatch captains and engine masters out of the ranks. It is at home in Yavieth and Thoriveniel.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +5% |\n| Second | 28 days | losses of the enemy on the march +5%, march of the enemy -8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Fly the Scouts\n\nFrom the second rank the watch can do this once in 30 days. The riders of the air show our hosts the short ways. It costs 3 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Stone Droppers** | A whole flight rains rocks on siege engines. | losses of the enemy on the march +14% | The last work destroys 500 arms of the enemy inside. |\n| **Rider's Perch** | A hero takes wing from here. | our defence +14% | The last work speeds our hosts here for two weeks. |\n\n## Advice\n\nStone Droppers breaks a siege train. Rider's Perch is for a realm that attacks, because it speeds your own hosts.",
+    "aliases": [
+      "Mukrom Roost",
+      "Fly the Scouts",
+      "Stone Droppers",
+      "Rider's Perch"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-sun-mirror-spire",
+    "title": "Sun Mirror Spire",
+    "category": "Towers",
+    "summary": "Sun Mirror Spire, a tower that only sun elves can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Sun Mirror Spire of the sun elves gathers daylight in a great mirror. The beam grows hotter the longer it rests on one target.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +5% |\n| Second | 28 days | losses of the enemy on the march +5%, our defence +6% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Open the Seven Glasses\n\nFrom the second rank the watch can do this once in 30 days. The light burns the ground the enemy stands on for two weeks. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Seven Glasses** | The split beam sears a whole front. | losses of the enemy on the march +14% | The last work wears the enemy down in this land for two weeks. |\n| **One White Eye** | One beam burns through a tower or a great beast. | march of the enemy -14% | The last work tears into every host here and next door. |\n\n## Advice\n\nNight and storm put it to sleep, so build a second watch beside it. Its strength is a long siege in clear weather.",
+    "aliases": [
+      "Sun Mirror Spire",
+      "Open the Seven Glasses",
+      "Seven Glasses",
+      "One White Eye"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-giants-hurling-mound",
+    "title": "Giants' Hurling Mound",
+    "category": "Towers",
+    "summary": "Giants' Hurling Mound, a tower that only giants can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Giants' Hurling Mound is a hill of piled stones with giants on it. A rolled boulder ploughs a lane straight through a column.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +7% |\n| Second | 28 days | losses of the enemy on the march +7%, march of the enemy -8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Haul the Great Stones\n\nFrom the second rank the watch can do this once in 30 days. The giants carry off rubble and lay a road. It costs 10 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Rockfall** | A whole slope is readied to bury the pass. | losses of the enemy on the march +15% | The last work strikes every host on our borders. |\n| **Giant's Stride** | One giant walks out and flings men off their feet. | march of the enemy -18% | The last work breaks the order of the host inside. |\n\n## Advice\n\nIts deed lays a road, which makes it useful before any war. Guard it against riders, who get under the throw.",
+    "aliases": [
+      "Giants' Hurling Mound",
+      "Haul the Great Stones",
+      "Rockfall",
+      "Giant's Stride"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-stone-throwing-oak",
+    "title": "Stone Throwing Oak",
+    "category": "Towers",
+    "summary": "Stone Throwing Oak, a tower that only ents can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Stone Throwing Oak is a living tree of the ents that throws by itself. It strengthens the line and heals the hosts that rest under it.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | our defence +8% |\n| Second | 28 days | our defence +8%, recovery of our hosts +10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Walk the Oak\n\nFrom the second rank the watch can do this once in 30 days. The old oak takes counsel with our captains. We gain Orders. It costs 5 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Wandering Oak** | The tree pulls up its roots and walks to a new pass. | march of the enemy -14% | The last work speeds our hosts here for two weeks. |\n| **Grasping Roots** | Roots hold a whole company under the falling stones. | march of the enemy -20% | The last work makes hostile hosts here crawl for two weeks. |\n\n## Advice\n\nIt fears fire more than engines. Walk the Oak gives Orders for your generals, a rare gift among towers.",
+    "aliases": [
+      "Stone Throwing Oak",
+      "Walk the Oak",
+      "Wandering Oak",
+      "Grasping Roots"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-hum-horn",
+    "title": "Hum Horn",
+    "category": "Towers",
+    "summary": "Hum Horn, a tower that only yeti can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Hum Horn is a great horn of the yeti in the high snow. One long note brings the slope down on the pass.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | march of the enemy -14% |\n| Second | 28 days | march of the enemy -14%, losses of the enemy on the march +5% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Sing the Glass Winter\n\nFrom the second rank the watch can do this once in 30 days. Frost kills the forage. The enemy goes hungry for two weeks. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Glass Winter** | A host freezes where it stands. | march of the enemy -20% | The last work starves hostile hosts here for two weeks. |\n| **Down They Come** | Yeti slide from the cliffs and hold the path. | our defence +18% | The last work makes our hosts here far harder to move for two weeks. |\n\n## Advice\n\nIt belongs in a mountain pass with one road. Glass Winter starves the enemy, which in the cold means the end of his campaign.",
+    "aliases": [
+      "Hum Horn",
+      "Sing the Glass Winter",
+      "Glass Winter",
+      "Down They Come"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-skull-drum-tower",
+    "title": "Skull Drum Tower",
+    "category": "Towers",
+    "summary": "Skull Drum Tower, a tower that only orcs can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Skull Drum Tower is an orc tower with a drum of stretched hides. At night it drives the warbands at the besiegers while they sleep.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | recovery of our hosts +12% |\n| Second | 28 days | recovery of our hosts +12%, losses of the enemy on the march +5% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Beat the Blood Drum\n\nFrom the second rank the watch can do this once in 30 days. Every warrior who hears it learns war. It costs 5 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Wolf Call** | War wolves come down to hold the road. | our defence +16% | The last work calls 1500 men to our colours. |\n| **Blood Drum** | Wounded orcs will not fall until it stops. | recovery of our hosts +22% | The last work teaches our army war. |\n\n## Advice\n\nIt is made for a realm that attacks from its walls. Blood Drum teaches the whole army war and gives the quickest recovery of all orc towers.",
+    "aliases": [
+      "Skull Drum Tower",
+      "Beat the Blood Drum",
+      "Wolf Call",
+      "Blood Drum"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-warren-stack",
+    "title": "Warren Stack",
+    "category": "Towers",
+    "summary": "Warren Stack, a tower that only goblins can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Warren Stack is a heap of boards and holes over a goblin burrow. Goblins come up behind the enemy, rob his wagons and are gone.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | supplies of the enemy -12% |\n| Second | 28 days | supplies of the enemy -12%, march of the enemy -10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Open the Thieves' Market\n\nFrom the second rank the watch can do this once in 30 days. What our folk steal from the enemy camp pays for our own. It costs 3 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Big Pit** | A hidden drop swallows a ram, an elephant or a troll. | losses of the enemy on the march +14% | The last work tears into every host here and next door. |\n| **Thieves' Market** | What they steal turns into coin and arms. | our supplies +20% | The last work steals 30 Authority from the enemy inside. |\n\n## Advice\n\nIt feeds on rich enemies. Thieves' Market takes Authority from the realm that sits before your walls.",
+    "aliases": [
+      "Warren Stack",
+      "Open the Thieves' Market",
+      "Big Pit",
+      "Thieves' Market"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-boulder-den",
+    "title": "Boulder Den",
+    "category": "Towers",
+    "summary": "Boulder Den, a tower that only trolls can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Boulder Den is a cave with a door that trolls keep. They wake at dusk, heal their own wounds and eat the camp.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +8% |\n| Second | 28 days | losses of the enemy on the march +8%, supplies of the enemy -8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is physical, so mail and plate help against it.\n\n## Deed: Feed the Cook Pot\n\nFrom the second rank the watch can do this once in 30 days. A feast that the whole realm hears of. Calm rises. It costs 8 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Cook Pot** | Trolls who feed grow bigger with every host. | recovery of our hosts +20% | The last work steadies the whole realm. |\n| **Stone Skins** | Half stone, they hold by daylight and cannot be moved. | our defence +20% | The last work makes our hosts here far harder to move for two weeks. |\n\n## Advice\n\nAn enemy who knows trolls attacks at dawn, so keep a host beside the den for the first hours. Cook Pot gives Calm to the whole realm.",
+    "aliases": [
+      "Boulder Den",
+      "Feed the Cook Pot",
+      "Cook Pot",
+      "Stone Skins"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-brazier-spire",
+    "title": "Brazier Spire",
+    "category": "Towers",
+    "summary": "Brazier Spire, a tower that only demons can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Brazier Spire of the demon holds carries a bowl of fire over a ring of burning ground. Every day an enemy stays costs him people.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | losses of the enemy on the march +10% |\n| Second | 28 days | losses of the enemy on the march +10%, march of the enemy -8% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Raise the Red Flame\n\nFrom the second rank the watch can do this once in 30 days. The flame is seen far off and our people cheer for war. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Fire Walkers** | Small burning things leap from the bowl and chase the foe. | losses of the enemy on the march +15% | The last work tears into every host here and next door. |\n| **Red Channel** | A moat of molten rock engines cannot cross. | march of the enemy -20% | The last work makes hostile hosts here crawl for two weeks. |\n\n## Advice\n\nIt wins by waiting. Fill the food stores and let him sit. Red Channel keeps engines away.",
+    "aliases": [
+      "Brazier Spire",
+      "Raise the Red Flame",
+      "Fire Walkers",
+      "Red Channel"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-barrow-tower",
+    "title": "Barrow Tower",
+    "category": "Towers",
+    "summary": "Barrow Tower, a tower that only the dead can build in ZIN: its effect by rank, its deed and its two great works.",
+    "body": "The Barrow Tower of the dead feeds on every death nearby, friend or foe. Those who fell before its walls rise for its master.\n\nIt is one of the towers that only one people can build. Choose \"Raise a tower of our own\" in a castle you hold. How castles, watches and food work is explained under [Towers, watches and gates](/wiki/zin/towers).\n\n## Rank by rank\n\n| Rank | Food under attack | What it does in the land |\n| --- | --- | --- |\n| First | 21 days | recovery of our hosts +10% |\n| Second | 28 days | recovery of our hosts +10%, supplies of the enemy -10% |\n| Third | 35 days | the same, and one of the two great works |\n\nIts harm is magical, so mail and plate do not help against it, wards do.\n\n## Deed: Call the Fallen\n\nFrom the second rank the watch can do this once in 30 days. Those who fell before the walls rise for us, not for them. It costs 6 days of the watch's food.\n\n## The two great works\n\nAt the third rank you choose one, and the choice stays.\n\n| Great work | What is built | Lasting effect | Deed of the work |\n| --- | --- | --- | --- |\n| **Bone Colossus** | What it has eaten strides out once it is full. | our defence +18% | The last work takes 1500 men from the enemy and gives them to us. |\n| **Black Gaze** | A ray withers the strongest enemy. | losses of the enemy on the march +14% | The last work breaks the order of the host inside. |\n\n## Advice\n\nWhoever fights it must come early or bring wardens. For its owner, Call the Fallen turns each lost assault into a new company.",
+    "aliases": [
+      "Barrow Tower",
+      "Call the Fallen",
+      "Bone Colossus",
+      "Black Gaze"
+    ],
+    "related": [
+      "towers",
+      "sieges",
+      "field-works"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers of one people"
+  },
+  {
+    "slug": "tower-lamp-tower-of-parim",
+    "title": "The Lamp Tower of Parim",
+    "category": "Towers",
+    "summary": "The Lamp Tower of Parim: where it stands, its power Ring the Lamp Tower, its great works and how an enemy silences it.",
+    "body": "The Lamp Tower stands on the lake shore of Parim, the capital of the union. When its bell rings, every house in the city sends out a hand lamp.\n\nRealm at the start: [Aenor](/wiki/zin/realm-aenor). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Ring the Lamp Tower\n\nStands on Parim's Lake Shore. When the tower itself is attacked, every house sends out a hand lamp and a city host of three bands forms at the capital. Once a year.\n\n## What the watch does in the land\n\nRecovery of our hosts +15%, our defence +8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Every House Kept** | A larger city host answers the bell. | our defence +15% |\n| **Hand Lamps** | Lamps unmask every spy and hidden servant. | losses of the enemy on the march +10% |\n\n## How an enemy silences it\n\n**Cut the Bell Rope.** Our agents silence the Lamp Tower of Parim for two months. The cost is 25 Authority.",
+    "aliases": [
+      "The Lamp Tower of Parim",
+      "Ring the Lamp Tower",
+      "Cut the Bell Rope"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-hearthgate-fire-tower",
+    "title": "The Hearthgate Fire Tower",
+    "category": "Towers",
+    "summary": "The Hearthgate Fire Tower: where it stands, its power Fire on the Hill Road, its great works and how an enemy silences it.",
+    "body": "The fire tower of Hearthgate looks down on the hill road into Kingson. Its fire answers any beacon within sight and pours down the road below.\n\nRealm at the start: [Kingson](/wiki/zin/realm-kingson). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Fire on the Hill Road\n\nWhen an enemy division holds an approach, fire hits every occupied enemy approach and the watch gains 4 days of food. The power works again after 21 days.\n\n## What the watch does in the land\n\nMarch of the enemy -12%, losses of the enemy on the march +8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Long Fire** | The road burns for a week. | losses of the enemy on the march +18% |\n| **Far Flame** | A fireball reaches the next land. | march of the enemy -18% |\n\n## How an enemy silences it\n\n**Raid the Fuel Store.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Hearthgate Fire Tower",
+      "Fire on the Hill Road",
+      "Raid the Fuel Store"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-saddle-cairn",
+    "title": "The Saddle Cairn",
+    "category": "Towers",
+    "summary": "The Saddle Cairn: where it stands, its power Raise the Cairn, its great works and how an enemy silences it.",
+    "body": "The Saddle Cairn holds the only road into the bowl of Hirolon. Giants stand on it, and each siege adds a stone.\n\nRealm at the start: [Hirolon](/wiki/zin/realm-hirolon). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Raise the Cairn\n\nWhen invaders enter, the giants raise the castle by one rank. At the highest rank they refill its stores instead. The power works again after 180 days.\n\n## What the watch does in the land\n\nOur defence +18%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Hundred Lives** | Ever higher and unshakeable. | our defence +14% |\n| **Stone Speakers** | The dead giants' stones roll down on the foe. | losses of the enemy on the march +15% |\n\n## How an enemy silences it\n\n**Scatter the Stones.** Station 4 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Saddle Cairn",
+      "Raise the Cairn",
+      "Scatter the Stones"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-frost-kings-watch",
+    "title": "The Frost King's Watch",
+    "category": "Towers",
+    "summary": "The Frost King's Watch: where it stands, its power The Ice Road, its great works and how an enemy silences it.",
+    "body": "The Frost King's Watch stands in the far north, and works with the winter: while the cold lasts it turns water into road.\n\nRealm at the start: [Titanos](/wiki/zin/realm-titanos). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Ice Road\n\nWhile winter closes the high passes, the watch sends 7 days of food to each neighbouring watch of the realm and opens a fast ice road here for 14 days. The power works again after 60 days.\n\n## What the watch does in the land\n\nMarch of the enemy -15%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Deep Winter** | The frozen land bites the enemy. | losses of the enemy on the march +18% |\n| **Ice Road** | Two waters freeze each year. | our supplies +20% |\n\n## How an enemy silences it\n\n**Break the Ice.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Frost King's Watch",
+      "The Ice Road",
+      "Break the Ice"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-tower-of-three-oaths",
+    "title": "The Tower of Three Oaths",
+    "category": "Towers",
+    "summary": "The Tower of Three Oaths: where it stands, its power Drop the Middle Span, its great works and how an enemy silences it.",
+    "body": "The Tower of Three Oaths guards the bridge of Gunwyn. Only a sworn friend may cross, and its keeper can let the middle span fall.\n\nRealm at the start: [Gunwyn](/wiki/zin/realm-gunwyn). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Drop the Middle Span\n\nWith 6 days of food left or more, when one enemy brings at least two divisions, the bridge falls. Invaders here return to their capitals. The watch spends 5 days of food. The power works again after 90 days.\n\n## What the watch does in the land\n\nMarch of the enemy -20%, recovery of our hosts +8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Sworn Three** | Clan hosts from both banks come to hold it. | our defence +18% |\n| **Oath Breaker's Curse** | Hosts that broke faith turn back at the river. | supplies of the enemy -20% |\n\n## How an enemy silences it\n\n**Seize the Winch.** Station 4 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Tower of Three Oaths",
+      "Drop the Middle Span",
+      "Seize the Winch"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-oath-stone-watch",
+    "title": "The Oath Stone Watch",
+    "category": "Towers",
+    "summary": "The Oath Stone Watch: where it stands, its power The Unpaid Host, its great works and how an enemy silences it.",
+    "body": "The Oath Stone Watch is a clan tower in the passes. When it lights, clansmen come to it without pay, though never for a war of conquest.\n\nRealm at the start: [Grewnith](/wiki/zin/realm-grewnith). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Unpaid Host\n\nIn a defensive war the first invasion brings a free band of clan archers to this land. The clans answer once per campaign.\n\n## What the watch does in the land\n\nRecovery of our hosts +18%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Grain Debt** | The clans feed our hosts. | our supplies +25% |\n| **Stone Oath** | Clansmen rise along the whole pass. | losses of the enemy on the march +15% |\n\n## How an enemy silences it\n\n**Scatter the Clans.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Oath Stone Watch",
+      "The Unpaid Host",
+      "Scatter the Clans"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-black-book-tower-of-straton",
+    "title": "The Black Book Tower of Straton",
+    "category": "Towers",
+    "summary": "The Black Book Tower of Straton: where it stands, its power Ransom the Masters, its great works and how an enemy silences it.",
+    "body": "The tower of Straton keeps a black book. Every ship that stops in the harbour is known to its keepers.\n\nRealm at the start: [Santon](/wiki/zin/realm-santon). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Ransom the Masters\n\nEach invading realm here with at least 8 Authority pays 8 to Straton. The ransom buys 7 days of food for the watch. The power works again after 42 days.\n\n## What the watch does in the land\n\nOur supplies +18%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Ransom Tide** | Coin from every ship that waters. | our supplies +15% |\n| **Free Masters** | Freed captains bring their ships. | recovery of our hosts +15% |\n\n## How an enemy silences it\n\n**Burn the Black Book.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Black Book Tower of Straton",
+      "Ransom the Masters",
+      "Burn the Black Book"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-narrows-forts-of-farnardur",
+    "title": "The Narrows Forts of Farnardur",
+    "category": "Towers",
+    "summary": "The Narrows Forts of Farnardur: where it stands, its power The Iron Toll, its great works and how an enemy silences it.",
+    "body": "The twin forts of Farnardur sit on the narrows between the north and the middle of the world. Whoever crosses pays.\n\nRealm at the start: [R'en](/wiki/zin/realm-r-en). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Iron Toll\n\nEach occupied enemy approach pays 3 Authority or takes a volley of stones if it cannot pay. The power works again after 28 days.\n\n## What the watch does in the land\n\nMarch of the enemy -20%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Iron Toll** | Rich income in peace. | our supplies +22% |\n| **Sworn Shut** | Nothing crosses in war. | our defence +20% |\n\n## How an enemy silences it\n\n**Take the Tollhouse.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Narrows Forts of Farnardur",
+      "The Iron Toll",
+      "Take the Tollhouse"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-tower-of-the-first-fire",
+    "title": "The Tower of the First Fire",
+    "category": "Towers",
+    "summary": "The Tower of the First Fire: where it stands, its power Drums under the Fire Mountain, its great works and how an enemy silences it.",
+    "body": "The Tower of the First Fire stands under the fire mountain of Goldoroth. Its strength is in its drums.\n\nRealm at the start: [Goldoroth](/wiki/zin/realm-goldoroth). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Drums under the Fire Mountain\n\nWhile the drums beat, every host of ours in this land and the lands beside it is far harder to move.\n\n## What the watch does in the land\n\nLosses of the enemy on the march +12%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Black Ash** | A longer and wider ashfall. | supplies of the enemy -20% |\n| **Fire Stones** | Burning rocks are thrown from the mountain. | losses of the enemy on the march +18% |\n\n## How an enemy silences it\n\n**Slit the Drum Skins.** Night raiders cut the great skins. The drums are silent for a month. The cost is 20 Authority.",
+    "aliases": [
+      "The Tower of the First Fire",
+      "Drums under the Fire Mountain",
+      "Slit the Drum Skins"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-drowning-stilts-of-dreson",
+    "title": "The Drowning Stilts of Dreson",
+    "category": "Towers",
+    "summary": "The Drowning Stilts of Dreson: where it stands, its power Flood the Fen, its great works and how an enemy silences it.",
+    "body": "The watch of Dreson stands on stilts in the fen. Once in a while they lead an invader astray, and the paths vanish under rising water.\n\nRealm at the start: [Dreson](/wiki/zin/realm-dreson). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Flood the Fen\n\nInvaders here lose order and 40 stands of arms per invading realm. The flooded roads slow their march for 14 days. The power works again after 90 days.\n\n## What the watch does in the land\n\nMarch of the enemy -20%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Deep Mire** | The lost host leaves its engines behind. | supplies of the enemy -18% |\n| **Reed Guard** | Fen folk rise around the stragglers. | our defence +16% |\n\n## How an enemy silences it\n\n**Cut the Stilts.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Drowning Stilts of Dreson",
+      "Flood the Fen",
+      "Cut the Stilts"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-lamplighters-white-tower",
+    "title": "The Lamplighter's White Tower",
+    "category": "Towers",
+    "summary": "The Lamplighter's White Tower: where it stands, its power White Harbour, its great works and how an enemy silences it.",
+    "body": "The white tower of Filion has one keeper, and she keeps one lamp. As long as it burns, ships of the living find the harbour.\n\nRealm at the start: [Filion](/wiki/zin/realm-filion). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: White Harbour\n\nWhen invaders enter, the lamp sends armies of the Dead back to their capital and wards the tower against a great blow for 7 days. The power works again after 28 days.\n\n## What the watch does in the land\n\nOur supplies +12%, recovery of our hosts +8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Teacher's Flame** | A taught keeper lights a second lamp. | recovery of our hosts +18% |\n| **Harbour of the Living** | Ships under it cannot be taken by the dead. | our defence +18% |\n\n## How an enemy silences it\n\n**Drown the Wick.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Lamplighter's White Tower",
+      "White Harbour",
+      "Drown the Wick"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-last-tower-of-filion",
+    "title": "The Last Tower of Filion",
+    "category": "Towers",
+    "summary": "The Last Tower of Filion: where it stands, its power The Lich Takes the Fallen, its great works and how an enemy silences it.",
+    "body": "The Last Tower is the seat of a lich. It is silent until somebody builds or fights nearby. Then it takes the fallen.\n\nRealm at the start: [Neshil](/wiki/zin/realm-neshil). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Lich Takes the Fallen\n\nUnder siege, the lich strikes the attackers here and puts the dead on watch. The living save 6 days of food. The tower serves Neshil or Filion. The power works again after 28 days.\n\n## What the watch does in the land\n\nSupplies of the enemy -15%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Broken Seat** | Its books and spells are ours. | recovery of our hosts +20% |\n| **Cold Bargain** | The lich guards the coast for a price. | losses of the enemy on the march +18% |\n\n## How an enemy silences it\n\n**Burn the Fallen.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Last Tower of Filion",
+      "The Lich Takes the Fallen",
+      "Burn the Fallen"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-archive-spire-of-lenkei",
+    "title": "The Archive Spire of Lenkei",
+    "category": "Towers",
+    "summary": "The Archive Spire of Lenkei: where it stands, its power Read the Siege Plans, its great works and how an enemy silences it.",
+    "body": "The Archive Spire of Lenkei keeps old plans of war. Its archivists read an enemy's siege before it is complete.\n\nRealm at the start: [Eldafaen](/wiki/zin/realm-eldafaen). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Read the Siege Plans\n\nWhen enemy rams enter, the archivists send the armies of the realms using them home and earn 5 army experience. The power works again after 60 days.\n\n## What the watch does in the land\n\nRecovery of our hosts +15%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Read the Foe** | Every tactic he has ready is known. | our defence +18% |\n| **Old Roads** | Hidden ways lead round him. | our supplies +22% |\n\n## How an enemy silences it\n\n**Burn the Plans.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Archive Spire of Lenkei",
+      "Read the Siege Plans",
+      "Burn the Plans"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-hundred-wells-tower",
+    "title": "The Hundred Wells Tower",
+    "category": "Towers",
+    "summary": "The Hundred Wells Tower: where it stands, its power Stop the Wells, its great works and how an enemy silences it.",
+    "body": "The Hundred Wells Tower of Noris turns the desert roads on and off. Friends drink, caravans pay, and enemies find the wells dry.\n\nRealm at the start: [Noris](/wiki/zin/realm-noris). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Stop the Wells\n\nWhen enemies gather next door, their occupied approaches run short of supplies for 7 days. Each approach brings the watch 2 days of water. The power works again after 14 days.\n\n## What the watch does in the land\n\nOur supplies +20%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Salt Crown** | Caravans pay far more. | our supplies +10% |\n| **Dry Curse** | The enemy's wells stay dry. | supplies of the enemy -25% |\n\n## How an enemy silences it\n\n**Poison the Wells.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Hundred Wells Tower",
+      "Stop the Wells",
+      "Poison the Wells"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-keeper-of-biir-raab",
+    "title": "The Keeper of Biir-Raab",
+    "category": "Towers",
+    "summary": "The Keeper of Biir-Raab: where it stands, its power Wall of Sand, its great works and how an enemy silences it.",
+    "body": "The Keeper of Biir-Raab watches the great well of the southern desert. He can call a wall of sand over one approach.\n\nRealm at the start: [Wahatud](/wiki/zin/realm-wahatud). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Wall of Sand\n\nA sand wall slows one occupied enemy approach by 80 percent for 7 days. Riders strike only that approach. The power works again after 21 days.\n\n## What the watch does in the land\n\nMarch of the enemy -18%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Sand Wall** | Two approaches are closed. | march of the enemy -12% |\n| **Sand Riders** | Clan riders charge out of the storm. | losses of the enemy on the march +16% |\n\n## How an enemy silences it\n\n**Bury the Spring.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Keeper of Biir-Raab",
+      "Wall of Sand",
+      "Bury the Spring"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-gorge-door-of-hardtmuth",
+    "title": "The Gorge Door of Hardtmuth",
+    "category": "Towers",
+    "summary": "The Gorge Door of Hardtmuth: where it stands, its power Bring Down the Gorge, its great works and how an enemy silences it.",
+    "body": "The Gorge Door of Hardtmuth can be held by a handful. Its keepers walk the ropes high above the road.\n\nRealm at the start: [Miaed](/wiki/zin/realm-miaed). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Bring Down the Gorge\n\nWith a defending division and at least 4 days of food here, the watch spends 3 days of food to crush intruders with stone and cut their road for 14 days. The power works again after 30 days.\n\n## What the watch does in the land\n\nOur defence +20%, march of the enemy -10%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Rope Walkers** | Crossbows rain from above. | losses of the enemy on the march +15% |\n| **Gorge Fall** | The walls come down on a host once. | losses of the enemy on the march +18% |\n\n## How an enemy silences it\n\n**Cut the Ropes.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Gorge Door of Hardtmuth",
+      "Bring Down the Gorge",
+      "Cut the Ropes"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-crown-tower-of-mirolon",
+    "title": "The Crown Tower of Mirolon",
+    "category": "Towers",
+    "summary": "The Crown Tower of Mirolon: where it stands, its power The Crown Beacon, its great works and how an enemy silences it.",
+    "body": "The Crown Tower of Mirolon keeps an empty crown and a beacon. The light calls every ally who ever swore to Mirolon.\n\nRealm at the start: [Mirolon](/wiki/zin/realm-mirolon). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Crown Beacon\n\nUnder attack, the beacon brings a band of spears here for each adjacent allied land, up to three in the campaign. The power works once in the campaign.\n\n## What the watch does in the land\n\nRecovery of our hosts +18%, our defence +8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Crown Worn** | A king of great strength. | our defence +20% |\n| **Crown Hanging** | The beacon calls allies who never fail to come. | our supplies +25% |\n\n## How an enemy silences it\n\n**Hide the Crown.** Station 4 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Crown Tower of Mirolon",
+      "The Crown Beacon",
+      "Hide the Crown"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-storm-gate-of-nafeher",
+    "title": "The Storm Gate of Nafeher",
+    "category": "Towers",
+    "summary": "The Storm Gate of Nafeher: where it stands, its power The Iron Ring of Nafeher, its great works and how an enemy silences it.",
+    "body": "The Storm Gate of Nafeher is a ring of iron spires in the Ember Lands. Hostile hosts find it a hard place to camp.\n\nRealm at the start: [Nazerun](/wiki/zin/realm-nazerun). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Iron Ring of Nafeher\n\nA hard place to camp: hostile hosts in this land get 30 percent less supply and wear away.\n\n## What the watch does in the land\n\nLosses of the enemy on the march +15%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Howling Wall** | No flyer passes. | march of the enemy -20% |\n| **Lightning Spire** | Storms strike any host inland. | losses of the enemy on the march +15% |\n\n## How an enemy silences it\n\n**Break a Spire.** The first spire falls. Break a second and the ring is silent for three months. The cost is 25 Authority.",
+    "aliases": [
+      "The Storm Gate of Nafeher",
+      "The Iron Ring of Nafeher",
+      "Break a Spire"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-bell-under-the-tide",
+    "title": "The Bell Under the Tide",
+    "category": "Towers",
+    "summary": "The Bell Under the Tide: where it stands, its power The Great Wave, its great works and how an enemy silences it.",
+    "body": "The Bell Under the Tide hangs in a shrine below the high-water line. When it is rung, a great wave sweeps the landing beaches.\n\nRealm at the start: [Lanuyo](/wiki/zin/realm-lanuyo). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Great Wave\n\nThe wave sends invaders here back to their capitals and strikes enemy hosts on every occupied approach. The power works once a year.\n\n## What the watch does in the land\n\nMarch of the enemy -12%, supplies of the enemy -8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Great Wave** | It wrecks the fleet offshore. | losses of the enemy on the march +20% |\n| **Sea Peace** | Our fleets sail unharmed by storms. | our supplies +22% |\n\n## How an enemy silences it\n\n**Steal the Clapper.** Station 4 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Bell Under the Tide",
+      "The Great Wave",
+      "Steal the Clapper"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-reef-lantern-of-nara",
+    "title": "The Reef Lantern of Nara",
+    "category": "Towers",
+    "summary": "The Reef Lantern of Nara: where it stands, its power False Lights, its great works and how an enemy silences it.",
+    "body": "The Reef Lantern of Nara shows canoes the way through the coral at night. It shows other ships the wrong one.\n\nRealm at the start: [Nara](/wiki/zin/realm-nara). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: False Lights\n\nWith no defenders here, the lantern draws fire onto every occupied enemy approach. The watch takes 20 stands of arms from each. The power works again after 42 days.\n\n## What the watch does in the land\n\nLosses of the enemy on the march +10%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Green Lure** | More enemy ships strike the coral. | losses of the enemy on the march +16% |\n| **Canoe Swarm** | Raiders launch from under the tower. | recovery of our hosts +18% |\n\n## How an enemy silences it\n\n**Cover the Lantern.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Reef Lantern of Nara",
+      "False Lights",
+      "Cover the Lantern"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-mirror-watch-of-sodoli",
+    "title": "The Mirror Watch of Sodoli",
+    "category": "Towers",
+    "summary": "The Mirror Watch of Sodoli: where it stands, its power The Second Host, its great works and how an enemy silences it.",
+    "body": "The Mirror Watch of Sodoli belongs to the sun elves. Its glass shows where an enemy host has truly been.\n\nRealm at the start: [Gala](/wiki/zin/realm-gala). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Second Host\n\nIf enemies enter while others hold an approach, the mirror strikes both forces. Each occupied approach brings another strike here. The power works again after 28 days.\n\n## What the watch does in the land\n\nRecovery of our hosts +14%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Veiled Sight** | Hidden hosts are seen. | supplies of the enemy -18% |\n| **Spoken Plain** | A shown victory fights for us. | our defence +20% |\n\n## How an enemy silences it\n\n**Veil the Glass.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Mirror Watch of Sodoli",
+      "The Second Host",
+      "Veil the Glass"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-four-moles-of-the-cursed-square",
+    "title": "The Four Moles of the Cursed Square",
+    "category": "Towers",
+    "summary": "The Four Moles of the Cursed Square: where it stands, its power The Four Moles, its great works and how an enemy silences it.",
+    "body": "Four moles close the harbour of the Cursed Square. Once they are lit again, the port of wrecks becomes a haven.\n\nRealm at the start: [The Cursed Square](/wiki/zin/realm-the-cursed-square). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The Four Moles\n\nWhen fewer than 8 days of food remain, the harbour sends the watch a full supply and wards every neighbouring watch of the realm for 7 days. The power works again after 60 days.\n\n## What the watch does in the land\n\nOur supplies +18%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Laid to Rest** | The finest harbour and calm water. | our supplies +12% |\n| **Drowned Watch** | The wrecked crew rise to guard it. | our defence +20% |\n\n## How an enemy silences it\n\n**Block the Harbour.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Four Moles of the Cursed Square",
+      "The Four Moles",
+      "Block the Harbour"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-keepers-perch",
+    "title": "The Keepers' Perch",
+    "category": "Towers",
+    "summary": "The Keepers' Perch: where it stands, its power The High Perch, its great works and how an enemy silences it.",
+    "body": "The Keepers' Perch is a crag of Yavieth where a tamed dragon rests. Its keepers look after it, and it guards the land around.\n\nRealm at the start: [Yavieth](/wiki/zin/realm-yavieth). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: The High Perch\n\nWith defenders here, the keepers strike every occupied enemy approach from above and send 4 days of food to each neighbouring watch under attack in the realm. The power works again after 28 days.\n\n## What the watch does in the land\n\nOur defence +14%, losses of the enemy on the march +8%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Wide Wing** | The dragon guards the lands around. | march of the enemy -18% |\n| **War Perch** | The tamer rides the dragon to battle. | losses of the enemy on the march +18% |\n\n## How an enemy silences it\n\n**Drive Off the Keepers.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Keepers' Perch",
+      "The High Perch",
+      "Drive Off the Keepers"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-great-light-of-lighon",
+    "title": "The Great Light of Lighon",
+    "category": "Towers",
+    "summary": "The Great Light of Lighon: where it stands, its power Burning Glass, its great works and how an enemy silences it.",
+    "body": "The Great Light of Lighon lights the northern passages through a great lens. The lens can also be turned on an army.\n\nRealm at the start: [Lyktovordai](/wiki/zin/realm-lyktovordai). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Burning Glass\n\nThe lens burns enemy hosts in neighbouring lands of the realm, even beyond the reach of the local watch. Those lands gain a faster road for 7 days. The power works again after 21 days.\n\n## What the watch does in the land\n\nOur supplies +15%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Burning Glass** | The great lens sets one ship alight. | losses of the enemy on the march +18% |\n| **Safe Passage** | Our fleets cross storms in half the time. | our supplies +22% |\n\n## How an enemy silences it\n\n**Shatter the Lens.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Great Light of Lighon",
+      "Burning Glass",
+      "Shatter the Lens"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-gallery-door-of-the-stone-road",
+    "title": "The Gallery Door of the Stone Road",
+    "category": "Towers",
+    "summary": "The Gallery Door of the Stone Road: where it stands, its power Flood the Gallery, its great works and how an enemy silences it.",
+    "body": "The Gallery Door closes the Stone Road, the dwarf tunnel under the strait. The garrison can let the sea into the road.\n\nRealm at the start: [Raggar](/wiki/zin/realm-raggar). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Flood the Gallery\n\nWhen fewer than 7 days of food remain under siege, the dwarves flood the sealed gate and strike the attackers. They can do this only once. Enemies here march 80 percent slower for 30 days. The gate serves Raggar or Hrakbrund.\n\n## What the watch does in the land\n\nOur defence +16%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Dry Galleries** | Two hosts pass under the strait at once. | our supplies +25% |\n| **Sea Gate** | The sea may be loosed into the road again. | losses of the enemy on the march +18% |\n\n## How an enemy silences it\n\n**Hold the Sluices.** Station 4 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Gallery Door of the Stone Road",
+      "Flood the Gallery",
+      "Hold the Sluices"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-gold-road-light",
+    "title": "The Gold Road Light",
+    "category": "Towers",
+    "summary": "The Gold Road Light: where it stands, its power Hire the Caravan Guard, its great works and how an enemy silences it.",
+    "body": "The Gold Road Light is the harbour tower of Stabilo. Every fleet and caravan that sees it pays, and the coin buys spears.\n\nRealm at the start: [Castrova](/wiki/zin/realm-castrova). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Hire the Caravan Guard\n\nWith fewer than 7 days of food, the watch spends 5 Authority to escort up to 14 days of supplies through the port. Our armies here march 40 percent faster for 14 days. The power works again after 42 days.\n\n## What the watch does in the land\n\nOur supplies +18%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **Gilded Roof** | A great harbour market grows under the light. | our supplies +12% |\n| **Sellsword Bell** | A whole mercenary host answers overnight. | our defence +18% |\n\n## How an enemy silences it\n\n**Seize the Tollhouse.** Station 3 hosts in the land. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Gold Road Light",
+      "Hire the Caravan Guard",
+      "Seize the Tollhouse"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  },
+  {
+    "slug": "tower-dark-lamp-of-loyol",
+    "title": "The Dark Lamp of Loyol",
+    "category": "Towers",
+    "summary": "The Dark Lamp of Loyol: where it stands, its power Turn Back the Landing, its great works and how an enemy silences it.",
+    "body": "The Dark Lamp of Loyol keeps the things of the deep away from the southern isles. It has to stay lit.\n\nRealm at the start: [Soyano](/wiki/zin/realm-soyano). Such a tower stands in one place only and cannot be built elsewhere. Its watch is set and paid like any other, see [Towers, watches and gates](/wiki/zin/towers).\n\n## Its power: Turn Back the Landing\n\nUnder siege, the lamp sends all invading armies here home and wards the island against a great blow for 7 days. The power works again after 35 days.\n\n## What the watch does in the land\n\nSupplies of the enemy -15%. At the third rank you add one great work:\n\n| Great work | What it is | Lasting effect |\n| --- | --- | --- |\n| **White Flame** | Sea monsters flee far off. | march of the enemy -18% |\n| **Keeper's Fleet** | Tall ships of the keepers sail with us. | our supplies +20% |\n\n## How an enemy silences it\n\n**Cut Off the Cape.** Station 3 hosts in the land or in Sang Faing or Faingya Uelo. The power then sleeps for 14 days.",
+    "aliases": [
+      "The Dark Lamp of Loyol",
+      "Turn Back the Landing",
+      "Cut Off the Cape"
+    ],
+    "related": [
+      "towers",
+      "sieges"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Towers that stand once"
+  }
+]

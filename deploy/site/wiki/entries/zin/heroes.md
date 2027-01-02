@@ -35,14 +35,10 @@ A used power is ready again after 30 days. Rally and Shelter work on land you co
 - Heroes change which [battlefield strikes](/wiki/zin/magic) and [tower](/wiki/zin/towers) options matter. [The holy crystal](/wiki/zin/lore-holy-crystal) in the Hall gives the keepers of Yeldenne new defences.
 - [Comics](/wiki/zin/comics) such as [Aenor, 1748](/wiki/zin/comics-aenor-1748) introduce people who later act in the campaign.
 
-## In the first year
+## Sending a hero out
 
-1. Open the Hall and send out your first hero. As Aenor send the King or [Sir Corin Aurar](/wiki/zin/hero-corin-aurar).
-2. Keep him near your fighting hosts, where he gains experience.
-3. Recall him before his health runs out.
+Keep a hero near your fighting hosts, where he gains experience, and recall him before his health runs out. Aenor can begin with the King or [Sir Corin Aurar](/wiki/zin/hero-corin-aurar).
 
-## What goes wrong
-
-- Send Out is grey: every seat is taken, or the hero is stunned or leading an army.
-- A hero is gone for weeks: he fell to zero and heals in the capital.
-- No new hero arrives: your roads give at most three, or no champion of your people is free.
+- "Send Out" is grey when every seat is taken, or when the hero is stunned or leading an army.
+- A hero who fell to zero heals in the capital and is gone for weeks.
+- No new hero arrives when no champion of your people is free. Your roads give at most three.

@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "boss-grummask",
+    "title": "Grummask, Child of the Fire-Mountain",
+    "category": "Encounters",
+    "summary": "A titan of living fire that climbs out of the mountain above Goldoroth. Cool him to nothing and break him three times.",
+    "body": "Grummask is a titan, a child of the Fire-Mountain above [Goldoroth](/wiki/zin/realm-goldoroth). He walks the road between Goldoroth and Dolgdoal, and smoke marks the land he takes next. As long as he burns, nothing wounds him. The whole fight is about his heat.\n\n## Where and when\n\nHe rises in Dromdun, from the summer of 1751 at the earliest. Sixty days before, smoke stands over the mountain and ash falls on realms far away. He takes a step every 26 days.\n\n## How to fell him\n\nHis heat begins at 4 and climbs by 1 with each step. Bring it down to 0 and he stands still. Then one blow counts as a wound, and his heat returns. Three wounds fell him.\n\n| Order | Authority | What it does | Result |\n| --- | --- | --- | --- |\n| **Open the sluices** | 15 | We drown the fields of this land to cool him. Heat falls by 4. | Heat falls by 4. 1500 men are lost and the roads here are broken. |\n| **Call rain on him** | 30 | A hero with us calls rain down. Heat falls by 2. | Heat falls by 2. |\n| **Draw on the watchtower** | 10 | The stores of the tower are poured out. Heat falls by 1. | Heat falls by 1. |\n| **Break him with engines** | 15 | While he stands cold, engines break him open. 800 arms are spent. | One wound of 3. 800 arms are spent and his heat returns. |\n| **A hero strikes him** | 25 | While he stands cold, our hero goes in alone and is stunned coming out. | One wound of 3. Our hero is stunned 14 to 28 days and his heat returns. |\n\n## Strength\n\n| Against it | Effect |\n| --- | --- |\n| Iron | strong, half the harm goes through |\n| Magic | weak, half again as much goes through |\n\nIt strikes with iron and magic. It fears water.\n\n## Signs and blows\n\n| Sign | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| **He Lifts His Fist** | 14 days | This land glows red. Leave it before the fist falls. |\n| **He Gathers Fire** | 14 days | Fire will fall on every land that glows. March to unmarked ground. |\n| **He Pours Himself Out** | 14 days | Fire will run down every road from here. Leave the ring of lands round him. |\n\n## When a blow lands\n\nA marked land that is not cleared in time loses every company still standing in it. Heroes there are stunned, and a [tower](/wiki/zin/towers) without a ward can fall. More about signs, leave to march and pacts stands under [great enemies](/wiki/zin/bosses).\n\n## Advice\n\nPlan each wound as a pair: first the cooling, then the blow, both before his next step. Sluices alone take all the heat of the first days. Later you need a hero or a [watchtower](/wiki/zin/towers) as well, so do not wait. A hero who strikes him is stunned for two to four weeks. Use engines for the first wound and keep the hero for the last.\n\n## What remains\n\nThe land where he cools becomes the Black Fields. It gets a better road, and its holder gains 8000 people. The realm that did most wins the **Living Ember**. Its bearer strikes the great enemies harder, and once, in war, the ember can be let loose: after 14 days fire takes one enemy land.",
+    "aliases": [
+      "Grummask",
+      "titan"
+    ],
+    "related": [
+      "bosses",
+      "hall-of-heirlooms",
+      "heroes",
+      "towers"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Great enemies"
+  },
+  {
+    "slug": "boss-last-order-of-barzkaar",
+    "title": "The Last Order of Barzkaar",
+    "category": "Encounters",
+    "summary": "An iron titan that marches in a straight line to carry out an order a thousand years old. Trap it in a pit or turn it round.",
+    "body": "The Last Order of Barzkaar is a titan of iron. The old forges of Barzkaar light again, and something as high as a mountain is given an order nobody meant to give. It walks one straight line west, which is drawn on the map, and levels the land at the end of it.\n\n## Where and when\n\nIt rises in Zemlenis, from the summer of 1751 at the earliest. Sixty days before, a clang is heard across the whole East. It takes a step every 28 days.\n\n## Two ways to stop it\n\n- **The pit.** Dig a pit on the line ahead of it. Caught to the knee, it can be struck. Three strokes end it, and one pit has room for two. So you need two pits.\n- **The foundry.** From its third land on, a hero can climb to the order plate and turn it round. It marches back to the foundry that made it. Three companies then have 28 days to shut the doors behind it.\n\n| Order | Authority | What it does | Result |\n| --- | --- | --- | --- |\n| **Engines at the knee** | none | 500 arms. It is in the pit and the knee is at our height. | One stroke of 3, two to a pit. 500 arms are spent. |\n| **Drive a wedge under its plate** | 35 | A hero with us climbs the knee. The hero is stunned afterwards. | One stroke of 3, two to a pit. Our hero is stunned 14 to 28 days. |\n| **Pour dwarf salts in the joint** | 60 | What the salts touch turns brown and brittle. | One stroke of 3, two to a pit. |\n| **Turn its order round** | 60 | A hero climbs to the order plate. It marches back to the foundry that made it. The hero is stunned. | It walks back to the foundry. Our hero is stunned 14 to 28 days. |\n| **Shut the foundry doors on it** | none | It stands where it was made. Three companies bar the doors, 3000 of our men die holding them and 1000 arms wedge them. | The golem is shut in and the fight is won. 3000 men and 1000 arms are spent. |\n\n## Strength\n\n| Against it | Effect |\n| --- | --- |\n| Iron | strong, half the harm goes through |\n| Magic | weak, half again as much goes through |\n\nIt strikes with iron.\n\n## Signs and blows\n\n| Sign | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| **It Lifts the Hammer** | 16 days | The hammer will fall on the land it stands in. March out before it does. |\n| **It Draws Air to Vent** | 14 days | Steam will sweep over the lands that glow. March out of them. |\n| **It Plants a Foot** | 14 days | A ring of lands will shake apart. Leave the ring. |\n\n## When a blow lands\n\nA marked land that is not cleared in time loses every company still standing in it. Heroes there are stunned, and a [tower](/wiki/zin/towers) without a ward can fall. More about signs, leave to march and pacts stands under [great enemies](/wiki/zin/bosses).\n\n## Advice\n\nLook at the line on the first day and count the lands. If a realm you can trust lies on it, agree who digs where. The way of the foundry is dear: 60 Authority, a stunned hero, 3000 people and 1000 arms. It ends the danger for certain and spares the lands to the west.\n\n## What remains\n\nIts hulk stays where it falls and can be mined for a hundred years: the land yields 24 more Iron. The realm that did most wins the **Last Order Plate**. Its bearer's power returns sooner, and on your own land building goes faster. Once, in war, the plate can be read aloud, and after 14 days an unseen foot comes down on an enemy land.",
+    "aliases": [
+      "The Last Order",
+      "titan"
+    ],
+    "related": [
+      "bosses",
+      "hall-of-heirlooms",
+      "heroes",
+      "towers"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Great enemies"
+  },
+  {
+    "slug": "boss-ammuk",
+    "title": "Ammuk, the Walking Dune",
+    "category": "Encounters",
+    "summary": "A giant of sand from the Sun Desert that only lies open when it slumps. Wet the sand, then dig for the heart stone.",
+    "body": "Ammuk is a titan of the Sun Desert, a dune that stands up and walks. Iron does nothing to him while he is dry. One step he lies slumped, the next he walks, and everything you do against him depends on that rhythm.\n\n## Where and when\n\nHe rises in the Walking Dunes, from the spring of 1752 at the earliest. Sixty days before, the wells bring up sand and a brown pillar stands on the horizon at dusk. He takes a step every 22 days.\n\n## How to fell him\n\n1. Wait until he lies slumped.\n2. Wet the sand, with the water of your wells or with a hero's rain. Now it holds.\n3. Dig with engines or send a hero down to the heart stone.\n\nThree strikes at the heart fell him. When his arm is over two lands, only one of them shows Sand Pouring. A company left standing in the other one costs him a strike to the heart as the arm falls. That is a brave way to win the third.\n\n| Order | Authority | What it does | Result |\n| --- | --- | --- | --- |\n| **Pour the wells on him** | 10 | Our hosts give the slumped sand their own water so that it holds. | The sand holds for a dig. 1000 men are lost to thirst. |\n| **Call rain over him** | 30 | A hero with us calls rain so that the slumped sand holds. | The sand holds for a dig. Only Authority is spent. |\n| **Dig with engines** | 20 | Engines tear the wet sand away from the heart stone. 600 arms are spent. | One strike at the heart of 3. 600 arms are spent. |\n| **A hero goes to the heart** | 30 | Our hero climbs down to the stone and is stunned coming out. | One strike at the heart of 3. Our hero is stunned 14 to 28 days. |\n\n## Strength\n\n| Against it | Effect |\n| --- | --- |\n| Iron | no harm at all |\n| Magic | weak, half again as much goes through |\n\nIt strikes with iron and magic. It fears water.\n\n## Signs and blows\n\n| Sign | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| **He Draws a Broad Crescent** | 12 days | Every land that glows will be buried. March out of all of them. |\n| **The Ground Around Him Sinks** | 12 days | The sand round him turns soft. Leave the ring of lands before it swallows. |\n\n## When a blow lands\n\nA marked land that is not cleared in time loses every company still standing in it. Heroes there are stunned, and a [tower](/wiki/zin/towers) without a ward can fall. More about signs, leave to march and pacts stands under [great enemies](/wiki/zin/bosses).\n\n## Advice\n\nBring water before you bring arms. A desert realm pays with people who go thirsty, a realm with a hero of rain pays only Authority. Keep the hosts one land away while he walks and close in when he lies down.\n\n## What remains\n\nThe wind uncovers the roofs of an old city where he lay. The land gets a better road and room to build. The realm that did most wins the **Heart Stone of Ammuk**. Its bearer mends faster, and in the warm months the host is better fed. Once, in war, the stone calls the sand, and after 12 days an enemy land is buried.",
+    "aliases": [
+      "Ammuk",
+      "titan"
+    ],
+    "related": [
+      "bosses",
+      "hall-of-heirlooms",
+      "heroes",
+      "towers"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Great enemies"
+  },
+  {
+    "slug": "boss-cloud-walker",
+    "title": "The Cloud Walker of the Organ Cape",
+    "category": "Encounters",
+    "summary": "A titan as high as the clouds over the Organ Mountains. Sound three stone pipes or strike ankle and face together.",
+    "body": "The Cloud Walker is a titan so tall that his face is out of reach until he stoops. He comes when the stone pipes of the Organ Mountains stand silent. The map shows where his next step falls.\n\n## Where and when\n\nHe rises at the Organ Wall, from the summer of 1750 at the earliest. Sixty days before, every dog howls and the wind stops dead. He takes a step every 30 days.\n\n## Two ways to bring him down\n\n- **The pipes.** Mend the three pipes of the Organ Wall and sound them when he stands beside it.\n- **Ankle and face.** Engines strike at his ankles and a hero at his face, both before his next step. Together they bring him to his knees once. Three times fell him.\n\n| Order | Authority | What it does | Result |\n| --- | --- | --- | --- |\n| **Engines at his ankles** | none | 1000 arms and 1500 men. It counts only if a hero strikes his face before his next step. | Half a stroke of 3. 1000 arms and 1500 men are spent. A hero must strike his face before his next step. |\n| **Strike at his face** | 35 | A hero climbs to strike him. It counts only if engines hit his ankles before his next step. | Half a stroke of 3. Our hero is stunned 14 to 28 days. Engines must hit his ankles before his next step. |\n\n## Strength\n\n| Against it | Effect |\n| --- | --- |\n| Iron | normal harm |\n| Magic | strong, half the harm goes through |\n\nIt strikes with magic.\n\n## Signs and blows\n\n| Sign | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| **A Foot Rises** | 14 days | Its shadow grows on this land. Get out of the shadow. |\n| **A Hand Reaches Down** | 14 days | It seeks our hero. Lead it onto empty ground, then march out. |\n| **The Sky Turns White** | 14 days | Lightning will run through every land that glows. Scatter out of them. |\n\n## When a blow lands\n\nA marked land that is not cleared in time loses every company still standing in it. Heroes there are stunned, and a [tower](/wiki/zin/towers) without a ward can fall. More about signs, leave to march and pacts stands under [great enemies](/wiki/zin/bosses).\n\n## Advice\n\nOne half of the stroke alone is lost, so have arms, people and a hero ready in the same month. For a realm near the Organ Wall the pipes are cheaper, because every blow at the ankles costs 1000 arms and 1500 people.\n\n## What remains\n\nHis last footprint is a round valley with green at the bottom, and the land gets a better road. The realm that did most wins the **Storm Reed**. Its bearer's power returns sooner. Once, in war, the reed calls one stroke of lightning on an enemy land after seven days.",
+    "aliases": [
+      "The Cloud Walker",
+      "titan"
+    ],
+    "related": [
+      "bosses",
+      "hall-of-heirlooms",
+      "heroes",
+      "towers"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Great enemies"
+  },
+  {
+    "slug": "boss-eldest-root",
+    "title": "The Eldest Root",
+    "category": "Encounters",
+    "summary": "The first tree of the Living Forest stands up and walks. Pin its leading root, then cut it down or sing it to sleep.",
+    "body": "The Eldest Root is a titan, the first tree of the Living Forest. When it wakes, the birds leave, roots split the roads and the ents walk to meet it. It means to reach the heart of the forest and take root there for good.\n\n## Where and when\n\nIt rises in Naelmora, from the autumn of 1750 at the earliest. It has five lands to walk, about 120 days, and longer while it is pinned. It takes a step every 24 days.\n\n## How to stop it\n\nThe map shows where its leading root goes next. Hold a company there and cut the root, and the trunk is pinned for one step. A second company must stand under the trunk to act. A pinned trunk takes two strokes, one a step, or one song. Four strokes fell it, or three songs put it to sleep.\n\n| Order | Authority | What it does | Result |\n| --- | --- | --- | --- |\n| **Engines throw pitch** | 15 | 800 arms are spent on the pinned trunk. One stroke of four. | One stroke of 4, one a step, two to a pinning. 800 arms are spent. |\n| **Fell with axes** | 10 | 1000 men are lost under the boughs. One stroke of four. | One stroke of 4, one a step, two to a pinning. 1000 men are lost. |\n| **A hero sets the flame** | 35 | Our hero climbs the trunk with fire and is stunned coming down. One stroke of four. | One stroke of 4, one a step, two to a pinning. Our hero is stunned 14 to 28 days. |\n| **Sing the old calming** | 40 | A whole pinning is given to one song. No arms and no more men. One song of three. | One song of 3. It takes the whole pinning. Nothing but Authority is spent. |\n\n## Strength\n\n| Against it | Effect |\n| --- | --- |\n| Iron | normal harm |\n| Magic | strong, half the harm goes through |\n\nIt strikes with iron and magic. It fears fire.\n\n## Signs and blows\n\n| Sign | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| **A Great Limb Rises** | 14 days | Its shadow lies on this land. Leave the shadow before the limb comes down. |\n| **Roots Run Underground** | 14 days | Roots burst up round it and along the leading root. March out of every glowing land. |\n| **It Shakes Its Crown** | 14 days | Boughs will fall on every land round it. The land under the trunk is safe. |\n\n## When a blow lands\n\nA marked land that is not cleared in time loses every company still standing in it. Heroes there are stunned, and a [tower](/wiki/zin/towers) without a ward can fall. More about signs, leave to march and pacts stands under [great enemies](/wiki/zin/bosses).\n\n## Advice\n\nChoose the song if you can. It costs more Authority and no blood, and the forest remains. The axe is the faster way for a realm without a hero near the forest. Stay out of the lands around the trunk when it shakes its crown. The land right under it is safe.\n\n## What remains\n\nIf it was burned, grey trunks stand in its last land, and the gap carries a new road. If it was sung to sleep, a deep wood stands there and feeds whoever holds it. If nobody stops it, 15000 people die in the heart of the forest. The realm that did most holds the **Heartwood**. Its bearer strikes the great enemies harder. Once, in war, roots bind every company in one enemy land after 12 days.",
+    "aliases": [
+      "The Eldest Root",
+      "titan"
+    ],
+    "related": [
+      "bosses",
+      "hall-of-heirlooms",
+      "heroes",
+      "towers"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Great enemies"
+  },
+  {
+    "slug": "boss-azhgorod",
+    "title": "Azhgorod, the Demon Under the World",
+    "category": "Encounters",
+    "summary": "A demon titan that drags itself out of the Abyss. Take three of its fingers to send it back.",
+    "body": "Azhgorod is a titan and great enemy in ZIN, a demon who pulls himself out of the [Abyss](/wiki/zin/lore-abyss) and drags himself forward on fist and knee. He comes from before the first age. Take three of his fingers and he can drag himself no further.\n\n## Where and when\n\nHe rises in the Abyss, from the summer of 1753 at the earliest. Sixty days before, the ground shakes and herders see black horns above the clouds. Use those two months to free companies and a hero.\n\n## How to beat him\n\nWhen his arm goes up, the land under it glows red. That land is the danger and the chance. A company that marches in can strike the arm before it falls and take a finger. There are four ways, and each works once:\n\n- blades,\n- holy lamps,\n- engines,\n- a hero.\n\nThree fingers end the fight. After each one he answers with a blow for the finger, so be ready to march out again.\n\n## Strength\n\n| Against it | Effect |\n| --- | --- |\n| Iron | strong, half the harm goes through |\n| Magic | normal harm |\n\nIt strikes with iron and magic. It fears light.\n\n## Signs and blows\n\n| Sign | Warning | What happens and how to get clear |\n| --- | --- | --- |\n| **His Arm Goes Up** | 16 days | Azhgorod raises his arm, and the land glows red beneath it. The hand lands in 16 days. March out, or march in and strike the arm to take a finger. |\n| **His Forearm Draws Back** | 14 days | Azhgorod draws back his forearm to lash out for his finger. In 14 days it sweeps the land and two lands in a line beside it. March out of the line. |\n| **He Beats the Ground** | 14 days | Azhgorod beats the ground for his finger. In 14 days a ring of lands around the land shakes, and the land he stands in too. March every company out of the ring. |\n\n## When a blow lands\n\nA marked land that is not cleared in time loses every company still standing in it. Heroes there are stunned, and a [tower](/wiki/zin/towers) without a ward can fall. More about signs, leave to march and pacts stands under [great enemies](/wiki/zin/bosses).\n\n## Advice\n\nSpread the four ways over several companies, because the one that struck last has to leave first. Begin with the hero, who can still be healed before the third finger. Keep the land on both sides of the marked line empty.\n\n## What remains\n\nWith three fingers gone he slides back into the Abyss, and a chasm stays where his last hand struck. The realm that did most takes the **Horn of Azhgorod**. Its bearer strikes the great enemies harder, and where an enemy host stands, that enemy is slowed. All who took a finger are paid in arms.\n\nIf nobody takes a hand from him, he breaks all he can reach before he goes, and the neighbouring realms lose 3000 people each.",
+    "aliases": [
+      "Azhgorod",
+      "titan"
+    ],
+    "related": [
+      "bosses",
+      "hall-of-heirlooms",
+      "heroes"
+    ],
+    "updated": "2027-01-02",
+    "subtopic": "Great enemies"
+  }
+]

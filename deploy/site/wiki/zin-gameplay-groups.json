@@ -69,7 +69,13 @@
    "fields-of-the-fallen",
    "great-rites",
    "gathering-spell",
-   "call-fire"
+   "call-fire",
+   "formations",
+   "orders-of-war",
+   "great-doctrines",
+   "doctrine-branches",
+   "field-works",
+   "raid-targets"
   ],
   "Other realms": [
    "diplomacy",
