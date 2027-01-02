@@ -150,19 +150,23 @@ async function start(root) {
       }
     }
   }
-  // a name on a range, wood or water: bold letters along it, a great range's name on a parchment ribbon
-  const LOOK = { wall: [.07, '#7a2618', 14], great: [.06, '#7a2618', 13], mid: [.04, null, 12], hills: [.03, null, 11], wood: [.03, null, 11], water: [.03, null, 11], fen: [.03, null, 11], desert: [.08, null, 11] };
+  // a name on a range, wood or water: bold letters along it, each with a pale rim. The name of a great range is
+  // spread over the whole ridge, so that the peaks stand between and beside its letters (as draw.py paints it)
+  const LOOK = { wall: [.07, true, 14], great: [.06, true, 13], mid: [.04, false, 12], hills: [.03, false, 11], wood: [.03, false, 11], water: [.03, false, 11], fen: [.03, false, 11], desert: [.08, false, 11] };
   function along(g, l, free) {
-    const [track, rim, least] = LOOK[l.r];
+    const [track, spread, least] = LOOK[l.r];
     const p = l.path.map(([x, y]) => toScreen(x, y));
     if (p.every(([X, Y]) => X < -300 || X > W + 300 || Y < -300 || Y > H + 300)) return;
-    const size = clamp(l.size * s, least, 34);
+    const size = clamp(l.size * s * (spread ? .8 : 1), least, 34);
     g.font = `500 ${size}px 'Atlas Text'`;
-    const letters = [...l.t], adv = letters.map(ch => span(g, ch) + track * size), total = adv.reduce((a, b) => a + b, 0) - track * size;
+    const letters = [...l.t], wide = letters.map(ch => span(g, ch)), plain = wide.reduce((a, b) => a + b, 0), gaps = Math.max(letters.length - 1, 1);
     const run = [0];
     for (let i = 1; i < p.length; i++) run.push(run[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]));
     const length = run.at(-1);
-    if (l.r !== 'wall' && total > length * (l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
+    let gap = track * size;
+    if (l.r !== 'wall' && plain + gap * gaps > length * (l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
+    if (spread) gap = Math.max(gap, Math.min((length * .92 - plain) / gaps, size * 1.1));
+    const adv = wide.map(w => w + gap), total = plain + gap * (letters.length - 1);
     const off = (length - total) / 2;
     // a point t pixels into the word, which is centred on the line and carried straight on past its ends
     const point = t => {
@@ -172,26 +176,15 @@ async function start(root) {
       return [p[i][0] + (p[i + 1][0] - p[i][0]) * u, p[i][1] + (p[i + 1][1] - p[i][1]) * u];
     };
     const turn = t => { const h = Math.max(total / 14, 2), a = point(t - h), b = point(t + h); return Math.atan2(b[1] - a[1], b[0] - a[0]); };
-    const spine = Array.from({ length: 33 }, (_, i) => point(total * i / 32));
-    const boxes = spine.filter((_, i) => i % 2 === 0).map(([X, Y]) => [X - size * .5, Y - size * .5, X + size * .5, Y + size * .5]);
+    // one box at every letter's place, so that nothing else is written between the letters either
+    const boxes = Array.from({ length: Math.max(Math.ceil(total / size), 2) + 1 }, (_, i, all) => point(total * i / (all.length - 1)))
+      .map(([X, Y]) => [X - size * .5, Y - size * .5, X + size * .5, Y + size * .5]);
     if (!free(boxes)) return;
     hits.push({ l, boxes });
     g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
-    const line = () => { g.beginPath(); for (const [X, Y] of spine) g.lineTo(X, Y); };
-    if (rim) {
-      line(); g.strokeStyle = 'rgba(249,242,222,.3)'; g.lineWidth = size * 2; g.stroke();
-      // the ribbon's outline, so that the ridge shows through its body
-      const h = size * .66, side = k => spine.map(([X, Y], i) => { const a = turn(total * i / 32); return [X - Math.sin(a) * h * k, Y + Math.cos(a) * h * k]; });
-      const head = turn(total), tail = turn(0);
-      g.beginPath();
-      for (const q of side(1)) g.lineTo(...q);
-      g.arc(...spine.at(-1), h, head + Math.PI / 2, head - Math.PI / 2, true);
-      for (const q of side(-1).reverse()) g.lineTo(...q);
-      g.arc(...spine[0], h, tail - Math.PI / 2, tail + Math.PI / 2, true);
-      g.closePath(); g.fillStyle = 'rgba(249,242,222,.76)'; g.fill(); g.strokeStyle = rim; g.lineWidth = 1.3; g.stroke();
-    } else {
-      line(); g.strokeStyle = 'rgba(249,242,222,.45)'; g.lineWidth = size * 1.5; g.stroke();
-    }
+    g.beginPath();
+    for (let i = 0; i <= 32; i++) g.lineTo(...point(total * i / 32));
+    g.strokeStyle = `rgba(249,242,222,${spread ? .24 : .42})`; g.lineWidth = size * 1.3; g.stroke();
     const colour = l.ink ? `rgb(${l.ink})` : '#4a140c';
     if (l.lead) {      // a water too small for its name: a line leads from it
       const [ax, ay] = toScreen(...l.lead), [bx, by] = toScreen(l.x, l.y);
@@ -199,9 +192,9 @@ async function start(root) {
       g.beginPath(); g.arc(ax, ay, 2.5, 0, 7); g.fillStyle = colour; g.fill();
     }
     let at = 0;
-    const set = letters.map((ch, i) => { const t = at + (adv[i] - track * size) / 2; at += adv[i]; return { ch, xy: point(t), a: turn(t) }; });
+    const set = letters.map((ch, i) => { const t = at + (adv[i] - gap) / 2; at += adv[i]; return { ch, xy: point(t), a: turn(t) }; });
     const each = draw => { for (const c of set) { g.save(); g.translate(...c.xy); g.rotate(c.a); draw(c.ch); g.restore(); } };
-    if (!rim) { g.strokeStyle = PAPER; g.lineWidth = size * .28; each(ch => g.strokeText(ch, 0, 0)); }
+    g.strokeStyle = PAPER; g.lineWidth = size * .34; each(ch => g.strokeText(ch, 0, 0));
     g.fillStyle = colour; g.strokeStyle = colour; g.lineWidth = size * .045;
     each(ch => { g.strokeText(ch, 0, 0); g.fillText(ch, 0, 0); });
     g.restore();

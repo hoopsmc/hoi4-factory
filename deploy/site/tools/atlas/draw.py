@@ -305,6 +305,7 @@ def _letters(s, l, unit):
     great range is spread over the whole ridge, so that the peaks stand between and beside its letters"""
     spread = LOOK[l['r']][1]
     px = max(l['size'] * s.k * (.8 if spread else 1), 9 * s.ss)
+    px = min(px, l.get('most', px) * unit * s.ss)
     f = font('text', int(round(px)))
     p = [((x - s.x0) * s.k, (y - s.y0) * s.k) for x, y in l['path']]
     gap = LOOK[l['r']][0] * px

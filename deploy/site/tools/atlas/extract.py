@@ -1,6 +1,6 @@
 """Reads the ZIN map data and writes data.json: coasts, rivers, relief signs, realms, roads and places as vectors.
 Usage: python extract.py <ZIN checkout> [--crop x0,y0,x1,y1]. Coordinates are half the bitmap size (2560 x 1280).
-Towns and seas carry every name the game shows; other names only when the public wiki uses them.
+Towns, seas and small lands carry every name the game shows; other names only when the public wiki uses them.
 The rest go to names-left-out.txt."""
 import sys, os, re, glob, json, math, collections
 import numpy as np
@@ -306,10 +306,11 @@ for i, s in states.items():
         places.append(dict(name=n, at=pt(p), v=v, cap=bool(cap and (p, v) == top), realm=owner and owner['key'],
                            **({} if n in pages else {'game': True})))
     sn = loc.get(f'STATE_{i}')
-    if sn and sn not in have and s['provs'] and public(sn):
+    if sn and sn not in have and s['provs'] and public(sn, True):
         have.add(sn)
         xy = np.array([pt(p) for p in s['provs']]).mean(0)
-        places.append(dict(name=sn, at=[int(xy[0]), int(xy[1])], v=0, land=True, realm=owner and owner['key']))
+        places.append(dict(name=sn, at=[int(xy[0]), int(xy[1])], v=0, land=True, realm=owner and owner['key'],
+                           **({} if sn in pages else {'game': True})))
     for m in s['marks']:
         if m == 'castle_yeldenne' and public('Castle of Yeldenne'): places.append(dict(name='Castle of Yeldenne', at=pt(s['provs'][0]), v=25, mark='castle', realm=owner and owner['key']))
 # places which the mod map does not name, set by hand from what the wiki says of them
