@@ -63,9 +63,9 @@ Mercenary companies can be hired to fill a gap. Each has a signing price and a w
 
 A [hero](/wiki/zin/heroes) is a named person who exists once in the world. Heroes join through quests, hiring, national focuses, changes of territory and the central story. Most realms start with one active seat and can open more, up to three. An active hero either takes the field, where they have health and powers, or serves as an army commander.
 
-Days of battle earn a choice between two abilities at 10, 25, 45 and 70 days. A choice can speed healing, raise maximum health, add a power or lengthen one. It closes the other option for that hero.
+Experience earns a choice between two abilities at 10, 25, 45 and 70 points. A day of battle gives one point, a hunt or raid five. A choice can speed healing, raise maximum health, add a power or lengthen one. It closes the other option for that hero.
 
-![The Hall of Heroes previewing an ability for the Golden King](/img/wiki/zin/heroes.png "The Hall of Heroes in a development build.")
+![The Hall of Heroes previewing an ability for the Golden King](/img/wiki/zin/heroes.png "The Hall of Heroes, with an ability being chosen for the Golden King.")
 
 Heroes connect several systems. They can lead a [raid](/wiki/zin/raids), shelter a land, rally an army or interrupt a great enemy's attack. Sending one to earn experience risks a wound just when another front needs them.
 

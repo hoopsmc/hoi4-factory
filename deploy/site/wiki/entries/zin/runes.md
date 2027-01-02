@@ -34,7 +34,7 @@ A small work waits for you to click its land on the map. Enemies can break a cha
 
 Some great works forge a named thing for one of your lords. Winterbrand costs 2,000 weapons and gives its bearer two points of attack skill, except during the sixth, seventh and eighth months, when it is an ordinary sword. A badly lost battle can take it from him.
 
-![A glowing sword lies above three signs in the stone ring](/blog/how-zin-is-built/winterbrand.webp "A preview of Winterbrand on the table.")
+![A glowing sword lies above three signs in the stone ring](/blog/how-zin-is-built/winterbrand.webp "Winterbrand spoken on the table.")
 
 ## Movement {#can-a-work-help-my-army-move}
 
