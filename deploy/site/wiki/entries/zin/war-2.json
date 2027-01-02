@@ -1,0 +1,84 @@
+[
+ {
+  "slug": "supply",
+  "title": "Supply",
+  "category": "Gameplay",
+  "summary": "How bread and arms travel from the capital along High Roads and depots to a host, and what to do when a host starves.",
+  "body": "Supply is what a host eats, drinks and shoots each day. It starts in the capital, travels along High Roads to depots, and goes the last part of the way on roads with pack beasts. A host far from any depot loses men every day and fights badly, whatever its weapons.\n\nSupply of this kind works beside the [rations](/wiki/zin/economy) of a war, which are eaten once a month from your train and the land's barns. A host needs both.\n\n## From the capital to the camp\n\n| Part | What it does |\n| --- | --- |\n| **Capital depot** | where all supply begins. It can be moved to another depot of yours |\n| **High Road** | joins depots, so that supply can be drawn from far beyond the capital. It must begin at a depot or at another High Road |\n| **Wagon Trains** | carry supply along the High Roads |\n| **Depot** | a storehouse on a High Road, away from the cities. Hosts draw from it |\n| **Pack Trains** | strings of beasts and carts that widen the reach of a depot |\n| **Road** | each level lets more supply pass from the depot to the lands around it, and hosts march faster |\n| **Harbour** | passes supply over water. Each level lets more through |\n| **Merchant Cogs** | carry what goes by sea |\n\nIf Wagon Trains or Pack Trains run short, every host gets less. Both are made in **Craft** like weapons.\n\n## Read the supply map\n\nOpen **Supply** at the bottom right. The map then shows how much each land receives, where the depots stand and how far they reach. Point at a land to see what flows in and what your hosts there need.\n\nLook at this map before a march. A rich land near a depot feeds many hosts. Mountains, marsh and wild land feed few, and crowding them is the usual reason for losses without a battle.\n\n## Widen a depot's reach\n\nPress a depot on the supply map.\n\n- **Pack Train Level** sends pack beasts there. They come out of your arsenal and wear out on the road.\n- **Wagon Train Priority** serves this depot before others.\n- **League Supply** opens it to the hosts of your [league](/wiki/zin/leagues), or closes it.\n- **Improve Bottlenecks** queues work on the weakest High Road and harbour on the way from the capital. It is the simplest repair when a whole front goes short.\n- **Build High Roads** lays a road from this depot.\n\nAn army has its own **Pack Train Priority**, which decides how readily pack beasts leave the arsenal for it.\n\n## Build for a longer war\n\nIn **Works** you can raise roads, High Roads and depots.\n\n| Work | Cost | Limit |\n| --- | --- | --- |\n| Road | 6,000 a level | 5 levels in a state |\n| High Road | from 170 for each land it crosses | one level |\n| Depot | 20,000 | one in a land |\n| Harbour | from 5,000, each further level dearer | 10 levels |\n\nA road helps at once and serves every host that follows. A depot is a great work for a small realm. Build it where a front will stand for years. Engineers and scouts of several [studies](/wiki/zin/technologies) make hosts need less.\n\n## What cuts supply\n\n- **Hunger by design.** [Avalanche](/wiki/zin/strike-avalanche) and [Whirlwind](/wiki/zin/strike-whirlwind), once deepened, take 35% of a land's supply for ten days.\n- **Dragons** burn depots, roads and bridges ahead of a host. What lies there starves for three months.\n- **Raids.** [Burn the Depot](/wiki/zin/raids) sends a band against the stores by night.\n- **A lost link.** When an enemy takes one land of a High Road, everything behind it is fed by what is left.\n- **Winter.** Cold wears down a host that is already short of bread.\n\n[Field works](/wiki/zin/field-works) help the other way: a camp gives the land 10% more supply while it stands.\n\n## When a host starves\n\n1. Break off the attack. A host that fights hungry loses its order and does not get it back.\n2. Open the supply map and find the nearest depot that still has something to give.\n3. March back towards it, or send half of the hosts away. Often half the army holds a land better than the whole of it.\n4. Raise the Pack Train Level of the depot and improve its bottleneck.\n5. Attack again when the bar for organisation is full.",
+  "aliases": [
+   "hunger",
+   "depots",
+   "High Roads",
+   "Pack Trains",
+   "supply map"
+  ],
+  "related": [
+   "economy",
+   "armies",
+   "field-works"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "fleets",
+  "title": "Fleets and trade by sea",
+  "category": "Gameplay",
+  "summary": "The four kinds of ship, their fittings, the orders a fleet can carry out, and how to keep merchant cogs alive.",
+  "body": "A fleet guards what your realm moves by water: cargo, supply and hosts that land on a hostile shore. Most realms of Aoaz own few ships. Four galleys that sail with an order are worth more than a great warship in harbour.\n\n## The ships\n\nEvery ship is built on a hull. Values are those of the plain hull before any fittings.\n\n| Ship | Role | Cost | Crew | Strength | Speed | Range |\n| --- | --- | --- | --- | --- | --- | --- |\n| [War Galley](/wiki/zin/unit-war-galley) | screens the fleet, guards cogs | 300 | 150 | 40 | 21 | 667 |\n| [Sailing Warship](/wiki/zin/unit-warship) | the strength of the battle line | 800 | 500 | 180 | 16 | 2,000 |\n| [Great Warship](/wiki/zin/unit-great-warship) | a flagship few can stand against | 2,000 | 900 | 320 | 14 | 2,400 |\n| Corsair Craft | hunts traders and is hard to see | 350 | 100 | 30 | 17 | 2,667 |\n| Merchant Cog | carries trade, supply and landings | 70 | | 60 | 12 | |\n\nGalleys are quick but stay near their harbour. Corsairs sail four times as far and avoid a fight. [Galleys and warships](/wiki/zin/tech-galleys-and-warships) lists the studies that bring the better hulls.\n\n## Fittings\n\nA hull has places for a drive, weapons, protection and crew. You choose them in the ship designer.\n\n| Place | Fitting | What it is good for |\n| --- | --- | --- |\n| Drive | **Oars** | quick and handy in a calm, short in range |\n| Drive | **Sails** | a long way on the wind |\n| Drive | **Oars and Sail** | open sea and harbour alike |\n| Drive | **Elven Sails** | catch the lightest air |\n| Drive | **Black Sails** | fill without wind |\n| Weapon | **Ram** | does its worst in the first clash |\n| Weapon | **Ballista Rack** | bolts along the rail |\n| Weapon | **Catapult Deck** | stone and fire from a raised deck |\n| Weapon | **Fire-Pots** | burning pitch on an enemy deck |\n| Weapon | **Archers' Deck** | clears decks and sweeps the sky |\n| Protection | **Planking** | plain oak |\n| Protection | **Bronze Sheathing** | plates below the waterline |\n| Protection | **Warded Hull** | keeps boarders of the dead away |\n| Crew | **Boarding Party** | boards ships and lands on shores |\n| Crew | **Lookouts** | find the enemy first |\n| Crew | **Rowers' Benches** | speed, with less room below |\n\nNot every hull takes every fitting. A galley has no room for a Catapult Deck, and a warship carries no Ram.\n\n## Orders for a fleet\n\nA fleet without an order lies in harbour. Select it, choose an order, then the sea.\n\n| Order | What the ships do |\n| --- | --- |\n| **Patrol** | search one sea at a time for the enemy |\n| **Strike force** | wait in the nearest harbour until a patrol finds an enemy, then sail to meet him |\n| **Guard Merchant Fleets** | stay beside the cogs and fight off raiders |\n| **Raid Merchant Fleets** | hunt enemy cogs |\n| **Support a landing** | escort the transports and shoot at the shore |\n\nPatrol and strike force belong together. The quick ships look, the strong ones wait, and nobody wears out at sea for nothing. Galleys make good patrols. Warships belong in the strike force.\n\n## Mastery of the sea\n\nShips on patrol win **Dominance of the Sea** in a region. It rises and falls slowly. With it your guards take a better position, and a landing can sail. Without it no host may cross to a hostile shore.\n\n## Keep the cogs alive\n\nEach cargo over water needs Merchant Cogs, and a sunk cog is gone. Keep a Work Line on them from the first day you trade by sea.\n\n1. Look which seas your cargo crosses.\n2. Put galleys there with Guard Merchant Fleets.\n3. Keep spare cogs. Without them trade stops and hosts cannot sail.\n\n[Trade](/wiki/zin/trade) tells of pirates and escorts for a single load, which are paid in coin and need no ship. [Sea storms](/wiki/zin/disaster-sea-storm) spare nobody.\n\n## Landing on a hostile shore\n\nA landing takes 90 days to prepare and carries three hosts at first. Draw it from a harbour to the enemy's coast, keep the sea on the way under your dominance, and aim at a harbour. Without one the landed hosts soon starve. [Supply](/wiki/zin/supply) says why.",
+  "aliases": [
+   "navy",
+   "ships",
+   "convoys",
+   "merchant cogs",
+   "naval orders"
+  ],
+  "related": [
+   "trade",
+   "supply",
+   "tech-galleys-and-warships"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "host-design",
+  "title": "Shaping a host",
+  "category": "Gameplay",
+  "summary": "How to draw a host in the Host Designer: companies for the line, support, width, guards against iron and magic, and examples against trolls, riders and mages.",
+  "body": "Every host is raised after a shape on your roll. The shape says which companies stand in it. Most realms begin with one or two old shapes, and a better one often decides more than another thousand men.\n\n## Open the Host Designer\n\nPress the horn for **Muster**, then **Host Designer**. Copy a shape before you change it, so that the hosts in the field keep theirs until you want otherwise. Saving costs **Army Experience**, which grows from fighting and drill. Every host on a shape draws the new companies and gear once you save.\n\n## The line and the support\n\n| Part | What stands there | Room in battle |\n| --- | --- | --- |\n| **The line** | foot, bows, riders, beasts, engines | each company takes width |\n| **Support** | scouts, sappers, healers, a ballista company | none |\n\nA host has up to four places for support. They cost little and take no room, so fill them first.\n\n## How wide should it be\n\nBattles have a front of a fixed width: 48 on plains, desert and hills, 40 in forests, 34 in mountains and marsh, 56 in a city. Hosts that do not fit wait behind. A shape whose width divides these numbers well leaves no gap. Point at the width in the designer to read it.\n\nA small host is cheap, moves easily and breaks soon. A great host lasts longer and needs a road that can [feed](/wiki/zin/supply) it.\n\n## Two guards\n\nEvery company has a guard against iron and one against magic, each strong, normal or weak. The page of each [company](/wiki/zin/units) names both.\n\n| Enemy | What stops him | Whom to put in the line |\n| --- | --- | --- |\n| Trolls and other armoured beasts | piercing and hard blows | [Heavy Infantry](/wiki/zin/unit-heavy-infantry) to hold, [Crossbowmen](/wiki/zin/unit-crossbowmen) and a [Ballista Company](/wiki/zin/unit-ballista-company) to kill |\n| Riders | a hedge of points | [Pikemen](/wiki/zin/unit-pikemen) |\n| Foot | arrows | [Archers](/wiki/zin/unit-archers) behind [Line Infantry](/wiki/zin/unit-line-infantry) |\n| Mages and the dead | a strong guard against magic | [Temple Wardens](/wiki/zin/unit-temple-wardens) |\n| Walls | engines | a [Ballista Battery](/wiki/zin/unit-ballista-battery), sappers |\n| Dragons and griffins | missiles | bows, ballistae and [towers](/wiki/zin/towers) |\n\nOne host cannot answer all of them. Draw two or three shapes: one that holds, one that breaks through, one for walls.\n\n## Arms first\n\nA new company needs new gear. Heavy Infantry does not muster without Plate and Mail. Put the gear on a Work Line in **Craft** some weeks before you save the shape, otherwise all hosts on it stand half armed.\n\n## Raise it\n\nPress the plus beside the shape in **Muster**. Men and gear gather while it drills. From a fifth of the drill on you can press **Deploy**. Early hosts fight worse, so do that only when the enemy is at the gate. A general leads at most twelve hosts, and a marshal three such armies.\n\n## When a host keeps losing\n\n- **It does no harm.** The enemy's armour is too thick. Add piercing.\n- **It breaks early.** Too many bows and engines, too few who hold. Add foot.\n- **It starves.** The shape is too heavy for the road.\n- **It is never at full strength.** Its gear runs short. Look at the Work Lines.",
+  "aliases": [
+   "host designer",
+   "division designer",
+   "army templates",
+   "army experience"
+  ],
+  "related": [
+   "armies",
+   "units",
+   "formations",
+   "supply"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "occupied-lands",
+  "title": "Taken lands and sworn realms",
+  "category": "Gameplay",
+  "summary": "How to rule land taken in a war, what each occupation law gives, how to free a people as a vassal, and what the kinds of sworn realm owe their liege.",
+  "body": "Land taken in a war is not yet yours. Its people resist, a garrison watches them, and the mines and villages give only a part of what they could. You have three ways: rule it under a law, keep it until the people obey, or free it and take an oath.\n\n## Resistance and obedience\n\n**Resistance** rises towards an aim that depends on the people, the law and your garrison. It damages works, kills guards and lets the enemy's friends in. **Obedience** rises slowly the longer you rule mildly. With it the land gives men and goods, and resistance sinks for good.\n\nA garrison is drawn from your stores of men and arms each day. Few soldiers in the land mean unrest. An empty land invites a rising.\n\n## The laws\n\nPress a taken land, then its law. Each land can have its own.\n\n| Law | Obedience | Resistance aims | Garrison | What the land gives |\n| --- | --- | --- | --- | --- |\n| **Light Hand** | grows faster, +0.05% a day | 10% lower | a quarter smaller and safer | no more than its share |\n| **Garrison and Toll** | grows as usual | 20% lower | usual | goods +10%, workshops +5% |\n| **The Iron Hand** | -0.05% a day | 35% lower | usual | goods +10%, men +8% |\n| **Tithe and Levy** | -0.03% a day | 15% lower | usual | goods +20%, men +15% |\n| **No garrison** | does not grow | 40% higher | none | what is left |\n\n- Begin with **The Iron Hand** where the front is near and a rising would cut your roads.\n- Change to **Light Hand** once the war has moved on. Only obedience makes a land worth having.\n- **Tithe and Levy** squeezes a land you do not mean to keep.\n- **Garrison and Toll** is a fair middle for rich lands.\n\n## Free a people\n\nYou can give a people its realm back. Press your flag, then **Politics**, then **Occupied territories**. Choose the people and press **Free a Realm**.\n\n- With **Release as a vassal** the new realm swears to you. It feeds you, fights beside you and guards its own land.\n- Without it the realm stands free and owes nothing.\n\nYou lose the men and goods of that land and no longer need to guard it. This pays where resistance is strong, where the land is far away, or where you need a friend between yourself and an enemy.\n\n## Kinds of sworn realm\n\nNot every oath is the same. The old bonds of Aoaz stand on the map from the first day, and new subjects become vassals.\n\n| Bond | Who stands in it | May start a war alone | Must come when called | Trade with its liege |\n| --- | --- | --- | --- | --- |\n| **Vassal** | a realm that lost a war, or was freed under an oath | no | yes | goods cost 90% less |\n| **Chartered Dominion** | dominions bound by the Charters of Parim | no | yes | 25% less |\n| **Sworn Realm** | realms that swore to Volgan | no | yes | 40% less |\n| **Eastern Client** | courts that knelt to the King of the East | yes | no | usual price |\n| **Tributary Hold** | orc holds under Goldoroth | no | yes | 20% less |\n| **Protectorate** | small realms under an old promise | no | no | 10% less |\n\n## How far a realm is bound\n\nOpen **Diplomacy** and choose the sworn realm. The bar shows how far its freedom has grown. Help in war, gifts of arms and works you build for it change it in the realm's favour. Trade and levies you take pull it back to you. At the far end it may leave. At the near end you may take its land whole.\n\nA subject whose liege calls too much comes unwillingly. [The levy](/wiki/zin/levy) tells what a contingent costs.\n\n## After a peace\n\nTerms on the [War Table](/wiki/zin/war-table) end a war with the land in your hand. It is then yours, and its people stay who they are.",
+  "aliases": [
+   "occupation",
+   "occupation laws",
+   "resistance",
+   "vassals",
+   "puppets",
+   "subject realms",
+   "release a realm"
+  ],
+  "related": [
+   "war-table",
+   "diplomacy",
+   "levy"
+  ],
+  "updated": "2027-01-02"
+ }
+]
