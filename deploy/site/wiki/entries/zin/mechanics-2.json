@@ -21,7 +21,11 @@
       "magic",
       "economy",
       "units",
-      "doctrines"
+      "doctrines",
+      "levy",
+      "free-companies",
+      "night-fighting",
+      "equipment"
     ],
     "updated": "2027-01-01",
     "status": "In development",
@@ -70,7 +74,9 @@
       "towers",
       "armies",
       "raids",
-      "war-table"
+      "war-table",
+      "ruined-cities",
+      "captives"
     ],
     "updated": "2027-01-01",
     "status": "In development",
@@ -96,7 +102,12 @@
       "people-and-faith",
       "armies",
       "towers",
-      "weather"
+      "weather",
+      "resources",
+      "technologies",
+      "guild-works",
+      "equipment",
+      "harvest-and-provisions"
     ],
     "updated": "2027-01-01",
     "status": "In development",

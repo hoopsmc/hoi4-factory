@@ -1,0 +1,577 @@
+[
+  {
+    "slug": "shaping-the-land",
+    "title": "Woods, dykes and shaped land",
+    "category": "Gameplay",
+    "summary": "How a realm plants a wood, clears one, breaks its dykes or gives a land back, and what each work does to battles, harvests and roads.",
+    "body": "Shaping the land means changing what a land counts as in battle and on the march. A planted wood slows a host like a grown forest. Broken dykes turn fields into a marsh. It stands among your decisions under The Living Land. The change belongs to the land: whoever takes it keeps the wood, the water or the open ground.\n\n## The four works\n\n| Work | Authority | Time | What the land becomes | What it costs the land |\n| --- | --- | --- | --- | --- |\n| **Plant a Wood** | 50 | 180 days | forest for battle and march | 10% less from harvest, mines and timber while the wood stands |\n| **Clear the Wood** | 35 | 90 days | plains for battle and march, with one more building place | nothing. A land wins that place only once |\n| **Break the Dykes** | 40 | 4 days | marsh for battle and march | 40% less from harvest, mines and timber, 20% fewer recruits, and its roads lose two steps |\n| **Give the Land Back** | 30 | 120 days | its old face again | roads that were washed out must be built again. A drained land yields 10% more for two years |\n\n## Limits\n\n- Two works can be under way in a realm at once.\n- A realm holds at most six shaped lands. Realms that no player leads stop at four.\n- After one dyke is broken, 60 days pass before the next.\n- If the sickness of the land comes before a work is finished, the work is lost.\n\n## When to use it\n\nWoods take half a year, so they are planted in peace, on the border where your line is thin and your foot soldiers are good. Dykes take four days and can still be broken when an enemy is at the door. Count the price first: a drowned land feeds nobody until it is drained, and it stays drowned if the enemy takes it.\n\nClearing a wood is the work of a realm that attacks or builds. It opens a field for [cavalry and engines](/wiki/zin/units) and gives room for a [tower](/wiki/zin/towers) or a workshop. The [Old Words](/wiki/zin/old-words) change a land in the same way for a short time.",
+    "aliases": [
+      "Plant a Wood",
+      "Clear the Wood",
+      "Break the Dykes",
+      "Give the Land Back",
+      "Drowned Fields",
+      "Silt on the Fields",
+      "A Planted Wood",
+      "Living Land",
+      "terrain",
+      "flooding the fields"
+    ],
+    "related": [
+      "old-words",
+      "ashes-before-the-enemy",
+      "armies",
+      "weather"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "great-trees",
+    "title": "The great trees",
+    "category": "Gameplay",
+    "summary": "The Oath-Oak of Selen and the two boundary groves: guarding them, setting fire to them in war, and the mourning that follows.",
+    "body": "Great trees are three old trees and groves that stand on the map as landmarks: the Oath-Oak of [Selen](/wiki/zin/lore-selen) and the two boundary groves of the old woods. It stands among your decisions under The Living Land. They are holy to the people around them, so their fall is a weapon and a wound at the same time.\n\n| Order | Authority | What happens |\n| --- | --- | --- |\n| **Guard the Great Tree** | 12 | For 90 days the tree is safe from fire, even if a [dragon](/wiki/zin/dragons-and-eggs) burns the land around it. The watch scatters if the land falls |\n| **Fire the Great Tree** | 20 | Enemy hosts in that land lose 25% of their order. The tree burns for seven days |\n\n## The mourning\n\nA burnt tree leaves its land in mourning for 90 days: a quarter fewer supplies for whoever holds it and a fifth fewer recruits. Its ruler loses 1% of the realm's Calm. The fire lives on the tree and not with the one who lit it, so it burns to its end even if the land changes hands in those days.\n\n## Advice\n\nGuard your tree at the start of a war, not when you see the riders with pitch. As an attacker fire it on the day your assault begins: the lost order comes back within weeks, and the hatred of the [people](/wiki/zin/people-and-faith) stays longer. The [Oath-Oak](/wiki/zin/lore-orsevel) has its own page for its history.",
+    "aliases": [
+      "Oath-Oak",
+      "boundary groves",
+      "Guard the Great Tree",
+      "Fire the Great Tree",
+      "The Great Tree Burns",
+      "The Mourning of the Wood"
+    ],
+    "related": [
+      "shaping-the-land",
+      "dragons-and-eggs",
+      "lore-orsevel",
+      "towers"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "beacons-on-the-wall",
+    "title": "The beacons on the Wall",
+    "category": "Gameplay",
+    "summary": "Twelve watch fires along the Great Wall raise the alarm when a gate is attacked, and the realms behind it can send help for thirty days.",
+    "body": "The beacons on the Wall are twelve watch fires on the heights of the [Great Wall](/wiki/zin/lore-great-wall), between the gate lamps. They catch light from hill to hill when an enemy comes to one of the three gates: the South Gate, the Hearthgate or the Organ Wall. The fires can be seen on the map.\n\n## What happens when they burn\n\nThe signal runs from the attacked gate along the line, about three hours from fire to fire. It burns for four days. For 21 days after it every realm behind the Wall can answer. It stands among your decisions under The Living Land.\n\n| Order | Authority | What it brings |\n| --- | --- | --- |\n| **Send help to the gate** | 12 | For 30 days the defenders have 30% more supplies and the enemy moves 15% slower |\n\nIf you hold the gate yourself, no men leave your host. If another realm holds it, 200 of your men go to its ranks, so you need that many to spare. Every further company brings fresh stores for the full thirty days again. After an alarm the line rests for 60 days.\n\n## Why it matters\n\nThree realms that each send one company keep a gate fed for a whole season. The help does not add up in strength, only in time, so let the companies leave one after the other. Together with a barred [gate](/wiki/zin/gates-and-snow) and a [tower](/wiki/zin/towers) behind it this is the cheapest way to hold the south with few men. For help anywhere else light the [Call Fire](/wiki/zin/call-fire).",
+    "aliases": [
+      "The Beacons on the Wall",
+      "Send help to the South Gate",
+      "Send help to the Hearthgate",
+      "Send help to the Organ Wall",
+      "Help from the Hills",
+      "watch fires",
+      "beacon"
+    ],
+    "related": [
+      "call-fire",
+      "gates-and-snow",
+      "towers",
+      "lore-great-wall"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "call-fire",
+    "title": "The Call Fire",
+    "category": "Gameplay",
+    "summary": "A realm in danger lights a fire above its capital and calls up to five friends: what they can answer and what is remembered.",
+    "body": "The Call Fire is a fire on the hill above a capital that asks friends for help. It stands among your decisions under The Living Land. You can light it when you are at war and an enemy stands on your land or beside your capital, and when somebody at peace would see it and heed it.\n\n| | |\n| --- | --- |\n| Price | 20 Authority |\n| Who is called | up to five realms at peace: friends with an opinion of you above 25, members of your [league](/wiki/zin/leagues), those who guarantee you, and any realm that once left your fire unanswered |\n| Time to answer | 20 days |\n| Again after | 180 days |\n\n## The answers\n\n| Answer | What you get |\n| --- | --- |\n| They ride | two thousand men and 500 arms. An ally also joins the war. Your opinion of them rises by 40 |\n| They send bread | supplies and 300 arms, without a war for them |\n| They let it burn | nothing. Your opinion of them falls by 30 |\n\nEvery answer is remembered for three years. A realm that rode for you once will find you almost bound to ride for it, and a realm that stayed in bed is asked first the next time and answered last. When another realm's fire burns, the same three choices stand before you.\n\n## Advice\n\nThe fire is only as good as your friends. Improve relations with two or three neighbours while you are at peace, and answer their fires, even if only with bread. Light your own early: help needs its days on the road, and a realm that is itself at war cannot come.",
+    "aliases": [
+      "Light the Call Fire",
+      "Rode to Our Fire",
+      "Let Our Fire Burn",
+      "A Fire on the Hills",
+      "call for help"
+    ],
+    "related": [
+      "beacons-on-the-wall",
+      "diplomacy",
+      "leagues",
+      "armies"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "ruined-cities",
+    "title": "Ruined cities",
+    "category": "Gameplay",
+    "summary": "What a fallen city loses, and the choice of its new master: rebuild it and bring the families home, or quarry its stone.",
+    "body": "A walled city that falls in war becomes a city in ruins. The ruin belongs to the land, so whoever holds it also holds the choice what to do with it. It stands among your decisions under The Living Land.\n\n| State of the city | Local recruits | Workshops | |\n| --- | --- | --- | --- |\n| **A City in Ruins** | 35% fewer | 20% fewer places | the state after the fall |\n| **A Quarry in the Streets** | 50% fewer | 20% fewer places | yields 2 Stone |\n| **The Families Come Home** | 10% more for a year | as before | after the rebuilding |\n\n## Rebuild\n\nRebuilding costs 25 Authority. You have to hold the city for 90 days without a [siege](/wiki/zin/sieges). Then the quarry closes, if there was one, the families return and the realm regains 1% of its Calm.\n\n## Take the stone\n\nQuarrying costs nothing and brings 2 Stone at once, for as long as you hold the land. The people stay away while the carts run. Rebuilding ends it at any time. While [The Soul of the Land](/wiki/zin/soul-of-the-land) is in play, a quarry also closes after three years under watch and without a siege.\n\n## Which to choose\n\nRebuild what you mean to keep: a city of your own people gives recruits and workshops for the rest of the campaign. Quarry what you hold only for the length of a war, above all when your realm is short of Stone for [castles](/wiki/zin/towers) and has no land that yields it.",
+    "aliases": [
+      "City in Ruins",
+      "Rebuild",
+      "Take the Stone",
+      "A Quarry in the Streets",
+      "The Families Come Home",
+      "The Keys of a Broken City",
+      "ruin",
+      "destroyed city"
+    ],
+    "related": [
+      "sieges",
+      "soul-of-the-land",
+      "works-of-the-people",
+      "resources"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "captives",
+    "title": "Captives and the slave trade",
+    "category": "Gameplay",
+    "summary": "Prisoners taken in war and raids: the law of a realm on their sale, forced labour, ransom, hunting slavers and giving the freed a home.",
+    "body": "Captives are people taken in raids and wars. They are counted in parties of fifty, and each party is missing from the realm that lost it. What happens to them is a question of law, and every ruler has to answer it. Captives have their own page in the window of the [markets](/wiki/zin/trade). The system can be switched off in the [house rules](/wiki/zin/house-rules).\n\n## The law\n\n| Law | What it means |\n| --- | --- |\n| **Forbid sales** | 15 Authority. Sales and forced work end for 90 days, and those at the works go free. Only this law opens the merciful choices below |\n| **Allow sales** | 15 Authority. Captives can be sold or put to work. Families gather before the court in protest |\n\n## What can be done\n\n| Order | Price | Result |\n| --- | --- | --- |\n| Hunt slavers | 5 coin, under a ban | fifty people on the road go free, ten guards are lost |\n| Offer homes | 4 coin, under a ban, once in 90 days | fifty freed people settle and twenty join the guard |\n| Ransom our own | 12 coin | fifty of your people come home. The payment also helps the slavers to return |\n| Sell a party | sales allowed | 8 coin |\n| Force labour | sales allowed, 2% Calm | work speeds up by 8%, and hatred begins to rise |\n\n## Hatred\n\nForced labour raises hatred by three at once and by one each month. At five the land rises: building there suffers for 90 days and the guards lose control. The families do not forget who allowed it.\n\n## Advice\n\nThe trade in people brings little coin and costs Calm for years. A ban costs 15 Authority each quarter and turns captives into settlers and guards. If your own people are taken on the road, guard the next [caravan](/wiki/zin/trade) better: a ransom is the dearest answer.",
+    "aliases": [
+      "Captives",
+      "Slave trade",
+      "slavers",
+      "Forbid sales",
+      "Allow sales",
+      "Force labour",
+      "Hunt slavers",
+      "Offer homes",
+      "ransom",
+      "prisoners"
+    ],
+    "related": [
+      "trade",
+      "raids",
+      "people-and-faith",
+      "house-rules"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "wonders-of-the-sea",
+    "title": "Wonders of the sea",
+    "category": "Gameplay",
+    "summary": "Drifting ice mountains, a storm that never clears and a sunken shrine: where they lie and what a realm gains from them.",
+    "body": "Three wonders stand on the open sea of Aoaz and can be seen on the map. A realm that holds a shore beside one of them may put out to it. They are among your decisions as Wonders of the Sea and can be switched off in the [house rules](/wiki/zin/house-rules).\n\n| Wonder | Where | Authority | What it gives | Again after |\n| --- | --- | --- | --- | --- |\n| **The ice mountains** | north of the last harbours, off the [Cold Lands](/wiki/zin/lore-cold-lands) | 25 | whalers return after 60 days with 15 naval experience and oil that adds 2% Calm | 120 days |\n| **The standing storm** | before the coast of the [Ember Lands](/wiki/zin/lore-ember-lands) | 35 | storm pilots come aboard. For 180 days fleets sail 10% faster and escorts guard merchants 15% better | a year |\n| **The sunken shrine** | off the southern shore of the ring island in the [south](/wiki/zin/lore-islands-of-south) | 20 | the islanders come home quieter and surer: 4% Calm and 2% Will to War | a year |\n\n## The risk\n\nOne whaling voyage in four loses five merchant ships to the ice. The storm and the shrine carry no risk. The storm cannot be sailed through without pilots, and it has never once cleared.\n\n## Beyond them\n\nFarther out lies the wall of cloud and the isles behind it. That is a different undertaking, described under [voyages beyond the clouds](/wiki/zin/voyages).",
+    "aliases": [
+      "Ice Mountains",
+      "Send Whalers among the Ice Mountains",
+      "Hire the Storm Pilots",
+      "Sunken Shrine",
+      "Row Out over the Sunken Shrine",
+      "The Boats Are Back",
+      "Sights of the sea",
+      "whales",
+      "standing storm"
+    ],
+    "related": [
+      "voyages",
+      "trade",
+      "weather"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "voyages",
+    "title": "Voyages beyond the clouds",
+    "category": "Gameplay",
+    "summary": "A ship sails past the last chart to isles no map shows: what it takes, how long the food lasts, the isles and what they give.",
+    "body": "A voyage beyond the clouds sends one ship past the last chart, where the sea is said to end in a wall of cloud. Sailors name isles behind it and nobody can show one on a map. It stands among your decisions under The Living Land. You need a harbour with a naval base.\n\n| | |\n| --- | --- |\n| Price | 60 Authority and 120 men |\n| Food | for 90 days |\n| To the clouds | 20 days |\n| The way home | 30 days |\n| Next ship | after two years |\n| At once | three ships of all realms together |\n\n## Turning back in time\n\nAt the clouds and after each further stretch of 15 days the captain asks whether to sail on. The food left stands in every letter. If it runs out before she is home, half the crew dies. Thirty days must stay for the way back, so count before you answer: each stretch on, and each stay on shore, is paid in days of food.\n\n## The isles\n\n| Isle | What sailors call it | What it gives | For | Price of staying |\n| --- | --- | --- | --- | --- |\n| **Masoro** | The Isle of Giants | dockyards +5% | 5 years | 15 days of food |\n| **Shoalotumai** | The Bells under the Sea | ships sail 10% farther | 5 years | 15 days of food |\n| **Luang** | The Isle of Sweet Forgetting | calm +3% | 5 years | 15 days of food and 40 men |\n| **Kharazt Orrun** | The Grey Isle | research speed +5% | 3 years | 15 days of food |\n| **Grukdur** | The Smoking Anvil | infantry attack +5% | 3 years | 15 days of food |\n| **Dumlil** | The Isle of Beasts | a tale or strange beasts |  | 15 days of food |\n\nEach isle offers two ways. Who stays and learns keeps the gift for its full time. Who takes a little and sails keeps it for two years and saves the food. Whether an isle has been found is every realm's own secret, until a sailor talks in a tavern. A chart or a trader's map leads the next ship to one isle at once.\n\n## Advice\n\nSend the ship in peace, when 120 men and 60 Authority hurt least. The first voyage teaches the distances, the second brings the gift. The Powers of the Land can be quieted in a [shared game](/wiki/zin/house-rules), and then no ship sails.",
+    "aliases": [
+      "Send a Ship beyond the Clouds",
+      "Isles of myth",
+      "expedition",
+      "wall of cloud",
+      "An Anchor Was Dropped Here",
+      "Masoro",
+      "Shoalotumai",
+      "Luang",
+      "Kharazt Orrun",
+      "Grukdur",
+      "Dumlil",
+      "The Isle of Giants",
+      "The Bells under the Sea",
+      "The Isle of Sweet Forgetting",
+      "The Grey Isle",
+      "The Smoking Anvil",
+      "The Isle of Beasts"
+    ],
+    "related": [
+      "wonders-of-the-sea",
+      "scouts-on-the-road",
+      "trade"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "works-of-the-people",
+    "title": "Works of the People",
+    "category": "Gameplay",
+    "summary": "Great halls, temples, libraries and the twelve wonders of the world: how a guild builds them, what they give their land and how they are lost.",
+    "body": "Works of the People are the great buildings of a realm: houses that take three years and wonders that take five. They stand on the map, belong to the land and give it something for good. You find them among your decisions as Works of the People. They can be switched off in the [house rules](/wiki/zin/house-rules).\n\n## How a work is built\n\n1. Call the builders to the capital, or survey the other seats. The guild marks up to four of your own seats, walled cities, castles and holy places.\n2. Lay the foundation: 30 Authority for a house, 60 for a wonder.\n3. Pay the wage each month, one or two in [coin](/wiki/zin/economy), or in Authority for a realm without a treasury.\n\nA realm has one guild, and a guild takes one commission at a time. A land has room for one work. While it is being built the land has 10% fewer supplies. A siege or missed pay stops the work, and the guild returns as soon as the road and the purse are open. If you lose the land, the unfinished work is lost.\n\n## Houses\n\n| House | Needs | What it gives its land |\n| --- | --- | --- |\n| **Great Hall** | nothing more | Local Supplies +45%, Local Levies +6% |\n| **Temple of the local faith** | the faith of the land is ours | Local Supplies +30% |\n| **Church of the First Light** | the faith of the First Light | Local Levies +8%, Local Supplies +20% |\n| **Library** | the culture of the land is ours | Local Available Stores +20% |\n| **Statue of the First Guard** | nothing more | Local Levies +15% |\n\n## Wonders\n\nEach people can raise one wonder, in a land of its own culture. Only one of each can stand in the world: the guild reserves it when the first stone is laid.\n\n| Wonder | People | In their words | What it gives its land |\n| --- | --- | --- | --- |\n| **Hall of the Hundred Hearths** | Men | The lords send a coal from every valley. No seat stands higher than the others. | Local Supplies +67.5%, Local Levies +9% |\n| **Court of the Living Boughs** | Elves | The tree-wardens bend the rafters while they are green. In spring the whole roof flowers. | Local Supplies +45% |\n| **Sanctuary of Noon** | Sunhot Elves | At noon a single bar of light crosses the floor. The Keepers of the Noon lay down their staves. | Local Supplies +45% |\n| **Vault of the Night Sky** | Dark Elves | A pinhole in each slab gives the vault a star. Readers find their shelf by the hour of night. | Local Available Stores +30% |\n| **Archive Beneath the Mountain** | Dwarves | A smith strikes the lintel. The answer comes from the farthest gallery, where the families keep the names of their mines. | Local Available Stores +30% |\n| **Cairn of the Stone-Keepers** | Giants | Each valley sends one stone. On the last day the stone-keepers climb the heap and call the names of the valleys. | Local Levies +22.5% |\n| **Grove of the Last Word** | Ents | The younger trees have had their say. At evening the Eldest speaks and the roots close over the path. | Local Supplies +67.5%, Local Levies +9% |\n| **Cavern of a Thousand Voices** | Yeti | The hum-keepers sound the first note. Long after they fall silent the roofs of the caves still sing. | Local Supplies +45% |\n| **Table of the First Stone** | Trolls | The tribes carry a slab across the ravine and set it on four pillars. A whole war band can eat beneath it. | Local Supplies +67.5%, Local Levies +9% |\n| **Circle of the Ancestors** | Orcs and Goblins | One fire burns for each clan. The Fire-Speakers name the ancestors who can now share a fire. | Local Levies +22.5% |\n| **House of the Uncounted** | Grave Hosts | The wardens seal a name in every brick, then leave a row of shelves for the next host. | Local Available Stores +30% |\n| **Court of the Bound Flame** | Demons | The pact-heralds carry in the last chain. The fire burns inside the circle and the names of the bound appear on the links. | Local Supplies +45% |\n\n## How a work is lost\n\nFire, an angry god, a [great disaster](/wiki/zin/great-disasters) and [Volgan](/wiki/zin/boss-volgan) can bring a work down. A wonder that burns is gone from the world for ever. A conqueror keeps what he finds standing, so build well behind the border.\n\n## Advice\n\nBegin a house in the first quiet year, since three years are long and the wage is small. A Great Hall in the land behind your front feeds every host that stands there. A library pays in a land rich in [stores](/wiki/zin/resources), a statue in a land with many people.",
+    "aliases": [
+      "Works of the People",
+      "wonder",
+      "wonders of the world",
+      "Great Hall",
+      "Library",
+      "Statue of the First Guard",
+      "Church of the First Light",
+      "Temple of the local faith",
+      "Call the builders to the capital",
+      "guild of builders",
+      "Hall of the Hundred Hearths",
+      "Court of the Living Boughs",
+      "Sanctuary of Noon",
+      "Vault of the Night Sky",
+      "Archive Beneath the Mountain",
+      "Cairn of the Stone-Keepers",
+      "Grove of the Last Word",
+      "Cavern of a Thousand Voices",
+      "Table of the First Stone",
+      "Circle of the Ancestors",
+      "House of the Uncounted",
+      "Court of the Bound Flame"
+    ],
+    "related": [
+      "economy",
+      "resources",
+      "great-disasters",
+      "people-and-faith"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "great-rites",
+    "title": "Great rites",
+    "category": "Gameplay",
+    "summary": "The nine great rites of war, tide, sky and deep: what each working brings, and the good and bad nights a scholar can have on the way.",
+    "body": "Great rites are workings too large for a battlefield. A scholar carries one for months at a place made for it, and what comes of it stays with the realm. You start them in the window for special works, at a place of the right kind, once the [technologies](/wiki/zin/technologies) of magic have opened them.\n\nThere are four branches: War Rites on land, Tide Rites at the harbour, Sky Rites at the eyries and Deep Rites under the ground.\n\n## The nine rites\n\n| Rite | Branch | Size | What it is | What it brings |\n| --- | --- | --- | --- | --- |\n| **The Lantern Ward** | War Rites | small | A chain of wards, lit in a certain order, so that any host sheltering behind it cannot be surprised. The lanterns burn with no flame at all. | Host Cohesion +3%. Ward gear costs 10% less and holds 10% better. Teaches the sign of Light |\n| **Hallowed Ground** | War Rites | medium | A ring of stones set in the field, sung over by the wardens. No foe lingers here, and friends find the supply wagons already there. | Local Supplies +15%, Attrition of Enemy Hosts +10% in the land of the rite |\n| **Calm Waters** | Tide Rites | small | A rite sung over the harbour on the first tide of spring, to ease the storms for a season and the fleets that sail through them. | Bad Weather Penalty -25%. Teaches the sign of Water |\n| **Sea-Sight** | Tide Rites | medium | A glass ground under the rite, so that a lookout sees farther over the water than his eyes alone can. | Naval Detection +15%. Ships see 10% farther |\n| **Dragon-Speech** | Sky Rites | medium | Old words that quiet a great beast's temper. A rider who knows them is less often thrown, and his mount flies a little further. | Air Accidents Chance -20%. Dragon flights are 10% surer and fly 10% farther. Teaches the sign of Fire |\n| **Wind-Reading** | Sky Rites | small | Flags, feathers and a wise old keeper, taught to read the sky for a day ahead. | Bad Weather Penalty -25%, Air Detection +10%. Teaches the sign of Wind |\n| **The Wellspring Rite** | Deep Rites | large | A rite worked at a deep spring, where the stone is slow to give. When it holds, essence flows from the earth for the whole realm. | Essence +400% |\n| **Lifting the Curse** | Deep Rites | medium | A rite of unbinding, sung over a ruined place by the best scholars of the realm. A scar of earlier workings fades, and the marked among the scholars are made whole. | A scar of earlier workings fades and marked scholars are made whole. Teaches the sign of Name |\n| **The Grave-Binding Rite** | Deep Rites | large | A rite worked in the deep halls to bind the grave hosts more tightly to their lord's will, so that they hold together under heavier blows. | Host Cohesion +5%, Reinforce Rate +2%. Teaches the sign of Chain |\n\nA finished rite also hallows the ground: the light of it drives the dark back around the place. Several teach a [sign for the Rune Table](/wiki/zin/runes).\n\n## Nights of the work\n\nWhile the work runs, letters come from the scholar. Each can bring one of these.\n\n| What happens | What it means |\n| --- | --- |\n| **Steady Work** | A quiet season. The scholar learns a little and loses nothing. |\n| **Insight** | The working gave a clear sight of a nearby craft. The realm's craftsmen will learn it faster. |\n| **A Clear Morning** | The working went more easily than anyone expected. |\n| **A Wasted Night** | The circle was lit and the words sung, but nothing came of it. |\n| **Burned Hands** | A flare of sparks from the stones. The scholar is hurt and the work set back. |\n| **Scarred Ground** | Something went wrong in the working, and the place where it was worked will not forget it. |\n| **Marked** | A mark is left on the scholar, who does not know yet how to be rid of it. |\n| **Wild Surge** | The working slipped its leash for a night. The land is unsettled, and the hosts uneasy. |\n| **Lost Notes** | Leaves from the scholar's notebook were lost in the night, and a month of work with them. |\n\nA working that goes wrong can scar the land it was worked in:\n\n| Scar | What the land suffers |\n| --- | --- |\n| **Hollow Ground** | Local Building Speed -30%, Local Supplies -15% |\n| **Wrecked Moorings** | Local Building Speed -30%, Store Yield -15% |\n| **Scorched Roost** | Local Building Speed -30%, Local Supplies -15% |\n| **Blighted Wellspring** | Store Yield -40%, Local Building Speed -20% |\n\nLifting the Curse is the rite that takes a scar away again. Keep a scholar for it if you work the large rites.\n\n## Which to begin with\n\nThe small ones are quick and safe. The Lantern Ward helps every host, Calm Waters every realm with a fleet. The Wellspring Rite is the great prize of a realm that lives by [spells](/wiki/zin/magic), since it multiplies the Essence of the land.",
+    "aliases": [
+      "rite",
+      "special works",
+      "special projects",
+      "War Rites",
+      "Tide Rites",
+      "Sky Rites",
+      "Deep Rites",
+      "Scarred Ground",
+      "Hollow Ground",
+      "Blighted Wellspring",
+      "Lantern Ward",
+      "Hallowed Ground",
+      "Calm Waters",
+      "Sea-Sight",
+      "Dragon-Speech",
+      "Wind-Reading",
+      "The Wellspring Rite",
+      "Lifting the Curse",
+      "The Grave-Binding Rite"
+    ],
+    "related": [
+      "magic",
+      "runes",
+      "spell-bar",
+      "technologies"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "watching-gods",
+    "title": "The watching gods",
+    "category": "Gameplay",
+    "summary": "Once in a campaign a god may step in: the Light of Kerun and the Broken Coast, their signs, their price and the answer a ruler can give.",
+    "body": "The gods of Aoaz watch the war and very rarely step into it. Each of their great signs comes at most once in a campaign, never without a price, and none is strong enough to end a war. They can be silenced in the [house rules](/wiki/zin/house-rules) and in [ZIN Settings](/wiki/zin/settings-and-calendar).\n\n## The Light of Kerun {#light-of-kerun}\n\nWhen the hosts of [Volgan](/wiki/zin/boss-volgan) stand at the border of a land with a holy place, its lamps may begin to burn upright. A tall figure is seen on the ridge at dusk. The keepers say that [Kerun](/wiki/zin/lore-kerun) has heard. You have a week to answer.\n\n| Answer | What happens |\n| --- | --- |\n| Light every lamp and pray | the night turns white and the enemy host before you is thrown down: it loses most of its order and a fifth of its strength. The holy valley burns to ash and glass |\n| Beg that the valley be spared | the figure is gone before morning. The valley stays green and the host is as strong as it was |\n\nThe Burned Valley gives 40% fewer recruits and 30% fewer supplies for the rest of the campaign.\n\n## The Broken Coast {#broken-coast}\n\nLate in the age the sea can go out at noon and not return. Ten days remain.\n\n| Answer | What happens |\n| --- | --- |\n| Empty the coast | for 75 Authority the people are taken to the hills. The harbour is lost, they are not |\n| Hold the harbour | nobody leaves. When the coast breaks, people and hosts go with it |\n\nA Broken Coast has 35% fewer supplies and a fifth less room for buildings.\n\n## Which answer to give\n\nThe light is worth the valley when the host at your border would take the land anyway. It is not when your [towers](/wiki/zin/towers) can hold. On the coast there is nothing to win: pay and save the people.\n\nThe gods of the faith are described under [The New Gods](/wiki/zin/lore-new-gods). Smaller signs come with the [pilgrims and holy places](/wiki/zin/people-and-faith).",
+    "aliases": [
+      "The Watching Gods",
+      "The Light of Kerun",
+      "The Broken Coast",
+      "The Burned Valley",
+      "The Lamps Burn Upright",
+      "The Tide Did Not Return",
+      "divine intervention",
+      "miracle"
+    ],
+    "related": [
+      "boss-volgan",
+      "lore-kerun",
+      "people-and-faith",
+      "great-disasters"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "grey-cough",
+    "title": "The Grey Cough",
+    "category": "Gameplay",
+    "summary": "A sickness that starts at an untended battlefield and walks from land to land: how it spreads, and how to shut a land or send healers.",
+    "body": "The Grey Cough is a sickness that starts near ground where the dead were left lying and goes wherever the roads go. A sick land coughs for about 60 days. It stands among your decisions under The Living Land. It needs the [script extender](/wiki/tools/script-extender).\n\n## What it does\n\nA sick land gives 40% fewer recruits and 20% fewer supplies, and hosts in it wear down 15% faster. Every ten days it may pass to a neighbour: in 40 cases of 100, or in 60 if a host stands there. At most twelve lands are sick at once. A land that has had it is safe for two years. The whole sickness ends after about 300 days, and then the world is free of it for six years.\n\n## What you can do\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Shut the Land** | 15 | For 40 days no host goes in or out and the cough cannot pass, neither in nor out. Supplies there fall by 30% |\n| **Healers on the Roads** | 40 | For 60 days your sick lands are free after 30 days of sickness and pass it on in only 20 cases of 100 |\n| **Carry It to Them** | 30 | An enemy land is sick at once and its holder loses 5% Calm. All its neighbours think 25 worse of you |\n\n## How to stop it\n\nThe best answer comes before the sickness: bury or burn every [field of the fallen](/wiki/zin/fields-of-the-fallen). When it has begun, shut the lands between the sick one and your capital, and pull your hosts out first, because a shut land holds them in. Send healers once two or more of your lands are sick.",
+    "aliases": [
+      "Shut the Land",
+      "Healers on the Roads",
+      "Carry It to Them",
+      "The Coughing Has Stopped",
+      "They Sent Us the Cough",
+      "sickness",
+      "plague",
+      "disease"
+    ],
+    "related": [
+      "fields-of-the-fallen",
+      "volgans-trail",
+      "people-and-faith",
+      "weather"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "ashes-before-the-enemy",
+    "title": "Ashes before the enemy",
+    "category": "Gameplay",
+    "summary": "The order to burn your own land behind a retreating host, what it costs the enemy and your people, and how to bring them home.",
+    "body": "Leave Him Ashes is the order to burn your own land when the enemy takes it, so that he finds no bread and no roof. It stands among your decisions under The Living Land. It needs the [script extender](/wiki/tools/script-extender), which reports each province that falls. The house rule Burning the Land can forbid it.\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Leave Him Ashes** | 25 | For 60 days each province that falls is burned, each land at most once in three days |\n| **Put Out the Torches** | nothing | The order ends at once. What is burned stays burned |\n| **Outriders to the Front** | 25 | For the attacker: for 45 days his riders stop half of the burnings |\n| **Bring Them Home** | 20 | After 30 days in your hands a burned land feeds its holder again |\n\n## What a burning does\n\nThe road loses a step. The enemy hosts in that land lose 12% of their order and 3% of their men. The land bears Ashes for 120 days and gives whoever holds it 40% less food. Each land that burns for the first time costs you 1% of your Calm, up to ten in a year.\n\n## Advice\n\nAshes win time, not battles. Give the order when your host falls back to a river, a [pass](/wiki/zin/gates-and-snow) or a line of [towers](/wiki/zin/towers) and the enemy is far from his own stores, above all before winter. Put the torches out as soon as the line holds. Half a realm of burned land starves you as well when you return. In [Feeding the Host](/wiki/zin/economy) you can also burn a single border land by hand.",
+    "aliases": [
+      "Leave Him Ashes",
+      "Put Out the Torches",
+      "Outriders to the Front",
+      "Bring Them Home",
+      "Ashes",
+      "Smoke Behind Us",
+      "scorched earth",
+      "burning the land"
+    ],
+    "related": [
+      "economy",
+      "shaping-the-land",
+      "armies",
+      "weather"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "fields-of-the-fallen",
+    "title": "Fields of the fallen",
+    "category": "Gameplay",
+    "summary": "Three battles on one land leave a field of the dead. Burn it, bury them with honour, or see who comes to harvest it.",
+    "body": "A field of the fallen is what remains when three battles are fought on one land within 60 days and nobody carries the dead away. It is marked on the map, and it lasts 45 days. It stands among your decisions under The Living Land. It needs the [script extender](/wiki/tools/script-extender).\n\n| Order | Who | Price | What comes of it |\n| --- | --- | --- | --- |\n| **Burn the Field** | the holder | 15 Authority, 5 days | the field is gone and the ground burned. No harvest, no sickness |\n| **Bury Them with Honour** | the holder | 35 Authority, 14 days | Will to War rises by 3%, and a cairn gives the land 5% more recruits for a year |\n| **Harvest the Field** | Umbravel and Volgan | nothing | 300 men and 180 weapons at once. For Umbravel every third field also raises a host at its border |\n\nBurning and burying both teach the [sign](/wiki/zin/runes) of Silence.\n\n## If nobody sees to it\n\nA field left alone is either emptied in the night by [Umbravel](/wiki/zin/lore-umbravel) or turns to field sickness: bad wells and a quarter fewer recruits for 120 days. From there the [Grey Cough](/wiki/zin/grey-cough) can start and walk into other lands.\n\n## Advice\n\nBurn a field when an enemy might take the land within two weeks, since he takes the field with it. Bury when the front has moved on. In a war against the dead never leave one: every field you lose is a host you meet again.",
+    "aliases": [
+      "Field of the Fallen",
+      "Burn the Field",
+      "Bury Them with Honour",
+      "Harvest the Field",
+      "The Cairn",
+      "Field Sickness",
+      "Nobody Carried Them Off",
+      "battlefield",
+      "the dead"
+    ],
+    "related": [
+      "grey-cough",
+      "armies",
+      "runes",
+      "lore-umbravel"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "nameless-days",
+    "title": "The Nameless Days",
+    "category": "Gameplay",
+    "summary": "The five days at the end of the year that have no date: feasting, keeping vigil, riding out, and what walks in at an open door.",
+    "body": "The Nameless Days are the last five days of every year. They have no date, and the calendar above the map shows their name instead. Old people say that what has no name can come in at any door. Two days before they begin, every realm has to choose how it will spend them. They need the [script extender](/wiki/tools/script-extender).\n\n## The three choices\n\n| Choice | Price | What it brings |\n| --- | --- | --- |\n| **Feast** | 35 Authority | Calm 8% and Will to War 4% higher for 90 days. Your doors stand open to riders |\n| **Keep vigil** | 30 Authority | No rider finds you asleep and nothing walks in. A watch kept through all five days brings an [Old Word](/wiki/zin/old-words) |\n| **Ride out** | nothing until you ride | From the third day you may ride once at a neighbour, or open war on him without a cause |\n\nA realm that does not answer shuts its doors. Without a watch something may walk in, in 25 cases of 100, and costs people and Calm.\n\n## Riding at a neighbour\n\nWhat he chose decides what you find. A ride needs 600 men to spare.\n\n| His choice | What a ride brings |\n| --- | --- |\n| He feasts or shut his doors | he loses 600 men and 5% Calm. You carry off 200 of them and up to 300 arms |\n| He keeps vigil | his spearmen are awake and you are beaten back with losses |\n| His riders are out as well | each side loses 200 men, and you take up to 100 arms |\n\nEvery neighbour of either side and every great realm that feasted or kept watch thinks 25 worse of you, and the realm you rode at 50 worse. War opened in these days is remembered even longer.\n\n## Peoples\n\n- **Elves** keep the vigil for half the price. Their singers know the names of these days by heart.\n- **Orcs** carry off half as much again on a ride.\n- **The dead** have nothing to fear. What walks in these days is kin to them.\n\n## Advice\n\nKeep vigil if you have a neighbour who hates you, or if you want the Old Word. Feast if your borders are safe and Calm is low. Riding pays once, and the whole world writes it down.",
+    "aliases": [
+      "Nameless Days",
+      "Fall on the Unwatchful",
+      "Ride at Their Watch",
+      "Ride while Their Riders are Out",
+      "War in the Nameless Days",
+      "They Feasted the Days",
+      "end of the year",
+      "new year",
+      "vigil"
+    ],
+    "related": [
+      "old-words",
+      "settings-and-calendar",
+      "raids",
+      "diplomacy"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "night-fighting",
+    "title": "Fighting by night",
+    "category": "Gameplay",
+    "summary": "Why the dead are stronger after sunset, and the two orders for the dark hours: a march by moonlight and a torch watch.",
+    "body": "Night falls land by land in ZIN, and a battle that goes on after sunset follows other rules than one at noon. Most hosts fight worse in the dark. The dead do not: the hosts of the grave attack 20% harder at night.\n\n## The two orders\n\nIt stands among your decisions under The Living Land. Each costs 15 Authority, lasts three weeks and can be given again after 45 days.\n\n| Order | At night | The price |\n| --- | --- | --- |\n| **Wait for the Last Light** | attack 20% stronger | attack 8% weaker by day |\n| **Set a Torch Watch** | attack 15% stronger | the host marches 8% slower |\n\n## Against the dead\n\n- Cross a river or begin an assault at first light, so that the longest part of the battle falls into the day.\n- If you have to hold a line against them for weeks, set the Torch Watch. It is a counterattack in the dark, not a shield.\n- The [fate card](/wiki/zin/fate-cards) Torchlight adds another 10% at night.\n\n## For your own attack\n\nMarch by Moonlight suits a host that attacks often and holds still by day, such as raiders or a realm of the grave. Do not give it when a great battle is already being fought at noon. How dark it is also depends on [season and weather](/wiki/zin/weather).",
+    "aliases": [
+      "Wait for the Last Light",
+      "Set a Torch Watch",
+      "The Torch Watch",
+      "March by Moonlight",
+      "Night Belongs to the Dead",
+      "The Fields Shine at Dusk",
+      "night attack",
+      "darkness"
+    ],
+    "related": [
+      "armies",
+      "weather",
+      "fate-cards",
+      "units"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "nether-gates",
+    "title": "Gates of the Nether",
+    "category": "Gameplay",
+    "summary": "A burning gate can open in a land at war with Volgan: its warning, the demons that climb out, and three ways to shut it for ever.",
+    "body": "A gate of the Nether is a pair of stone jaws with fire in its throat, which tears open in the land of a realm at war with [Volgan](/wiki/zin/boss-volgan). Demons climb out of it, gather and march. Gates stand on the map. They were last opened in the [Second Age](/wiki/zin/lore-open-gates). They can be switched off in the [house rules](/wiki/zin/house-rules).\n\n## How a gate opens\n\nGates need a strong Volgan and a war with him. In the first eight months of a campaign none opens, and at most two stand at the same time. A sign comes two weeks before. Then the first demons climb out, and within about ten days a host has gathered and sets out. While the gate stands, a new one follows about every forty days, up to four in all.\n\nAn open gate halves the supplies and the recruits of its land, and enemy hosts there wear down 10% faster.\n\n## Three ways to shut it\n\nThey are among your decisions as Gates of the Nether.\n\n| Way | Authority | Time | Needs |\n| --- | --- | --- | --- |\n| **Close the Gate** | 50 | 21 days | three of your hosts in that land |\n| **Seal the Gate with the Chain** | 30 | 10 days | one host, and the [sign](/wiki/zin/runes) Chain |\n| **Carry the Holy Fire to the Gate** | 25 | 14 days | one host, and a holy place nearby |\n\nA shut gate stays shut for ever and leaves a black ring, in which supplies are 10% lower.\n\n## Advice\n\nAct in the two weeks of warning: bring three hosts into the land, or learn the Chain at the [Rune Table](/wiki/zin/runes) before the war. [Spells](/wiki/zin/magic) bite on demons better than steel. Do not wait for the second host, since each one that marches costs more than the closing. The demons themselves are described under [Netherborn](/wiki/zin/unit-netherborn).",
+    "aliases": [
+      "Nether gate",
+      "Gate of the Nether",
+      "Close the Gate",
+      "Seal the Gate",
+      "Carry the Holy Fire to the Gate",
+      "The Black Ring",
+      "The Gate Host",
+      "demon portal",
+      "portal"
+    ],
+    "related": [
+      "boss-volgan",
+      "unit-netherborn",
+      "runes",
+      "lore-nether"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "volgans-trail",
+    "title": "Volgan's trail",
+    "category": "Gameplay",
+    "summary": "The lands that Volgan's hosts pass sicken week by week: the steps of the trail, what it costs and how a land recovers.",
+    "body": "Volgan's trail is the waste that follows the hosts of [Volgan](/wiki/zin/boss-volgan). A land that his side takes or fights over in war sickens one step each week, and heals one step each week once it is free. It can be seen on the map. It can be switched off in the [house rules](/wiki/zin/house-rules).\n\n| Step | What it is called | What the land loses |\n| --- | --- | --- |\n| First | Trodden by the Dominion | 15% of its supplies |\n| Second | Rotting Behind the Hosts | 25% of its supplies and 15% of its recruits |\n| Third | the sickness of the land | the ground itself turns sick |\n\n## What it means for the war\n\nThe trail hurts whoever holds the land, his own hosts too. It makes his marches slower to feed the longer a front stands still, and it makes the land you win back a burden for the first weeks. So a counterattack that frees a land within two weeks gives you back a land that heals. A month later you win a waste.\n\n## Healing\n\n- A freed land climbs back one step each week without your doing.\n- Before the third step comes, Ring the Land with Fires saves a land for a year. It costs 40 Authority and 21 days, and there is pitch for three such rings in the whole realm.\n- A land whose wells have gone sick can be helped with the [vigil and mending](/wiki/zin/soul-of-the-land) of The Soul of the Land.",
+    "aliases": [
+      "Trail of Volgan",
+      "Trodden by the Dominion",
+      "Rotting Behind the Hosts",
+      "Ring the Land with Fires",
+      "sickness of the land",
+      "blight"
+    ],
+    "related": [
+      "boss-volgan",
+      "soul-of-the-land",
+      "nether-gates",
+      "ashes-before-the-enemy"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "red-wake",
+    "title": "The Red Wake",
+    "category": "Gameplay",
+    "summary": "The yearly rite of the red necromancers of Oxur at the empty seat of Gulmur, the robing of novices and what both give the hosts of the dead.",
+    "body": "The Red Wake is the yearly rite of the red necromancers of [Oxur](/wiki/zin/realm-oxur). In Naisa, the last month, the whole order comes to the tower at Gulmur, kneels before the empty seat of [Elzon](/wiki/zin/lore-elzon) and speaks the formula. The order keeps that seat for the Gate of [Nafeher](/wiki/zin/lore-nafeher), and its novices come from every people the Gate rules. Only a player of Oxur has its decision. Everyone else meets its results in the field.\n\n## The Wake\n\n| How it is kept | When | For a year |\n| --- | --- | --- |\n| **The Wake at Gulmur** | the order can gather | Host Cohesion 10% and Host Recovery Rate 15% higher, Host Attrition 10% lower |\n| **A Lesser Rite** | Oxur is at war and its hills are held by the enemy | Host Cohesion and Host Recovery Rate 5% higher |\n\nOxur and the realm of the Gate share the strength of a Wake kept in full.\n\n## Hold a Robing\n\nA novice gives up the name they were born with, takes a binding-name and is robed in red. The order gains one robe, which lets it field one more company of [Red Necromancers](/wiki/zin/unit-red-necromancers), and the new member serves as a captain or at the council.\n\n| Novice | Serves |\n| --- | --- |\n| Dumarix Ash-Tusk, Pemox the Unburied, Ruvex of the Grave-Fields | lead a host of the dead |\n| Halvex at the Gate, Nolqex of the Ring, Tavex the Lender | can be called to the council |\n\nWhen all novices are robed there are no more. The order can robe only as many as it has dead to lend them.\n\n## Fighting Oxur\n\nStrike before Naisa. If an enemy holds the hills when the year ends, only the lesser rite is kept, and the hosts of the dead are weaker for twelve months. See [Hosts against the dead](/wiki/zin/armies) for what hurts them.",
+    "aliases": [
+      "Red Wake",
+      "The Wake at Gulmur",
+      "Hold a Robing",
+      "A Lesser Rite",
+      "red robe",
+      "red necromancers",
+      "Oxur"
+    ],
+    "related": [
+      "unit-red-necromancers",
+      "lore-elzon",
+      "realm-oxur",
+      "night-fighting"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "soul-of-the-land",
+    "title": "The Soul of the Land",
+    "category": "Gameplay",
+    "summary": "Dark, light, wild magic and fire fight over every land and cross borders week by week: what each does, and how a host keeps vigil or mends a land.",
+    "body": "The Soul of the Land is the power that lies on a land: dark, light, wild magic or fire. What is done in a land feeds it, and each week the strongest power spreads across the border to its neighbours. It can be seen on the map as fog, white light, violet woods or ash. It is among your decisions as The Soul of the Land and can be switched off in the [house rules](/wiki/zin/house-rules).\n\n## The four powers\n\n| Power | Name on the land | What feeds it | What it does to the land |\n| --- | --- | --- | --- |\n| Dark | **Night at noon** | the dead, dark spells, open gates | Local Levies -8%, Local Available Stores -12%, Local Supplies -12%. Magic loses strength |\n| Light | **The white watch** | vigils, holy spells, lamps | Local Levies +5%, Local Available Stores +5%, Speed of Hosts +8%. Holy spells gather strength |\n| Wild | **The wood walks** | old woods, root spells | Local Supplies +12%, Local Available Stores +8%, Speed of Hosts -8%. Magic grows stronger |\n| Fire | **A wind full of ash** | burning, fire spells, eruptions | Local Levies -6%, Local Available Stores -18%, Speed of Hosts -10%. Fire spells burn hotter |\n\nTwo powers in one land work against each other. Left alone, a power fades slowly.\n\n## What a host can do\n\n| Order | Authority | Time | Result |\n| --- | --- | --- | --- |\n| **Keep vigil** | 25 | 14 days, until the next weekly watch | the light holds for 56 days. A land freed from night prospers for 90 days: 15% more recruits and stores, 20% more supplies |\n| **Call night down** | 25 | 14 days, until the next weekly watch | night gathers and presses on the neighbours. For realms of the dark |\n| **Mend the land** | 25 | 14 days and the next weekly watch | a wound of war closes. Returning families help to supply the host for 90 days |\n\nChoose a land for a vigil first, then the lands where it is possible are marked for 30 days. One host has to stay until the end. A [hero](/wiki/zin/heroes) beside it can finish on the first watch. A siege, a lost land or a host that leaves breaks the work. Shut an open [Nether gate](/wiki/zin/nether-gates) before you begin.\n\n## Wounds of war\n\nBattles and spells leave marks on a land. Each heals by itself in time, or at once when a host mends it.\n\n| Wound | How it is mended | Until then | Heals by itself in |\n| --- | --- | --- | --- |\n| **Burned fields** | Sow the black fields. The barn stays empty, but grass returns and the next crop can grow. | Local Supplies -15% | 120 days |\n| **A town in ruins** | Raise the first roofs and call the families home. | Local Levies -35%, Local Workshops -20% | 1095 days |\n| **The road ends here** | Lay a timber span and bring the wagons back across the ford. | Speed of Hosts -25%, Local Supplies -20% | 84 days |\n| **A gap in the watch** | Clear the fallen stones and put a watch on the ridge. The lost tower itself must be raised by its builders. | Local Supplies -20%, Speed of Hosts -10% | 280 days |\n| **Sick wells** | Close any gate, cleanse the wells and bring the households back. | Local Levies -15%, Local Available Stores -15% | 252 days |\n| **The river in the fields** | Cut a ditch below the mill and open the low road to carts. | Speed of Hosts -20%, Local Available Stores -15% | 70 days |\n| **The hollow from the blow** | Shore up the rim and cut a level path for the stone carts. | Local Building Speed -25%, Speed of Hosts -15% | 364 days |\n| **The wood without birds** | Fence the new shoots and shelter the drovers under the first green boughs. | Local Supplies -30%, Local Available Stores -10% | 728 days |\n\n## Advice\n\nLook at the lands next to a dark one. A single vigil there stops the spreading for two months, which is cheaper than freeing three lands later. Mend the road before the fields: a broken road slows every host behind it.",
+    "aliases": [
+      "Soul of the Land",
+      "Keep vigil",
+      "Call night down",
+      "Mend the land",
+      "Night at noon",
+      "The white watch",
+      "The wood walks",
+      "A wind full of ash",
+      "The first clear morning",
+      "corruption",
+      "Burned fields",
+      "A town in ruins",
+      "The road ends here",
+      "A gap in the watch",
+      "Sick wells",
+      "The river in the fields",
+      "The hollow from the blow",
+      "The wood without birds"
+    ],
+    "related": [
+      "volgans-trail",
+      "ruined-cities",
+      "magic",
+      "nether-gates"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "old-words",
+    "title": "The Old Words",
+    "category": "Gameplay",
+    "summary": "Words spoken into the ground that close a land with thorns, flood it by night or make it stand up like a mountain, and the wards against them.",
+    "body": "The Old Words are spoken into the ground and change a land for a season. The old women of the stone houses still know them. A realm can keep three. It stands among your decisions under The Living Land. They need the [script extender](/wiki/tools/script-extender).\n\n## Getting a word\n\nSend for a Word costs 35 Authority and takes 21 days. A [vigil in the Nameless Days](/wiki/zin/nameless-days) brings one for nothing.\n\n## The three words\n\n| Word | Costs | What it does | How long |\n| --- | --- | --- | --- |\n| **The Word of Thorns** | 1 word | no host may enter the land, yours neither. Hosts already there stay | 40 days, 60 if spoken without a fault |\n| **The Night Flood** | 2 words | the land is marsh, and enemy hosts there lose 30% of their order | 90 days, 135 without a fault |\n| **Until the Stone Stands Up** | 2 words | the land counts as mountain for battle and march | 120 days, 180 without a fault |\n\n## Speaking\n\nA word is spoken in three breaths, and for each you choose how to go on. All three right gives the long time, two the usual one. With fewer the word turns on you: one of your own border lands is shut for 20 days instead.\n\n## Against a word\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Ward the Land** | 25 | for a year every word another realm speaks against this land breaks. At most four lands are warded at a time |\n| **Cut the Thorns** | 40 | after 12 days the thorns are gone |\n\n## Advice\n\nThorns in a [pass](/wiki/zin/gates-and-snow) close a front for six weeks and let you move the whole host elsewhere. The Night Flood is best on the day before your attack. Ward the two lands your plan of war depends on.",
+    "aliases": [
+      "Old Word",
+      "Send for a Word",
+      "Word of Thorns",
+      "Speak the Word of Thorns",
+      "Night Flood",
+      "Speak until the Stone Stands Up",
+      "Ward the Land",
+      "Cut the Thorns",
+      "words of power"
+    ],
+    "related": [
+      "shaping-the-land",
+      "nameless-days",
+      "gates-and-snow",
+      "runes"
+    ],
+    "updated": "2027-01-02"
+  },
+  {
+    "slug": "gates-and-snow",
+    "title": "Gates, passes and snow",
+    "category": "Gameplay",
+    "summary": "Barring, opening and breaking the great gates, bringing the snow down on a pass, digging it free and going round it.",
+    "body": "The great gates are the few places where a host can pass the mountains. Who holds one can bar it. Who wants through has to break it, go round it or wait for the thaw. The orders are among your decisions under The Land and the Powers and The Living Land.\n\n## The gates\n\nThese gates can be barred: the [Hearthgate](/wiki/zin/lore-great-wall), the South Gate, the Organ Wall, the gate of [Miherta](/wiki/zin/lore-miherta) and the gate of Ennaton.\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Bar the gate** | 25 | no host comes through while the gate stands |\n| **Open the gate** | 10 | carts and hosts pass again |\n| **Break the gate** | 50 | rams and ladders for 21 days until the hinges give |\n\nEach can be given again after 30 days. A barred gate stops your own hosts and [caravans](/wiki/zin/trade) as well.\n\n## Snow on the pass\n\nIn the cold months the snow above the Hearthgate and the South Gate can be used.\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Bring the snow down** | 35, once a year | nobody passes for weeks, you neither |\n| **Dig a road through** | 18 | after 12 days a lane is open. An enemy host can follow your first wagon |\n| **Go round** | 8 | shepherds lead a host along an old track through the neighbouring land |\n\n## Advice\n\nBar early, since a gate cannot be closed on a host that already stands in it. Put a [tower](/wiki/zin/towers) behind it, so that the 21 days of breaking cost the enemy men every week. The [beacons](/wiki/zin/beacons-on-the-wall) bring help to the three gates of the Wall. The [map mode](/wiki/zin/map-modes) Passes and towers shows every crossing in blue.",
+    "aliases": [
+      "Bar the Hearthgate",
+      "Bar the South Gate",
+      "Bar the Organ Wall",
+      "gate of Miherta",
+      "gate of Ennaton",
+      "Break the gate",
+      "Bring the snow down",
+      "Dig a road through",
+      "Go round",
+      "pass",
+      "passes",
+      "Hearthgate",
+      "South Gate"
+    ],
+    "related": [
+      "towers",
+      "beacons-on-the-wall",
+      "disaster-avalanche",
+      "weather"
+    ],
+    "updated": "2027-01-02"
+  }
+]

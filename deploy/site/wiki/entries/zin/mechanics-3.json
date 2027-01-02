@@ -15,7 +15,9 @@
       "economy",
       "raids",
       "diplomacy",
-      "lore-sea-roads"
+      "lore-sea-roads",
+      "resources",
+      "guild-works"
     ],
     "updated": "2027-01-01",
     "status": "In development",
@@ -36,7 +38,9 @@
       "diplomacy",
       "economy",
       "lore-offices-of-faith",
-      "war-table"
+      "war-table",
+      "people-of-the-land",
+      "works-of-the-people"
     ],
     "updated": "2027-01-01",
     "image": "/blog/how-zin-is-built/town.webp",
@@ -60,7 +64,10 @@
       "people-and-faith",
       "trade",
       "economy",
-      "war-table"
+      "war-table",
+      "leagues",
+      "alignments",
+      "sworn-peace"
     ],
     "updated": "2027-01-01",
     "image": "/blog/how-zin-is-built/court.webp",
@@ -84,7 +91,8 @@
       "spies",
       "comics",
       "lore-cold-lands",
-      "heroes"
+      "heroes",
+      "strangers-road"
     ],
     "updated": "2027-01-01",
     "status": "In development",

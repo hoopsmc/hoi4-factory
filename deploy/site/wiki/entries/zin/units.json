@@ -10,7 +10,9 @@
   "related": [
    "armies",
    "sieges",
-   "towers"
+   "towers",
+   "equipment",
+   "technologies"
   ],
   "image": "/img/wiki/zin/units/zin_men_infantry-figure.png",
   "alt": "Reference art of Line Infantry",

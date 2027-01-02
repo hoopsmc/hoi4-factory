@@ -389,43 +389,5 @@
     "image": "/img/wiki/zin/enemies/mini-under-ice.webp",
     "alt": "A pale segmented creature with heavy claws",
     "caption": "The Under-Ice."
-  },
-  {
-    "status": "In development",
-    "updated": "2026-12-31",
-    "slug": "mini-mukrom-swarms",
-    "title": "Mukrom swarms",
-    "category": "Encounters",
-    "subtopic": "Hunts in the Middle Lands",
-    "summary": "Mukrom swarms are a pack of creatures of the Middle Lands in ZIN, hunted from Dumlithaul.",
-    "body": "Mukrom swarms are a pack of creatures of the Middle Lands in ZIN and one of the [regional hunts](/wiki/zin/minibosses). The hunt is in development.\n\n## Where and when {#where}\n\nIts lair is Dumlithaul and its other ground is Darekarun. It moves between the two. After a rest of 30 days it moves on, sooner after each defeat. A beaten pack returns after 180 days, up to two levels stronger. A pack that has been won over does not return.\n\n## Strength {#strength}\n\nIt has 40 health.\n\n| Against it | Effect |\n| --- | --- |\n| Iron | Normal: it takes normal harm |\n| Magic | Weak: it takes half again as much |\n\nIt strikes with iron. It is especially open to [light](/wiki/zin/school-light-and-healing).\n\n## Calling it out {#call}\n\nThe order \"Hunt them underground with lamps\" calls it out for 10 Authority. The blow falls 14 days later, and the warning names the marked land.\n\n## The counter {#warning}\n\nThe defender burns 1,000 essence in a ring of pyres. If it holds, the creature loses half its health. If not, it carries off 600 sets of arms and gear. An uncalled creature strikes in the same way when its time comes.\n\n## Wounding it {#wounds}\n\nAfter the blow it is exposed for 12 days and every hit does double harm. The hunters reload in three days. One shot uses the first of engines, hero, watch or host that is in reach.\n\n| Attacker | Harm | While exposed |\n| --- | --- | --- |\n| A host | 20 | 40 |\n| A hero | 40 | 80 |\n| Field engines from here or next door | 60 | 120 |\n| A tower watch | 28 | 56 |\n| [A battlefield strike](/wiki/zin/magic) | 36 | 72 |\n\n## Reward {#reward}\n\nThe first realm to beat it gains The Reopened Mine (+5% resources from the realm's land). A victory also gives 5 army experience. While the pack is exposed, 50 Authority wins it over instead: and the pack then serves the realm (+3% resources from its land) and never raids again.\n\n## Failure {#failure}\n\nIf the counter is missed, it carries off 600 sets of arms and gear and the land keeps a scar. Calling off the hunt leaves its wounds in place, and it can be called again.",
-    "related": [
-      "minibosses",
-      "magic",
-      "towers",
-      "heroes"
-    ],
-    "image": "/img/wiki/zin/enemies/mini-mukrom-swarms.webp",
-    "alt": "A small winged creature with huge yellow eyes",
-    "caption": "One of a Mukrom swarm."
-  },
-  {
-    "status": "In development",
-    "updated": "2026-12-31",
-    "slug": "mini-kraken-of-the-pupor-sea",
-    "title": "The Kraken of the Pupor Sea",
-    "category": "Encounters",
-    "subtopic": "Sea monsters",
-    "summary": "The Kraken of the Pupor Sea is a sea monster of the seas in ZIN, hunted from Sennalbai.",
-    "body": "The Kraken of the Pupor Sea is a sea monster of the seas in ZIN and one of the [regional hunts](/wiki/zin/minibosses). It crushes ships, strangles the port and then walks into the town. The hunt is in development.\n\n## Where and when {#where}\n\nIts lair is Sennalbai and its other ground is Lusticos. It moves between the two. It stays at sea until bait or two raids bring it ashore. A beaten creature returns after 180 days, up to two levels stronger.\n\n## Strength {#strength}\n\nIt has 90 health.\n\n| Against it | Effect |\n| --- | --- |\n| Iron | Normal: it takes normal harm |\n| Magic | Weak: it takes half again as much |\n\nIt strikes with iron.\n\n## Calling it out {#call}\n\nThe order \"Lure it ashore with a carrion hulk\" calls it out for 10 Authority. The blow falls 14 days later, and the warning names the marked land.\n\n## The counter {#warning}\n\nThe defender sinks ten merchant ships loaded with carrion in the shallows. If it holds, the creature loses half its health. If not, it takes a galley and 15 merchant ships and damages the harbour. An uncalled creature strikes in the same way when its time comes.\n\n## Wounding it {#wounds}\n\nAfter the blow it is exposed for 12 days and every hit does double harm. The hunters reload in three days. One shot uses the first of engines, hero, watch or host that is in reach.\n\n| Attacker | Harm | While exposed |\n| --- | --- | --- |\n| A host | 20 | 40 |\n| A hero | 40 | 80 |\n| Field engines from here or next door | 60 | 120 |\n| A tower watch | 28 | 56 |\n| [A battlefield strike](/wiki/zin/magic) | 36 | 72 |\n\n## Reward {#reward}\n\nThe first realm to beat it gains The Kraken's Beak (+6% fleet morale). A victory also gives 5 army experience.\n\n## Failure {#failure}\n\nIf the counter is missed, it takes a galley and 15 merchant ships and damages the harbour and the land keeps a scar. Calling off the hunt leaves its wounds in place, and it can be called again.",
-    "related": [
-      "minibosses",
-      "magic",
-      "towers",
-      "heroes"
-    ],
-    "image": "/img/wiki/zin/enemies/mini-kraken-of-the-pupor-sea.webp",
-    "alt": "A dark red kraken with thick arms",
-    "caption": "The kraken as it looks in ZIN."
   }
 ]
