@@ -1,7 +1,7 @@
 // Pictures that carry text, a window, a face, icons or one thing that must stay complete.
 // A card shows them whole. Add a line here, the build then fails until the card marks it.
 export const WHOLE = [
-  /focus-tree|tech-tree|interface\.webp|portrait|imagegen-icons|live-plan-lines|tank-model|game-icon|kit-card/,
+  /focus-tree|tech-tree|interface\.webp|portrait|imagegen-icons|live-plan-lines|troll-model|game-icon|kit-card/,
   /\/wiki\/chaos-redux\/(card|settings_|help_window|event_|chaos_meter|cluster_details|condemnation|scenario_|super_event|crisis_map|abnormal_|chaos_warfare|event-0)/,
   /\/wiki\/zin\/(heroes|comics|units|realms)\//,
   /\/wiki\/tools\//,

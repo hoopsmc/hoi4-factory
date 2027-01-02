@@ -136,7 +136,7 @@ A day later the window was built again with a changed guide. The picture is take
 
 Hy-Brasil fights with the game's own soldiers and ships. A unit of its own takes a longer way: a reference picture, a generated model, cleaning, a skeleton, animations, export, and a check of the finished file.
 
-::pair left="tank-picture.webp" leftAlt="Picture of a bronze and blue tank, seen from the side" leftLabel="The picture" right="tank-model.webp" rightAlt="The tank as a 3D model" rightLabel="The model made from it" caption="A tank from the modding kit's own example, not from this run."
+::pair left="troll-picture.webp" leftAlt="Picture of a troll with rusty shoulder plates" leftLabel="The picture" right="troll-model.webp" rightAlt="The troll as a 3D model" rightLabel="The model made from it" caption="A troll made with the modding kit, not from this run."
 
 This step costs money at the service that generates the model, and it needs the most human looking of all. [Blender Tools](/blog/hoi4-blender-tools) has the details.
 
