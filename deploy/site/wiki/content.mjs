@@ -163,6 +163,11 @@ function prose(entry, art) {
     if (!m) throw Error(`Invalid figure on ${slug}`);
     return art.figure({alt:m[1], image:m[2], caption:m[3]});
   }).join('\n')
+    // {icon:/img/...} puts a small picture from the game in front of a name or paragraph.
+    .replace(/\{icon:([^}\s]+)\}/g, (_, src) => {
+      const [w, h] = art.dimensions(src);
+      return `<img class="gicon" src="${src}" width="${w}" height="${h}" alt="" loading="lazy" decoding="async">`;
+    })
     // A renamed heading keeps its old address with a trailing {#old-id}.
     .replace(/<h([23]) id="[^"]*">(.*?) \{#([a-z0-9-]+)\}<a class="hlink" href="#[^"]*"/g,
       '<h$1 id="$3">$2<a class="hlink" href="#$3"');

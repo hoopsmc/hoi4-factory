@@ -136,3 +136,10 @@
   .wbooks .bcard { display: flex; flex-direction: column; }
   .wiki .wbooks .bpic { position: relative; aspect-ratio: 16 / 9; }
 }
+/* Small pictures from the game, beside a name in a table or in front of a paragraph. */
+.wiki .gicon { width: auto; height: auto; max-width: 96px; max-height: 56px; object-fit: contain; }
+.wiki td:has(> .gicon) { position: relative; height: 72px; min-width: 190px; padding-left: 84px; }
+.wiki tr:has(> td > .gicon) > td { vertical-align: middle; }
+.wiki td > .gicon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); max-width: 56px; }
+.wiki p:has(> .gicon) { display: flow-root; min-height: 64px; }
+.wiki p > .gicon { float: left; margin: 2px var(--space-4) 2px 0; max-height: 64px; }
