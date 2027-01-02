@@ -19,7 +19,7 @@
   "image": "/blog/hoi4-script-extender/loop-closed.mp4",
   "alt": "States along a front in Ethiopia change from red to blue as a script closes them",
   "caption": "A recording of the running game. The script closes states along the front.",
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  },
  {
   "slug": "script-extender-insertions",
@@ -36,7 +36,7 @@
    "script-extender-install-and-check",
    "script-extender-modules"
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  },
  {
   "slug": "script-extender-light-and-weather",
@@ -56,7 +56,7 @@
   "image": "/blog/hoi4-script-extender/lazio-ash-frost.webp",
   "alt": "Frost and ash tints over the land around Ancona in the game map",
   "caption": "Ground tints seen from near.",
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  },
  {
   "slug": "script-extender-land-in-stages",
@@ -74,7 +74,7 @@
    "script-extender-world",
    "script-extender-install-and-check"
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  },
  {
   "slug": "script-extender-multiplayer",
@@ -91,7 +91,7 @@
    "script-extender-install-and-check",
    "script-extender-light-and-weather"
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  },
  {
   "slug": "script-extender-modules",
@@ -108,6 +108,162 @@
    "script-extender-insertions",
    "script-extender"
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-lua",
+  "title": "Extender • Lua in script files",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "Effects and triggers of a mod can call Lua functions that read variables, run the game’s own script and write their own tooltips.",
+  "aliases": [
+   "common/lua",
+   "hoi4.get",
+   "hoi4.set",
+   "hoi4.effect",
+   "hoi4.trigger",
+   "hoi4.each",
+   "hoi4.scope",
+   "hse_feature_lua",
+   "lua effect",
+   "lua trigger",
+   "hoi4.tooltip"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-lua-map",
+   "script-extender-lua-windows",
+   "script-extender-find-errors"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-lua-map",
+  "title": "Extender • Ask the map from Lua",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "Lua can list the neighbours of a state, measure distances, find the cheapest road and split a country into its connected parts.",
+  "aliases": [
+   "hoi4.path",
+   "hoi4.neighbours",
+   "hoi4.distance",
+   "hoi4.regions",
+   "hse_feature_lua_map",
+   "pathfinding",
+   "route across states"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-lua",
+   "script-extender-world"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-lua-windows",
+  "title": "Extender • Windows from Lua",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "Lua can react to clicks, the wheel and keys in a window of the game or of a mod, and change labels, pictures and positions.",
+  "aliases": [
+   "hoi4.element",
+   "hoi4.on_open",
+   "hoi4.hotkey",
+   "hse_feature_lua_windows",
+   "set_text",
+   "set_picture",
+   "scripted gui lua"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-lua",
+   "script-extender-insertions",
+   "script-extender-lessons"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-map-values",
+  "title": "Extender • Numbers that colour the map",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "A mod can hand up to 32 numbers from variables and flags to the map, as a coloured haze over the land or inside its own shader.",
+  "aliases": [
+   "map_values.txt",
+   "hse_feature_map_values",
+   "HSE_VALUE",
+   "haze",
+   "shader value",
+   "corruption map"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-light-and-weather",
+   "script-extender-insertions"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-find-errors",
+  "title": "Extender • Find errors and crashes",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "A list inside the game names the errors of your mod with file and line, and a small script reads where the game crashed.",
+  "aliases": [
+   "-debug",
+   "Ctrl+Shift+E",
+   "error.log",
+   "error list",
+   "crash.py",
+   "hse faults",
+   "reload files"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-lua",
+   "script-extender-install-and-check"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-lessons",
+  "title": "Extender • Lessons that point at buttons",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "A tutorial can move the mouse pointer to a named button and keep the game paused while the player reads.",
+  "aliases": [
+   "guide_elements.txt",
+   "guide_targets.txt",
+   "hse_feature_guide_pointer",
+   "hse_guide_open",
+   "hse_guide_pause",
+   "tutorial pointer"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-lua-windows",
+   "script-extender-rules-and-screen"
+  ],
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "script-extender-platforms",
+  "title": "Extender • Windows, Linux and macOS",
+  "category": "Script Extender",
+  "subtopic": "HOI4 Script Extender",
+  "summary": "What each download contains, which systems get the abilities in the game and what the portable tool prepares before launch.",
+  "aliases": [
+   "portable.py",
+   "Linux script extender",
+   "macOS script extender",
+   "Proton",
+   "--recipe"
+  ],
+  "related": [
+   "script-extender",
+   "script-extender-install-and-check",
+   "script-extender-insertions"
+  ],
+  "updated": "2027-01-02"
  }
 ]

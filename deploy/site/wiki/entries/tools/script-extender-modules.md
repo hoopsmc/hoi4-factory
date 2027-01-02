@@ -1,4 +1,4 @@
-[HOI4 Script Extender](/wiki/tools/script-extender) · v0.2.0 · [Writing a module](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/MODULES.md)
+[HOI4 Script Extender](/wiki/tools/script-extender) · v0.4.0 · [Writing a module](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/MODULES.md)
 
 A changed window needs only [insertions](/wiki/tools/script-extender-insertions), and a reaction often needs only an existing [moment](/wiki/tools/script-extender-moments).
 
@@ -17,7 +17,8 @@ On Windows with Rust, the Visual Studio build tools and Python 3, run from a che
 
 ```powershell
 cargo build --release --locked --examples
-cargo build --release --locked --features scene
+$env:CARGO_PROFILE_RELEASE_PANIC='unwind'
+cargo build --release --locked --features scene,lua
 cargo build --release --locked --manifest-path setup/Cargo.toml
 python scripts/package.py
 ```
@@ -26,7 +27,7 @@ The DLL is in `target/release/` and the ZIP and installer in `dist/`. `cargo bui
 
 ## Native parts
 
-A mod can ship `hse/native/<name>.hsn` with a library beside it, made with `py scripts/make_native.py <hoi4.exe> <changed.exe> <name>.hsn`. Only parts whose SHA-256 was given at build time through `HSE_NATIVE` load, and the released extender knows none. Native code runs with the rights of the player, so review it before allowing it. See [the interface guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/INTERFACE.md#native-parts).
+A mod can ship `hse/native/<name>.hsn` with a library beside it, made with `py scripts/make_native.py <hoi4.exe> <changed.exe> <name>.hsn`. Only parts whose SHA-256 was given at build time through `HSE_NATIVE` load, and the released extender knows none. Native code runs with the rights of the player, so review it before allowing it. See [the interface guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/INTERFACE.md#native-parts).
 
 ## Build variables
 

@@ -2,7 +2,7 @@
 title: "HOI4 Script Extender, a DLL that adds abilities to mod script"
 short: "A DLL beside hoi4.exe that gives Hearts of Iron IV mods new events to react to, a map that changes, light and weather, camera scenes, windows and rules of their own."
 date: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-02
 kind: article
 topic: Script Extender
 next: hoi4-live-tools
@@ -14,9 +14,9 @@ The [HOI4 Script Extender](https://github.com/hoopsmc/hoi4-script-extender) is a
 
 Script has fixed limits that no amount of files gets around. Some moments, such as a single battle or a province changing hands, have no hook, and nothing in script burns the ground under a front or turns a camera. The extender watches the running game, fires the mod's on_actions and applies what the mod's flags ask for.
 
-Its abilities cover five areas. Moments report battles, captured provinces, sunk ships, chosen focuses and decisions and trade orders. On the map, mods add glow, ash, frost and darkness, close states and change terrain and borders. Rules and screen lock the speed, pause, hide the date or messages and put the mod's text in the top bar. Camera scenes play films over the map. Insertions add lines to a game window without replacing its file, so several mods can change the same one. A startup trigger tells a mod whether the extender is there, so it can fall back.
+Its abilities cover six areas. Moments report battles, captured provinces, sunk ships, chosen focuses and decisions and trade orders. On the map, mods add glow, ash, frost and darkness, close states and change terrain and borders. Rules and screen lock the speed, pause, hide the date or messages and put the mod's text in the top bar. Camera scenes play films over the map. Insertions add lines to a game window without replacing its file, so several mods can change the same one. Lua, new in version 0.4.0, runs functions from the mod's script files. A startup trigger tells a mod whether the extender is there, so it can fall back.
 
-[Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta, and other builds leave the extensions off. Every player of a shared game needs the same extender and mods, shared games disable rules and films, and ground colours change looks, not terrain or combat.
+[Version 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta, and other builds leave the extensions off. Every player of a shared game needs the same extender and mods, shared games disable rules and films, and ground colours change looks, not terrain or combat.
 
 ## What script cannot hear or show
 
@@ -24,7 +24,7 @@ Italy attacks into Tigray. Provinces change hands one by one, and your mod hears
 
 ::pair left="lazio-plain.webp" leftAlt="Central Italy on the game map, green hills around Ancona" leftLabel="The game's ground" right="lazio-ash-frost.webp" rightAlt="The same place covered in brown and black ash in the north and white frost in the south" rightLabel="With two flags" caption="Abruzzo burned, Lazio under frost. From a test run of version 0.1.0 before its release."
 
-The HOI4 Script Extender is made for this kind of gap. It is one DLL beside `hoi4.exe`, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
+The HOI4 Script Extender is made for this kind of gap. It is one DLL beside `hoi4.exe`, on [GitHub](https://github.com/hoopsmc/hoi4-script-extender). Your mod stays ordinary script. The extender adds names that this script understands: on_actions it fires, flags it watches and triggers it answers. [Version 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta.
 
 [Loader, battle hooks and ground painting in the HOI4 Script Extender](/blog/how-the-script-extender-works) follows one report through the library, the mod and the drawing of the ground.
 
@@ -34,13 +34,13 @@ In Chaos Redux I want to put a player on speed five for three months. Then the l
 
 The interesting bug here would be restoring the clock too early. If darkness starts in February and the speed limit ends in April, removing the speed limit should leave the lamp alone. The two events each need their own end date. That is how I would test the combination, including a save in March.
 
-The pieces for this example are in 0.2.0. A mod can hold a speed, control pausing and illuminate the ground under the pointer. That combination is a design for Chaos Redux. The recordings below show what individual effects look like in the game.
+The pieces for this example are in the extender since 0.2.0. A mod can hold a speed, control pausing and illuminate the ground under the pointer. That combination is a design for Chaos Redux. The recordings below show what individual effects look like in the game.
 
 ## Taking the camera across a fantasy map
 
 ZIN is a total conversion with its own geography. A character can leave a town before news reaches the player. A useful camera move would take us to the place the messenger last saw him. Moving straight to the character would give away where he went.
 
-A camera scene in 0.2.0 takes a path across the map and can carry a model along it. Pressing Escape or Skip should put the player back at the old view, speed and pause state. When I check a route I want to skip it halfway through as well as watch it to the end. The [scene and ability guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/ABILITIES.md) also covers moving light, coloured water, weather and experimental islands raised from prepared land.
+A camera scene takes a path across the map and can carry a model along it. Pressing Escape or Skip should put the player back at the old view, speed and pause state. When I check a route I want to skip it halfway through as well as watch it to the end. The [scene and ability guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/ABILITIES.md) also covers moving light, coloured water, weather and experimental islands raised from prepared land.
 
 ## What a mod gets
 
@@ -59,7 +59,7 @@ Closing or opening a state or a border and changing terrain, with flags such as 
 
 ::figure src="loop-closed.mp4" alt="Red states along the front in Ethiopia turn blue when the front closes" caption="Red states are fighting. Then the script closes the states along the front with hse_closed and paints them blue. From a test run of 0.1.0."
 
-The [ability list](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/ABILITIES.md) records the evidence for each hook. For instance, a message in a log can prove the extender saw an order. To prove a unit obeyed, I have to follow it on the map.
+The [ability list](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/ABILITIES.md) records the evidence for each hook. For instance, a message in a log can prove the extender saw an order. To prove a unit obeyed, I have to follow it on the map.
 
 Division events now cover deployment from training, scripted creation, combat losses, surrender, disbanding and scripted removal. Each event gives the owning country as ROOT. Transfers, ships, intelligence decoys and loading a save stay silent. Removing a template and all its units at once falls outside these events. They too have only been tested without the game.
 
@@ -170,6 +170,28 @@ When the game opens that file and the battles module is running, the extender ha
 
 ::figure src="loop-ultimatum.mp4" alt="Blue light on one bank of the Rhine and red light on the other" caption="A border before it breaks: the script sets glows on both sides of the Rhine before the ultimatum arrives."
 
+## Logic in Lua
+
+Script is good at saying what happens and clumsy at working something out. Comparing every neighbour by strength, distance and debt takes a page of temporary variables. Since version 0.4.0 one line in a decision, focus, event or on_action calls a function in a Lua file of the mod.
+
+```hoi4 common/lua/my_council.lua
+my_council = {}
+function my_council.reward()
+  local power = 20 +
+    hoi4.get("num_of_factories") / 2
+  if hoi4.trigger.has_war(true) then
+    power = power / 2
+  end
+  hoi4.effect.add_political_power(power)
+end
+```
+
+`lua = "my_council.reward"` in an effect runs it in the scope of that line. When the player points at the decision, the extender runs the function without changing anything and shows the effects it would have, with the numbers of that moment. So the tooltip cannot drift away from the code.
+
+Lua keeps nothing between two calls. Everything that should last goes into variables and flags, because only those are in the save. A call also has a limit of a million steps, so an endless loop ends with an error message and the game goes on.
+
+Lua can ask the map too. `hoi4.path` finds the cheapest road between two states with a price you set for each state, and `hoi4.regions` tells you which parts of a country are cut off. Effects, triggers and map questions in Lua have been seen in the game. [Control of windows](/wiki/tools/script-extender-lua-windows) from Lua still waits for that check. The wiki has a [guide with all calls](/wiki/tools/script-extender-lua).
+
 ## Two mods can change one window
 
 If two mods want a new button in the same window, each ships its own copy of the `.gui` file, the game takes one of them and the other button is gone. With insertions a mod ships only its change, a text file in `hse/insertions/`.
@@ -184,6 +206,10 @@ move 4 3
 ```
 
 The extender collects these files from all active mods and applies them while the game reads the original. You name elements, so the change survives when another mod rearranges the window. When two mods move the same element or set the same property, the first one wins and the log names the piece that lost. `find` and `replace` work for other text files too.
+
+## Finding your own mistakes
+
+With the launch option `-debug`, version 0.4.0 puts a small line at the lower left of a solo campaign that counts the errors of the active mods. Ctrl+Shift+E opens a list with file, line and reason. It gathers what the extender found in its own files, errors in Lua and the lines of the game's `error.log` that name a file of an active mod. Camera paths, scenes, map values and Lua count again after you save them, without a restart. This list is new and still waits for its check in the running game. [The guide](/wiki/tools/script-extender-find-errors) says which files need a restart.
 
 ## What it cannot do
 
@@ -201,7 +227,7 @@ The extender collects these files from all active mods and applies them while th
 ## Start
 
 1. Close the game and back up your saves.
-2. For [version 0.2.0](/downloads#d-hse), run `HOI4-Script-Extender-Setup.exe` or copy only `winmm.dll` from the ZIP next to `hoi4.exe`. [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) 1.0.6 also offers Script Extender 0.2.0 as an optional workflow. The files are unsigned. The release includes checksums, and you install updates by hand.
+2. For [version 0.4.0](/downloads#d-hse), run `HOI4-Script-Extender-Setup.exe` or copy only `winmm.dll` from the ZIP next to `hoi4.exe`. [HOI4 Agentic Setup](/blog/hoi4-agentic-setup) 1.0.6 also offers Script Extender 0.2.0 as an optional workflow. The files are unsigned. The release includes checksums, and you install updates by hand.
 3. Start the game and open `hse.log` in the folder `hoi4-script-extender` under `%LOCALAPPDATA%`. It says **ON** with the game version or **OFF** with the reason.
 4. To try it, copy a folder from `demo-mod/` and its `.mod` file into the `mod` folder under `Documents`, `Paradox Interactive`, `Hearts of Iron IV`, and enable it in your playset.
 

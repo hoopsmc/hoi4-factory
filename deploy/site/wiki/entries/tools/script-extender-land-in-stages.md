@@ -1,4 +1,4 @@
-[HOI4 Script Extender](/wiki/tools/script-extender) · v0.2.0 · [Land in stages](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/LAND.md)
+[HOI4 Script Extender](/wiki/tools/script-extender) · v0.4.0 · [Land in stages](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/LAND.md)
 
 This is experimental. It needs Python 3.10 or later and a new campaign, and the country example still needs a game check. The map keeps its original provinces, so ships cannot sail through a submerged one.
 

@@ -2,7 +2,7 @@
 title: "Loader, battle hooks and ground painting in the HOI4 Script Extender"
 short: "The internals of the Script Extender DLL: how it admits a game build, carries a battle into mod script, colours the ground from state flags, shares windows between mods and behaves after a load."
 date: 2026-12-29
-updated: 2026-12-31
+updated: 2027-01-02
 kind: article
 topic: Script Extender
 order: 17
@@ -17,13 +17,13 @@ A library inside a running game has to solve several problems that a script mod 
 
 The path runs through the Windows loader that admits a known build, modules that report which abilities they have, the battle report that is delivered to script at the end of the game hour, the return trip in which a state flag changes the drawn ground, insertions that let two mods share a window, and the rules for loading saves and joining shared games.
 
-The example is [version 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0) on Windows x64 with the Steam open beta 1.20.3.0.bb4c. The extender reports where something happened and the mod decides what follows. Script receives the state of a province, not its number.
+The example is [version 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0) on Windows x64 with the Steam open beta 1.20.3.0.bb4c. The extender reports where something happened and the mod decides what follows. Script receives the state of a province, not its number.
 
-::overview name="overview" alt="The Windows loader admits a known game build. Modules report what they can do. A battle supplies a state to script, a flag changes the picture and two mods share a window. Loading a save or joining a shared game changes what can run." caption="The paths through [HOI4 Script Extender 0.2.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.2.0). The example uses its Windows x64 release for the Steam open beta 1.20.3.0.bb4c, build 9926."
+::overview name="overview" alt="The Windows loader admits a known game build. Modules report what they can do. A battle supplies a state to script, a flag changes the picture and two mods share a window. Loading a save or joining a shared game changes what can run." caption="The paths through [HOI4 Script Extender 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0). The example uses its Windows x64 release for the Steam open beta 1.20.3.0.bb4c, build 9926."
 
 ## Who decides what a victory does
 
-In the [battle recording](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/README.md) a state in Ethiopia lights up red as fighting starts. When the battle is won, the ground turns to ash. There is a decision hidden in that picture. The extender knows where the battle took place. The mod decides what a victory should do to the land.
+In the [battle recording](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/README.md) a state in Ethiopia lights up red as fighting starts. When the battle is won, the ground turns to ash. There is a decision hidden in that picture. The extender knows where the battle took place. The mod decides what a victory should do to the land.
 
 The design keeps those decisions separate. Another mod might count victories, give a country a medal or do nothing until it has won three battles in the same state. None of that should require a new version of the program that reports the battle.
 
@@ -31,7 +31,7 @@ The [introduction to the Script Extender](/blog/hoi4-script-extender) shows the 
 
 ## The first decision belongs to the loader
 
-::drawing name="startup" part="Loading the extender" alt="At startup the game loads the local library. Normal multimedia calls continue to Windows. Markers and a check of the game build decide whether any extender work may start." caption="The [installation and startup rules](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/README.md#install-and-remove) for the released library."
+::drawing name="startup" part="Loading the extender" alt="At startup the game loads the local library. Normal multimedia calls continue to Windows. Markers and a check of the game build decide whether any extender work may start." caption="The [installation and startup rules](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/README.md#install-and-remove) for the released library."
 
 When the game starts, Windows loads `winmm.dll` from beside `hoi4.exe`. A DLL is a library of code a program can use while it runs. The extender supplies a library with that name and passes the ordinary multimedia calls on to Windows. That also explains a practical limit of the installation. If another tool already owns that file beside the game, leave it there. Both tools would need the same name.
 
@@ -43,7 +43,7 @@ On an unknown build the extender leaves the game alone. On a recognised one it s
 
 ## How script asks for one ability
 
-::drawing name="switches" part="Modules and switches" alt="The core checks each module. A successful installation changes the answer read from that feature’s trigger file. A missing feature leaves a working fallback." caption="The [mod interface](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/INTERFACE.md) and the [battle trigger in the example mod](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/demo-mod/hse_moments_demo/common/scripted_triggers/hse_feature_battles.txt)."
+::drawing name="switches" part="Modules and switches" alt="The core checks each module. A successful installation changes the answer read from that feature’s trigger file. A missing feature leaves a working fallback." caption="The [mod interface](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/INTERFACE.md) and the [battle trigger in the example mod](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/demo-mod/hse_moments_demo/common/scripted_triggers/hse_feature_battles.txt)."
 
 A module is the part of the extender responsible for one ability. Reporting land battles and colouring the ground are separate modules. If one fails its checks the others can still work. A mod that needs battle reports can ask `hse_feature_battles`. Asking `hse_present` would tell it only that the extender is there.
 
@@ -61,7 +61,7 @@ The distinction matters for zipped mods. The game can read an entry in an archiv
 
 ## The country that lost its last division
 
-::drawing name="battle" part="A battle reaches script" alt="The battle module remembers the participating countries. It queues a report per country with the first opponent and the state. At the end of the hour the reports run in order." caption="The [battle example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/demo-mod/hse_moments_demo/common/on_actions/hse_moments_demo_on_actions.txt) logs the three scopes a mod receives."
+::drawing name="battle" part="A battle reaches script" alt="The battle module remembers the participating countries. It queues a report per country with the first opponent and the state. At the end of the hour the reports run in order." caption="The [battle example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/demo-mod/hse_moments_demo/common/on_actions/hse_moments_demo_on_actions.txt) logs the three scopes a mod receives."
 
 An `on_action` is a point at which the game can run script supplied by mods. The extender adds `hse_on_battle_started`, `hse_on_battle_won` and `hse_on_battle_lost` for land combat. Several mods can listen to the same one.
 
@@ -75,7 +75,7 @@ The code observing combat makes a note. Running arbitrary mod effects while the 
 
 ## The trip back to the ground
 
-::drawing name="ground" part="A flag becomes ash" alt="The mod sets a flag on a state. The ground module selects a tint, supplies the provinces and lets the map shader draw a soft edge. A simpler striped picture remains possible." caption="The [ground flags and their priorities](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/ABILITIES.md) and two excerpts from the [release examples](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/README.md#what-a-mod-can-do)."
+::drawing name="ground" part="A flag becomes ash" alt="The mod sets a flag on a state. The ground module selects a tint, supplies the provinces and lets the map shader draw a soft edge. A simpler striped picture remains possible." caption="The [ground flags and their priorities](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/ABILITIES.md) and two excerpts from the [release examples](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/README.md#what-a-mod-can-do)."
 
 Here are two parts of the public examples. On the left the battle tells the mod which state to colour. On the right a separate example names state 41 directly. The long form of `set_state_flag` gives the effect a strength.
 
@@ -108,7 +108,7 @@ The state has the same terrain it had a moment ago. A movement penalty or a cost
 
 ## Two mods change one window
 
-::drawing name="window" part="A shared window" alt="Two insertion files target named elements in the same window. Compatible edits share one result. A conflicting replacement leaves the first change in place and the missing part can be reported to script." caption="The [insertions language](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/ABILITIES.md#insertions) and its [grouping and missing-part rules](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/INTERFACE.md#grouping-insertions)."
+::drawing name="window" part="A shared window" alt="Two insertion files target named elements in the same window. Compatible edits share one result. A conflicting replacement leaves the first change in place and the missing part can be reported to script." caption="The [insertions language](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/INSERTIONS.md) and its [grouping and missing-part rules](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/INTERFACE.md#grouping-insertions)."
 
 Suppose one mod wants to move the glow on an alert and another wants to make it smaller. If each supplies a whole copy of `interface/alerts.gui`, the game has to choose a file. Instead the mods can put short instructions in their own `hse/insertions` directories. Here I have divided the public example between two files to show what each author would supply.
 
@@ -135,17 +135,17 @@ An author can name a group with `part signal_alerts` and ship the corresponding 
 
 ## Loading an earlier campaign
 
-::drawing name="saves" part="Saving and loading" alt="The save carries ordinary flags and the results of effects. Loading a campaign replaces the old map state, and the extender reads the newly loaded flags to prepare the picture again." caption="The [rules for existing saves](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/README.md#install-and-remove) and the [staged coast example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/LAND.md) in this release."
+::drawing name="saves" part="Saving and loading" alt="The save carries ordinary flags and the results of effects. Loading a campaign replaces the old map state, and the extender reads the newly loaded flags to prepare the picture again." caption="The [rules for existing saves](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/README.md#install-and-remove) and the [staged coast example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/LAND.md) in this release."
 
-Save before the battle, win it and save again. The later campaign can contain the flag that asks for ash and the extra point of war support from the [ten-line example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/README.md#a-mod-in-ten-lines). Neither save needs a picture of every black patch. After a successful load the extender can read the restored flags and prepare the ground again, even while the clock is paused. Browsing the list of saves should leave the current picture alone.
+Save before the battle, win it and save again. The later campaign can contain the flag that asks for ash and the extra point of war support from the [ten-line example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/README.md#a-mod-in-ten-lines). Neither save needs a picture of every black patch. After a successful load the extender can read the restored flags and prepare the ground again, even while the clock is paused. Browsing the list of saves should leave the current picture alone.
 
 Removing the library stops it from drawing the ash. The flag can remain in the save and bring the ash back when the library returns. A reward already paid by script can stay in the treasury throughout. Removing the library is a poor way to undo a campaign decision.
 
-The experimental [Talvyr example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/LAND.md#start-with-a-new-country) shows why the map files matter too. The campaign stores the stage reached by a chain of reclaimed states. The mod already supplies those provinces on its map. Covering one with water does not create a sea route through it. The example asks the tester to save after the second step, finish the third and reload while paused. The third stretch should be underwater again. That is a test the guide asks for, and the country example still needs its full game check.
+The experimental [Talvyr example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/LAND.md#start-with-a-new-country) shows why the map files matter too. The campaign stores the stage reached by a chain of reclaimed states. The mod already supplies those provinces on its map. Covering one with water does not create a sea route through it. The example asks the tester to save after the second step, finish the third and reload while paused. The third stretch should be underwater again. That is a test the guide asks for, and the country example still needs its full game check.
 
 ## The difference between a startup answer and a shared game
 
-::drawing name="shared" part="Shared games" alt="A marker selects visual mode at startup. It leaves trigger files unchanged and limits file edits. A shared session suppresses rules. Matching checksums alone cannot establish that two campaigns will stay in step." caption="The release’s [multiplayer notes](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/MULTIPLAYER.md) distinguish visual mode from the restrictions applied when a shared game opens."
+::drawing name="shared" part="Shared games" alt="A marker selects visual mode at startup. It leaves trigger files unchanged and limits file edits. A shared session suppresses rules. Matching checksums alone cannot establish that two campaigns will stay in step." caption="The release’s [multiplayer notes](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/MULTIPLAYER.md) distinguish visual mode from the restrictions applied when a shared game opens."
 
 The game reads the feature triggers before it knows who will join the campaign. In an ordinary launch a trigger can therefore have answered yes for a rule that later stays off in a shared game. Battle reports are among the things that stay off.
 
@@ -153,4 +153,4 @@ With `hse-shared.txt` present at startup, the extender leaves the trigger files 
 
 For a visual effect, put the same ordinary state flag into the event on every computer. Leave it outside a test of `hse_feature_ground`. In visual mode that trigger keeps the fallback answer, so a positive test would prevent the mod from setting the flag the renderer needs.
 
-Multiplayer is unverified in 0.2.0. Matching lobby checksums say very little about what happens ten days into a campaign or after a joint reload. For a session people need to rely on, the [release guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/MULTIPLAYER.md) recommends taking the extender out on every computer and using a mod that works without it.
+Multiplayer is unverified in 0.4.0. Matching lobby checksums say very little about what happens ten days into a campaign or after a joint reload. For a session people need to rely on, the [release guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/MULTIPLAYER.md) recommends taking the extender out on every computer and using a mod that works without it.
