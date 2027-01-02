@@ -1,4 +1,4 @@
-[HOI4 Live Tools](/wiki/tools/live-tools) · v1.6.0 · [Campaign guide](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.6.0/docs/CAMPAIGN_GUIDE.md)
+[HOI4 Live Tools](/wiki/tools/live-tools) · v1.7.0 · [Campaign guide](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.7.0/docs/CAMPAIGN_GUIDE.md)
 
 `hoi4-live play` runs campaigns on a Mac with Apple silicon. Run `hoi4-live doctor` first and start a new campaign, paused on the first day.
 

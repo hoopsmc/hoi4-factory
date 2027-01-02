@@ -2,7 +2,7 @@
 title: "HOI4 Live Tools: letting an agent test and play in the running game"
 short: "An MCP server through which a coding agent reads the running game, acts with ordinary player input, tests a mod against a plan and plays campaigns."
 date: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-02
 kind: article
 topic: Live Tools
 order: 4
@@ -39,7 +39,7 @@ Somebody has to start the game, look, and read the log after every change. Live 
 
 HOI4 Live Tools is an [MCP](https://modelcontextprotocol.io/) server. MCP is the protocol a coding agent (Claude Code, Codex, Cursor, OpenCode) uses to call tools. With it the agent can read the game while it runs, act through the same mouse and keyboard a player uses, fire events and effects in a testing session, read the logs and write a report. It can also play campaigns from a plan.
 
-Live Tools is experimental. [Version 1.6.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0) supports Windows, Apple silicon Macs and Linux x86_64 on the same Steam open beta, 1.20.3.0.bb4c (9926).
+Live Tools is experimental. [Version 1.7.0](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.7.0) supports Windows, Apple silicon Macs and Linux x86_64 on the same Steam open beta, 1.20.3.0.bb4c (9926). In 1.7.0 the agent can read the date, pause and resume without the telemetry mod, replies are smaller, an ignored START in the lobby is pressed again, and `hoi4-live modlog` makes [a report from the numbers a mod writes to its log](/wiki/tools/live-tools-mod-log). This version has been tested with recorded screens and has not been run in the game yet.
 
 The [technical map of Live Tools](/blog/how-live-tools-works) follows one focus order through the journal and shows how a test plan and a campaign use the next reading of the game.
 
@@ -138,9 +138,9 @@ On a Windows test run I can ask whether the right event opened and which flag it
 
 | Platform | What to use |
 | --- | --- |
-| Windows x64 | The 1.6.0 installer for the current open beta |
-| Apple silicon Mac | The 1.6.0 installer and the [macOS notes](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/STATUS.md#limits-on-macos) |
-| Linux x86_64 | Follow the [Linux installation steps](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.6.0). Start the native Steam game with `hoi4-live start`. The reader can inspect an event while you choose the answer. |
+| Windows x64 | The 1.7.0 installer for the current open beta |
+| Apple silicon Mac | The 1.7.0 installer and the [macOS notes](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.7.0/docs/STATUS.md#limits-on-macos) |
+| Linux x86_64 | Follow the [Linux installation steps](https://github.com/hoopsmc/HOI4-Live-Tools/releases/tag/v1.7.0). Start the native Steam game with `hoi4-live start`. The reader can inspect an event while you choose the answer. |
 
 > [!LIMIT]
 > The native reader checks the game build. If the check fails on Windows, some clock and state tools can still answer from other sources.
@@ -149,11 +149,11 @@ And a passed claim only says that the claim holds. It cannot tell you that your 
 
 ## How to start
 
-With Python 3.9 or newer and an MCP client installed, use the [download for your platform](/downloads#d-live). To move from 1.5.2 to 1.6.0, run the installer again and restart the client. On Linux the release notes supersede the older installation guide inside the ZIP.
+With Python 3.9 or newer and an MCP client installed, use the [download for your platform](/downloads#d-live). To move to 1.7.0 from an earlier version, run the installer again and restart the client. On Linux the release notes supersede the older installation guide inside the ZIP.
 
 Then run `hoi4-live doctor`, which names each missing item and the step that fixes it. To test a mod, set `HOI4_TEST_MODE=1` in the `env` block of the server in your client's settings, restart the client, open your mod and say "Test my mod."
 
-See [Testing a mod](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.6.0/docs/MOD_TESTING.md) for the test session and [the README](https://github.com/hoopsmc/HOI4-Live-Tools) for installation details.
+See [Testing a mod](https://github.com/hoopsmc/HOI4-Live-Tools/blob/v1.7.0/docs/MOD_TESTING.md) for the test session and [the README](https://github.com/hoopsmc/HOI4-Live-Tools) for installation details.
 
 ## Where it sits
 
