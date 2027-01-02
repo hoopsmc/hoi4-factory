@@ -44,7 +44,10 @@
       "lore-black-roots",
       "lore-war-of-unbinding"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/scenes/lore-long-occupation.webp",
+    "alt": "A walled city at dusk with black banners and cold blue lamps",
+    "caption": "A city in the Third Age. From the Chronicle of Aoaz in the game."
   },
   {
     "slug": "lore-unconquered-forest",

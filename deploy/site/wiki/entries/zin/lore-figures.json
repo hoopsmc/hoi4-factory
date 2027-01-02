@@ -339,7 +339,10 @@
       "lore-hollow-crown",
       "lore-elven-refusal"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/scenes/lore-second-age-defenders.webp",
+    "alt": "A long grey city wall with towers above a river",
+    "caption": "A wall of the Second Age. From the Chronicle of Aoaz in the game."
   },
   {
     "slug": "lore-arelon",
@@ -622,6 +625,9 @@
       "lore-folding-and-sale",
       "lore-golden-king"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/scenes/lore-eronel.webp",
+    "alt": "A young prince stands before a ruler on high steps while clerks hold up rolls",
+    "caption": "Prince Eronel makes his request. A picture from the game."
   }
 ]

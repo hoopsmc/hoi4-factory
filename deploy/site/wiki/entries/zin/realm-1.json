@@ -280,7 +280,10 @@
       "raids",
       "master-smiths"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/hall-of-heirlooms.webp",
+    "alt": "An open chest lined with red velvet, its places empty",
+    "caption": "A chest for the relics of Aoaz. From the Chronicle of Aoaz in the game."
   },
   {
     "slug": "master-smiths",
@@ -304,7 +307,10 @@
       "heroes",
       "guild-works"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/master-smiths.webp",
+    "alt": "Smiths take an order before a gate with carts of ore",
+    "caption": "An order for the master smiths. A picture from the game."
   },
   {
     "slug": "house-of-letters",
@@ -334,7 +340,10 @@
       "spies",
       "hall-of-heirlooms"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/house-of-letters.webp",
+    "alt": "Scholars bend over a sheet of signs by candlelight",
+    "caption": "Readers at work in the House of Letters. A picture from the game."
   },
   {
     "slug": "raise-a-beast",
@@ -418,7 +427,10 @@
       "voyages",
       "house-of-letters"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/scouts-on-the-road.webp",
+    "alt": "A young scout and two elders at a table with a map by the harbour",
+    "caption": "Scouts report at a map. A picture from the game."
   },
   {
     "slug": "book-of-beings",
@@ -713,7 +725,10 @@
       "levy",
       "captives"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/people-of-the-land.webp",
+    "alt": "A petitioner speaks in a grey hall while others wait",
+    "caption": "The people bring their grievances. A picture from the game."
   },
   {
     "slug": "sworn-peace",
@@ -739,6 +754,9 @@
       "leagues",
       "word-on-the-road"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/sworn-peace.webp",
+    "alt": "Envoys of two houses at a table with painted portraits, scrolls and jewels",
+    "caption": "Two houses bargain over a match. A picture from the game."
   }
 ]

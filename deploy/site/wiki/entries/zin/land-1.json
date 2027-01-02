@@ -68,7 +68,10 @@
       "towers",
       "lore-great-wall"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/beacons-on-the-wall.webp",
+    "alt": "A rider with a sword banner looks back at a beacon burning on a height",
+    "caption": "The beacon line. A picture from the game."
   },
   {
     "slug": "call-fire",
@@ -584,6 +587,9 @@
       "disaster-avalanche",
       "weather"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/gates-and-snow.webp",
+    "alt": "Men in furs at a snowy gate with two banners",
+    "caption": "Snow in the passes. A picture from the game."
   }
 ]

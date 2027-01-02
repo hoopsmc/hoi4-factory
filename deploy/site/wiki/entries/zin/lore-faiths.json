@@ -208,7 +208,10 @@
       "lore-new-gods",
       "lore-order-of-being"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/scenes/lore-lesser-new-gods.webp",
+    "alt": "A round pool in a garden under the moon",
+    "caption": "The garden where the new gods gathered. From the Chronicle of Aoaz in the game."
   },
   {
     "slug": "lore-faith-of-deliverer",

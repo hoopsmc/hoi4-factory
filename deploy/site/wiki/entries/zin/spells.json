@@ -84,7 +84,10 @@
       "magic",
       "school-iron-and-siege"
     ],
-    "icon": "/img/wiki/zin/icons/spell-foundry-fire.webp"
+    "icon": "/img/wiki/zin/icons/spell-foundry-fire.webp",
+    "image": "/img/wiki/zin/spells/strike-burning-pitch.webp",
+    "alt": "Molten metal poured from a furnace",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -99,7 +102,10 @@
       "magic",
       "school-iron-and-siege"
     ],
-    "icon": "/img/wiki/zin/icons/spell-giant-hammer.webp"
+    "icon": "/img/wiki/zin/icons/spell-giant-hammer.webp",
+    "image": "/img/wiki/zin/spells/strike-siege-stones.webp",
+    "alt": "A trebuchet against an evening sky",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -114,7 +120,10 @@
       "magic",
       "school-stone-and-deep-halls"
     ],
-    "icon": "/img/wiki/zin/icons/spell-cliff-edge.webp"
+    "icon": "/img/wiki/zin/icons/spell-cliff-edge.webp",
+    "image": "/img/wiki/zin/spells/strike-rockfall.webp",
+    "alt": "A steep path between snowy peaks",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -129,7 +138,10 @@
       "magic",
       "school-stone-and-deep-halls"
     ],
-    "icon": "/img/wiki/zin/icons/spell-rune-stone.webp"
+    "icon": "/img/wiki/zin/icons/spell-rune-stone.webp",
+    "image": "/img/wiki/zin/spells/strike-ground-answers.webp",
+    "alt": "Steps leading down into a dark tunnel",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -144,7 +156,10 @@
       "magic",
       "school-stone-and-deep-halls"
     ],
-    "icon": "/img/wiki/zin/icons/spell-fort-wall.webp"
+    "icon": "/img/wiki/zin/icons/spell-fort-wall.webp",
+    "image": "/img/wiki/zin/spells/strike-cairn-stones.webp",
+    "alt": "A carved standing stone among others",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -159,7 +174,10 @@
       "magic",
       "school-sand-and-wind"
     ],
-    "icon": "/img/wiki/zin/icons/spell-ember-desert.webp"
+    "icon": "/img/wiki/zin/icons/spell-ember-desert.webp",
+    "image": "/img/wiki/zin/spells/strike-sandstorm.webp",
+    "alt": "Red dunes below a black storm",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -174,7 +192,10 @@
       "magic",
       "school-sand-and-wind"
     ],
-    "icon": "/img/wiki/zin/icons/spell-sunhot-spear.webp"
+    "icon": "/img/wiki/zin/icons/spell-sunhot-spear.webp",
+    "image": "/img/wiki/zin/spells/strike-noon-glare.webp",
+    "alt": "A golden disc behind a white curtain",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -189,7 +210,10 @@
       "magic",
       "school-sand-and-wind"
     ],
-    "icon": "/img/wiki/zin/icons/spell-storm-veil.webp"
+    "icon": "/img/wiki/zin/icons/spell-storm-veil.webp",
+    "image": "/img/wiki/zin/spells/strike-whirlwind.webp",
+    "alt": "A dust storm over a burning plain",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -204,7 +228,10 @@
       "magic",
       "school-sand-and-wind"
     ],
-    "icon": "/img/wiki/zin/icons/spell-camel-rider.webp"
+    "icon": "/img/wiki/zin/icons/spell-camel-rider.webp",
+    "image": "/img/wiki/zin/spells/strike-a-jinn-unbound.webp",
+    "alt": "A golden mask behind a dark veil",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -219,7 +246,10 @@
       "magic",
       "school-frost-and-snow"
     ],
-    "icon": "/img/wiki/zin/icons/spell-ice-cavern.webp"
+    "icon": "/img/wiki/zin/icons/spell-ice-cavern.webp",
+    "image": "/img/wiki/zin/spells/strike-ice-lances.webp",
+    "alt": "Broken ice on a frozen sea",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -234,7 +264,10 @@
       "magic",
       "school-frost-and-snow"
     ],
-    "icon": "/img/wiki/zin/icons/spell-footprints-snow.webp"
+    "icon": "/img/wiki/zin/icons/spell-footprints-snow.webp",
+    "image": "/img/wiki/zin/spells/strike-white-wind.webp",
+    "alt": "A snowy peak below a starry sky",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -249,7 +282,10 @@
       "magic",
       "school-frost-and-snow"
     ],
-    "icon": "/img/wiki/zin/icons/spell-snow-peak.webp"
+    "icon": "/img/wiki/zin/icons/spell-snow-peak.webp",
+    "image": "/img/wiki/zin/spells/strike-avalanche.webp",
+    "alt": "Footprints across a wide snowfield",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -264,7 +300,10 @@
       "magic",
       "school-root-and-living-wood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-ent-branch.webp"
+    "icon": "/img/wiki/zin/icons/spell-ent-branch.webp",
+    "image": "/img/wiki/zin/spells/strike-root-grasp.webp",
+    "alt": "A twisted root with young leaves",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -279,7 +318,10 @@
       "magic",
       "school-root-and-living-wood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-kilinti-grove.webp"
+    "icon": "/img/wiki/zin/icons/spell-kilinti-grove.webp",
+    "image": "/img/wiki/zin/spells/strike-rain-of-thorns.webp",
+    "alt": "A path through twisted old trees",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -294,7 +336,10 @@
       "magic",
       "school-root-and-living-wood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-forest-ancient.webp"
+    "icon": "/img/wiki/zin/icons/spell-forest-ancient.webp",
+    "image": "/img/wiki/zin/spells/strike-wood-rises.webp",
+    "alt": "A white tree in a clearing",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -309,7 +354,10 @@
       "magic",
       "school-light-and-healing"
     ],
-    "icon": "/img/wiki/zin/icons/spell-gala-sun.webp"
+    "icon": "/img/wiki/zin/icons/spell-gala-sun.webp",
+    "image": "/img/wiki/zin/spells/strike-sun-lance.webp",
+    "alt": "A white spear in front of pale cloth",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -324,7 +372,10 @@
       "magic",
       "school-light-and-healing"
     ],
-    "icon": "/img/wiki/zin/icons/spell-healer-herbs.webp"
+    "icon": "/img/wiki/zin/icons/spell-healer-herbs.webp",
+    "image": "/img/wiki/zin/spells/strike-mending-light.webp",
+    "alt": "People kneel together in a beam of light",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -339,7 +390,10 @@
       "magic",
       "school-light-and-healing"
     ],
-    "icon": "/img/wiki/zin/icons/spell-miracle-light.webp"
+    "icon": "/img/wiki/zin/icons/spell-miracle-light.webp",
+    "image": "/img/wiki/zin/spells/strike-holy-light.webp",
+    "alt": "A domed temple with a golden sun at its top",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -354,7 +408,10 @@
       "magic",
       "school-light-and-healing"
     ],
-    "icon": "/img/wiki/zin/icons/spell-sun-veiled.webp"
+    "icon": "/img/wiki/zin/icons/spell-sun-veiled.webp",
+    "image": "/img/wiki/zin/spells/strike-noon-fire.webp",
+    "alt": "Sunbeams through clouds over a lake",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -369,7 +426,10 @@
       "magic",
       "school-fire-and-blood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-potent-blade.webp"
+    "icon": "/img/wiki/zin/icons/spell-potent-blade.webp",
+    "image": "/img/wiki/zin/spells/strike-blood-call.webp",
+    "alt": "A war horn on glowing coals",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -384,7 +444,10 @@
       "magic",
       "school-fire-and-blood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-ashen-waste.webp"
+    "icon": "/img/wiki/zin/icons/spell-ashen-waste.webp",
+    "image": "/img/wiki/zin/spells/strike-rain-of-cinders.webp",
+    "alt": "A tall gate glowing red",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -399,7 +462,10 @@
       "magic",
       "school-fire-and-blood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-nether-gate.webp"
+    "icon": "/img/wiki/zin/icons/spell-nether-gate.webp",
+    "image": "/img/wiki/zin/spells/strike-fire-of-the-nether.webp",
+    "alt": "A stone throne between burning bowls",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -414,7 +480,10 @@
       "magic",
       "school-grave"
     ],
-    "icon": "/img/wiki/zin/icons/spell-grave-field.webp"
+    "icon": "/img/wiki/zin/icons/spell-grave-field.webp",
+    "image": "/img/wiki/zin/spells/strike-grave-hands.webp",
+    "alt": "A lone spear on a dark moor",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -429,7 +498,10 @@
       "magic",
       "school-grave"
     ],
-    "icon": "/img/wiki/zin/icons/spell-silent-throne.webp"
+    "icon": "/img/wiki/zin/icons/spell-silent-throne.webp",
+    "image": "/img/wiki/zin/spells/strike-chill-of-the-night.webp",
+    "alt": "An empty black throne at the top of steps",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -444,7 +516,10 @@
       "magic",
       "school-grave"
     ],
-    "icon": "/img/wiki/zin/icons/spell-bones-risen.webp"
+    "icon": "/img/wiki/zin/icons/spell-bones-risen.webp",
+    "image": "/img/wiki/zin/spells/strike-storm-of-bones.webp",
+    "alt": "A dark host drawn up under a low sky",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -459,7 +534,10 @@
       "magic",
       "school-storm-and-tide"
     ],
-    "icon": "/img/wiki/zin/icons/spell-warship-sail.webp"
+    "icon": "/img/wiki/zin/icons/spell-warship-sail.webp",
+    "image": "/img/wiki/zin/spells/strike-black-squall.webp",
+    "alt": "A green wave breaking over harbour posts",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -474,7 +552,10 @@
       "magic",
       "school-storm-and-tide"
     ],
-    "icon": "/img/wiki/zin/icons/spell-storm-sea.webp"
+    "icon": "/img/wiki/zin/icons/spell-storm-sea.webp",
+    "image": "/img/wiki/zin/spells/strike-waterspout.webp",
+    "alt": "A ship driven onto rocks",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -489,7 +570,10 @@
       "magic",
       "school-storm-and-tide"
     ],
-    "icon": "/img/wiki/zin/icons/spell-strait-chain.webp"
+    "icon": "/img/wiki/zin/icons/spell-strait-chain.webp",
+    "image": "/img/wiki/zin/spells/strike-storm-of-the-straits.webp",
+    "alt": "A heavy chain across a rocky strait",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -504,7 +588,10 @@
       "magic",
       "school-iron-and-siege"
     ],
-    "icon": "/img/wiki/zin/icons/spell-siege-trebuchet.webp"
+    "icon": "/img/wiki/zin/icons/spell-siege-trebuchet.webp",
+    "image": "/img/wiki/zin/spells/strike-great-bolts.webp",
+    "alt": "A heavy stone hammer bound with leather",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -519,7 +606,10 @@
       "magic",
       "school-stone-and-deep-halls"
     ],
-    "icon": "/img/wiki/zin/icons/spell-mountain-pass.webp"
+    "icon": "/img/wiki/zin/icons/spell-mountain-pass.webp",
+    "image": "/img/wiki/zin/spells/strike-flint-hail.webp",
+    "alt": "A bright sword lying on mossy rock",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -534,7 +624,10 @@
       "magic",
       "school-stone-and-deep-halls"
     ],
-    "icon": "/img/wiki/zin/icons/spell-mine-cart.webp"
+    "icon": "/img/wiki/zin/icons/spell-mine-cart.webp",
+    "image": "/img/wiki/zin/spells/strike-deep-knock.webp",
+    "alt": "An ore cart in a mine lit by lanterns",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -549,7 +642,10 @@
       "magic",
       "school-sand-and-wind"
     ],
-    "icon": "/img/wiki/zin/icons/spell-sea-charts.webp"
+    "icon": "/img/wiki/zin/icons/spell-sea-charts.webp",
+    "image": "/img/wiki/zin/spells/strike-salt-wind.webp",
+    "alt": "A caravan of pack animals beside a river",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -564,7 +660,10 @@
       "magic",
       "school-frost-and-snow"
     ],
-    "icon": "/img/wiki/zin/icons/spell-ice-field.webp"
+    "icon": "/img/wiki/zin/icons/spell-ice-field.webp",
+    "image": "/img/wiki/zin/spells/strike-black-hail.webp",
+    "alt": "A black plain under a grey sky",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -579,7 +678,10 @@
       "magic",
       "school-frost-and-snow"
     ],
-    "icon": "/img/wiki/zin/icons/spell-frozen-gate.webp"
+    "icon": "/img/wiki/zin/icons/spell-frozen-gate.webp",
+    "image": "/img/wiki/zin/spells/strike-stilling-cold.webp",
+    "alt": "A frozen waterfall under a stone arch",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -594,7 +696,10 @@
       "magic",
       "school-root-and-living-wood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-sun-flowers.webp"
+    "icon": "/img/wiki/zin/icons/spell-sun-flowers.webp",
+    "image": "/img/wiki/zin/spells/strike-sleeping-pollen.webp",
+    "alt": "White lilies in morning light",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -609,7 +714,10 @@
       "magic",
       "school-root-and-living-wood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-mushroom-grove.webp"
+    "icon": "/img/wiki/zin/icons/spell-mushroom-grove.webp",
+    "image": "/img/wiki/zin/spells/strike-briar-ring.webp",
+    "alt": "A great old tree in a wood",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -624,7 +732,10 @@
       "magic",
       "school-light-and-healing"
     ],
-    "icon": "/img/wiki/zin/icons/spell-lantern-chain.webp"
+    "icon": "/img/wiki/zin/icons/spell-lantern-chain.webp",
+    "image": "/img/wiki/zin/spells/strike-lantern-flare.webp",
+    "alt": "Lanterns along a path at dusk",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -639,7 +750,10 @@
       "magic",
       "school-fire-and-blood"
     ],
-    "icon": "/img/wiki/zin/icons/spell-eye-watchful.webp"
+    "icon": "/img/wiki/zin/icons/spell-eye-watchful.webp",
+    "image": "/img/wiki/zin/spells/strike-ember-swarm.webp",
+    "alt": "Two black wax seals on red ribbon",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -654,7 +768,10 @@
       "magic",
       "school-grave"
     ],
-    "icon": "/img/wiki/zin/icons/spell-black-compact.webp"
+    "icon": "/img/wiki/zin/icons/spell-black-compact.webp",
+    "image": "/img/wiki/zin/spells/strike-crow-tithe.webp",
+    "alt": "Graves before a broken aqueduct in the mist",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -669,7 +786,10 @@
       "magic",
       "school-grave"
     ],
-    "icon": "/img/wiki/zin/icons/spell-grave-host.webp"
+    "icon": "/img/wiki/zin/icons/spell-grave-host.webp",
+    "image": "/img/wiki/zin/spells/strike-barrow-bell.webp",
+    "alt": "A hanging censer with smoke",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
@@ -684,7 +804,10 @@
       "magic",
       "school-storm-and-tide"
     ],
-    "icon": "/img/wiki/zin/icons/spell-anchor-rope.webp"
+    "icon": "/img/wiki/zin/icons/spell-anchor-rope.webp",
+    "image": "/img/wiki/zin/spells/strike-salt-breaker.webp",
+    "alt": "A lighthouse on a rock in heavy seas",
+    "caption": "The sign on its page in the Book of Beings in the game."
   },
   {
     "status": "In development",
