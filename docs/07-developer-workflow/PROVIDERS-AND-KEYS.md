@@ -18,8 +18,8 @@ Read a key per command, pass it only to the child that needs it, and never echo 
 ## ChatGPT sign-in and images
 
 - The sign-in is for image generation only (D-234). A test that needs Codex is recorded as not run with its steps, and runs only on a funded API key or another account the maintainer names.
-- Every HOI4 game asset is made with hoi4-imagegen. The general `gptimage` server uses the same sign-in outside its pacing, and both at once get the sign-in revoked.
-- `gptimage` may make HOI4 Factory web page mockups (D-52): one request at a time with a pause, never while a hoi4-imagegen job runs, and stop at the first sign-in error.
+- Every picture of a HOI4 project is made with hoi4-imagegen, page mockups included (D-421). The general `gptimage` server is for projects outside HOI4.
+- Each tool has its own sign-in. Two tools on one sign-in get it revoked. Stop at the first sign-in error.
 
 ## Tripo and 3D units
 

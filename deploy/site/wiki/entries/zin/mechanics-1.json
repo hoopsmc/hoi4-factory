@@ -14,9 +14,11 @@
       "raids",
       "bosses",
       "magic",
-      "lore-golden-king"
+      "lore-golden-king",
+      "hall-of-heirlooms",
+      "master-smiths"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "image": "/img/wiki/zin/heroes.png",
     "alt": "In the Hall of Heroes, Learn previews Gilded Plate for the Golden King beside the alternative, The Houses of the First Light.",
     "caption": "An assisted demonstration in a development build. At ten battle days the king can learn Gilded Plate to raise his maximum health by 30. His current health stays at 100.",
@@ -39,9 +41,12 @@
       "runes",
       "heroes",
       "minibosses",
-      "armies"
+      "armies",
+      "great-rites",
+      "gathering-spell",
+      "old-words"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "status": "In development"
   },
   {
@@ -61,7 +66,7 @@
       "bosses",
       "heroes"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "image": "/blog/how-zin-is-built/table.webp",
     "alt": "The Rune Table in play with two signs on the rim and empty shelves",
     "caption": "The Rune Table in a running campaign. The signs available to this court are on the rim.",
@@ -83,10 +88,11 @@
       "heroes",
       "towers",
       "economy",
-      "trade"
+      "trade",
+      "raid-targets"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "status": "In development",
-    "body": "A raid is an expedition that sends a party against a particular target without requiring a declaration of war. Open Raids in the main row of window buttons. The prize depends on the target. A granary loses the grain stored there. A harbour may suffer damage or surrender two convoys and twelve coins. A goblin company undermining a settlement can deepen that warren and add to the wider Brood. Local tunnel depth and the size of the Brood are separate. Many other raids belong to particular lands, and each names its own prize and danger.\n\n### Duration and recovery {#how-long-is-the-commitment}\n\nA party is 40 people. Most roads take six days, and some take longer. The company then needs 90 days before the next raid. The Dusk Ride from [Aenor](/wiki/zin/realm-aenor) into the Bloody Forest burns the dens by the border and can stop its night raids for half a year. Other targets have their own terms.\n\n| Plan | Usual odds | A called watch takes |\n| --- | --- | --- |\n| Careful | 80% | 15 |\n| Bold, for a larger prize | 55% | 30 |\n\nA leading hero adds 15 to the odds and scouts add 10. Some targets set their own odds, and the raid window shows the figure before you send anyone.\n\nA party can leave with a field hero. The appointment reserves that person, even while another hero is being inspected in the [Hall](/wiki/zin/heroes). A leader overtaken by a stun, a change of court or the loss of their host can no longer carry out the order.\n\n### Defence against raids {#what-can-the-defender-do}\n\nWhen scouts mark a way into your land you can call out the watch for 10 Authority. It lowers the raiders' odds and never decides alone. A ward or a [tower](/wiki/zin/towers) stops the raid. The cost of protection stands against what is actually at risk. Three grain in a full growing season are easier to replace than three grain in an isolated city on the eve of winter.\n\n### Trophies {#who-keeps-a-trophy}\n\nThe first winning realm on the Dusk Ride receives the Dusk Standard once. It can stay in the Hall or go to a rider. A mounted bearer leading a repulsed expedition brings eight more people home. Owning the Standard is only the first step. Who carries it and who leads the next party determine whether it helps.\n\n## In the first year\n\n1. Open Raids and read the target, the road and the danger before anyone marches.\n2. Start with the careful plan.\n3. Call the watch when a company is sighted and the target is worth 10 Authority.\n\n## What goes wrong\n\n- Send is grey: your company is on the road or still recovering, or you cannot reach the target.\n- The raid fails: a watch was out, or a ward or tower stood there.\n- The hero is stunned after a repulse: wait for him to heal before the next raid."
+    "body": "A raid is an expedition that sends a party against a particular target without requiring a declaration of war. Open Raids in the main row of window buttons. The prize depends on the target. A granary loses the grain stored there. A harbour may suffer damage or surrender two convoys and twelve coins. A goblin company undermining a settlement can deepen that warren and add to the wider Brood. Local tunnel depth and the size of the Brood are separate. Many other raids belong to particular lands, and each names its own prize and danger.\n\n### Duration and recovery {#how-long-is-the-commitment}\n\nA party is 40 people. Most roads take six days, and some take longer. The company then needs 90 days before the next raid. The Dusk Ride from [Aenor](/wiki/zin/realm-aenor) into the Bloody Forest burns the dens by the border and can stop its night raids for half a year. Other targets have their own terms.\n\n| Plan | Usual odds | A called watch takes |\n| --- | --- | --- |\n| Careful | 80% | 15 |\n| Bold, for a larger prize | 55% | 30 |\n\nA leading hero adds 15 to the odds and scouts add 10. Some targets set their own odds, and the raid window shows the figure before you send anyone.\n\nA party can leave with a field hero. The appointment reserves that person, even while another hero is being inspected in the [Hall](/wiki/zin/heroes). A leader overtaken by a stun, a change of court or the loss of their host can no longer carry out the order.\n\n### Defence against raids {#what-can-the-defender-do}\n\nWhen scouts mark a way into your land you can call out the watch for 10 Authority. It lowers the raiders' odds and never decides alone. A ward or a [tower](/wiki/zin/towers) stops the raid. The cost of protection stands against what is actually at risk. Three grain in a full growing season are easier to replace than three grain in an isolated city on the eve of winter.\n\n### Trophies {#who-keeps-a-trophy}\n\nThe first winning realm on the Dusk Ride receives the Dusk Standard once. It can stay in the Hall or go to a rider. A mounted bearer leading a repulsed expedition brings eight more people home. Owning the Standard is only the first step. Who carries it and who leads the next party determine whether it helps.\n\n## Why a raid cannot leave or does not succeed\n\n- **Send is grey.** Your company is on the road or still recovering, or you cannot reach the target.\n- **The raid fails.** A watch was out, or a ward or tower stood there. Read the target, the road and the danger before anyone marches, and begin with the careful plan.\n- **The hero is stunned after a repulse.** Wait for the wounds to heal before the next raid.\n\nAs a defender, call the watch when a company is sighted and the target is worth 10 Authority. All named raids with their prizes are in the [list of raids](/wiki/zin/raid-targets)."
   }
 ]

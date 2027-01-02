@@ -278,15 +278,15 @@
     {
       "name": "ui-design-iteration",
       "source": "docs/07-developer-workflow/skill-workflows/ui-design-iteration/BODY.md",
-      "body_sha256": "37a46a346db3076e8d3d5d5b49d683652352ea738057808462c0396a07bd0b13",
+      "body_sha256": "5628cafa642a917cc9d504d4fd88059db2db0ae533101bde42c8f03028e79dc2",
       "generated": [
         {
           "path": ".claude/skills/ui-design-iteration/SKILL.md",
-          "sha256": "77fffcf52dc3ba36b931f995e6dfd827e7f805118447c6ba3b2019a7dfdf935d"
+          "sha256": "3af6842581feac6536d05d4a8099024fb76c0a4fec25bcf68308b56b7f69f706"
         },
         {
           "path": ".codex/skills/ui-design-iteration/SKILL.md",
-          "sha256": "77fffcf52dc3ba36b931f995e6dfd827e7f805118447c6ba3b2019a7dfdf935d"
+          "sha256": "3af6842581feac6536d05d4a8099024fb76c0a4fec25bcf68308b56b7f69f706"
         },
         {
           "path": ".codex/skills/ui-design-iteration/agents/openai.yaml",
@@ -294,7 +294,7 @@
         },
         {
           "path": ".agents/skills/ui-design-iteration/SKILL.md",
-          "sha256": "77fffcf52dc3ba36b931f995e6dfd827e7f805118447c6ba3b2019a7dfdf935d"
+          "sha256": "3af6842581feac6536d05d4a8099024fb76c0a4fec25bcf68308b56b7f69f706"
         },
         {
           "path": ".agents/skills/ui-design-iteration/agents/openai.yaml",

@@ -15,7 +15,7 @@
    "live-tools-windows-session-and-safety",
    "live-tools-campaigns"
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
  },
  {
   "slug": "live-tools-campaigns",
@@ -37,6 +37,24 @@
   "image": "/blog/hoi4-live-tools/loop-orders.mp4",
   "alt": "A recorded campaign where orders are given while a news window is open",
   "caption": "An edited recording of an earlier campaign on macOS.",
-  "updated": "2026-12-31"
+  "updated": "2027-01-02"
+ },
+ {
+  "slug": "live-tools-mod-log",
+  "title": "Numbers from your mod's log",
+  "category": "Live Tools",
+  "summary": "How hoi4-live modlog turns the lines a mod writes to game.log into monthly series, milestones, CSV files and one report.",
+  "aliases": [
+   "modlog",
+   "hoi4-live modlog",
+   "game.log report",
+   "observer run statistics"
+  ],
+  "related": [
+   "live-tools",
+   "live-tools-install-and-check",
+   "live-tools-campaigns"
+  ],
+  "updated": "2027-01-02"
  }
 ]

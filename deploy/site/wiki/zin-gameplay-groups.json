@@ -9,7 +9,11 @@
    "problems",
    "glossary",
    "counsel",
-   "settings-and-calendar"
+   "settings-and-calendar",
+   "house-rules",
+   "difficulty",
+   "map-modes",
+   "book-of-beings"
   ],
   "Ruling your realm": [
    "court",
@@ -17,7 +21,40 @@
    "economy",
    "trade",
    "people-and-faith",
-   "reign-end"
+   "reign-end",
+   "realm-goals",
+   "achievements",
+   "laws-and-offices",
+   "council-of-the-realms",
+   "balances-of-power",
+   "alignments",
+   "levy",
+   "fate-cards",
+   "secret-orders",
+   "word-on-the-road",
+   "sworn-peace",
+   "works-of-the-people",
+   "hall-of-heirlooms",
+   "raise-a-beast",
+   "people-of-the-land"
+  ],
+  "Craft and learning": [
+   "resources",
+   "harvest-and-provisions",
+   "guild-works",
+   "master-smiths",
+   "equipment",
+   "house-of-letters",
+   "technologies",
+   "tech-arms-and-armour",
+   "tech-craft-and-works",
+   "tech-mounts-and-kin",
+   "tech-galleys-and-warships",
+   "tech-engines-and-walls",
+   "tech-camp-and-road",
+   "tech-lore-and-wards",
+   "tech-letters-and-beacons",
+   "tech-eyries"
   ],
   "War": [
    "war-table",
@@ -25,18 +62,53 @@
    "doctrines",
    "sieges",
    "raids",
-   "spell-bar"
+   "spell-bar",
+   "free-companies",
+   "night-fighting",
+   "ashes-before-the-enemy",
+   "captives",
+   "fields-of-the-fallen",
+   "great-rites",
+   "gathering-spell",
+   "call-fire",
+   "formations",
+   "orders-of-war",
+   "great-doctrines",
+   "doctrine-branches",
+   "field-works",
+   "raid-targets"
   ],
   "Other realms": [
    "diplomacy",
-   "spies"
+   "spies",
+   "leagues"
+  ],
+  "The land": [
+   "shaping-the-land",
+   "great-trees",
+   "beacons-on-the-wall",
+   "gates-and-snow",
+   "ruined-cities",
+   "old-words",
+   "soul-of-the-land",
+   "wonders-of-the-sea",
+   "voyages"
   ],
   "Dangers and the wild": [
    "bosses",
    "minibosses",
    "dragons-and-eggs",
    "weather",
-   "man-from-the-ice"
+   "man-from-the-ice",
+   "watching-gods",
+   "grey-cough",
+   "nameless-days",
+   "nether-gates",
+   "volgans-trail",
+   "red-wake",
+   "strangers-road",
+   "signs-by-the-road",
+   "scouts-on-the-road"
   ]
  },
  "tutorial": {

@@ -6,18 +6,18 @@ A sign means something different in each of the three places. The first names th
 
 | Sign | Known to | Deed in first place | Price in third place |
 | --- | --- | --- | --- |
-| Fire | Orcs | Fire on a land | Harvest fails 60 days |
-| Frost | Yeti | Frost on the roads | Slower hosts |
-| Stone | Dwarves, giants, trolls | A watch of stones | Slower building |
-| Water | Streimai | Spoiled wagons | Traders must sell more |
-| Wind | Men, storm wives | Faster marching | A silent table |
-| Root | Ents, elves | Roots across roads | Fewer recruits |
-| Light | Elves, sun elves, men | Lifts sickness | Your secrets |
-| Night | The dead | Hosts lose their way | Peace at home |
-| Name | Gnomes, small folk, Nyelith | A call for men | A wounded commander |
-| Chain | Demons, goblins | Chained roads | An oath |
-| Blood | Orcs, trolls, or three battles won | Rested, fed hosts | 2,000 men |
-| Silence | The dead, demons | Breaks wards | Great works rest |
+| {icon:/img/wiki/zin/icons/sign-fire.webp} Fire | Orcs | Fire on a land | Harvest fails 60 days |
+| {icon:/img/wiki/zin/icons/sign-frost.webp} Frost | Yeti | Frost on the roads | Slower hosts |
+| {icon:/img/wiki/zin/icons/sign-stone.webp} Stone | Dwarves, giants, trolls | A watch of stones | Slower building |
+| {icon:/img/wiki/zin/icons/sign-water.webp} Water | Streimai | Spoiled wagons | Traders must sell more |
+| {icon:/img/wiki/zin/icons/sign-wind.webp} Wind | Men, storm wives | Faster marching | A silent table |
+| {icon:/img/wiki/zin/icons/sign-root.webp} Root | Ents, elves | Roots across roads | Fewer recruits |
+| {icon:/img/wiki/zin/icons/sign-light.webp} Light | Elves, sun elves, men | Lifts sickness | Your secrets |
+| {icon:/img/wiki/zin/icons/sign-night.webp} Night | The dead | Hosts lose their way | Peace at home |
+| {icon:/img/wiki/zin/icons/sign-name.webp} Name | Gnomes, small folk, Nyelith | A call for men | A wounded commander |
+| {icon:/img/wiki/zin/icons/sign-chain.webp} Chain | Demons, goblins | Chained roads | An oath |
+| {icon:/img/wiki/zin/icons/sign-blood.webp} Blood | Orcs, trolls, or three battles won | Rested, fed hosts | 2,000 men |
+| {icon:/img/wiki/zin/icons/sign-silence.webp} Silence | The dead, demons | Breaks wards | Great works rest |
 
 Some courts learn a sign by sending scholars to a friendly court (30 Authority, 60 days, and perhaps 1,000 weapons as its price).
 
@@ -40,12 +40,10 @@ Some great works forge a named thing for one of your lords. Winterbrand costs 2,
 
 The Quiet Road gives hosts 25% more speed for 30 days. They begin fights with less organisation, and the court gives up great works for a year.
 
-## In the first year
+## Signs that fail
 
-Read which signs you have on the ring. Try one small work on your own land first, such as a watch of stones. Keep Essence for a great work only if you have found a hint.
+- "Speak it" is grey while the table rests, without the Essence or Authority, or when your casters are silenced.
+- A sign is missing when your peoples do not know it. Send scholars.
+- Nothing happens on a land when a ward turned the words. The price is still paid.
 
-## What goes wrong
-
-- Speak it is grey: the table rests, you lack Essence or Authority, or your casters are silenced.
-- A sign is missing: your peoples do not know it. Send scholars.
-- Nothing happens on a land: a ward turned the words, and the price is still paid.
+Try a small work on your own land first, such as a watch of stones. Keep Essence for a great work only when you have found a hint.
