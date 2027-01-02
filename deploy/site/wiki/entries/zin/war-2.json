@@ -17,7 +17,10 @@
    "armies",
    "field-works"
   ],
-  "updated": "2027-01-02"
+  "updated": "2027-01-02",
+  "image": "/img/wiki/zin/scenes/supply.webp",
+  "alt": "A line of wagons rolls along a muddy road to a walled city",
+  "caption": "Wagons reach a city again. A picture from the game."
  },
  {
   "slug": "fleets",
@@ -37,7 +40,10 @@
    "supply",
    "tech-galleys-and-warships"
   ],
-  "updated": "2027-01-02"
+  "updated": "2027-01-02",
+  "image": "/img/wiki/zin/scenes/fleets.webp",
+  "alt": "Two men on a jetty watch a fleet leave at sunset",
+  "caption": "A fleet sails home. A picture from the game."
  },
  {
   "slug": "host-design",
@@ -79,6 +85,9 @@
    "diplomacy",
    "levy"
   ],
-  "updated": "2027-01-02"
+  "updated": "2027-01-02",
+  "image": "/img/wiki/zin/scenes/occupied-lands.webp",
+  "alt": "A lord sits before a ring of heavy keys, his guards outside the window",
+  "caption": "The keys of a taken castle. A picture from the game."
  }
 ]

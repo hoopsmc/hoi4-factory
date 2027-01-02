@@ -350,7 +350,7 @@
     "title": "Raising a beast",
     "category": "Gameplay",
     "summary": "A wolf, griffin, wyvern or dragon grows up in the pen at the capital: finding it, feeding it for two years, and the choice between saddle and hunt.",
-    "body": "A realm can raise a beast from a cub or an egg: a giant wolf, a griffin, a wyvern or a dragon. It grows up in a pen at the capital for two years. Then it carries a hero or fights on its own. There is one pen, so there is one beast at a time. You find it among your decisions as Raise a Beast.\n\n## Finding a young one\n\nChoose \"Search for a young beast\". For 30 days the decisions show which can be found.\n\n| Beast | Authority | What it takes from an enemy host's order | How it is found |\n| --- | --- | --- | --- |\n| **Giant wolf** | 14 | 14%, or 19% after two hunts | A woodcutter has found a cub under a fallen oak. It is still too small to climb over the roots. |\n| **Griffin** | 18 | 15%, or 20% after two hunts | A mountain guide offers to lower a sling to an abandoned nest. It will take six people to draw it up. |\n| **Wyvern** | 21 | 16%, or 21% after two hunts | A shepherd has seen an egg wedged in the rocks below a broken ledge. He will take the keepers up at dawn. |\n| **Dragon** | 26 | 18%, or 23% after two hunts | Its egg can also come from a road sign. A charcoal burner has kept an egg warm in the ashes of his kiln. He needs a wagon lined with sand. |\n\nA wolf cub or a dragon egg can also come to you from a [sign by the road](/wiki/zin/signs-by-the-road).\n\n## Two years in the pen\n\nThe finder tends it until you choose the first meal. From then on you feed it once each half year, four times in all, and with each meal you decide what it learns:\n\n| Meal | Teaches | After two of them |\n| --- | --- | --- |\n| **Feed by hand and fit the saddle** | saddle | a hero can ride it |\n| **Lay a trail and teach the hunt** | hunting | alone it strikes five points harder |\n\nIf it misses two meals in a row it runs wild and is gone. Four meals are enough for two saddle lessons and two hunts.\n\n## The grown beast\n\n- **Give a hero the reins.** A [hero](/wiki/zin/heroes) in the field without a mount takes it. The two stay together, and the pen is free for the next.\n- **Send it to fight alone.** In war the keeper looks for invaders first, then for an enemy host just over the border. All enemy hosts in that one land lose order. The beast is home after three months.\n- **Entrust it to the keepers.** It is taken far from the villages and learns to live on its own. The pen is free.\n\n## Advice\n\nBegin in the first year. Two years pass quickly, and a wolf for 14 Authority serves as well in the saddle as a dragon. Teach saddle first, hunt second, so that after one year a rider is possible. Write down the half years: a forgotten pen is how most beasts are lost. Dragons you meet in the wild are described under [Dragons and their eggs](/wiki/zin/dragons-and-eggs).",
+    "body": "A realm can raise a beast from a cub or an egg: a giant wolf, a griffin, a wyvern or a dragon. It grows up in a pen at the capital for two years. Then it carries a hero or fights on its own. There is one pen, so there is one beast at a time. You find it among your decisions as Raise a Beast.\n\n## Finding a young one\n\nChoose \"Search for a young beast\". For 30 days the decisions show which can be found.\n\n| Beast | Authority | What it takes from an enemy host's order | How it is found |\n| --- | --- | --- | --- |\n| **Giant wolf** | 14 | 14%, or 19% after two hunts | A woodcutter has found a cub under a fallen oak. It is still too small to climb over the roots. |\n| **Griffin** | 18 | 15%, or 20% after two hunts | A mountain guide offers to lower a sling to an abandoned nest. It will take six people to draw it up. |\n| **Wyvern** | 21 | 16%, or 21% after two hunts | A shepherd has seen an egg wedged in the rocks below a broken ledge. He will take the keepers up at dawn. |\n| **Dragon** | 26 | 18%, or 23% after two hunts | Its egg can also come from a road sign. A charcoal burner has kept an egg warm in the ashes of his kiln. He needs a wagon lined with sand. |\n\nA wolf cub or a dragon egg can also come to you from a [sign by the road](/wiki/zin/signs-by-the-road).\n\n## Two years in the pen\n\nThe finder tends it until you choose the first meal. From then on you feed it once each half year, four times in all, and with each meal you decide what it learns:\n\n| Meal | Teaches | After two of them |\n| --- | --- | --- |\n| **Feed by hand and fit the saddle** | saddle | a hero can ride it |\n| **Lay a trail and teach the hunt** | hunting | alone it strikes five points harder |\n\nIf it misses two meals in a row it runs wild and is gone. Four meals are enough for two saddle lessons and two hunts.\n\n## The grown beast\n\n- **Give a hero the reins.** A [hero](/wiki/zin/heroes) in the field without a mount takes it. The two stay together, and the pen is free for the next.\n- **Send it to fight alone.** In war the keeper looks for invaders first, then for an enemy host just over the border. All enemy hosts in that one land lose order. The beast is home after three months.\n- **Entrust it to the keepers.** It is taken far from the villages and learns to live on its own. The pen is free.\n\n![A beast breaks loose in a burning gateway and soldiers fall back](/img/wiki/zin/scenes/beast-turned.webp \"It turned in the gate. A picture from the game.\")\n\n## Advice\n\nBegin in the first year. Two years pass quickly, and a wolf for 14 Authority serves as well in the saddle as a dragon. Teach saddle first, hunt second, so that after one year a rider is possible. Write down the half years: a forgotten pen is how most beasts are lost. Dragons you meet in the wild are described under [Dragons and their eggs](/wiki/zin/dragons-and-eggs).",
     "aliases": [
       "Raise a Beast",
       "giant wolf",
@@ -371,7 +371,10 @@
       "signs-by-the-road",
       "minibosses"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/raise-a-beast.webp",
+    "alt": "A huge horned beast in chains is pulled through a city street by rows of oxen",
+    "caption": "A beast is led in on four chains. A picture from the game."
   },
   {
     "slug": "signs-by-the-road",
@@ -489,7 +492,10 @@
       "resources",
       "great-rites"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/gathering-spell.webp",
+    "alt": "Cloaked people stand among the twisted roots of huge trees",
+    "caption": "The roots stir. A picture from the game."
   },
   {
     "slug": "word-on-the-road",
@@ -518,7 +524,10 @@
       "captives",
       "lore-great-wall"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/word-on-the-road.webp",
+    "alt": "A cloaked rider leaves a house at night, a satchel and a letter on the step",
+    "caption": "A rider on a night errand. A picture from the game."
   },
   {
     "slug": "strangers-road",
@@ -699,7 +708,10 @@
       "ashes-before-the-enemy",
       "people-of-the-land"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/harvest-and-provisions.webp",
+    "alt": "Two men look at a few sheaves in an empty barn",
+    "caption": "A lean harvest. A picture from the game."
   },
   {
     "slug": "people-of-the-land",

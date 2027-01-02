@@ -14,7 +14,10 @@
    "grey-cough",
    "watching-gods",
    "nether-gates"
-  ]
+  ],
+  "image": "/img/wiki/zin/scenes/great-disasters.webp",
+  "alt": "A ship lies locked in ice on a frozen shore",
+  "caption": "The sea freezes early. A picture from the game."
  },
  {
   "slug": "disaster-sea-storm",
@@ -93,7 +96,10 @@
   "related": [
    "great-disasters",
    "weather"
-  ]
+  ],
+  "image": "/img/wiki/zin/scenes/disaster-avalanche.webp",
+  "alt": "Cloaked people with torches climb a steep snowy slope under the moon",
+  "caption": "The slopes are loaded. A picture from the game."
  },
  {
   "slug": "volcano-mount-ergo",

@@ -23,7 +23,10 @@
       "armies",
       "weather"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/shaping-the-land.webp",
+    "alt": "Peasants show a rider a dense young wood where pigs feed",
+    "caption": "A planted wood has closed. A picture from the game."
   },
   {
     "slug": "great-trees",
@@ -92,7 +95,10 @@
       "leagues",
       "armies"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/call-fire.webp",
+    "alt": "A man in furs reads a letter on a height above fires along the shore",
+    "caption": "A fire on the hills. A picture from the game."
   },
   {
     "slug": "ruined-cities",
@@ -116,14 +122,17 @@
       "works-of-the-people",
       "resources"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/ruined-cities.webp",
+    "alt": "Two old men look at a city whose wall is broken",
+    "caption": "A city after the siege. A picture from the game."
   },
   {
     "slug": "captives",
     "title": "Captives and the slave trade",
     "category": "Gameplay",
     "summary": "Prisoners taken in war and raids: the law of a realm on their sale, forced labour, ransom, hunting slavers and giving the freed a home.",
-    "body": "Captives are people taken in raids and wars. They are counted in parties of fifty, and each party is missing from the realm that lost it. What happens to them is a question of law, and every ruler has to answer it. Captives have their own page in the window of the [markets](/wiki/zin/trade). The system can be switched off in the [house rules](/wiki/zin/house-rules).\n\n## The law\n\n| Law | What it means |\n| --- | --- |\n| **Forbid sales** | 15 Authority. Sales and forced work end for 90 days, and those at the works go free. Only this law opens the merciful choices below |\n| **Allow sales** | 15 Authority. Captives can be sold or put to work. Families gather before the court in protest |\n\n## What can be done\n\n| Order | Price | Result |\n| --- | --- | --- |\n| Hunt slavers | 5 coin, under a ban | fifty people on the road go free, ten guards are lost |\n| Offer homes | 4 coin, under a ban, once in 90 days | fifty freed people settle and twenty join the guard |\n| Ransom our own | 12 coin | fifty of your people come home. The payment also helps the slavers to return |\n| Sell a party | sales allowed | 8 coin |\n| Force labour | sales allowed, 2% Calm | work speeds up by 8%, and hatred begins to rise |\n\n## Hatred\n\nForced labour raises hatred by three at once and by one each month. At five the land rises: building there suffers for 90 days and the guards lose control. The families do not forget who allowed it.\n\n## Advice\n\nThe trade in people brings little coin and costs Calm for years. A ban costs 15 Authority each quarter and turns captives into settlers and guards. If your own people are taken on the road, guard the next [caravan](/wiki/zin/trade) better: a ransom is the dearest answer.",
+    "body": "Captives are people taken in raids and wars. They are counted in parties of fifty, and each party is missing from the realm that lost it. What happens to them is a question of law, and every ruler has to answer it. Captives have their own page in the window of the [markets](/wiki/zin/trade). The system can be switched off in the [house rules](/wiki/zin/house-rules).\n\n## The law\n\n| Law | What it means |\n| --- | --- |\n| **Forbid sales** | 15 Authority. Sales and forced work end for 90 days, and those at the works go free. Only this law opens the merciful choices below |\n| **Allow sales** | 15 Authority. Captives can be sold or put to work. Families gather before the court in protest |\n\n## What can be done\n\n| Order | Price | Result |\n| --- | --- | --- |\n| Hunt slavers | 5 coin, under a ban | fifty people on the road go free, ten guards are lost |\n| Offer homes | 4 coin, under a ban, once in 90 days | fifty freed people settle and twenty join the guard |\n| Ransom our own | 12 coin | fifty of your people come home. The payment also helps the slavers to return |\n| Sell a party | sales allowed | 8 coin |\n| Force labour | sales allowed, 2% Calm | work speeds up by 8%, and hatred begins to rise |\n\n## Hatred\n\nForced labour raises hatred by three at once and by one each month. At five the land rises: building there suffers for 90 days and the guards lose control. The families do not forget who allowed it.\n\n![Captives of two hosts pass each other in a shallow river](/img/wiki/zin/scenes/captives-exchanged.webp \"Captives are exchanged. A picture from the game.\")\n\n## Advice\n\nThe trade in people brings little coin and costs Calm for years. A ban costs 15 Authority each quarter and turns captives into settlers and guards. If your own people are taken on the road, guard the next [caravan](/wiki/zin/trade) better: a ransom is the dearest answer.",
     "aliases": [
       "Captives",
       "Slave trade",
@@ -142,7 +151,10 @@
       "people-and-faith",
       "house-rules"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/captives.webp",
+    "alt": "Two soldiers lead a captured lord through a muddy camp",
+    "caption": "A lord is taken. A picture from the game."
   },
   {
     "slug": "wonders-of-the-sea",
@@ -201,7 +213,10 @@
       "scouts-on-the-road",
       "trade"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/voyages.webp",
+    "alt": "Sailing ships lie in a harbour below mountains",
+    "caption": "A sail in the harbour. A picture from the game."
   },
   {
     "slug": "works-of-the-people",
@@ -301,7 +316,10 @@
       "people-and-faith",
       "great-disasters"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/watching-gods.webp",
+    "alt": "Cloaked people sit around a small fire on a snowy plain",
+    "caption": "The lamps burn upright. A picture from the game."
   },
   {
     "slug": "grey-cough",
@@ -335,7 +353,7 @@
     "title": "Ashes before the enemy",
     "category": "Gameplay",
     "summary": "The order to burn your own land behind a retreating host, what it costs the enemy and your people, and how to bring them home.",
-    "body": "Leave Him Ashes is the order to burn your own land when the enemy takes it, so that he finds no bread and no roof. It stands among your decisions under The Living Land. It needs the [script extender](/wiki/tools/script-extender), which reports each province that falls. The house rule Burning the Land can forbid it.\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Leave Him Ashes** | 25 | For 60 days each province that falls is burned, each land at most once in three days |\n| **Put Out the Torches** | nothing | The order ends at once. What is burned stays burned |\n| **Outriders to the Front** | 25 | For the attacker: for 45 days his riders stop half of the burnings |\n| **Bring Them Home** | 20 | After 30 days in your hands a burned land feeds its holder again |\n\n## What a burning does\n\nThe road loses a step. The enemy hosts in that land lose 12% of their order and 3% of their men. The land bears Ashes for 120 days and gives whoever holds it 40% less food. Each land that burns for the first time costs you 1% of your Calm, up to ten in a year.\n\n## Advice\n\nAshes win time, not battles. Give the order when your host falls back to a river, a [pass](/wiki/zin/gates-and-snow) or a line of [towers](/wiki/zin/towers) and the enemy is far from his own stores, above all before winter. Put the torches out as soon as the line holds. Half a realm of burned land starves you as well when you return. In [Feeding the Host](/wiki/zin/economy) you can also burn a single border land by hand.",
+    "body": "Leave Him Ashes is the order to burn your own land when the enemy takes it, so that he finds no bread and no roof. It stands among your decisions under The Living Land. It needs the [script extender](/wiki/tools/script-extender), which reports each province that falls. The house rule Burning the Land can forbid it.\n\n| Order | Authority | What it does |\n| --- | --- | --- |\n| **Leave Him Ashes** | 25 | For 60 days each province that falls is burned, each land at most once in three days |\n| **Put Out the Torches** | nothing | The order ends at once. What is burned stays burned |\n| **Outriders to the Front** | 25 | For the attacker: for 45 days his riders stop half of the burnings |\n| **Bring Them Home** | 20 | After 30 days in your hands a burned land feeds its holder again |\n\n![A captain leads his horse into a burned village with a broken well](/img/wiki/zin/scenes/ashes-in-front.webp \"Ashes in front of the enemy. A picture from the game.\")\n\n## What a burning does\n\nThe road loses a step. The enemy hosts in that land lose 12% of their order and 3% of their men. The land bears Ashes for 120 days and gives whoever holds it 40% less food. Each land that burns for the first time costs you 1% of your Calm, up to ten in a year.\n\n## Advice\n\nAshes win time, not battles. Give the order when your host falls back to a river, a [pass](/wiki/zin/gates-and-snow) or a line of [towers](/wiki/zin/towers) and the enemy is far from his own stores, above all before winter. Put the torches out as soon as the line holds. Half a realm of burned land starves you as well when you return. In [Feeding the Host](/wiki/zin/economy) you can also burn a single border land by hand.",
     "aliases": [
       "Leave Him Ashes",
       "Put Out the Torches",
@@ -352,7 +370,10 @@
       "armies",
       "weather"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/ashes-before-the-enemy.webp",
+    "alt": "A farmer watches his village burn while families leave with carts",
+    "caption": "Smoke behind a retreating people. A picture from the game."
   },
   {
     "slug": "fields-of-the-fallen",
@@ -377,7 +398,10 @@
       "runes",
       "lore-umbravel"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/fields-of-the-fallen.webp",
+    "alt": "A villager pleads with a rider beside a well where sick people sit",
+    "caption": "Fever by an old battlefield. A picture from the game."
   },
   {
     "slug": "nameless-days",
@@ -429,7 +453,10 @@
       "fate-cards",
       "units"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/night-fighting.webp",
+    "alt": "Cloaked riders gather under trees while lanterns move on the road",
+    "caption": "Watches on the roads at night. A picture from the game."
   },
   {
     "slug": "nether-gates",
@@ -476,7 +503,10 @@
       "nether-gates",
       "ashes-before-the-enemy"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/volgans-trail.webp",
+    "alt": "A miller holds up a jar of black water while a dark giant stands beyond dead trees",
+    "caption": "The stream runs black. A picture from the game."
   },
   {
     "slug": "red-wake",
@@ -499,7 +529,10 @@
       "realm-oxur",
       "night-fighting"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/red-wake.webp",
+    "alt": "Three hooded men read a letter by candlelight",
+    "caption": "A thin Wake. A picture from the game."
   },
   {
     "slug": "soul-of-the-land",
@@ -558,7 +591,10 @@
       "gates-and-snow",
       "runes"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/old-words.webp",
+    "alt": "A villager leans on a tall grey stone before a cottage",
+    "caption": "The ward held. A picture from the game."
   },
   {
     "slug": "gates-and-snow",
