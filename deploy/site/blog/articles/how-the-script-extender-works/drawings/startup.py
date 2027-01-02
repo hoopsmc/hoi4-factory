@@ -18,6 +18,6 @@ draw(__file__, "tracks", "The local loader forwards multimedia calls to Windows"
     ]),
     ("An explicit switch for the whole launch", [
         ("you", "hse-disabled.txt", "Place this file beside the game and restart."),
-        ("tool", "Extender off", "This setting also overrides hse-shared.txt.")
+        ("tool", "Extender off", "Nothing is installed until you remove the file.")
     ])
 ], symbol="screen")
