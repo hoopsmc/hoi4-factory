@@ -127,4 +127,4 @@ A different realm changes which roads bring food, whose faith travels along them
 
 ## Requirements {#how-much-of-this-can-i-play}
 
-The campaign is designed for the base game without paid expansions. HOI4 Script Extender supplies features such as camera flights, fire spreading across the ground and closing a border to movement. The full campaign requires a compatible version of it, and in multiplayer every participant needs it.
+The campaign is designed for the base game without paid expansions. HOI4 Script Extender supplies features such as camera flights, fire spreading across the ground and closing a border to movement. The campaign can be played without it, and some ways to play and many effects on the map are then missing. In a shared game either every computer has the same version or none has it. [Installing and starting ZIN](/wiki/zin/install-zin) lists what is missing without it.
