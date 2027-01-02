@@ -23,7 +23,8 @@
       "spell-bar",
       "economy",
       "trade",
-      "people-and-faith"
+      "people-and-faith",
+      "resources"
     ]
   },
   {
@@ -69,7 +70,10 @@
       "succession",
       "top-bar",
       "diplomacy",
-      "heroes"
+      "heroes",
+      "laws-and-offices",
+      "council-of-the-realms",
+      "hall-of-heirlooms"
     ]
   },
   {

@@ -14,7 +14,9 @@
       "raids",
       "bosses",
       "magic",
-      "lore-golden-king"
+      "lore-golden-king",
+      "hall-of-heirlooms",
+      "master-smiths"
     ],
     "updated": "2027-01-01",
     "image": "/img/wiki/zin/heroes.png",
@@ -39,7 +41,10 @@
       "runes",
       "heroes",
       "minibosses",
-      "armies"
+      "armies",
+      "great-rites",
+      "gathering-spell",
+      "old-words"
     ],
     "updated": "2027-01-01",
     "status": "In development"

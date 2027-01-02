@@ -19,7 +19,9 @@
       "armies",
       "diplomacy",
       "sieges",
-      "reign-end"
+      "reign-end",
+      "fields-of-the-fallen",
+      "ashes-before-the-enemy"
     ]
   },
   {
@@ -43,7 +45,8 @@
       "war-table",
       "towers",
       "succession",
-      "armies"
+      "armies",
+      "realm-goals"
     ]
   },
   {
@@ -67,7 +70,8 @@
       "armies",
       "war-table",
       "sieges",
-      "units"
+      "units",
+      "technologies"
     ]
   },
   {

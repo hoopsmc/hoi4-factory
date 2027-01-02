@@ -101,7 +101,9 @@
     "related": [
       "first-days",
       "tutorial",
-      "glossary"
+      "glossary",
+      "book-of-beings",
+      "map-modes"
     ]
   },
   {
@@ -125,7 +127,10 @@
     "related": [
       "install-zin",
       "first-days",
-      "counsel"
+      "counsel",
+      "house-rules",
+      "difficulty",
+      "nameless-days"
     ]
   }
 ]
