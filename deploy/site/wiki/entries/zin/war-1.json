@@ -164,7 +164,10 @@
       "armies",
       "war-table"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/formations.webp",
+    "alt": "A drawn line of soldiers with shields and spears below a banner",
+    "caption": "From the doctrine window in the game."
   },
   {
     "slug": "great-doctrines",
@@ -210,7 +213,10 @@
       "doctrine-branches",
       "formations"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/great-doctrines.webp",
+    "alt": "A drawn trebuchet and siege tower before a walled city",
+    "caption": "From the doctrine window in the game."
   },
   {
     "slug": "doctrine-branches",

@@ -22,7 +22,10 @@
       "reign-end",
       "fields-of-the-fallen",
       "ashes-before-the-enemy"
-    ]
+    ],
+    "image": "/img/wiki/zin/scenes/war-table.webp",
+    "alt": "Two rulers hold a sealed paper in a courtyard",
+    "caption": "The paper comes back signed. A picture from the game."
   },
   {
     "slug": "reign-end",
@@ -48,7 +51,10 @@
       "armies",
       "realm-goals",
       "achievements"
-    ]
+    ],
+    "image": "/img/wiki/zin/scenes/reign-end.webp",
+    "alt": "Crowned rulers with their banners under a dark sky",
+    "caption": "The last crowns. A picture from the game."
   },
   {
     "slug": "doctrines",

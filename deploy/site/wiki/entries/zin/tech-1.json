@@ -164,7 +164,10 @@
       "resources",
       "equipment"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/tech-craft-and-works.webp",
+    "alt": "Two masons set a stone before a great castle",
+    "caption": "A great castle is built. A picture from the game."
   },
   {
     "slug": "tech-mounts-and-kin",
@@ -260,7 +263,10 @@
       "resources",
       "equipment"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/tech-galleys-and-warships.webp",
+    "alt": "A drawn fleet of galleys under sail and oar",
+    "caption": "From the doctrine window in the game."
   },
   {
     "slug": "tech-engines-and-walls",

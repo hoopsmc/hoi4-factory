@@ -1044,7 +1044,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/scenes/unit-sappers.webp",
+  "alt": "Sappers stand at tunnel mouths below a castle on a hill, a siege tower beside them",
+  "caption": "Other ways into a city. A picture from the game."
  },
  {
   "slug": "unit-field-healers",
@@ -1221,7 +1224,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/scenes/unit-volgan-himself.webp",
+  "alt": "A host on a plain faces a hooded giant of purple smoke",
+  "caption": "Volgan stands before the hosts. A picture from the game."
  },
  {
   "slug": "unit-a-great-spirit",
@@ -1358,6 +1364,9 @@
    "units",
    "armies",
    "economy"
-  ]
+  ],
+  "image": "/img/wiki/zin/scenes/unit-mercenary-companies.webp",
+  "alt": "A captain shakes hands over a bargain on a field at sunset",
+  "caption": "A captain is hired. A picture from the game."
  }
 ]

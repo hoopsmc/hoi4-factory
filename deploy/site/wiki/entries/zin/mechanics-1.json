@@ -70,7 +70,69 @@
     "image": "/blog/how-zin-is-built/table.webp",
     "alt": "The Rune Table in play with two signs on the rim and empty shelves",
     "caption": "The Rune Table in a running campaign. The signs available to this court are on the rim.",
-    "status": "In development"
+    "status": "In development",
+    "gallery": [
+      {
+        "image": "/img/wiki/zin/scenes/sign-fire.webp",
+        "alt": "A crowned ruler touches a burning stone while fields burn behind him",
+        "caption": "The Sign of Fire"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-frost.webp",
+        "alt": "A man touches a stone in the snow while a host crosses the ice",
+        "caption": "The Sign of Frost"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-stone.webp",
+        "alt": "A master points at a tower being raised",
+        "caption": "The Sign of Stone"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-water.webp",
+        "alt": "A man touches a stone by the sea as wagons pass",
+        "caption": "The Sign of Water"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-wind.webp",
+        "alt": "A man touches a stone at night with castles on the far hills",
+        "caption": "The Sign of Wind"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-root.webp",
+        "alt": "Roots cross a road in the rain as a man touches a stone",
+        "caption": "The Sign of Root"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-light.webp",
+        "alt": "Three men hold a glowing stone as a beam of light crosses the land",
+        "caption": "The Sign of Light"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-night.webp",
+        "alt": "Hooded men sit around a black stone",
+        "caption": "The Sign of Night"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-name.webp",
+        "alt": "A man looks up with his hand on a smooth stone",
+        "caption": "The Sign of Name"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-chain.webp",
+        "alt": "Two men break a heavy chain before freed people",
+        "caption": "The Sign of Chain"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-blood.webp",
+        "alt": "A man kneels over a red stone on a battlefield",
+        "caption": "The Sign of Blood"
+      },
+      {
+        "image": "/img/wiki/zin/scenes/sign-silence.webp",
+        "alt": "A man on a snowy wall looks at a building site where nobody works",
+        "caption": "The Sign of Silence"
+      }
+    ]
   },
   {
     "slug": "raids",
