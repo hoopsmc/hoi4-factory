@@ -211,7 +211,7 @@ def lay(K, grow=1.0, poster=False, wide=False):
             x, y = p['at']; r = 4 * grow
             take(first_of(p), lambda k: [(x * k - r, y * k - r, x * k + r, y * k + r)])
     for p in places:                     # a pass is named level with its notch, clear of the range
-        if p.get('mark') != 'pass': continue
+        if wide or p.get('mark') != 'pass': continue
         _, size, track, _ = style('city')
         lv, x, y = lv_of(1), p['at'][0] + 34, p['at'][1]
         w = width('text', size, p['name'], track)

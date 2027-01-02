@@ -112,11 +112,11 @@ async function start(root) {
     const level = M.k.reduce((v, k, i) => s * 1.1 >= k ? i : v, 0), grow = s < .5 ? .8 : 1;
     const free = bs => bs.every(b => hits.every(h => h.boxes.every(o => b[0] >= o[2] || b[2] <= o[0] || b[1] >= o[3] || b[3] <= o[1])));
     g.textBaseline = 'middle'; g.textAlign = 'center'; g.lineJoin = 'round';
-    for (const l of M.labels) {
+    for (const l of level ? M.labels : M.wide) {   // the whole world has its own calm set of names, as on the still
       const point = 'dx' in l;
       if (l.z > level || level > l.m || (point ? !opt.places : !opt.names && l.k !== 'sea')) continue;
       if (l.k === 'land' && opt.tint === 'peoples') continue;
-      if (l.path) { along(g, l, free); continue; }
+      if (l.path) { along(g, l, free, level); continue; }
       const [X, Y] = toScreen(l.x, l.y);
       if (X < -250 || X > W + 250 || Y < -100 || Y > H + 100) continue;
       const [font, base, track] = M.style[l.k], size = base * grow * (l.f || 1);
@@ -153,7 +153,7 @@ async function start(root) {
   // a name on a range, wood or water: bold letters along it, each with a pale rim. The name of a great range is
   // spread over the whole ridge, so that the peaks stand between and beside its letters (as draw.py paints it)
   const LOOK = { wall: [.07, true, 14], great: [.06, true, 13], mid: [.04, false, 12], hills: [.03, false, 11], wood: [.03, false, 11], water: [.03, false, 11], fen: [.03, false, 11], desert: [.08, false, 11] };
-  function along(g, l, free) {
+  function along(g, l, free, level) {
     const [track, spread, least] = LOOK[l.r];
     const p = l.path.map(([x, y]) => toScreen(x, y));
     if (p.every(([X, Y]) => X < -300 || X > W + 300 || Y < -300 || Y > H + 300)) return;
@@ -164,7 +164,7 @@ async function start(root) {
     for (let i = 1; i < p.length; i++) run.push(run[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]));
     const length = run.at(-1);
     let gap = track * size;
-    if (l.r !== 'wall' && plain + gap * gaps > length * (l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
+    if (l.r !== 'wall' && plain + gap * gaps > length * (!level ? 4 : l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
     if (spread) gap = Math.max(gap, Math.min((length * .92 - plain) / gaps, size * 1.1));
     const adv = wide.map(w => w + gap), total = plain + gap * (letters.length - 1);
     const off = (length - total) / 2;
@@ -177,7 +177,8 @@ async function start(root) {
     };
     const turn = t => { const h = Math.max(total / 14, 2), a = point(t - h), b = point(t + h); return Math.atan2(b[1] - a[1], b[0] - a[0]); };
     // one box at every letter's place, so that nothing else is written between the letters either
-    const boxes = Array.from({ length: Math.max(Math.ceil(total / size), 2) + 1 }, (_, i, all) => point(total * i / (all.length - 1)))
+    const steps = Math.max(Math.ceil(total / size), 2);
+    const boxes = Array.from({ length: steps + 1 }, (_, i) => point(total * i / steps))
       .map(([X, Y]) => [X - size * .5, Y - size * .5, X + size * .5, Y + size * .5]);
     if (!free(boxes)) return;
     hits.push({ l, boxes });
