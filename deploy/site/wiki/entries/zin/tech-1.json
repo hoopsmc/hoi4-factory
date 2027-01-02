@@ -427,7 +427,10 @@
       "resources",
       "equipment"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/tech-letters-and-beacons.webp",
+    "alt": "A fire burns on top of a watchtower above misty mountains at night",
+    "caption": "A call over the wall. A picture from the game."
   },
   {
     "slug": "tech-eyries",

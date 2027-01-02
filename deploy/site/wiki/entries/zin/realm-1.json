@@ -492,7 +492,10 @@
       "resources",
       "great-rites"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/gathering-spell.webp",
+    "alt": "Cloaked people stand among the twisted roots of huge trees",
+    "caption": "The roots stir. A picture from the game."
   },
   {
     "slug": "word-on-the-road",
