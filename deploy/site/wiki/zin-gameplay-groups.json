@@ -59,6 +59,10 @@
   "War": [
    "war-table",
    "armies",
+   "host-design",
+   "supply",
+   "fleets",
+   "occupied-lands",
    "doctrines",
    "sieges",
    "raids",
