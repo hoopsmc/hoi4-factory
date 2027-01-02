@@ -1,4 +1,4 @@
-[HOI4 Live Tools](/wiki/tools/live-tools) · v1.6.0 · [Install guide](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.6.0/docs/INSTALL.md)
+[HOI4 Live Tools](/wiki/tools/live-tools) · v1.7.0 · [Install guide](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.7.0/docs/INSTALL.md)
 
 Windows 10 or 11, or an Apple silicon Mac with about 16 GB of memory, HOI4 **1.20.3.0.bb4c (9926)** from Steam and Python 3.9 or newer. Linux has its own [reader](/wiki/tools/live-tools-linux) with two session operations and eight game reads.
 
@@ -7,13 +7,13 @@ Windows 10 or 11, or an Apple silicon Mac with about 16 GB of memory, HOI4 **1.2
 Windows, in PowerShell
 
 ```powershell
-irm https://github.com/hoopsmc/HOI4-Live-Tools/releases/download/v1.6.0/install.ps1 | iex
+irm https://github.com/hoopsmc/HOI4-Live-Tools/releases/download/v1.7.0/install.ps1 | iex
 ```
 
 macOS
 
 ```sh
-curl -fsSL https://github.com/hoopsmc/HOI4-Live-Tools/releases/download/v1.6.0/install.sh | sh
+curl -fsSL https://github.com/hoopsmc/HOI4-Live-Tools/releases/download/v1.7.0/install.sh | sh
 ```
 
 Or use [Setup](/wiki/tools/setup). The installer is per user and needs no administrator rights. It registers Claude Code, Codex, Cursor and OpenCode, backing up each file once.
@@ -30,9 +30,18 @@ Both servers start in play mode, which refuses the console, effects and events. 
 
 `hoi4-live update`, `hoi4-live status` and `hoi4-live uninstall` (`--purge` also removes the configuration). From 1.5.2 run the install command again, because the old updater can miss the Windows reader.
 
+### What 1.7.0 changes after an update
+
+- Tool replies carry their JSON without spaces and line breaks. If a script or a scenario `expect` pattern of yours matched the indented text, adjust it.
+- Every tool that changes something is now marked as such. A client that runs read-only tools without asking therefore asks before the clock, the playset, settings, standing orders, log marks and files.
+- [hoi4_clock](/wiki/tools/live-tools-windows-campaign-loop#hoi4-clock) tells the date, pauses and resumes without the telemetry mod.
+- START in the lobby is pressed once it is lit, and again while the lobby stays up, three times in all. Loading a save from the main menu works the same way.
+
+The new START press was checked against recorded screens. Version 1.7.0 itself has not been run in the game yet, so look at the first start and the first save with your own eyes.
+
 ## Problems
 
-`unsupported_build` means the game build is not the one the reader knows. `no_session` appears before a single player map has loaded. More in [troubleshooting](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.6.0/docs/TROUBLESHOOTING.md).
+`unsupported_build` means the game build is not the one the reader knows. `no_session` appears before a single player map has loaded. More in [troubleshooting](https://github.com/hoopsmc/hoi4-live-tools/blob/v1.7.0/docs/TROUBLESHOOTING.md).
 
 ## Paths and clients
 

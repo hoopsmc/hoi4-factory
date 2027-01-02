@@ -19,7 +19,7 @@ Setup, the kit and the HOI4 tools are free. The coding client needs its own acco
 
 ## Known limits
 
-- HOI4 Live Tools 1.6.0 is experimental and reads one game build. Treat its results as a second opinion and check the error log. The kit does not install it on Linux.
+- HOI4 Live Tools 1.7.0 is experimental and reads one game build. Treat its results as a second opinion and check the error log. The kit does not install it on Linux.
 - Intel Macs are not supported by the kit bootstrap or the 3D workflow.
 - Unit sounds are wired from base-game effects and have not been listened to in the game.
 - The benchmark proof mod, built from one prompt on Sonnet, had untuned balance, placeholder art without an image route and no run in the game by the agent, which writes an in-game checklist for you.
