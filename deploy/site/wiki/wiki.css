@@ -143,3 +143,9 @@
 .wiki td > .gicon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); max-width: 56px; }
 .wiki p:has(> .gicon) { display: flow-root; min-height: 64px; }
 .wiki p > .gicon { float: left; margin: 2px var(--space-4) 2px 0; max-height: 64px; }
+@media (max-width: 700px) {
+  .wiki td:has(> .gicon) { min-width: 150px; padding-left: 72px; }
+  .wiki .many td:has(> .gicon) { display: flex; align-items: center; gap: var(--space-3); height: auto; min-width: 0; }
+  .wiki .many td > .gicon { position: static; flex: none; transform: none; max-width: 48px; max-height: 48px; }
+  .wiki .many td:empty { display: none; }
+}
