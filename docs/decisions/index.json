@@ -4619,21 +4619,23 @@
       "amended_by": []
     },
     {
-      "id": "D-52",
+      "id": "D-421",
       "ids": [
-        "D-52"
+        "D-421"
       ],
-      "label": "D-52",
+      "label": "D-421",
       "file": "factory.md",
       "group": "Stage status and priorities",
-      "since": "2026-11-08",
+      "since": "2027-01-02",
       "status": "in force",
       "topics": [
         "factory-product"
       ],
-      "rule": "The general gptimage tool may make HOI4 Factory web-page and UI mockups as often as design work needs, one request at a time and never while hoi4-imagegen is generating. Game assets still come only from hoi4-imagegen.",
-      "entry": "factory.md#decisions",
-      "replaces": [],
+      "rule": "HOI4 projects, HOI4 Factory with its pages and mockups included, make pictures with hoi4-imagegen only. The general gptimage tool serves projects outside HOI4.",
+      "entry": "factory.md#d-421",
+      "replaces": [
+        "D-52"
+      ],
       "amended_by": []
     },
     {
@@ -12161,6 +12163,24 @@
       "entry": "operations.md#d-368",
       "replaced_by": [
         "D-419"
+      ],
+      "partial": false
+    },
+    {
+      "id": "D-52",
+      "ids": [
+        "D-52"
+      ],
+      "label": "D-52",
+      "file": "factory.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-421",
+      "entry": "",
+      "replaced_by": [
+        "D-421"
       ],
       "partial": false
     },

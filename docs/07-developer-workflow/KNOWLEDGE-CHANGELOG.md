@@ -2,6 +2,10 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.147, 2027-01-02, one picture tool
+
+- hoi4-imagegen makes every picture of this project, page mockups included (D-421, replaces D-52). The design skill and the provider page name it alone.
+
 ## 0.2.146, 2027-01-01, contributor instructions
 
 - AGENTS.md now holds the shared rules. The sync script generates the CLAUDE.md import and checks that the source has content. This replaces the file direction in ADR-024.
