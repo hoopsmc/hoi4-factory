@@ -350,6 +350,13 @@ def lay(K, grow=1.0, poster=False, wide=False):
             spots = inside(r['rings'], r['at'], 3)[:60] or [r['at'][:2]]
             angles = [r['at'][2], 0, r['at'][2] / 2, -.45, .45]
             c = card(r['name'], slug=slug if slug in entries else None)
+            if wide:                          # the whole world: on land and well clear of every other name, or it waits for a closer view
+                # its own ground first, then across a border, never across a coast
+                spots = inside(r['rings'], r['at'], 3)[:400]
+                if not any(area(kind, r['name'], spots, angles + [-1.1, 1.1, 1.57], 0, 0, c, strict=False, pad=pad, own=own, size_at=q)
+                           for own in (raster(r['rings']), LAND) for pad in (8, 5) for q in (1.0, .88, .78)):
+                    print('realm waits for a closer view:', r['name'])
+                continue
             if not area(kind, r['name'], spots, angles, first, top, c):
                 # a narrow land: its name may then lie over its own border, but still over no other name
                 close = min(3, top)
