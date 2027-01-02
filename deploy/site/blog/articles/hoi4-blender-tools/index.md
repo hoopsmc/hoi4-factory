@@ -106,9 +106,9 @@ The [Agentic HOI4 Modding kit](/blog/agentic-hoi4-modding-kit) takes a new unit 
 
 ::drawing name="route" alt="Nine steps from reference picture to unit on the map, with who does each and what costs credits" caption="The route as the kit's 3D unit skill and guide describe it, for the Tripo generator."
 
-::pair left="tank-picture.webp" leftAlt="Picture of a bronze and blue light tank" leftLabel="Picture" right="tank-model.webp" rightAlt="The 3D model made from that picture" rightLabel="Model" caption="The reference picture, made with hoi4-imagegen, and the model Tripo built from it, before the kit turns it into game files. From the kit's README."
+::pair left="troll-picture.webp" leftAlt="Picture of a troll with rusty shoulder plates" leftLabel="Picture" right="troll-model.webp" rightAlt="The 3D model made from that picture" rightLabel="Model" caption="The reference picture and the model Tripo built from it, posed and lit in Blender."
 
-::figure src="loop-unit.mp4" alt="A light tank from one picture to a model, its textures and a driving unit" caption="Another light tank of the kit: one picture, the model, its textures, and the unit driving. Rendered in Blender, not in the game."
+::figure src="loop-unit.mp4" alt="A light tank from one picture to a model, its textures and a driving unit" caption="A light tank of the kit: one picture, the model, its textures, and the unit driving. Rendered in Blender, not in the game."
 
 A standard military unit reuses what the game already proves. A tank goes on the game's light tank skeleton with its idle, move, attack and death clips, and its entity is a copy of the game's. An **entity** is the text block that says which mesh and which clips a unit uses. Guns, ships and planes also lean on the game's clips. Soldiers are different: they get Tripo's rig and clips, and the Blender stage fits them to the game's size, ground and bone limit.
 
