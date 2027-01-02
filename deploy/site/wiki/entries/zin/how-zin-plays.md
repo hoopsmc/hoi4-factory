@@ -1,6 +1,6 @@
 ZIN is a fantasy total conversion of Hearts of Iron IV set in the world of Aoaz. It replaces the map, the peoples, the armies and the history, and adds heroes, magic, dragons and other great creatures, towers and sieges, hunts, trade, faith and a story that runs through the whole campaign. ZIN gameplay is the campaign of one realm on the continent of [Aoaz](/wiki/zin/lore-aoaz) in ZIN, a fantasy total conversion of Hearts of Iron IV. The player governs a court, raises and supplies armies, assigns heroes, builds defences and answers events that other realms also face. This article explains the systems and how each one feeds the others.
 
-ZIN is in development. Rules and numbers describe the December 2026 build and may change. Parts marked as in development are designs that have not yet run in a full campaign.
+Rules and numbers describe the build of January 2027, version 1.0.0. Later updates can change them.
 
 ![Aenor and its neighbours around a sea with long ridges to the east](/blog/how-zin-is-built/world.webp "The political map in a running campaign. Ridges and coastlines decide where armies can pass.")
 
@@ -63,9 +63,9 @@ Mercenary companies can be hired to fill a gap. Each has a signing price and a w
 
 A [hero](/wiki/zin/heroes) is a named person who exists once in the world. Heroes join through quests, hiring, national focuses, changes of territory and the central story. Most realms start with one active seat and can open more, up to three. An active hero either takes the field, where they have health and powers, or serves as an army commander.
 
-Days of battle earn a choice between two abilities at 10, 25, 45 and 70 days. A choice can speed healing, raise maximum health, add a power or lengthen one. It closes the other option for that hero.
+Experience earns a choice between two abilities at 10, 25, 45 and 70 points. A day of battle gives one point, a hunt or raid five. A choice can speed healing, raise maximum health, add a power or lengthen one. It closes the other option for that hero.
 
-![The Hall of Heroes previewing an ability for the Golden King](/img/wiki/zin/heroes.png "The Hall of Heroes in a development build.")
+![The Hall of Heroes previewing an ability for the Golden King](/img/wiki/zin/heroes.png "The Hall of Heroes, with an ability being chosen for the Golden King.")
 
 Heroes connect several systems. They can lead a [raid](/wiki/zin/raids), shelter a land, rally an army or interrupt a great enemy's attack. Sending one to earn experience risks a wound just when another front needs them.
 
@@ -83,6 +83,8 @@ Magic draws on the same resources as other choices. A strike spends mana and som
 
 A [tower](/wiki/zin/towers) is a fortification in one land with a crew that fights from it. It takes construction time, people to staff it and wages in peace as well as war. It can hold a road while the field army is elsewhere. At particular crossings, and with HOI4 Script Extender, a staffed gate can close the road until three divisions concentrate against it for 21 days.
 
+![The snowy crest of the Great Wall above a green valley](/blog/how-zin-is-built/ridge.mp4 "The Great Wall is a mountain range. Its few routes are where a gate and a relief force matter.")
+
 A [city siege](/wiki/zin/sieges) starts when a hostile neighbour threatens the walls and no safe land route remains. The attacker can wait, offer terms, storm or tunnel. The defender can ration, sally, seek relief or yield.
 
 ## Spies and information {#who-knows-what}
@@ -97,7 +99,7 @@ Small expeditions offer a way to harm a rival short of war. A granary raid can e
 
 ## The central story {#who-controls-the-main-story}
 
-[The Man from the Ice](/wiki/zin/man-from-the-ice) travels with a company through lands whose rulers are fighting their own wars. The journey is shared by the whole campaign and the travellers are not divisions under anyone's command. A court can shelter them, escort them, mislead their pursuers, hunt them or keep its resources at home. What it can do depends on where it lies, what news has reached it and what it can spare. The full journey is in development.
+[The Man from the Ice](/wiki/zin/man-from-the-ice) travels with a company through lands whose rulers are fighting their own wars. The journey is shared by the whole campaign and the travellers are not divisions under anyone's command. A court can shelter them, escort them, mislead their pursuers, hunt them or keep its resources at home. What it can do depends on where it lies, what news has reached it and what it can spare.
 
 ## Exploration, minibosses and great enemies {#how-does-a-monster-hunt-differ-from-a-great-battle}
 
@@ -105,13 +107,19 @@ The campaign map holds things that are not countries. Courts search for champion
 
 A [miniboss](/wiki/zin/minibosses) threatens one place and has a habit that can be turned against it. The creature under the ice, for example, can be drawn out with an empty iron sledge, at the cost of a broken crossing. Rewards can change where a hero is most useful.
 
-A [great enemy](/wiki/zin/bosses) threatens a whole front. In the design for [Volgan](/wiki/zin/lore-volgan), warnings precede each attack and give time to move troops, protect a tower or send a hero to interrupt it. Concentrating an army for a stronger attack also places it in greater danger. These encounters are in development.
+A [great enemy](/wiki/zin/bosses) threatens a whole front. Against [Volgan](/wiki/zin/lore-volgan), warnings precede each attack and give time to move troops, protect a tower or send a hero to interrupt it. Concentrating an army for a stronger attack also places it in greater danger.
+
+![Lightning by a river throws stones into the air near a city](/blog/how-zin-is-built/storm.mp4 "A strike on the ground in the game. The warning before it is the time to move troops away.")
+
+Some of them fly, and a flying enemy crosses ridges that channel the soldiers below.
+
+![A dragon with red wings flies above troops on a snowy ridge](/blog/how-zin-is-built/flight.mp4 "A camera flight recorded in the game. The dragon crosses ground that leads the troops below into a narrow approach.")
 
 ## Victory and defeat {#how-do-i-win-and-what-can-i-lose}
 
 Victory depends on which powers still contend for the world and what their alliances hold. On one route a union must control the city of Parim and at least 60% of the opening Heartland for twelve consecutive monthly checks, with rival powers beaten back. Other contenders have regional goals, and a divided world can end in stalemate.
 
-A lost raid, gate or battle leaves room for recovery. Losing the realm is intended to end the campaign. The full ending sequences are in development.
+A lost raid, gate or battle leaves room for recovery. Losing the realm ends the reign, and the last pages tell what became of it. The exact conditions stand under [How a reign ends](/wiki/zin/reign-end).
 
 ## Why campaigns differ {#what-changes-on-a-second-campaign}
 
@@ -119,4 +127,4 @@ A different realm changes which roads bring food, whose faith travels along them
 
 ## Requirements {#how-much-of-this-can-i-play}
 
-The campaign is designed for the base game without paid expansions. HOI4 Script Extender supplies features such as camera flights, fire spreading across the ground and closing a border to movement. The full campaign requires a compatible version of it, and in multiplayer every participant needs it.
+The campaign is designed for the base game without paid expansions. HOI4 Script Extender supplies features such as camera flights, fire spreading across the ground and closing a border to movement. The campaign can be played without it, and some ways to play and many effects on the map are then missing. In a shared game either every computer has the same version or none has it. [Installing and starting ZIN](/wiki/zin/install-zin) lists what is missing without it.

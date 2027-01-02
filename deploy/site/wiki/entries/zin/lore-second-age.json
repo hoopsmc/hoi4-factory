@@ -194,7 +194,10 @@
       "lore-sea-king-crowned",
       "lore-house-of-edran"
     ],
-    "updated": "2026-12-30"
+    "updated": "2026-12-30",
+    "image": "/img/wiki/zin/scenes/lore-grey-breath.webp",
+    "alt": "A grey-haired man in rags coughs among others on a quay",
+    "caption": "The Grey Breath. A picture from the game."
   },
   {
     "slug": "lore-black-years",

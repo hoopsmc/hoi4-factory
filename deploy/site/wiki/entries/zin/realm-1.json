@@ -280,7 +280,10 @@
       "raids",
       "master-smiths"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/hall-of-heirlooms.webp",
+    "alt": "An open chest lined with red velvet, its places empty",
+    "caption": "A chest for the relics of Aoaz. From the Chronicle of Aoaz in the game."
   },
   {
     "slug": "master-smiths",
@@ -304,7 +307,10 @@
       "heroes",
       "guild-works"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/master-smiths.webp",
+    "alt": "Smiths take an order before a gate with carts of ore",
+    "caption": "An order for the master smiths. A picture from the game."
   },
   {
     "slug": "house-of-letters",
@@ -334,7 +340,10 @@
       "spies",
       "hall-of-heirlooms"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/house-of-letters.webp",
+    "alt": "Scholars bend over a sheet of signs by candlelight",
+    "caption": "Readers at work in the House of Letters. A picture from the game."
   },
   {
     "slug": "raise-a-beast",
@@ -394,7 +403,10 @@
       "raise-a-beast",
       "lore-fourth-age"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/signs-by-the-road.webp",
+    "alt": "Shepherds stand around a leaning carved stone with a rope",
+    "caption": "A sign by the road. A picture from the game."
   },
   {
     "slug": "scouts-on-the-road",
@@ -415,7 +427,10 @@
       "voyages",
       "house-of-letters"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/scouts-on-the-road.webp",
+    "alt": "A young scout and two elders at a table with a map by the harbour",
+    "caption": "Scouts report at a map. A picture from the game."
   },
   {
     "slug": "book-of-beings",
@@ -456,7 +471,7 @@
     "title": "Great spells and the circle",
     "category": "Gameplay",
     "summary": "The two strongest spells of every school are gathered in a circle for days: cost, the three dangers, the ward and what happens if it is broken.",
-    "body": "The two strongest spells of every [school](/wiki/zin/magic) are not cast in a moment. Callers stand in a circle for days and gather the working, and everybody can see the sky change over the land. This is the Gathering Spell. It can be switched off in the [house rules](/wiki/zin/house-rules).\n\n| Spell of the school | Stored Essence | Time |\n| --- | --- | --- |\n| The third | 500 | 4 days |\n| The fourth | 1,000 | 7 days |\n\nYou cast it from the [spell bar](/wiki/zin/spell-bar) like any other. A spell cannot follow a host that leaves the land in those days.\n\n## The three dangers\n\nSome places and times make a circle dangerous. The decision tells you which danger there is.\n\n| Danger | When | What happens without a ward |\n| --- | --- | --- |\n| **The Last Breath** | too little Essence is left to hold the circle | the callers are wounded. No great spell for 150 days |\n| **The Roots Stir** | the land is your own home soil under occupation | the land runs wild. For 35 days its roads carry less supplies |\n| **A Voice Answers** | the land is an enemy's seat | the enemy is warned and moves out of reach |\n\n**Ward the circle** for 250 more Essence and the danger is gone.\n\n## Breaking off\n\nBreak the circle and half the Essence comes back. If no enemy is left in the land when the spell is ready, half the Essence and all the mana return, and the spell can be cast again at once.\n\n## Advice\n\nGather where the enemy cannot leave: against a host in a [siege](/wiki/zin/sieges), behind a river, or one that is already fighting. If the enemy gathers against you, march out of the land. Four days are enough for that, and his Essence is half lost.",
+    "body": "The two strongest spells of every [school](/wiki/zin/magic) are not cast in a moment. Callers stand in a circle for days and gather the working, and everybody can see the sky change over the land. This is the Gathering Spell. It can be switched off in the [house rules](/wiki/zin/house-rules).\n\n| Spell of the school | Stored Essence | Time |\n| --- | --- | --- |\n| The fourth | 500 | 4 days |\n| The fifth | 1,000 | 7 days |\n\nEach school has five spells. The [spell bar](/wiki/zin/spell-bar) lists them in order and marks the two great ones. You cast them there like any other. A spell cannot follow a host that leaves the land in those days.\n\n## The three dangers\n\nSome places and times make a circle dangerous. The decision tells you which danger there is.\n\n| Danger | When | What happens without a ward |\n| --- | --- | --- |\n| **The Last Breath** | too little Essence is left to hold the circle | the callers are wounded. No great spell for 150 days |\n| **The Roots Stir** | the land is your own home soil under occupation | the land runs wild. For 35 days its roads carry less supplies |\n| **A Voice Answers** | the land is an enemy's seat | the enemy is warned and moves out of reach |\n\n**Ward the circle** for 250 more Essence and the danger is gone.\n\n## Breaking off\n\nBreak the circle and half the Essence comes back. If no enemy is left in the land when the spell is ready, half the Essence and all the mana return, and the spell can be cast again at once.\n\n## Advice\n\nGather where the enemy cannot leave: against a host in a [siege](/wiki/zin/sieges), behind a river, or one that is already fighting. If the enemy gathers against you, march out of the land. Four days are enough for that, and his Essence is half lost.",
     "aliases": [
       "The Gathering Spell",
       "Ward the circle",
@@ -616,7 +631,10 @@
       "levy",
       "sieges"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/free-companies.webp",
+    "alt": "Two captains bargain over a contract on the head of a drum",
+    "caption": "A free company names its terms. A picture from the game."
   },
   {
     "slug": "levy",
@@ -647,7 +665,10 @@
       "laws-and-offices",
       "free-companies"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/levy.webp",
+    "alt": "A lord in a fur cloak before rows of spearmen and red banners",
+    "caption": "A host is called up. A picture from the game."
   },
   {
     "slug": "harvest-and-provisions",
@@ -704,7 +725,10 @@
       "levy",
       "captives"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/people-of-the-land.webp",
+    "alt": "A petitioner speaks in a grey hall while others wait",
+    "caption": "The people bring their grievances. A picture from the game."
   },
   {
     "slug": "sworn-peace",
@@ -730,6 +754,9 @@
       "leagues",
       "word-on-the-road"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/sworn-peace.webp",
+    "alt": "Envoys of two houses at a table with painted portraits, scrolls and jewels",
+    "caption": "Two houses bargain over a match. A picture from the game."
   }
 ]

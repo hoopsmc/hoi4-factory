@@ -17,6 +17,12 @@ export function atlasBlock(inArticle) {
 </section>`;
 }
 
+// The addresses of all articles that stand on the map.
+export async function placesOnMap() {
+  const { labels } = JSON.parse(await readFile(join(here, '../tools/atlas/map.json'), 'utf8'));
+  return new Set(labels.filter(l => l.u).map(l => l.u));
+}
+
 export async function writeAtlas(dist) {
   const atlas = join(here, '../tools/atlas');
   const { w, h, k, style, labels, wide, realms, roads, peaks } = JSON.parse(await readFile(join(atlas, 'map.json'), 'utf8'));

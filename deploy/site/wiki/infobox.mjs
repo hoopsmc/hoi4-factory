@@ -47,7 +47,8 @@ export function infobox(e, art, bySlug) {
   const main = !e.image || wideOnly ? '' : w < 200 ? `<figure class="iflag"><img src="${e.image}" alt="${esc(e.alt)}" width="${Math.round(w * (w < 100 ? 1.5 : 1))}" height="${Math.round(h * (w < 100 ? 1.5 : 1))}" decoding="async">${e.caption ? `<figcaption>${esc(e.caption)}</figcaption>` : ''}</figure>` : art.figure(e, false);
   const portrait = media.portrait ? `<figure class="iportrait">${picture(media.portrait.image, media.portrait.alt || e.title)}<figcaption>${esc(media.portrait.caption || '')}</figcaption></figure>` : '';
   const pictures = [['flag', 'Flag'], ['figure', 'On the field'], ['counter', 'Counter']].filter(([k]) => media[k] && media[k] !== e.image);
-  const locator = media.locator && art.has(media.locator) ? `<figure class="ilocator">${picture(media.locator, `Where ${e.title} lies`)}<figcaption>Where it lies</figcaption></figure>` : '';
+  const locator = media.locator && art.has(media.locator) ? `<figure class="ilocator">${picture(media.locator, `Where ${e.title} lies`)}<figcaption>${e.onMap ? `<a href="${e.onMap}">Show on the map</a>` : 'Where it lies'}</figcaption></figure>`
+    : e.onMap ? `<p class="icat"><a href="${e.onMap}">Show on the map</a></p>` : '';
   const box = main || portrait || rows.length || pictures.length || locator ? `<aside class="infobox" aria-label="Facts about ${esc(e.title)}">
     <p class="ititle">${esc(e.name)}</p>${main}${portrait}
     ${pictures.length ? `<div class="ipics">${list(pictures, ([k, label]) => `<figure>${picture(media[k], `${label}: ${e.title}`)}<figcaption>${label}</figcaption></figure>`)}</div>` : ''}

@@ -211,7 +211,10 @@
       "resources",
       "equipment"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/beings/tech-mounts-and-kin.webp",
+    "alt": "A war elephant with a red cloth and a wooden platform on its back",
+    "caption": "From the Book of Beings in the game."
   },
   {
     "slug": "tech-galleys-and-warships",
@@ -301,7 +304,10 @@
       "resources",
       "equipment"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/beings/tech-engines-and-walls.webp",
+    "alt": "A wheeled catapult with a stone in its sling",
+    "caption": "From the Book of Beings in the game."
   },
   {
     "slug": "tech-camp-and-road",

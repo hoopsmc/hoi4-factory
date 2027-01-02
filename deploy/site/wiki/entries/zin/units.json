@@ -85,7 +85,10 @@
    "units",
    "armies",
    "lore-men"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-crossbowmen.webp",
+  "alt": "A bow and a full quiver on dark cloth",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-pikemen",
@@ -100,7 +103,10 @@
    "units",
    "armies",
    "lore-men"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-pikemen.webp",
+  "alt": "A bundle of pikes beside a war drum",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-hand-gunners",
@@ -187,7 +193,10 @@
    "units",
    "armies",
    "lore-men"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-rangers.webp",
+  "alt": "A green hooded cloak with a bow laid over it",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-cavalry",
@@ -202,7 +211,10 @@
    "units",
    "armies",
    "lore-men"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-cavalry.webp",
+  "alt": "A saddled horse at a gallop",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-horse-archers",
@@ -304,7 +316,10 @@
    "units",
    "armies",
    "lore-men"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-mage-circle.webp",
+  "alt": "A wooden staff with a glowing head",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-elven-wardens",
@@ -463,7 +478,10 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-goblin-skirmishers.webp",
+  "alt": "A goblin skirmisher with a small axe",
+  "caption": "From the Book of Beings in the game."
  },
  {
   "slug": "unit-war-shamans",
@@ -496,7 +514,10 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-goblin-trappers.webp",
+  "alt": "A goblin trapper in a hood, seen close",
+  "caption": "From the Book of Beings in the game."
  },
  {
   "slug": "unit-orc-raiders",
@@ -769,7 +790,10 @@
    "units",
    "armies",
    "lore-the-dead"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-red-necromancers.webp",
+  "alt": "A red necromancer in a dark robe wound with green light, holding a staff",
+  "caption": "From the Book of Beings in the game."
  },
  {
   "slug": "unit-eshbein",
@@ -802,7 +826,10 @@
    "units",
    "armies",
    "lore-the-dead"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-black-ship-crews.webp",
+  "alt": "The broad wooden hull of a black ship crew",
+  "caption": "From the Book of Beings in the game."
  },
  {
   "slug": "unit-beasts-of-zol",
@@ -1031,7 +1058,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-field-healers.webp",
+  "alt": "Herbs, a mortar and rolled bandages",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-heralds-and-beacons",
@@ -1045,7 +1075,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-heralds-and-beacons.webp",
+  "alt": "Two war drums and crossed sticks",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-quartermasters",
@@ -1087,7 +1120,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-armourers.webp",
+  "alt": "A hammer striking sparks from an anvil",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-wardens",
@@ -1115,7 +1151,10 @@
   "related": [
    "units",
    "armies"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-battle-mages.webp",
+  "alt": "A circle of light drawn on the floor of a wood",
+  "caption": "The sign on its page in the Book of Beings in the game."
  },
  {
   "slug": "unit-nether-warlocks",
@@ -1147,7 +1186,10 @@
    "units",
    "armies",
    "lore-orcs-goblins"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-orc-shamans.webp",
+  "alt": "An orc shaman with a ragged red banner and a skull at the belt",
+  "caption": "From the Book of Beings in the game."
  },
  {
   "slug": "unit-wardsingers",
@@ -1162,7 +1204,10 @@
    "units",
    "armies",
    "lore-forest-elves"
-  ]
+  ],
+  "image": "/img/wiki/zin/beings/unit-wardsingers.webp",
+  "alt": "A wardsinger, an elf in a green cloak among old trees",
+  "caption": "From the Book of Beings in the game."
  },
  {
   "slug": "unit-volgan-himself",

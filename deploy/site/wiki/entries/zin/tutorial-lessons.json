@@ -44,7 +44,10 @@
    "court",
    "settings-and-calendar"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-bells.webp",
+  "alt": "Petitioners kneel before the throne in a torchlit hall",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-seal",
@@ -60,7 +63,10 @@
    "spies",
    "counsel"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-seal.webp",
+  "alt": "Men place stones on a map before an empty chair",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-march",
@@ -77,7 +83,10 @@
    "war-table",
    "strike-rain-of-arrows"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-march.webp",
+  "alt": "Soldiers plan over a map and an open chest in a wet camp by a river",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-cargo",
@@ -94,7 +103,10 @@
    "weather",
    "economy"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-cargo.webp",
+  "alt": "Two women check a list on a quay while a longship is loaded",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-iron",
@@ -111,7 +123,10 @@
    "economy",
    "strike-rain-of-arrows"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-iron.webp",
+  "alt": "A sword is quenched in a smithy while a bell hangs above the fire",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-ford",
@@ -140,7 +155,10 @@
    "tower-watch-family-gate",
    "tower-stone-throwers"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-beacon.webp",
+  "alt": "Two men pass a letter by torchlight above a dark bay with fires along the shore",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-tracks",
@@ -157,7 +175,10 @@
    "heroes",
    "hero-corin-aurar"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-tracks.webp",
+  "alt": "Foresters point across a field of felled trees",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-wings",
@@ -205,7 +226,10 @@
    "armies",
    "realm-worshipdom"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-oath.webp",
+  "alt": "Men clasp hands over a stone in an old hall",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-gate",
@@ -222,7 +246,10 @@
    "war-table",
    "units"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-gate.webp",
+  "alt": "Travellers in furs wait before a closed gate in a snowy pass",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-ash",
@@ -238,7 +265,10 @@
    "first-days",
    "towers"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-ash.webp",
+  "alt": "People of a burning shore town behind a wall, a captain with a shield among them",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-rider",
@@ -270,7 +300,10 @@
    "tutorial-tracks",
    "towers"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-scouts.webp",
+  "alt": "A desert elder on a height points out a far column to his riders",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-pilgrims",
@@ -285,7 +318,10 @@
    "tutorial",
    "people-and-faith"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-pilgrims.webp",
+  "alt": "Families with carts leave a ruined village at dusk",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-gathering",
@@ -302,7 +338,10 @@
    "strike-rain-of-arrows",
    "spell-bar"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-gathering.webp",
+  "alt": "Four men bend over a sheet of signs by candlelight",
+  "caption": "The painting of this lesson in the game."
  },
  {
   "slug": "tutorial-quay",
@@ -367,6 +406,9 @@
    "tutorial",
    "volcano-mount-ergo"
   ],
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "image": "/img/wiki/zin/lessons/tutorial-ergo.webp",
+  "alt": "A huge troll in hides speaks to a crowd below a burning mountain",
+  "caption": "The painting of this lesson in the game."
  }
 ]

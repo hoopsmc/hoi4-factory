@@ -106,7 +106,19 @@ Iron doors give seven extra days of bread. From rank two the watch can choose an
 
 ## Attack and relief {#can-the-attacker-get-through}
 
-At an eligible crossing a watch under attack renews a two-day closure. An attacker who concentrates three divisions on one approach for 21 days breaks through, and the gate stays broken for 180 days. The watch fights daily while a [city siege](/wiki/zin/sieges) consumes stores weekly. Towers therefore buy time for [armies](/wiki/zin/armies), [heroes](/wiki/zin/heroes) and relief. A hero with a warding power can act from a tower.
+At an eligible crossing a watch under attack renews a two-day closure. An attacker who concentrates three hosts on one approach for 21 days breaks through, and the gate stays broken for 180 days. The watch fights daily while a [city siege](/wiki/zin/sieges) consumes stores weekly. Towers therefore buy time for [armies](/wiki/zin/armies), [heroes](/wiki/zin/heroes) and relief. A hero with a warding power can act from a tower.
+
+## Against an enemy tower {#against-a-tower}
+
+A watch is beaten by hunger, by mass or by taking its land.
+
+1. **Starve it.** A tower holds food for 21, 28 or 35 days under attack. Four of your hosts eat through it twice as fast. Keep its relief away, because troops of its owner in the land bring four days of food each week.
+2. **Break the gate.** Three hosts on one approach for 21 days break through at a barred crossing.
+3. **Bring the right arm.** The text on each watch says what beats it. A ram costs a family gate two extra days of food at each attack.
+4. **Silence a famous tower.** The [towers that stand once](#landmark-towers) can each be silenced for a time with an order of your generals. The page of each tower names the way. The drums of Goldoroth fall silent for a month for 20 Orders, and the first spire of Nafeher falls for 25.
+5. **Go round it.** A tower guards its own land and the crossing it bars. Another road, or a landing, leaves it behind.
+
+Once the land is yours the tower can serve you. A burned one has to be repaired first.
 
 ## When a tower does not do its work
 
