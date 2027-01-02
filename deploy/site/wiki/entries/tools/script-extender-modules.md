@@ -9,7 +9,7 @@ A changed window needs only [insertions](/wiki/tools/script-extender-insertions)
 3. Write a test that works on a small stand-in of the game data.
 4. Add the ability to `docs/abilities.json` and run `python scripts/abilities.py`.
 
-A module acts only in the game time, keeps nothing a save should know, does nothing without its flag and, when it is a rule, does nothing outside single player.
+A module acts only in the game time, keeps nothing a save should know and does nothing without its flag.
 
 ## Build
 

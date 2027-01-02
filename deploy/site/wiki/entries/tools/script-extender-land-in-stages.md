@@ -49,4 +49,4 @@ A daily request is `set_global_flag = hse_land_rise_<name>` or `hse_land_sink_<n
 
 ## Limits
 
-A playset can declare up to 12 quiet rectangles of at most 512 by 512, with up to 128 states per island. Land in stages is a rule and stays off in shared games. A changed shader, overlapping rectangles, a duplicate name or a shared state disables the feature.
+A playset can declare up to 12 quiet rectangles of at most 512 by 512, with up to 128 states per island. A changed shader, overlapping rectangles, a duplicate name or a shared state disables the feature.

@@ -20,7 +20,7 @@ draw(__file__, "routes", [
         ("game", "Campaign", "battle support has its own check")
     ]),
     ("battle", "A land battle reports each side separately", "person", [
-        ("tool", "Battles active", "time advances in solo play"),
+        ("tool", "Battles active", "only while time advances"),
         ("game", "Battle starts", "report each country once"),
         ("file", "ROOT", "the country receiving the action"),
         ("file", "FROM", "its first enemy"),

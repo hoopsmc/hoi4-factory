@@ -15,11 +15,11 @@ This article explains the internals of the [HOI4 Script Extender](https://github
 
 A library inside a running game has to solve several problems that a script mod never meets. It must not touch a build it does not know, it has to report an event at a moment when script can safely react, and what it changes has to make sense again after a save is loaded.
 
-The path runs through the Windows loader that admits a known build, modules that report which abilities they have, the battle report that is delivered to script at the end of the game hour, the return trip in which a state flag changes the drawn ground, insertions that let two mods share a window, and the rules for loading saves and joining shared games.
+The path runs through the Windows loader that admits a known build, modules that report which abilities they have, the battle report that is delivered to script at the end of the game hour, the return trip in which a state flag changes the drawn ground, insertions that let two mods share a window, and the rules for loading saves.
 
 The example is [version 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0) on Windows x64 with the Steam open beta 1.20.3.0.bb4c. The extender reports where something happened and the mod decides what follows. Script receives the state of a province, not its number.
 
-::overview name="overview" alt="The Windows loader admits a known game build. Modules report what they can do. A battle supplies a state to script, a flag changes the picture and two mods share a window. Loading a save or joining a shared game changes what can run." caption="The paths through [HOI4 Script Extender 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0). The example uses its Windows x64 release for the Steam open beta 1.20.3.0.bb4c, build 9926."
+::overview name="overview" alt="The Windows loader admits a known game build. Modules report what they can do. A battle supplies a state to script, a flag changes the picture and two mods share a window. Loading a save changes what can run." caption="The paths through [HOI4 Script Extender 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0). The example uses its Windows x64 release for the Steam open beta 1.20.3.0.bb4c, build 9926."
 
 ## Who decides what a victory does
 
@@ -35,7 +35,7 @@ The [introduction to the Script Extender](/blog/hoi4-script-extender) shows the 
 
 When the game starts, Windows loads `winmm.dll` from beside `hoi4.exe`. A DLL is a library of code a program can use while it runs. The extender supplies a library with that name and passes the ordinary multimedia calls on to Windows. That also explains a practical limit of the installation. If another tool already owns that file beside the game, leave it there. Both tools would need the same name.
 
-The library gets a chance to initialise before the game reads the mod. It looks for the empty marker file `hse-disabled.txt` beside the game. With that file present, the extender stays off for the whole run. Another marker, `hse-shared.txt`, selects a restricted visual mode. If both files are there, disabled wins.
+The library gets a chance to initialise before the game reads the mod. It looks for the empty marker file `hse-disabled.txt` beside the game. With that file present, the extender stays off for the whole run.
 
 The extender checks the executable against a known SHA-256 digest. A digest is a fingerprint made from the contents of the file. The version a player can read in a menu is useful when choosing a download. The digest tells the loader whether it has the exact program it was built to recognise.
 
@@ -142,15 +142,3 @@ Save before the battle, win it and save again. The later campaign can contain th
 Removing the library stops it from drawing the ash. The flag can remain in the save and bring the ash back when the library returns. A reward already paid by script can stay in the treasury throughout. Removing the library is a poor way to undo a campaign decision.
 
 The experimental [Talvyr example](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/LAND.md#start-with-a-new-country) shows why the map files matter too. The campaign stores the stage reached by a chain of reclaimed states. The mod already supplies those provinces on its map. Covering one with water does not create a sea route through it. The example asks the tester to save after the second step, finish the third and reload while paused. The third stretch should be underwater again. That is a test the guide asks for, and the country example still needs its full game check.
-
-## The difference between a startup answer and a shared game
-
-::drawing name="shared" part="Shared games" alt="A marker selects visual mode at startup. It leaves trigger files unchanged and limits file edits. A shared session suppresses rules. Matching checksums alone cannot establish that two campaigns will stay in step." caption="The release’s [multiplayer notes](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/MULTIPLAYER.md) distinguish visual mode from the restrictions applied when a shared game opens."
-
-The game reads the feature triggers before it knows who will join the campaign. In an ordinary launch a trigger can therefore have answered yes for a rule that later stays off in a shared game. Battle reports are among the things that stay off.
-
-With `hse-shared.txt` present at startup, the extender leaves the trigger files alone from the beginning. It limits insertions to `interface`, `gfx` and `localisation`. The choice lasts for the whole process, even if the player subsequently opens a private campaign.
-
-For a visual effect, put the same ordinary state flag into the event on every computer. Leave it outside a test of `hse_feature_ground`. In visual mode that trigger keeps the fallback answer, so a positive test would prevent the mod from setting the flag the renderer needs.
-
-Multiplayer is unverified in 0.4.0. Matching lobby checksums say very little about what happens ten days into a campaign or after a joint reload. For a session people need to rely on, the [release guide](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/MULTIPLAYER.md) recommends taking the extender out on every computer and using a mod that works without it.

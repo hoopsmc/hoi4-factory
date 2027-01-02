@@ -2,7 +2,7 @@
 
 Script can ask whether two states touch, but it has no road across ten of them. Four calls in Lua answer such questions: who lies next to a state, how far two states are apart, which way leads from one to the other, and which states of a list hang together.
 
-They need `hse_feature_lua_map = yes`. Copy this trigger file and `hse_feature_lua.txt` from the [example mod](https://github.com/hoopsmc/hoi4-script-extender/tree/v0.4.0/examples/lua). The calls have been seen in the game and work in single player.
+They need `hse_feature_lua_map = yes`. Copy this trigger file and `hse_feature_lua.txt` from the [example mod](https://github.com/hoopsmc/hoi4-script-extender/tree/v0.4.0/examples/lua). The calls have been seen in the game.
 
 ## The four calls
 

@@ -16,7 +16,7 @@ Script has fixed limits that no amount of files gets around. Some moments, such 
 
 Its abilities cover six areas. Moments report battles, captured provinces, sunk ships, chosen focuses and decisions and trade orders. On the map, mods add glow, ash, frost and darkness, close states and change terrain and borders. Rules and screen lock the speed, pause, hide the date or messages and put the mod's text in the top bar. Camera scenes play films over the map. Insertions add lines to a game window without replacing its file, so several mods can change the same one. Lua, new in version 0.4.0, runs functions from the mod's script files. A startup trigger tells a mod whether the extender is there, so it can fall back.
 
-[Version 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta, and other builds leave the extensions off. Every player of a shared game needs the same extender and mods, shared games disable rules and films, and ground colours change looks, not terrain or combat.
+[Version 0.4.0](https://github.com/hoopsmc/hoi4-script-extender/releases/tag/v0.4.0) runs on Windows x64 with the 1.20.3.0.bb4c (9926) Steam open beta, and other builds leave the extensions off. Ground colours change looks, not terrain or combat.
 
 ## What script cannot hear or show
 
@@ -209,12 +209,12 @@ The extender collects these files from all active mods and applies them while th
 
 ## Finding your own mistakes
 
-With the launch option `-debug`, version 0.4.0 puts a small line at the lower left of a solo campaign that counts the errors of the active mods. Ctrl+Shift+E opens a list with file, line and reason. It gathers what the extender found in its own files, errors in Lua and the lines of the game's `error.log` that name a file of an active mod. Camera paths, scenes, map values and Lua count again after you save them, without a restart. This list is new and still waits for its check in the running game. [The guide](/wiki/tools/script-extender-find-errors) says which files need a restart.
+With the launch option `-debug`, version 0.4.0 puts a small line at the lower left of the campaign that counts the errors of the active mods. Ctrl+Shift+E opens a list with file, line and reason. It gathers what the extender found in its own files, errors in Lua and the lines of the game's `error.log` that name a file of an active mod. Camera paths, scenes, map values and Lua count again after you save them, without a restart. [The guide](/wiki/tools/script-extender-find-errors) says which files need a restart.
 
 ## What it cannot do
 
 > [!LIMIT]
-> The Windows x64 build above is required. In a shared game everyone needs the same extender and mods. Rules and scenes switch off in shared games. Multiplayer is still untested.
+> The Windows x64 build above is required.
 
 - Script gets the state of a province, not the province's number.
 - Battles and captures count only while time runs. A decision, the console or a peace conference that moves a province fires nothing.

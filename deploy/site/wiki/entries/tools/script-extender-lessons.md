@@ -2,7 +2,9 @@
 
 A tutorial that says “open the menu at the top right” loses players who do not find it. The extender can move the real mouse pointer to the button, and the player decides whether to click. Moving the mouse, a click or Escape ends the help at once.
 
-The pointer needs `hse_feature_guide_pointer = yes` and a single-player campaign. It is experimental and waits for a check in the game, so keep your lesson playable without it.
+The pointer needs `hse_feature_guide_pointer = yes`. It is experimental, so keep your lesson playable without it.
+
+**Known fault in 0.4.0:** a button given by its name is not found yet. Use measured places in `hse/guide_targets.txt`, as the [guide in the release](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/examples/guide/README.md) describes, and leave the name out, because a name wins over a measured place.
 
 ## Name the buttons
 

@@ -2,7 +2,7 @@
 
 A decision, focus, event or on-action calls a Lua function of your mod with one line, and the function runs in the scope where the line stands. Lua is useful where script gets long: sums with several values, a choice between many countries or a search through a list.
 
-Lua works in single player on Windows x64 with HOI4 1.20.3.0.bb4c (9926) and is in the download since version 0.4.0. Effects and triggers from Lua, with the questions to the map, have been seen in the game. In a shared game effects do nothing and triggers say no.
+Lua works on Windows x64 with HOI4 1.20.3.0.bb4c (9926) and is in the download since version 0.4.0. Effects and triggers from Lua, with the questions to the map, have been seen in the game.
 
 ## A first function
 

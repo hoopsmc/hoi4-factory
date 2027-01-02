@@ -1,8 +1,8 @@
 [HOI4 Script Extender](/wiki/tools/script-extender) · v0.4.0 · [Windows](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/LUA.md#windows)
 
-A mod can give a button, icon or label behaviour of its own by the names in the `.gui` file. This works for windows of the game and for windows a mod brings. It needs `hse_feature_lua_windows = yes` and a single-player game.
+A mod can give a button, icon or label behaviour of its own by the names in the `.gui` file. This works for windows of the game and for windows a mod brings. It needs `hse_feature_lua_windows = yes`.
 
-This part still waits for a check in the running game. Try each control in the window you mean before you build on it.
+**Known fault in 0.4.0:** Lua does not find the controls of a window yet. In our test it missed even a button that was visible on the screen, so the calls below change nothing in this version. Use a scripted GUI for now.
 
 ## A debt in the politics window
 

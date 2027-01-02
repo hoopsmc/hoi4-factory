@@ -31,4 +31,4 @@ python3 portable.py --game "/path/to/Hearts of Iron IV" --mod "/path/to/mod" --r
 
 Repeat `--recipe` for more files. Without it all `.txt` recipes are used. Recipes that end in `.portable` change scripted effects and run only when you name them. If a match is missing or ambiguous, compare the versions of the game, the mod and the recipe first.
 
-Use the result for solo play. Shared games are untested, and changed files can alter the checksum. The [instructions in the download](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/portable/README.md) continue from there, with a small example that needs no game.
+Changed files can alter the checksum of the game. The [instructions in the download](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/portable/README.md) continue from there, with a small example that needs no game.

@@ -13,8 +13,7 @@
   ],
   "related": [
    "script-extender",
-   "script-extender-moments",
-   "script-extender-multiplayer"
+   "script-extender-moments"
   ],
   "image": "/blog/hoi4-script-extender/loop-closed.mp4",
   "alt": "States along a front in Ethiopia change from red to blue as a script closes them",
@@ -50,8 +49,7 @@
    "hse_cursor_light"
   ],
   "related": [
-   "script-extender-world",
-   "script-extender-multiplayer"
+   "script-extender-world"
   ],
   "image": "/blog/hoi4-script-extender/lazio-ash-frost.webp",
   "alt": "Frost and ash tints over the land around Ancona in the game map",
@@ -73,23 +71,6 @@
   "related": [
    "script-extender-world",
    "script-extender-install-and-check"
-  ],
-  "updated": "2027-01-02"
- },
- {
-  "slug": "script-extender-multiplayer",
-  "title": "Extender • Shared games and visual mode",
-  "category": "Script Extender",
-  "subtopic": "HOI4 Script Extender",
-  "summary": "What runs in multiplayer, what stays off and how a mod keeps working when only its pictures are active.",
-  "aliases": [
-   "hse-shared.txt",
-   "visual mode",
-   "multiplayer extender"
-  ],
-  "related": [
-   "script-extender-install-and-check",
-   "script-extender-light-and-weather"
   ],
   "updated": "2027-01-02"
  },
@@ -164,7 +145,7 @@
   "title": "Extender • Windows from Lua",
   "category": "Script Extender",
   "subtopic": "HOI4 Script Extender",
-  "summary": "Lua can react to clicks, the wheel and keys in a window of the game or of a mod, and change labels, pictures and positions.",
+  "summary": "How Lua is meant to react to clicks, the wheel and keys in a window. In 0.4.0 it does not find the controls yet.",
   "aliases": [
    "hoi4.element",
    "hoi4.on_open",
@@ -230,7 +211,7 @@
   "title": "Extender • Lessons that point at buttons",
   "category": "Script Extender",
   "subtopic": "HOI4 Script Extender",
-  "summary": "A tutorial can move the mouse pointer to a named button and keep the game paused while the player reads.",
+  "summary": "A tutorial can move the mouse pointer to a button and keep the game paused while the player reads.",
   "aliases": [
    "guide_elements.txt",
    "guide_targets.txt",

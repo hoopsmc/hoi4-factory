@@ -2,7 +2,7 @@
 
 Corruption, mana, the strength of winter: script keeps such things as numbers, and the map does not show them. With map values the picture follows the number while the game runs, also in a pause, and glides to a new value in half a second.
 
-This is experimental and waits for a check in the game. It needs Windows x64, HOI4 1.20.3.0.bb4c (9926) and Direct3D 11.
+This is experimental and was not seen in the game yet. It needs Windows x64, HOI4 1.20.3.0.bb4c (9926) and the game’s older Direct3D 11 renderer. With bgfx, which this game version used in our tests, it stays off.
 
 ## Name the numbers
 

@@ -52,7 +52,6 @@ The abilities are listed under [moments](/wiki/tools/script-extender-moments), [
 |---|---|
 | `winmm.dll` | the extender itself |
 | `hse-disabled.txt` (empty) | the whole extender is off for this launch, not read by 0.1.0 and 0.1.1 |
-| `hse-shared.txt` (empty) | [visual mode](/wiki/tools/script-extender-multiplayer) |
 
 The extender checks the game build at start, records which modules it could install and writes the result to `hse.log`. A trigger `hse_feature_<module>` answers yes only for an installed module. The answers are read once at game start, so a change needs a restart.
 
@@ -60,4 +59,4 @@ The extender checks the game build at start, records which modules it could inst
 
 Close the game and run the new setup program, or replace `winmm.dll` with the one from the new ZIP. Back up your saves first. Use the newest setup program to remove an older version as well, because earlier installers do not recognize a newer DLL.
 
-Version 0.3.0 added films of up to ten minutes, a pause that waits for a choice, sounds at a place and the [portable tool](/wiki/tools/script-extender-platforms). Version 0.4.0 added [Lua](/wiki/tools/script-extender-lua), [map values](/wiki/tools/script-extender-map-values), the [error list](/wiki/tools/script-extender-find-errors), marks on a division, clicks on the map and [lessons that point at a button](/wiki/tools/script-extender-lessons). The effects with values in braces from 0.2.0 never worked, because the game passes no values to a scripted effect. Set the flags directly, as the current examples do.
+Version 0.3.0 added films of up to ten minutes, a pause that waits for a choice, sounds at a place and the [portable tool](/wiki/tools/script-extender-platforms). Version 0.4.0 added [Lua](/wiki/tools/script-extender-lua), [map values](/wiki/tools/script-extender-map-values), the [error list](/wiki/tools/script-extender-find-errors), a record of the player over all campaigns, marks on a division with figures beside them, clicks on the map and [lessons that point at a button](/wiki/tools/script-extender-lessons). The effects with values in braces from 0.2.0 never worked, because the game passes no values to a scripted effect. Set the flags directly, as the current examples do.

@@ -1,6 +1,6 @@
 [HOI4 Script Extender](/wiki/tools/script-extender) · v0.4.0 · [Errors](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/ERRORS.md)
 
-Start Hearts of Iron IV with the extender and the launch option `-debug`, in single player. When your active mods have errors, a small line at the lower left of the campaign counts them. Without `-debug` a player sees nothing of this.
+Start Hearts of Iron IV with the extender and the launch option `-debug`. When your active mods have errors, a small line at the lower left of the campaign counts them. Without `-debug` a player sees nothing of this.
 
 The list is experimental and waits for a check in the game.
 
