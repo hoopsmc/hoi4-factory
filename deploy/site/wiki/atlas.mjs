@@ -17,6 +17,12 @@ export function atlasBlock(inArticle) {
 </section>`;
 }
 
+// The article's address and the name it has on the map. The map opens at a name after #.
+export async function placesOnMap() {
+  const { labels } = JSON.parse(await readFile(join(here, '../tools/atlas/map.json'), 'utf8'));
+  return new Map(labels.filter(l => l.u).map(l => [l.u, l.n]).reverse());
+}
+
 export async function writeAtlas(dist) {
   const atlas = join(here, '../tools/atlas');
   const { w, h, k, style, labels, wide, realms, roads, peaks } = JSON.parse(await readFile(join(atlas, 'map.json'), 'utf8'));
