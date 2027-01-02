@@ -168,6 +168,7 @@ async function start(root) {
     const length = run.at(-1);
     let gap = track * size;
     if (l.r !== 'wall' && plain + gap * gaps > length * (!level ? 4 : l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
+    if (!level && l.reach && (plain + gap * gaps) / s > l.reach * 1.06) return;     // it would leave its land
     if (spread) gap = Math.max(gap, Math.min((length * .92 - plain) / gaps, size * 1.1));
     const adv = wide.map(w => w + gap), total = plain + gap * (letters.length - 1);
     const off = (length - total) / 2;
