@@ -41,6 +41,7 @@ Start a mod or tool with an illustrated guide. When a rule, story, command, inte
 
 ## Working on the website
 
+- Before you add a screen, field or step, ask whether the app or the agent can do it without the modder, from what the mod files already say. Treat "the browser cannot" and "the model cannot" as unproven until tried, and look for another way to the same result.
 - Keep changes within the agreed scope. Check visual changes at the sizes people use and have another reviewer inspect the result.
 - Use synthetic fixtures. Keep user data, account settings, keys, local paths and unreleased mod content out of commits, test output and public messages.
 - Never read or edit `.env`. Use `.env.example` to document configuration. Leave user and system settings alone.
