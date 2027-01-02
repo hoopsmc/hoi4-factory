@@ -40,12 +40,10 @@ Some great works forge a named thing for one of your lords. Winterbrand costs 2,
 
 The Quiet Road gives hosts 25% more speed for 30 days. They begin fights with less organisation, and the court gives up great works for a year.
 
-## In the first year
+## Signs that fail
 
-Read which signs you have on the ring. Try one small work on your own land first, such as a watch of stones. Keep Essence for a great work only if you have found a hint.
+- "Speak it" is grey while the table rests, without the Essence or Authority, or when your casters are silenced.
+- A sign is missing when your peoples do not know it. Send scholars.
+- Nothing happens on a land when a ward turned the words. The price is still paid.
 
-## What goes wrong
-
-- Speak it is grey: the table rests, you lack Essence or Authority, or your casters are silenced.
-- A sign is missing: your peoples do not know it. Send scholars.
-- Nothing happens on a land: a ward turned the words, and the price is still paid.
+Try a small work on your own land first, such as a watch of stones. Keep Essence for a great work only when you have found a hint.

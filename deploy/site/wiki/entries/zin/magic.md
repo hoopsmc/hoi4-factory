@@ -38,12 +38,10 @@ The first three spells of your school are yours from the start. The fourth and f
 
 Strikes compete for arms with [the economy](/wiki/zin/economy), damage roads that [armies](/wiki/zin/armies) need and can finish a [hunt](/wiki/zin/minibosses). The [Rune Table](/wiki/zin/runes) is the second kind of magic. The place of magic in the world is described in [the magic of Aoaz](/wiki/zin/lore-magic-of-aoaz).
 
-## In the first year
+## When no spell can be cast
 
-Check your school and mana on the spell bar. Keep a strike for the day a host attacks you, and do not spend mana on an empty field.
+- The picture on the bar is grey with too little mana or arms, while the spell rests, or when your casters are silenced.
+- No land is offered without an enemy host in reach, or at peace with no hunt.
+- Some realms have no bar at all: trolls, goblins, dwarf goblins, small folk and beasts of the forest work no spells.
 
-## What goes wrong
-
-- The picture on the bar is grey: too little mana or arms, the spell is resting, or your casters are silenced.
-- No land is offered: no enemy host in reach, or you are at peace with no hunt.
-- Your realm has no bar: trolls, goblins, dwarf goblins, small folk and beasts of the forest work no spells.
+An empty field is a waste of mana. Keep one strike for the day a host attacks you.
