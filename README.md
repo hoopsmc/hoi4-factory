@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
-  <a href="https://hoi4factory.app/wiki"><img src="https://hoi4factory.app/img/workshop/cards/docs.gif" width="100%" alt="Documentation"></a>
   <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
   <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
 </p>
@@ -12,7 +11,7 @@
   <a href="https://github.com/hoopsmc/hoi4-factory/issues"><img alt="Issues" src="https://img.shields.io/badge/Bugs%20%26%20Ideas-Issues-24292f?logo=github&logoColor=white"></a>
 </p>
 
-Create a Hearts of Iron IV mod in [Setup for the browser](https://hoi4factory.app/setup/) and download the project as a ZIP. To work directly in an existing mod folder, [download desktop Setup](https://hoi4factory.app/downloads).
+Create a Hearts of Iron IV mod in [Setup for the browser](https://hoi4factory.app/setup/) and download the project as a ZIP. To work directly in an existing mod folder, [download desktop Setup](https://hoi4factory.app/downloads). Every tool has a guide in the [documentation](https://hoi4factory.app/wiki).
 
 [![Selecting Super Events and adding a second coding client in the browser edition of Setup](https://hoi4factory.app/img/workshop/parts.gif)](https://hoi4factory.app/blog/hoi4-agentic-setup/parts.mp4)
 
