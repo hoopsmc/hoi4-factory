@@ -8,7 +8,7 @@ base64 v0.23.1
 bitflags v2.13.2
 bytes v1.12.1
 cfg-if v1.0.5
-compare-async-openai v0.0.0 (C:\Users\klimp\Documents\Projects\hoi4-factory\probes\runtime\compare\async-openai)
+compare-async-openai v0.0.0
 darling v0.20.11
 darling_core v0.20.11
 darling_macro v0.20.11 (proc-macro)

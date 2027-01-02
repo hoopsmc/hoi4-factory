@@ -8,7 +8,7 @@ Many realms begin with watches already standing, and their first crews serve wit
 
 ## Construction {#what-does-a-new-tower-cost}
 
-Station a host where the road narrows, then choose Survey the roads for a tower in Castles. The division stays during the work.
+Station a host where the road narrows, then choose **Survey the roads for a tower** in Castles, which finds every site your hosts hold. Next choose **Choose ground for a tower**. For 30 days the lands where you can build are marked and listed. Ground a host reports to you is listed at once. To raise a tower higher or pull it down, choose **Work on our towers** first. The division stays during the work.
 
 | Rank | Authority | Workshops and time | Gold | Forts and effect on the land |
 | --- | --- | --- | --- | --- |

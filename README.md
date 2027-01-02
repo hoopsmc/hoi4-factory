@@ -62,7 +62,7 @@ See the [implementation status](docs/PACKAGE_STATUS.md) for what runs locally an
 2. Read the [documentation index](docs/README.md), [master goal](docs/MASTER_GOAL.md) and [current status](docs/PACKAGE_STATUS.md).
 3. Review the [architecture options](docs/02-architecture/options-and-decisions.md) and [implementation roadmap](docs/04-implementation-stages/ROADMAP.md).
 
-[CLAUDE.md](CLAUDE.md) holds the project instructions. [AGENTS.md](AGENTS.md) is its generated identical copy for clients that read that name. Project settings and skills are already in their working locations.
+[AGENTS.md](AGENTS.md) holds the project instructions. [CLAUDE.md](CLAUDE.md) imports them. Project settings and skills are already in their working locations.
 
 ## Contributing and license
 
@@ -80,8 +80,8 @@ See the [implementation status](docs/PACKAGE_STATUS.md) for what runs locally an
 | `probes/` | S01 architecture probes, kept byte-exact because evidence records their hashes |
 | `evidence/` | Stage evidence, handoffs and the maintainer question list |
 | `scripts/` | Package validator, skill synchronization, Linux test runner and the live onboarding flow |
-| `CLAUDE.md` | Canonical project instructions |
-| `AGENTS.md` | Generated identical copy of CLAUDE.md |
+| `AGENTS.md` | Canonical project instructions |
+| `CLAUDE.md` | Generated import of AGENTS.md |
 | `.claude/` | Claude project settings and skills |
 | `.codex/` | Codex project settings and portable skill copies |
 | `.agents/` | Codex discovery copies of the same skills |

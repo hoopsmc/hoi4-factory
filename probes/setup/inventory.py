@@ -91,7 +91,7 @@ def main():
         separators=(",", ":")).encode()).hexdigest()
     report = {
         "tool": "probes/setup/inventory.py",
-        "root": root,
+        "root": os.path.relpath(root, os.path.dirname(os.path.abspath(out))).replace(os.sep, "/"),
         "entry_count": len(entries),
         "file_count": len(files),
         "byte_total": sum(v["size"] for v in files.values()),

@@ -202,3 +202,7 @@ The names chain: the sub-unit's `sprite` is the entity name without `_entity`, t
 ## How to start
 
 The kit installs with **3D models workflow** ticked in [HOI4 Agentic Setup](/blog/hoi4-agentic-setup). The setup adds Blender 5.3.1 if none of 5.1 to 5.3 is present, HOI4 Blender Tools and the pipeline. The Tripo route needs a Tripo account and no API key. The agent is told `Make a 3D unit for <unit> with the hoi4-3d-model-pipeline skill`, asks for a credit budget, and stops at it. Models made on a free Tripo account are public, a paid plan keeps them private.
+
+::service name="tripo" alt="A reference picture of a tank beside the finished 3D model" text="Builds the 3D model, the skeleton and ready-made motions from your picture. The workflow uses it by default."
+
+::service name="meshy" alt="A walking robot as a 3D model and the same robot firing on the game map" text="The second generator the workflow supports, for a model from the same picture."

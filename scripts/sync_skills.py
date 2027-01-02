@@ -130,10 +130,13 @@ def expected_files() -> tuple[dict[Path, bytes], dict]:
     }
     assert_owned(MANIFEST)
     outputs[MANIFEST] = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
-    # ADR-024: CLAUDE.md is canonical and AGENTS.md is its byte-identical copy.
-    agents = ROOT / "AGENTS.md"
-    assert_owned(agents)
-    outputs[agents] = (ROOT / "CLAUDE.md").read_bytes()
+    guide = ROOT / "AGENTS.md"
+    assert_owned(guide)
+    if not guide.read_bytes().strip():
+        raise ValueError("AGENTS.md must contain the contributor instructions")
+    entry = ROOT / "CLAUDE.md"
+    assert_owned(entry)
+    outputs[entry] = b"@AGENTS.md\n"
     outputs.update(worker_files())
     return outputs, manifest
 

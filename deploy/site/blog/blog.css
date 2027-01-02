@@ -202,3 +202,15 @@ dialog.big button { position: fixed; top: 10px; right: 14px; z-index: 1; min-wid
   .drawing .stage img, .drawing .zoom img { max-width: 420px; margin-inline: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .lamp, .prosebody .wsteps li { transition: none; } }
+
+/* A large card for a service the page uses (::service). */
+.service { margin-block: var(--space-6); scroll-margin-top: 96px; }
+.service > a { display: block; overflow: hidden; border: var(--border-w) solid var(--color-line-strong); border-radius: var(--radius-lg); background: var(--color-surface-strong); color: var(--color-text); text-decoration: none; }
+.service > a:hover { border-color: var(--color-violet); }
+.service > a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.service img { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; }
+.sbody { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-5); }
+.stext { display: grid; flex: 1 1 18rem; gap: var(--space-1); }
+.stext strong { color: var(--color-text-strong); font-size: var(--fs-h3); }
+.service > p { margin: var(--space-2) 0 0; color: var(--color-muted-strong); font-size: var(--fs-sm); }
+@media (max-width: 480px) { .sbody .btn { width: 100%; } }

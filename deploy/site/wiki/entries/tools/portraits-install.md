@@ -31,6 +31,10 @@ Run `HOI4-Portrait-Workflows-1.0.4-windows-x64.exe`. It detects the GPU, looks f
 
 ## RunPod and Comfy Cloud
 
+RunPod rents out computers with a strong graphics card by the hour. Use it when your own card is too small for the portrait workflow.
+
+::service name="runpod" alt="Four leader portraits painted by the portrait workflow" text="Rents a graphics card, so the portrait workflow runs without one of your own."
+
 The [installation guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/HEAD/docs/local-install.md#runpod) has the RunPod command and the [Cloud guide](https://github.com/hoopsmc/comfyui-hoi4-portraits/blob/v1.0.4/docs/comfy-cloud.md) the Cloud steps. Cloud has no GGUF variant, and importing the LoRA needs a Creator or Pro plan. Hosted runs send your inputs away from your machine and may cost money. [Imagegen](/wiki/tools/imagegen-comfyui-portrait-batches) can run a list on RunPod for you.
 
 After installing, restart ComfyUI and open **Workflows**, then **hoi4_portraits**.
