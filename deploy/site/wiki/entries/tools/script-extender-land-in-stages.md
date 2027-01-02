@@ -1,4 +1,4 @@
-[HOI4 Script Extender](/wiki/tools/script-extender) · v0.2.0 · [Land in stages](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.2.0/docs/LAND.md)
+[HOI4 Script Extender](/wiki/tools/script-extender) · v0.4.0 · [Land in stages](https://github.com/hoopsmc/hoi4-script-extender/blob/v0.4.0/docs/LAND.md)
 
 This is experimental. It needs Python 3.10 or later and a new campaign, and the country example still needs a game check. The map keeps its original provinces, so ships cannot sail through a submerged one.
 
@@ -49,4 +49,4 @@ A daily request is `set_global_flag = hse_land_rise_<name>` or `hse_land_sink_<n
 
 ## Limits
 
-A playset can declare up to 12 quiet rectangles of at most 512 by 512, with up to 128 states per island. Land in stages is a rule and stays off in shared games. A changed shader, overlapping rectangles, a duplicate name or a shared state disables the feature.
+A playset can declare up to 12 quiet rectangles of at most 512 by 512, with up to 128 states per island. A changed shader, overlapping rectangles, a duplicate name or a shared state disables the feature.

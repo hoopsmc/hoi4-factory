@@ -20,7 +20,7 @@ draw(__file__, "routes", [
         ("game", "Campaign", "battle support has its own check")
     ]),
     ("battle", "A land battle reports each side separately", "person", [
-        ("tool", "Battles active", "time advances in solo play"),
+        ("tool", "Battles active", "only while time advances"),
         ("game", "Battle starts", "report each country once"),
         ("file", "ROOT", "the country receiving the action"),
         ("file", "FROM", "its first enemy"),
@@ -58,15 +58,5 @@ draw(__file__, "routes", [
          ("game", "Reload", "restore the country"),
          ("game", "Reward stays", "even without the extender")],
         ("you", "Change playset", "keep the required map and mods")
-    ]),
-    ("shared", "Shared games turn off rules", "person", [
-        ("you", "Before joining", "restart after solo play"),
-        [("tool", "Normal launch", "read startup answers"),
-         ("file", "A rule says yes", "the module installed"),
-         ("bad", "Shared game", "the rule stays idle")],
-        [("file", "Visual mode", "hse-shared.txt"),
-         ("file", "Triggers", "keep fallback answers"),
-         ("game", "Local colour", "read existing flags")],
-        ("bad", "Unverified", "matching checksums cannot prove sync")
     ])
 ])
