@@ -1,6 +1,6 @@
 """Paints the map. usage: draw.py corner|tiles|still|all. One painter for the tiles, the still map and the close views."""
-import os, sys, json, math, random
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import os, sys, json, math, random, bisect
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 import peaks
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(os.path.join(HERE, '../../src/img/wiki/zin/map'))
@@ -10,6 +10,10 @@ W, H = D['w'], D['h']
 PAPER, LAND, INK, WATER, DEEP = (236, 224, 196), (238, 227, 199), (64, 48, 34), (176, 196, 190), (138, 166, 170)
 SEAINK, RIVER, ROAD = (44, 74, 92), (76, 116, 134), (140, 62, 40)
 PIGMENT = [(168, 74, 56), (196, 138, 44), (108, 130, 62), (62, 120, 118), (84, 98, 148), (138, 82, 128), (150, 108, 70)]
+PARCH = (249, 242, 222)
+# rank or kind of a named thing: tracking, stretched along its ridge
+LOOK = dict(wall=(.07, True), great=(.06, True), mid=(.04, False), hills=(.03, False),
+            wood=(.03, False), water=(.03, False), fen=(.03, False), desert=(.08, False))
 FONT = {n: os.path.join(HERE, 'fonts', n + '.ttf') for n in ('name', 'text')}
 fonts = {}
 def font(n, s): return fonts.get((n, s)) or fonts.setdefault((n, s), ImageFont.truetype(FONT[n], s))
@@ -260,7 +264,7 @@ class Sheet:
             elif l['k'] == 'city': dot(3.4, fill=(246, 238, 214), outline=INK, width=int(1.3 * u)); dot(1, fill=INK)
             else: dot(2.4, fill=INK)
         for l in labels:
-            if 'on' in l:
+            if 'path' in l:
                 if l['z'] <= level: s.letters(l, unit)
                 continue
             if not vis(l): continue
@@ -297,29 +301,70 @@ class Sheet:
             d = ImageDraw.Draw(s.im)
 
 def _letters(s, l, unit):
-    """a name on a range or a wood: one calm soft light under the whole word, then the letters"""
-    px = l['size'] * s.k
-    f = font('name', max(int(round(px)), 8))
-    sw = max(2, int(px * .32))
-    side = int(px * 2.4) + sw * 2
-    light = Image.new('L', s.im.size, 0); inks = []
-    for c, x, y, a in l['on']:
-        if not s.seen((x - l['size'] * 2, y - l['size'] * 2, x + l['size'] * 2, y + l['size'] * 2)): continue
-        X, Y = s.P([(x, y)])[0]
-        halo = Image.new('L', (side, side), 0); ink = Image.new('L', (side, side), 0)
-        ImageDraw.Draw(halo).ellipse([side / 2 - px * .66, side / 2 - px * .66, side / 2 + px * .66, side / 2 + px * .66], fill=170)
-        ImageDraw.Draw(ink).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=max(0, int(px * .014)), stroke_fill=255)
-        rot, pos = -math.degrees(a), (int(X - side / 2), int(Y - side / 2))
-        light.paste(255, pos, halo)
+    """a name on a range, wood or water: bold letters along it, each with a tight pale rim. The name of a
+    great range is spread over the whole ridge, so that the peaks stand between and beside its letters"""
+    spread = LOOK[l['r']][1]
+    px = max(l['size'] * s.k * (.8 if spread else 1), 9 * s.ss)
+    px = min(px, l.get('most', px) * unit * s.ss)
+    f = font('text', int(round(px)))
+    p = [((x - s.x0) * s.k, (y - s.y0) * s.k) for x, y in l['path']]
+    gap = LOOK[l['r']][0] * px
+    plain = sum(f.getlength(c) for c in l['t'])
+    if spread:
+        ridge = sum(math.dist(a, b) for a, b in zip(p, p[1:]))
+        gap = max(gap, min((ridge * .92 - plain) / max(len(l['t']) - 1, 1), px * 1.1))
+    adv = [f.getlength(c) + gap for c in l['t']]
+    total = sum(adv) - gap
+    at = along(p, total)
+    pts = [at(t)[:2] for t in [i * total / 40 for i in range(41)]]
+    xs, ys = [x for x, _ in pts], [y for _, y in pts]
+    pad = int(px * 3)
+    box = (int(min(xs)) - pad, int(min(ys)) - pad, int(max(xs)) + pad, int(max(ys)) + pad)
+    if box[2] < 0 or box[3] < 0 or box[0] > s.im.size[0] or box[1] > s.im.size[1]: return
+    size = (box[2] - box[0], box[3] - box[1])
+    q = [(x - box[0], y - box[1]) for x, y in pts]
+    def band(width, fill=255):
+        m = Image.new('L', size, 0); d = ImageDraw.Draw(m); r = width / 2
+        d.line(q, fill=fill, width=int(width), joint='curve')
+        for x, y in (q[0], q[-1]): d.ellipse([x - r, y - r, x + r, y + r], fill=fill)
+        return m
+    s.im.paste(PARCH, box, band(px * 1.3, 70 if spread else 110).filter(ImageFilter.GaussianBlur(px * .3)))
+    colour = tuple(l.get('ink', (74, 20, 12)))
+    inks = []
+    if l.get('lead'):
+        d = ImageDraw.Draw(s.im)
+        a = s.P([l['lead']])[0]; b = s.P([(l['x'], l['y'])])[0]
+        b = (b[0], b[1] - px * .7 if a[1] < b[1] else b[1] + px * .7)
+        d.line([a, b], fill=colour, width=max(s.ss, int(px * .08)))
+        r = max(2 * s.ss, px * .18); d.ellipse([a[0] - r, a[1] - r, a[0] + r, a[1] + r], fill=colour)
+    run, side = 0, int(px * 3)
+    for c, w in zip(l['t'], adv):
+        x, y, a = at(run + (w - gap) / 2); run += w
+        if c == ' ': continue
+        bold = max(1, int(round(px * .026)))
+        ink = Image.new('L', (side, side), 0)
+        ImageDraw.Draw(ink).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=bold, stroke_fill=255)
+        pos, rot = (int(x - side / 2), int(y - side / 2)), -math.degrees(a)
+        rim = Image.new('L', (side, side), 0)
+        ImageDraw.Draw(rim).text((side / 2, side / 2), c, font=f, fill=255, anchor='mm', stroke_width=int(px * .17) + 1, stroke_fill=255)
+        s.im.paste(PARCH, pos, rim.rotate(rot, Image.BICUBIC))
         inks.append((pos, ink.rotate(rot, Image.BICUBIC)))
-    if not inks: return
-    box = light.getbbox()
-    if not box: return
-    pad = int(px)
-    box = (max(box[0] - pad, 0), max(box[1] - pad, 0), min(box[2] + pad, s.im.size[0]), min(box[3] + pad, s.im.size[1]))
-    soft = light.crop(box).filter(ImageFilter.GaussianBlur(px * .28)).point(lambda v: v * 78 // 100)
-    s.im.paste((246, 238, 216), box, soft)
-    for pos, ink in inks: s.im.paste(tuple(l.get('ink', (84, 26, 18))), pos, ink)
+    for pos, ink in inks: s.im.paste(colour, pos, ink)
+
+def along(p, total):
+    """arc position 0..total -> (x, y, angle) on the line p, the word centred on it, ends carried straight on"""
+    run = [0]
+    for a, b in zip(p, p[1:]): run.append(run[-1] + math.dist(a, b))
+    off = (run[-1] - total) / 2
+    def point(t):
+        i = min(max(bisect.bisect_right(run, t) - 1, 0), len(p) - 2)
+        u = (t - run[i]) / ((run[i + 1] - run[i]) or 1)
+        return p[i][0] + (p[i + 1][0] - p[i][0]) * u, p[i][1] + (p[i + 1][1] - p[i][1]) * u
+    def at(t):
+        t += off; h = max(total / 14, 2)
+        (ax, ay), (bx, by) = point(t - h), point(t + h)
+        return (*point(t), math.atan2(by - ay, bx - ax))
+    return at
 Sheet.letters = _letters
 
 def view(x0, y0, w, h, k, level, unit=1.0, layers=True):

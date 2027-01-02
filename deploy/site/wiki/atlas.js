@@ -112,11 +112,11 @@ async function start(root) {
     const level = M.k.reduce((v, k, i) => s * 1.1 >= k ? i : v, 0), grow = s < .5 ? .8 : 1;
     const free = bs => bs.every(b => hits.every(h => h.boxes.every(o => b[0] >= o[2] || b[2] <= o[0] || b[1] >= o[3] || b[3] <= o[1])));
     g.textBaseline = 'middle'; g.textAlign = 'center'; g.lineJoin = 'round';
-    for (const l of M.labels) {
+    for (const l of level ? M.labels : M.wide) {   // the whole world has its own calm set of names, as on the still
       const point = 'dx' in l;
       if (l.z > level || level > l.m || (point ? !opt.places : !opt.names && l.k !== 'sea')) continue;
       if (l.k === 'land' && opt.tint === 'peoples') continue;
-      if (l.on) { along(g, l, free); continue; }
+      if (l.path) { along(g, l, free, level); continue; }
       const [X, Y] = toScreen(l.x, l.y);
       if (X < -250 || X > W + 250 || Y < -100 || Y > H + 100) continue;
       const [font, base, track] = M.style[l.k], size = base * grow * (l.f || 1);
@@ -141,8 +141,11 @@ async function start(root) {
         return { ch, x: X + ca * t - sa * lift, y: Y + sa * t + ca * lift, turn: l.a + Math.atan(bend * 4 * n) };
       });
       const boxes = set.map(p => [p.x - size * .4, p.y - size * .45, p.x + size * .4, p.y + size * .45]);
-      if (!free(boxes)) continue;
-      hits.push({ l, boxes });
+      // on the smaller whole world a realm's name may step off a capital which has come closer
+      const step = (level || !['great', 'realm'].includes(l.k) ? [0] : [0, -size, size, -size * 1.8]).find(d => free(boxes.map(b => [b[0], b[1] + d, b[2], b[3] + d])));
+      if (step === undefined) continue;
+      for (const p of set) p.y += step;
+      hits.push({ l, boxes: boxes.map(b => [b[0], b[1] + step, b[2], b[3] + step]) });
       for (const p of set) {
         g.save(); g.translate(p.x, p.y); g.rotate(p.turn); if (l.k === 'sea') g.transform(1, 0, -.2, 1, 0, 0);
         if (l.k !== 'sea' && !soft) g.strokeText(p.ch, 0, 0);
@@ -150,20 +153,55 @@ async function start(root) {
       }
     }
   }
-  // a name on a range or a wood: it lies on the thing itself and grows with it, on one soft light
-  function along(g, l, free) {
-    const set = l.on.map(([ch, x, y, a]) => { const [X, Y] = toScreen(x, y); return { ch, X, Y, a }; });
-    // at least 11 pixels, but never longer than the thing it names
-    const run = set.reduce((n, p, i) => i ? n + Math.hypot(p.X - set[i - 1].X, p.Y - set[i - 1].Y) : 0, 0);
-    const size = clamp(Math.min(Math.max(l.size * s, 11), run / set.length / .7), 9, 34);
-    if (set.every(p => p.X < -size || p.X > W + size || p.Y < -size || p.Y > H + size)) return;
-    const boxes = set.map(p => [p.X - size * .45, p.Y - size * .45, p.X + size * .45, p.Y + size * .45]);
-    if (l.size * s < 5 || !free(boxes)) return;
+  // a name on a range, wood or water: bold letters along it, each with a pale rim. The name of a great range is
+  // spread over the whole ridge, so that the peaks stand between and beside its letters (as draw.py paints it)
+  const LOOK = { wall: [.07, true, 14], great: [.06, true, 13], mid: [.04, false, 12], hills: [.03, false, 11], wood: [.03, false, 11], water: [.03, false, 11], fen: [.03, false, 11], desert: [.08, false, 11] };
+  function along(g, l, free, level) {
+    const [track, spread, least] = LOOK[l.r];
+    const p = l.path.map(([x, y]) => toScreen(x, y));
+    if (p.every(([X, Y]) => X < -300 || X > W + 300 || Y < -300 || Y > H + 300)) return;
+    const size = clamp(l.size * s * (spread ? .8 : 1), least, 34);
+    g.font = `500 ${size}px 'Atlas Text'`;
+    const letters = [...l.t], wide = letters.map(ch => span(g, ch)), plain = wide.reduce((a, b) => a + b, 0), gaps = Math.max(letters.length - 1, 1);
+    const run = [0];
+    for (let i = 1; i < p.length; i++) run.push(run[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]));
+    const length = run.at(-1);
+    let gap = track * size;
+    if (l.r !== 'wall' && plain + gap * gaps > length * (!level ? 4 : l.r === 'great' ? 2 : 1.8)) return;     // not yet room on the thing: a closer view names it
+    if (!level && l.reach && (plain + gap * gaps) / s > l.reach * 1.06) return;     // it would leave its land
+    if (spread) gap = Math.max(gap, Math.min((length * .92 - plain) / gaps, size * 1.1));
+    const adv = wide.map(w => w + gap), total = plain + gap * (letters.length - 1);
+    const off = (length - total) / 2;
+    // a point t pixels into the word, which is centred on the line and carried straight on past its ends
+    const point = t => {
+      t += off; let i = 0;
+      while (i < p.length - 2 && run[i + 1] <= t) i++;
+      const u = (t - run[i]) / (run[i + 1] - run[i] || 1);
+      return [p[i][0] + (p[i + 1][0] - p[i][0]) * u, p[i][1] + (p[i + 1][1] - p[i][1]) * u];
+    };
+    const turn = t => { const h = Math.max(total / 14, 2), a = point(t - h), b = point(t + h); return Math.atan2(b[1] - a[1], b[0] - a[0]); };
+    // one box at every letter's place, so that nothing else is written between the letters either
+    const steps = Math.max(Math.ceil(total / size), 2);
+    const boxes = Array.from({ length: steps + 1 }, (_, i) => point(total * i / steps))
+      .map(([X, Y]) => [X - size * .5, Y - size * .5, X + size * .5, Y + size * .5]);
+    if (!free(boxes)) return;
     hits.push({ l, boxes });
-    g.save(); g.fillStyle = 'rgba(246,238,216,.28)';
-    for (const r of [.95, .72, .52]) { g.beginPath(); for (const p of set) { g.moveTo(p.X + size * r, p.Y); g.arc(p.X, p.Y, size * r, 0, 7); } g.fill(); }
-    g.font = `${size}px 'Atlas Name'`; g.fillStyle = l.ink ? `rgb(${l.ink})` : '#541a12';
-    for (const p of set) { g.save(); g.translate(p.X, p.Y); g.rotate(p.a); g.fillText(p.ch, 0, 0); g.restore(); }
+    g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+    g.beginPath();
+    for (let i = 0; i <= 32; i++) g.lineTo(...point(total * i / 32));
+    g.strokeStyle = `rgba(249,242,222,${spread ? .24 : .42})`; g.lineWidth = size * 1.3; g.stroke();
+    const colour = l.ink ? `rgb(${l.ink})` : '#4a140c';
+    if (l.lead) {      // a water too small for its name: a line leads from it
+      const [ax, ay] = toScreen(...l.lead), [bx, by] = toScreen(l.x, l.y);
+      g.beginPath(); g.moveTo(ax, ay); g.lineTo(bx, by + (ay < by ? -.7 : .7) * size); g.lineWidth = 1.2; g.strokeStyle = colour; g.stroke();
+      g.beginPath(); g.arc(ax, ay, 2.5, 0, 7); g.fillStyle = colour; g.fill();
+    }
+    let at = 0;
+    const set = letters.map((ch, i) => { const t = at + (adv[i] - gap) / 2; at += adv[i]; return { ch, xy: point(t), a: turn(t) }; });
+    const each = draw => { for (const c of set) { g.save(); g.translate(...c.xy); g.rotate(c.a); draw(c.ch); g.restore(); } };
+    g.strokeStyle = PAPER; g.lineWidth = size * .34; each(ch => g.strokeText(ch, 0, 0));
+    g.fillStyle = colour; g.strokeStyle = colour; g.lineWidth = size * .045;
+    each(ch => { g.strokeText(ch, 0, 0); g.fillText(ch, 0, 0); });
     g.restore();
   }
   function dot(g, kind, X, Y, grow) {

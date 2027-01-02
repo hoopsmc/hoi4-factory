@@ -11,6 +11,8 @@ OUT = os.path.join(SITE, 'src/img/wiki/zin/near')
 W, H = 1080, 720
 at = {}
 for l in draw.M['labels']: at.setdefault(l['n'], l)
+# a place which found no room for its name is still on the map
+for p in draw.D['places']: at.setdefault(p['name'], dict(k='area' if p.get('land') else 'city', x=p['at'][0], y=p['at'][1]))
 RED, PAPER = (142, 34, 24), (248, 240, 218)
 
 def words(names): return names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]

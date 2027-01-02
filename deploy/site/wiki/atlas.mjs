@@ -19,9 +19,9 @@ export function atlasBlock(inArticle) {
 
 export async function writeAtlas(dist) {
   const atlas = join(here, '../tools/atlas');
-  const { w, h, k, style, labels, realms, roads, peaks } = JSON.parse(await readFile(join(atlas, 'map.json'), 'utf8'));
+  const { w, h, k, style, labels, wide, realms, roads, peaks } = JSON.parse(await readFile(join(atlas, 'map.json'), 'utf8'));
   await mkdir(join(dist, 'wiki/zin'), { recursive: true });
-  await writeFile(join(dist, 'wiki/zin/map.json'), JSON.stringify({ w, h, k, style, labels, realms, roads, peaks }));
+  await writeFile(join(dist, 'wiki/zin/map.json'), JSON.stringify({ w, h, k, style, labels, wide, realms, roads, peaks }));
   for (const file of ['atlas.js', 'atlas.css']) await copyFile(join(here, file), join(dist, file));
   for (const face of ['name', 'text']) await copyFile(join(atlas, 'fonts', face + '.woff'), join(dist, `atlas-${face}.woff`));
 }

@@ -1,13 +1,14 @@
 """Reads the ZIN map data and writes data.json: coasts, rivers, relief signs, realms, roads and places as vectors.
 Usage: python extract.py <ZIN checkout> [--crop x0,y0,x1,y1]. Coordinates are half the bitmap size (2560 x 1280).
-Only names which the public wiki entries already use are written; the rest go to names-left-out.txt."""
+Towns, seas and small lands carry every name the game shows; other names only when the public wiki uses them.
+The rest go to names-left-out.txt."""
 import sys, os, re, glob, json, math, collections
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage as ndi
 from skimage.measure import find_contours, approximate_polygon
-from relief import spine, to_coast, chain, ridges, wave, resample, letters, GREAT, THIN
-from ranges import RANGES, PASSES, GROUND
+from relief import spine, to_coast, chain, ridges, wave, resample, letters, GREAT as GREAT_ROWS, THIN
+from ranges import RANGES, PASSES, GROUND, FULL, LEAD
 Image.MAX_IMAGE_PIXELS = None
 HERE = os.path.dirname(os.path.abspath(__file__)); ZIN = sys.argv[1]
 ENTRIES = os.path.join(HERE, '../../wiki/entries/zin')
@@ -17,8 +18,9 @@ z = lambda *p: os.path.join(ZIN, *p)
 read = lambda p: open(p, encoding='utf-8-sig').read()
 pages = ''.join(read(f) for f in glob.glob(os.path.join(ENTRIES, '*.*')))
 left = set()
-def public(n):
-    ok = bool(n) and n in pages and not any(s in n for s in SECRET)
+def public(n, shown=False):
+    """shown: the game itself writes the name on its map"""
+    ok = bool(n) and (shown or n in pages) and not any(s in n for s in SECRET)
     if n and not ok: left.add(n)
     return ok
 
@@ -184,13 +186,13 @@ peaks_, ranges, cores = [], [], np.zeros((H, W), bool)
 for name, rank, base, line in RANGES:
     r = np.random.default_rng(int(line[0][0]) * 31 + int(line[0][1]))
     q = wave(line, r, base * .45)
-    rows = GREAT if rank == 'great' else THIN
+    rows = GREAT_ROWS if rank == 'great' else THIN
     peaks_ += chain(q, r, inner, base=base, rows=rows, taper=.6, kind='h' if rank == 'hills' else None)
     taken.append((dist_to(q), base * (2.0 if rank == 'great' else 1.5)))
-    if name and public(name): ranges.append(dict(name=name, rank=rank, base=base, line=resample(q, 6, 40).round(1).tolist()))
+    if name and public(name, name in FULL): ranges.append(dict(name=name, rank=rank, base=base, line=resample(q, 6, 40).round(1).tolist()))
 free = lambda x, y: all(d(x, y) > w for d, w in taken)
 peaks_ += [s for s in ridges(mount, inner, rng) if free(s[1], s[2])]
-wall_signs = chain(great_wall, np.random.default_rng(1748), inner, base=15, taper=1.0, gaps=passes_at)
+wall_signs = chain(great_wall, np.random.default_rng(1748), inner, base=23, rows=GREAT_ROWS, taper=1.0, gaps=passes_at)
 peaks_ += wall_signs
 for x, y in scatter(blur(tmap == 3) & ~mount, 26): signs.append(['h', x, y, round(4 + float(rng.random()) * 1.5, 1)])
 woods = blur((tmap == 1) | (tmap == 7) | ((trees > 0) & (trees < 16) & land)) & ~mount
@@ -271,7 +273,7 @@ for f in glob.glob(z('map/strategicregions/*.txt')):
     sr.setdefault(n, []).extend(int(x) for x in re.search(r'provinces\s*=\s*\{([^}]*)\}', t)[1].split())
 for n, provs in sr.items():
     sea = [p for p in provs if p < NP and kind[p] != 1]
-    if not sea or not n or not public(n): continue
+    if not sea or not n or not public(n, True): continue
     flag = np.zeros(NP, bool); flag[sea] = True
     b = boxed(flag[pid])
     if b: seas.append(dict(name=n, at=centre(b[0], b[1])))
@@ -299,20 +301,23 @@ for i, s in states.items():
     top = max(s['vps'], key=lambda v: v[1], default=None)
     for p, v in s['vps']:
         n = loc.get(f'VICTORY_POINTS_{p}')
-        if not n or n in have or not public(n): continue
+        if not n or n in have or not public(n, True): continue
         have.add(n)
-        places.append(dict(name=n, at=pt(p), v=v, cap=bool(cap and (p, v) == top), realm=owner and owner['key']))
+        places.append(dict(name=n, at=pt(p), v=v, cap=bool(cap and (p, v) == top), realm=owner and owner['key'],
+                           **({} if n in pages else {'game': True})))
     sn = loc.get(f'STATE_{i}')
-    if sn and sn not in have and s['provs'] and public(sn):
+    if sn and sn not in have and s['provs'] and public(sn, True):
         have.add(sn)
         xy = np.array([pt(p) for p in s['provs']]).mean(0)
-        places.append(dict(name=sn, at=[int(xy[0]), int(xy[1])], v=0, land=True, realm=owner and owner['key']))
+        places.append(dict(name=sn, at=[int(xy[0]), int(xy[1])], v=0, land=True, realm=owner and owner['key'],
+                           **({} if sn in pages else {'game': True})))
     for m in s['marks']:
         if m == 'castle_yeldenne' and public('Castle of Yeldenne'): places.append(dict(name='Castle of Yeldenne', at=pt(s['provs'][0]), v=25, mark='castle', realm=owner and owner['key']))
 # places which the mod map does not name, set by hand from what the wiki says of them
 def add(name, at, v):
     if public(name) and name not in have: have.add(name); places.append(dict(name=name, at=[int(at[0]), int(at[1])], v=v, realm=None))
 byname = {p['name']: p['at'] for p in places}
+if 'Delbiz Grasslands' not in have: add('Delbiz Grasslands', (2105, 736), 0); places[-1]['land'] = True      # the wiki's name of Fosoco's land
 add('Golden Court', (byname['Parim'][0] + 6, byname['Parim'][1] + 5), 25)          # the palace district of Parim
 yav = next((i for i, k in inv.items() if bytag.get(k, {}).get('name') == 'Yavieth'), None)
 if yav:                                                                              # the highest ground of Yavieth
@@ -332,7 +337,7 @@ for shown, at in passes:          # a pass the wiki names, marked in its gap
         roads.append([5, [[at[0] - 34, at[1] + 3], [at[0], at[1]], [at[0] + 34, at[1] - 2]]])
     else: left.add(shown)
 wall = dict(name='Great Wall of Aenor', rank='wall', base=15, line=resample(great_wall, 6, 30).round(1).tolist()) if public('Great Wall of Aenor') else None
-ground = [dict(name=n, kind=k, line=l) for n, k, l in GROUND if public(n)]
+ground = [dict(name=n, kind=k, line=l, **({'lead': LEAD[n]} if n in LEAD else {})) for n, k, l in GROUND if public(n)]
 # the two ends of the Wall fall to the sea in cliffs
 cliffs = []
 for end in (great_wall[0], great_wall[-1]):
