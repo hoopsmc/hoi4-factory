@@ -394,7 +394,10 @@
       "raise-a-beast",
       "lore-fourth-age"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/signs-by-the-road.webp",
+    "alt": "Shepherds stand around a leaning carved stone with a rope",
+    "caption": "A sign by the road. A picture from the game."
   },
   {
     "slug": "scouts-on-the-road",
@@ -616,7 +619,10 @@
       "levy",
       "sieges"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/free-companies.webp",
+    "alt": "Two captains bargain over a contract on the head of a drum",
+    "caption": "A free company names its terms. A picture from the game."
   },
   {
     "slug": "levy",
@@ -647,7 +653,10 @@
       "laws-and-offices",
       "free-companies"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/levy.webp",
+    "alt": "A lord in a fur cloak before rows of spearmen and red banners",
+    "caption": "A host is called up. A picture from the game."
   },
   {
     "slug": "harvest-and-provisions",

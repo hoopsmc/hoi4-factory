@@ -1,443 +1,467 @@
 [
-  {
-    "slug": "mini-ghellar",
-    "title": "Ghellar",
-    "category": "Encounters",
-    "summary": "Ghellar is a lake beast near Parim in ZIN that takes ferry passengers. She is drawn with an ox and caught with nets or by a hero.",
-    "body": "Ghellar is a lake beast in the reeds near [Parim](/wiki/zin/lore-parim). She drags ferry passengers and cattle under water. She hunts in [Aenor](/wiki/zin/realm-aenor), so she is the first great hunt many players meet.\n\n|  |  |\n| --- | --- |\n| Haunts | Parim's Lake Shore and Flintdale, both in Aenor |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | early in the campaign |\n| If it is beaten | returns after a year at its other haunt |\n| If it is not met | after 60 days 200 to 1,500 people are lost |\n| First trophy | Ghellar's Hide Coats: Host Defence +5% |\n\n## Drawing her out\n\nStake a fat ox on the bank for 10 Authority. Fourteen days later she rushes it. By then one of two things has to be ready:\n\n- **The wardens' nets** hang along the shore. They cost 500 sets of arms.\n- **A [hero](/wiki/zin/heroes) of yours** stands in the marked land and meets her at the ox.\n\nIf she comes back after a year, the nets and the hero change places: she has learned how she was beaten, and only the other way works.\n\n## Finishing her\n\nNets or hero leave her on dry ground at half her strength for twelve days. Two volleys of a host there are enough, or one well-aimed [spell](/wiki/zin/spell-bar) and a hero.\n\n## Which way is better\n\nThe hero costs nothing. In the first months, when arms are short and your heroes sit near the capital anyway, send one. Keep the nets for her return.",
-    "aliases": [
-      "Ghellar",
-      "lake beast",
-      "Hang the wardens' nets",
-      "Ghellar's Hide Coats",
-      "Stake a fat ox on the bank"
-    ],
-    "related": [
-      "minibosses",
-      "lore-parim",
-      "heroes",
-      "realm-aenor"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Middle Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-old-delver",
-    "title": "Old Delver",
-    "category": "Encounters",
-    "summary": "Old Delver is a burrowing beast in ZIN that undermines roads and granaries in Aenor. A stream or an engine brings him up.",
-    "body": "Old Delver is a horned burrower under the fields of [Aenor](/wiki/zin/realm-aenor). Ridges run across the ploughland where he has passed, and granaries sink into his tunnels.\n\n|  |  |\n| --- | --- |\n| Haunts | Bracken Vale and Redheath, both in Aenor |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | two months into the campaign |\n| If it is beaten | returns after a year at its other haunt |\n| If it is not met | after 60 days he breaks up and tears up the road |\n| First trophy | The Delver Claws: building speed +6% |\n\n## Drawing him out\n\nFind where his tunnels run, for 10 Authority. He breaks up fourteen days later. Before that, one of these must be done:\n\n- **Turn the stream** into his tunnels. It takes 1,000 people, and he comes up half drowned.\n- **Bring ballistae or [catapults](/wiki/zin/unit-catapults)** into the land. They break in the roof of his tunnel. Engines are also the only way that works when he returns.\n\n## Finishing him\n\nHis hide turns blades: iron does him only half its harm. Engines and [spells](/wiki/zin/magic) finish him far sooner than spears. One engine that has already broken his roof can go on shooting.\n\n## Worth knowing\n\nThe claws are one of the best early trophies, since they speed every building of the realm for the rest of the campaign. If your engines stand at the capital at the start, this hunt costs you 10 Authority and nothing else.",
-    "aliases": [
-      "Old Delver",
-      "Turn the stream",
-      "Find where his tunnels run",
-      "The Delver Claws",
-      "burrower"
-    ],
-    "related": [
-      "minibosses",
-      "unit-catapults",
-      "realm-aenor"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Middle Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-raggedwing",
-    "title": "Raggedwing",
-    "category": "Encounters",
-    "summary": "Raggedwing is a winged beast in ZIN that steals the banners of Krokkum. Its tribute grows every week, and in winter it can be walled in.",
-    "body": "Raggedwing is a winged beast that drops on the clan poles of the trolls of [Krokkum](/wiki/zin/realm-krokkum) by night. It takes the banners and the guards who stand under them.\n\n|  |  |\n| --- | --- |\n| Haunts | Wummbrumog and Ugrum, both in Krokkum |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | normal harm |\n| Strikes with | iron |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days: Calm 4% lower for 90 days |\n| First trophy | The Lost Standards: Calm +4% |\n\n## Two very different answers\n\n**Give it its tribute.** It asks for 500 people, and 300 more for every week it has already lived with you, up to 5,000. It eats until it cannot rise, and the clubs do the rest. This is the quick way, and it gets dearer each week you wait.\n\n**Wall in the winter sleeper.** When frost comes it sleeps in its cave, and the cave can be walled shut. This costs nothing. Until winter you have to bear every raid.\n\n## When to do what\n\nLook at the month in which it arrives. Two months before winter, wait. In spring, pay in the first week, while the price is still about 500 people. Nothing is gained by hesitating and paying in the end.\n\n## The banners\n\nIn its nest lie standards of realms nobody can name any more. They go to the clans, and the realm is calmer for it.",
-    "aliases": [
-      "Raggedwing",
-      "Give it its tribute",
-      "Wall in the winter sleeper",
-      "The Lost Standards"
-    ],
-    "related": [
-      "minibosses",
-      "realm-krokkum",
-      "creature-wurgh-packs"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Middle Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "creature-stone-gaze-mothers",
-    "title": "Stone-gaze mothers",
-    "category": "Encounters",
-    "summary": "Stone-gaze mothers are veiled beings in ZIN whose gaze turns travellers to stone. One host with polished shields or a promise moves them.",
-    "body": "Stone-gaze mothers, in the old tongue tzorrin, are veiled beings who hold a road in [Gerimon](/wiki/zin/realm-gerimon). Who meets their eyes turns to stone, and the road is lined with travellers who did. They are one of the packs, the lesser hunts.\n\n|  |  |\n| --- | --- |\n| Haunts | Kaurelitor and Ruseparekaer, both in Gerimon |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | magic |\n| First seen | early in the campaign |\n| If it is beaten | hold a road again after a year, at their other haunt |\n| If it is not met | after 150 days they tear up the road |\n| First trophy | The Stone Gaze Pact: Host Defence +5% |\n\n## Going out to them\n\nGo out along the statue road, for 10 Authority. Fourteen days remain to decide how they are met.\n\n**One host with polished shields.** Exactly one. A second host in the land means more eyes, and the plan fails. The shields throw their gaze back and the mothers give way.\n\n**Veils and a promise.** For 25 Authority you offer them veils and the word that nobody will trespass. They leave the road without a fight.\n\n## Against their nature\n\n[Magic](/wiki/zin/magic) runs off them, iron bites well. That turns the usual advice round: leave the casters at home and bring spears.\n\n## Not an enemy\n\nThey keep a pact that is kept with them. What moved them once does not move them a second time, so if you used the shields first, have the 25 Authority ready in the following year.",
-    "aliases": [
-      "tzorrin",
-      "Stone-gaze mothers",
-      "Go out along the statue road",
-      "Offer them veils",
-      "The Stone Gaze Pact",
-      "medusa"
-    ],
-    "related": [
-      "minibosses",
-      "realm-gerimon",
-      "magic"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Middle Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "creature-wurgh-packs",
-    "title": "Wurgh packs",
-    "category": "Encounters",
-    "summary": "Wurgh packs are night hunters in the hills of Krokkum in ZIN. Their den can be found only after the first raid.",
-    "body": "Wurghs are hill beasts that hunt in packs on the night paths of [Krokkum](/wiki/zin/realm-krokkum) and take trolls. Orc riders elsewhere have tamed them. These here were never tamed.\n\n|  |  |\n| --- | --- |\n| Haunts | Wummbrumog and Ugrum, both in Krokkum |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | normal harm |\n| Strikes with | iron |\n| First seen | towards the end of the first year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days 200 to 1,500 people are lost |\n| First trophy | The Den Hunters: Recruitable Population +4% |\n\n## Follow them or starve them\n\n**To the den.** Once they have struck, your hunters know the way home they take. Follow them before the next raid and they stand in the open at the den, at half strength for twelve days. A host of yours has to reach that land in the twelve days.\n\n**Watch fires on the passes.** The packs starve behind a ring of fire. The price is high for a small realm: you win only half your Authority for 90 days.\n\n## The first raid\n\nThe den cannot be found before they have struck once. So the first raid is either borne or met with fires. For most rulers it is right to bear it, move a host beside both haunts, and go to the den at the second.\n\nIron bites deep on them, half again as deep as on a man in mail, and two volleys end the pack.",
-    "aliases": [
-      "Wurgh",
-      "Wurghs",
-      "The Den Hunters",
-      "Light the watch fires",
-      "Follow them to the den"
-    ],
-    "related": [
-      "minibosses",
-      "realm-krokkum",
-      "mini-raggedwing"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Middle Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-kulolo-drowner",
-    "title": "The Kulolo Drowner",
-    "category": "Encounters",
-    "summary": "The Kulolo Drowner is a beast under a pilgrim ford in ZIN. A neighbour can drain the ford, or a relic is given up.",
-    "body": "The Kulolo Drowner lies under the ford where pilgrims cross in water that reaches the knee. It takes them there all the same. Its haunts belong to the [Worshipdom](/wiki/zin/realm-worshipdom).\n\n|  |  |\n| --- | --- |\n| Haunts | Albishesel and Lenlakron |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | in the fourth month |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days it tears up the road |\n| First trophy | The Drowner's Jaw Gate: Calm +5% |\n\n## A hunt that needs a neighbour\n\nClose the ford and stand watch, for 10 Authority. To get at the beast, the ford has to run dry, and the sluices are not yours.\n\n**Pay the neighbour.** A neighbour at peace with you drains the ford for 1,500 of your people, who settle in their land for good. The Drowner then lies in the mud at half strength for twelve days. A host of yours must reach it in that time.\n\n**Give up the relic.** The holy relic goes into the water in a net of chains. The beast coils round it and never rises. The realm loses 15% of its Will to War for 90 days.\n\n## Choosing\n\nWith peace on the border and men to spare, pay. In a war, the relic is the worse bargain, because Will to War is what you need just then. Sometimes it is right to bear a broken road until the peace.",
-    "aliases": [
-      "Kulolo Drowner",
-      "The Drowner",
-      "The Drowner's Jaw Gate",
-      "Pay the neighbour",
-      "Give up the relic",
-      "Close the ford and stand watch"
-    ],
-    "related": [
-      "minibosses",
-      "realm-worshipdom",
-      "mini-kettle-mother",
-      "diplomacy"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Magical Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-kettle-mother",
-    "title": "The Kettle Mother",
-    "category": "Encounters",
-    "summary": "The Kettle Mother boils the pilgrim springs in ZIN. She can be walled into a pool that calms the realm, or killed at the price of a workshop.",
-    "body": "The Kettle Mother lies in the hot springs where the pilgrims of the [Worshipdom](/wiki/zin/realm-worshipdom) bathe. When she is restless the water boils and the bathers are scalded.\n\n|  |  |\n| --- | --- |\n| Haunts | Lenlakron and Albishesel |\n| Health | 60 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | magic and steam |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days: Calm 4% lower for 90 days |\n| First trophy | The Kettle Steam Pipes: Forge Output +4% |\n\n## Keep her or kill her\n\nShe is the one beast of the regional hunts that can be kept.\n\n**A walled pool.** Her spring is walled in and the pilgrims pay to bathe in water she warms. The realm is 4% calmer for as long as the pool stands. Every year there are two chances in five that she breaks one of your workshops. Once a year you may end it and pull the pool down, which costs two workshops.\n\n**A workshop pulled down into her spring.** She dies in the steam. One workshop must be built again.\n\n## What it comes to\n\nA realm with many workshops can live with the pool, since a broken one is soon repaired. A poor realm should give the one workshop now. A wall built for 4% Calm is no bargain if it costs a forge every other year.\n\nShe resists [magic](/wiki/zin/magic) and fears iron.",
-    "aliases": [
-      "Kettle Mother",
-      "Kettle",
-      "Keep her in a walled pool",
-      "The Kettle Steam Pipes",
-      "boiling springs"
-    ],
-    "related": [
-      "minibosses",
-      "realm-worshipdom",
-      "mini-kulolo-drowner"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Magical Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-nethravel",
-    "title": "Nethravel, Mother of Webs",
-    "category": "Encounters",
-    "summary": "Nethravel, Mother of Webs, is a giant spider in the woods of Lyralora in ZIN. A song or a host as bait overcomes her.",
-    "body": "Nethravel is the mother of a brood of giant spiders in the woods of [Lyralora](/wiki/zin/realm-lyralora). The silk she hangs between the trees is as thick as rope.\n\n|  |  |\n| --- | --- |\n| Haunts | Nerithamiana and Hyalfaenwen, both in Lyralora |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron and poison |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days 200 to 1,500 people are lost |\n| First trophy | The Web Silk Studies: Research Speed +3% |\n\n## Song or bait\n\nMarch to the webs, for 10 Authority. She comes in fourteen days.\n\n**Sing her to sleep.** The lore-keepers know a song that holds her while the egg sacs burn. They sing and study for half a year, and for those 180 days research is 10% slower.\n\n**Send a host as bait.** She wraps whoever stands in the land. Its torches then burn her from inside the web. That host loses a quarter of its strength and most of its order.\n\n## Advice\n\nThe trophy gives back 3% research for ever, so the song pays for itself in under two years. Choose the bait when you are in the middle of a great study, and use your weakest company for it, since any host will do. Magic harms her half again as much as it harms others, which makes the twelve days after the web burns short.",
-    "aliases": [
-      "Nethravel",
-      "Mother of Webs",
-      "spider",
-      "spiders",
-      "Sing her to sleep",
-      "March to the webs",
-      "The Web Silk Studies"
-    ],
-    "related": [
-      "minibosses",
-      "realm-lyralora",
-      "creature-silver-harts"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Magical Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "creature-silver-harts",
-    "title": "Silver harts",
-    "category": "Encounters",
-    "summary": "Silver harts keep the woods of Lyralora healthy in ZIN. The hunt is won by keeping them, with an empty wood and a host beside it.",
-    "body": "Silver harts keep the springs clean and the trees in leaf in the woods of [Lyralora](/wiki/zin/realm-lyralora). This is the one hunt in ZIN in which nothing should die: the harts are being crowded out, and the task is to keep them.\n\n|  |  |\n| --- | --- |\n| Haunts | Saevalith Glades and Ailaruanlora, both in Lyralora |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | iron and magic |\n| First seen | in the second month |\n| If it is beaten | stay, and are crowded out again after two years |\n| If it is not met | after 150 days they leave, the forest sickens and Calm is 4% lower for 90 days |\n| First trophy | The Wood Wardens: Recruitable Population +4% |\n\n## Turning them back\n\nWalk the wood with the foresters, for 10 Authority. Then give them room, in one of two ways:\n\n- **Leave the land empty** and keep a host in a land beside it. The harts turn away from the spears and go back into the wood. No host of yours may stand in the marked land itself.\n- **Guard their paths** for 25 Authority.\n\n## The usual mistake\n\nPlayers who have hunted before move an army in. Here that is the one thing that drives the harts away. Look where your hosts stand on the day before the fourteen days end.",
-    "aliases": [
-      "Silver harts",
-      "white deer",
-      "stag",
-      "Walk the wood with the foresters",
-      "Guard their paths",
-      "The Wood Wardens"
-    ],
-    "related": [
-      "minibosses",
-      "realm-lyralora",
-      "mini-nethravel",
-      "people-and-faith"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Magical Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "creature-glass-beetles",
-    "title": "Glass beetles",
-    "category": "Encounters",
-    "summary": "Glass beetles gnaw gates and roads in Sempos in ZIN. They can be caught at the autumn pressing or swept out of the walls.",
-    "body": "Glass beetles hatch in the terrace walls of [Sempos](/wiki/zin/realm-sempos). Their shells are clear and hard as a window. They gnaw gates off their hinges and hollow out the road.\n\n|  |  |\n| --- | --- |\n| Haunts | Burg-Moruk and Gildanedor, both in Sempos |\n| Health | 40 |\n| Iron does it | half |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | in the fourth month |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days they tear up the road |\n| First trophy | The Glass Shell Ware: 3% fewer workshops on household goods |\n\n## The season decides\n\n**At the pressing.** In autumn the beetles crowd round the presses for the sweet must. A host that stands in the land then turns them on their backs. It works in autumn only, and every host there comes out mauled.\n\n**Every hand to the brooms.** The whole realm sweeps the walls for eggs, until no beetle hatches. It works in any season. You build at half speed for 90 days.\n\n## Advice\n\nThey come for the first time in spring. Sweep if you have nothing great under construction. Otherwise mend the road twice and wait for the pressing. Blades slide off the shells, [spells](/wiki/zin/magic) crack them.\n\nTheir shells are made into cups and lamps, which is where the trophy comes from: fewer workshops are needed for the wares of the people.",
-    "aliases": [
-      "Glass beetles",
-      "beetles",
-      "Go to the presses",
-      "Send every hand to sweep",
-      "The Glass Shell Ware"
-    ],
-    "related": [
-      "minibosses",
-      "realm-sempos",
-      "creature-glass-vipers"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Magical Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "creature-glass-vipers",
-    "title": "Glass vipers",
-    "category": "Encounters",
-    "summary": "Glass vipers are clear snakes on the pressing road of Sempos in ZIN. They must be met at two nests or poisoned at the wells.",
-    "body": "Glass vipers are clear snakes that lie on the warm stones of the pressing road in [Sempos](/wiki/zin/realm-sempos). Nobody sees them at dusk. Carters who stop for the night do not wake.\n\n|  |  |\n| --- | --- |\n| Haunts | Gildanedor and Burg-Moruk, both in Sempos |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | normal harm |\n| Strikes with | iron and poison |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days 200 to 1,500 people are lost |\n| First trophy | The Safe Pressing Road: Supply Consumption -6% |\n\n## Two nests\n\nThey keep two nests, and that makes this hunt longer than others.\n\n**With a host.** Meet them in the first haunt. They flee to the other, and there they have to be met once more. Each time every host in the land is mauled, so take two different hosts, or give one time to rest between the meetings.\n\n**With poison.** The wells are poisoned and the vipers drink. So do your horses, if nobody watches them: hosts use 20% more supplies for 90 days.\n\n## Advice\n\nIn peace poison the wells, since a standing host eats little. On campaign use a host, because 20% more supplies can stop an army far from home. The trophy makes up for it later, as all your hosts live on less.",
-    "aliases": [
-      "Glass vipers",
-      "vipers",
-      "snakes",
-      "Poison the wells",
-      "The Safe Pressing Road"
-    ],
-    "related": [
-      "minibosses",
-      "realm-sempos",
-      "creature-glass-beetles"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Magical Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-smoke-over-goldoroth",
-    "title": "The Smoke over Goldoroth",
-    "category": "Encounters",
-    "summary": "The Smoke over Goldoroth is a living smoke in the mines in ZIN. No blade harms it, and it is caught in an iron jar.",
-    "body": "The Smoke over Goldoroth lives in the lower galleries of the mines of [Goldoroth](/wiki/zin/realm-goldoroth). It moves against the draught, and it looks for warmth and for breath.\n\n|  |  |\n| --- | --- |\n| Haunts | Zirgilak and Hollypike, both in Goldoroth |\n| Health | 60 |\n| Iron does it | nothing |\n| Magic does it | half again as much |\n| Strikes with | magic |\n| First seen | in the first month |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days: Calm 4% lower for 90 days |\n| First trophy | The Smoke in Iron: Forge Output +4% |\n\n## No blade helps\n\nIron passes through it. Hosts, heroes with swords and engines do nothing, so this hunt is won with the jar and with [spells](/wiki/zin/magic).\n\nPour blessed water down the shafts, for 10 Authority, and the smoke rises. Then:\n\n- **Seal the iron jar**, for 25 more Authority. The smoke goes in and the lid is soldered.\n- **Bank every forge** in the hills. The starved smoke creeps after the last warm ember, which lies in the jar. Workshops yield a tenth less for 90 days.\n\n## Advice\n\nIt is there in the first month, when Goldoroth has little Authority to spare. There is time: it does harm only after 150 days. Save up and use the jar. Bank the forges only if you need the Authority for something that cannot wait.",
-    "aliases": [
-      "Smoke over Goldoroth",
-      "living smoke",
-      "Seal the iron jar",
-      "Bank the forge fires",
-      "The Smoke in Iron",
-      "Pour blessed water down the shafts"
-    ],
-    "related": [
-      "minibosses",
-      "realm-goldoroth",
-      "magic",
-      "mini-old-breaker"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Dark Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-old-breaker",
-    "title": "Old Breaker",
-    "category": "Encounters",
-    "summary": "Old Breaker is a sea beast in ZIN that breaks the galleys of Goldoroth. His hoard lies in whichever haunt he has just left.",
-    "body": "Old Breaker is a sea beast off the harbours of [Goldoroth](/wiki/zin/realm-goldoroth). Galleys limp home with half a hull and teeth marks on the rest. He gathers what he takes in a hoard.\n\n|  |  |\n| --- | --- |\n| Haunts | Dromdun and Dolgdoal, both in Goldoroth |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | normal harm |\n| Strikes with | iron |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days he sinks merchant ships, breaks harbour works and takes a galley from a fleet of more than three |\n| First trophy | The Great Jaw: fleet speed and morale +4% |\n\n## The hoard is the key\n\nHe has two haunts and can be in only one. His hoard lies in the other.\n\n**Empty the hoard.** Keep a host in the haunt where he is not, on the day he strikes. It is mauled as it takes the hoard, and his anger damages the harbour he strikes. He comes back to nothing and leaves your coast.\n\n**Leave him the other harbour.** The whole harbour of his other haunt is wrecked. He has what he wants and goes, for two years.\n\n## Before the fourteen days end\n\nRead in the warning which of the two lands is marked, and send the host to the other one. A host that waits for him at the quay gains nothing.\n\nGoldoroth needs both harbours in a war at sea, so the hoard is nearly always the better way. His jaw hangs at the bow of the fleet afterwards.",
-    "aliases": [
-      "Old Breaker",
-      "The Great Jaw",
-      "hoard",
-      "Leave him the other harbour",
-      "Go out against him"
-    ],
-    "related": [
-      "minibosses",
-      "realm-goldoroth",
-      "mini-kraken-of-the-pupor-sea",
-      "mini-smoke-over-goldoroth"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Dark Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-hollow-rider",
-    "title": "The Hollow Rider",
-    "category": "Encounters",
-    "summary": "The Hollow Rider leads the fallen along an old battle road in Umbravel in ZIN. Three hosts as a pike wall or riderless horses bring him down.",
-    "body": "The Hollow Rider leads the fallen along an old battle road in [Umbravel](/wiki/zin/realm-umbravel). Some of those who walk behind him still wear the colours of the living realm.\n\n|  |  |\n| --- | --- |\n| Haunts | Wolf Scar and Slate Mount, both in Umbravel |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | half again as much |\n| Strikes with | iron, magic and frost |\n| First seen | in the first month |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days he mauls every host in the land |\n| First trophy | The Rider's Lance: Planning Speed +6% |\n\n## Horse and rider\n\nDraw him onto the old battle road, for 10 Authority. In fourteen days he charges.\n\n**A pike wall.** Three hosts of yours stand in the marked land. They bring down the horse first and then him. With two hosts he rides through.\n\n**Riderless horses.** He follows every horse without a rider, nobody knows why. Loose yours and he turns off the road into the scrub, where hunters wait. Your hosts march 15% slower for 90 days.\n\n## Advice\n\nThree hosts in one land is a great deal in the first months, and if the count is not right they are all mauled. Count them the day before. If you plan no war in the next quarter, loose the horses.\n\nIron does him little. [Holy light](/wiki/zin/school-light-and-healing) and fire do more. What walks behind him is explained in [the dead](/wiki/zin/lore-the-dead).",
-    "aliases": [
-      "Hollow Rider",
-      "The Rider's Lance",
-      "Loose our horses riderless",
-      "Draw him onto the old battle road",
-      "pike wall"
-    ],
-    "related": [
-      "minibosses",
-      "realm-umbravel",
-      "lore-the-dead",
-      "armies"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in Umbravel",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-old-one-of-hol",
-    "title": "The Old One of Hol",
-    "category": "Encounters",
-    "summary": "The Old One of Hol is a beast of the fire mountain in ZIN. Sea water from ships or three hosts drive it back.",
-    "body": "The Old One of Hol comes down from its fire mountain when the ground grumbles. It has crushed a village smithy on the way, and no fire does anything to it.\n\n|  |  |\n| --- | --- |\n| Haunts | Pyreshelf and Ironcrag |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | normal harm |\n| Strikes with | iron and fire |\n| First seen | after two years |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days it smashes a workshop |\n| First trophy | The Cloak of Hol: Entrenchment +6% |\n\n## Water, not fire\n\nDraw it down toward the shore, for 10 Authority.\n\n**Douse it from the ships.** Ten merchant ships are spent to throw cold sea water on it. It grows sluggish and can be driven off.\n\n**Three hosts** stand in the marked land and drive it back into the sea.\n\n## Advice\n\nLeave fire [spells](/wiki/zin/school-fire-and-blood) out of this. Ice and water are the ones to use, and engines do well. Its haunts belong at the start to a power far from there, so you meet this hunt mostly after you have taken land in the [Lands of the Sun](/wiki/zin/lore-lands-of-sun). By then ten merchant ships are easier to spare than three hosts.",
-    "aliases": [
-      "Old One of Hol",
-      "The Cloak of Hol",
-      "Douse it from our ships",
-      "Draw it down toward the shore",
-      "Hol"
-    ],
-    "related": [
-      "minibosses",
-      "lore-lands-of-sun",
-      "volcano-mount-ergo"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Lands of the Sun",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-unrobed",
-    "title": "The Unrobed",
-    "category": "Encounters",
-    "summary": "The Unrobed is an outcast necromancer in a tomb in ZIN. Its door stands open only for the last six days of his rite.",
-    "body": "The Unrobed is a necromancer without a robe who chants in a tomb in the hills of [Nazerun](/wiki/zin/realm-nazerun). While he chants, the dead turn over in their barrows.\n\n|  |  |\n| --- | --- |\n| Haunts | Hillix and Nafeher, both in Nazerun |\n| Health | 60 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | magic |\n| First seen | towards the end of the first year |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days his rite ends: Calm 4% lower for 90 days |\n| First trophy | The Books of the Unrobed: Research Speed +3% |\n\n## The door and the six days\n\nFind the door of the tomb, for 10 Authority. His last rite takes fourteen days. For the first eight the door stays shut. In the last six it stands open, and only then can your veterans break in. It costs 10 army experience.\n\nThere is no second way. A small realm can send 500 people instead.\n\n## Advice\n\nTwo things go wrong here. The experience is spent on something else on the first day, and then it is missing on the ninth. Or the message that the door is open is clicked away. Keep the 10 experience and watch for the letter.\n\nHe resists [magic](/wiki/zin/magic) as a master of it would. Steel is enough. The necromancers of the red robe are described under [The Red Wake](/wiki/zin/red-wake).",
-    "aliases": [
-      "The Unrobed",
-      "Find the door of the tomb",
-      "Break in on the chanting",
-      "The Books of the Unrobed",
-      "necromancer"
-    ],
-    "related": [
-      "minibosses",
-      "realm-nazerun",
-      "red-wake",
-      "lore-elzon"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Ember Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-ruzhaq",
-    "title": "Ruzhaq of the Night Marches",
-    "category": "Encounters",
-    "summary": "Ruzhaq of the Night Marches robs caravans in the desert in ZIN. Two hosts or a loaded caravan lead to his camp.",
-    "body": "Ruzhaq is a robber of the desert who falls on wagons by night in the lands of [Kingson](/wiki/zin/realm-kingson). His company knows every poison of the south and the cure for it.\n\n|  |  |\n| --- | --- |\n| Haunts | Otedaelor and Tiremaren, both in Kingson |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | in the third month |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days 100 to 2,500 sets of arms are carried off |\n| First trophy | The Venom Flasks: Supply Consumption -5% |\n\n## Let him win first\n\nTrail a false [caravan](/wiki/zin/trade), for 10 Authority. He takes it, and that is the plan.\n\n**Two hosts.** One goes as the caravan, one follows with bows. Both have to stand in the marked land on the day. The second host follows him to his camp.\n\n**A loaded caravan.** Leave him a real one. The wagons are heavy and leave deep ruts, all the way to his tent. Trade suffers for 90 days, and more workshops have to make household goods.\n\n## Advice\n\nTwo hosts are the cheaper answer if the border is quiet. Put them back afterwards, because the twelve days in which he can be caught are short. The flasks he carried make the hosts of your realm live on less, which in a desert is worth more than another company.",
-    "aliases": [
-      "Ruzhaq",
-      "Trail a false caravan",
-      "Leave him a loaded caravan",
-      "The Venom Flasks",
-      "robber",
-      "bandit"
-    ],
-    "related": [
-      "minibosses",
-      "realm-kingson",
-      "trade",
-      "lore-south-lands"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the South Lands",
-    "status": "In development"
-  },
-  {
-    "slug": "mini-mukrom-swarms",
-    "title": "Mukrom swarms",
-    "category": "Encounters",
-    "summary": "Mukrom swarms are a pack of creatures of the Middle Lands in ZIN, hunted from Dumlithaul.",
-    "body": "Mukrom swarms are a pack of creatures of the Middle Lands in ZIN and one of the [regional hunts](/wiki/zin/minibosses). Mukrom are thin, bat-winged beasts with yellow eyes, which pour out of their caves at dusk and strip stores and galleries.\n\n|  |  |\n| --- | --- |\n| Haunts | Dumlithaul and Darekarun, both in Aenor |\n| Health | 40 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | near Parim at the start for a player of Aenor, otherwise towards the end of the first year |\n| If it is beaten | returns after a year at the other haunt |\n| If it is not met | after 60 days 100 to 2,500 sets of arms are carried off |\n| First trophy | The Reopened Mine: resources from your land +4% |\n\n## The swarm near Parim\n\nIf you play [Aenor](/wiki/zin/realm-aenor), your first hunt is waiting when the campaign begins. The mukrom are already in the open close to [Parim](/wiki/zin/lore-parim), with 144 health, and stay there for eight weeks.\n\n1. Click Rain of Arrows on the [spell bar](/wiki/zin/spell-bar) at the top right, then the sign on their land. One volley takes half their strength.\n2. Cast it again when it is ready, or let a host in that land loose at them twice. A host reloads in three days.\n\nIf they are still there after eight weeks, they carry off arms, damage the road and go back under the hill for a year.\n\n## The later hunt\n\nFollow them into the caves, for 10 Authority. They come out in fourteen days. Have one of these ready:\n\n- **Hunting lamps**, for 1,000 [Essence](/wiki/zin/resources). Their eyes cannot bear it, and the swarm is driven into the last gallery.\n- **The cave mouths brought down.** The road there breaks and must be built again.\n\nThey are especially open to [light](/wiki/zin/school-light-and-healing).",
-    "aliases": [
-      "Mukrom",
-      "bats",
-      "Follow them into the caves",
-      "Light the hunting lamps",
-      "The Reopened Mine",
-      "Mukrom swarms near Parim"
-    ],
-    "related": [
-      "minibosses",
-      "spell-bar",
-      "realm-aenor",
-      "strike-rain-of-arrows"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Hunts in the Middle Lands",
-    "status": "In development",
-    "image": "/img/wiki/zin/enemies/mini-mukrom-swarms.webp",
-    "alt": "A small winged creature with huge yellow eyes",
-    "caption": "One of a Mukrom swarm."
-  },
-  {
-    "slug": "mini-kraken-of-the-pupor-sea",
-    "title": "The Kraken of the Pupor Sea",
-    "category": "Encounters",
-    "summary": "The Kraken of the Pupor Sea is a sea monster of the seas in ZIN, hunted from Sennalbai.",
-    "body": "The Kraken of the Pupor Sea is a sea monster of the seas in ZIN and one of the [regional hunts](/wiki/zin/minibosses). It is dark red and wider than the harbour it lies in. It crushes ships, strangles the port and then walks into the town.\n\n|  |  |\n| --- | --- |\n| Haunts | Sennalbai in [Hiohon](/wiki/zin/realm-hiohon) and Lusticos in [Adel](/wiki/zin/realm-adel) |\n| Health | 90 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | early in the campaign |\n| If it is beaten | returns after a year at the other haunt |\n| If it is not met | after 150 days it sinks ships and damages the harbour |\n| First trophy | The Kraken's Beak: fleet morale +6% |\n\n## From the sea to the shore\n\nAt first it stays at sea. After two raids it comes ashore by itself. You can call it sooner: tow in a carrion hulk, for 10 Authority, and it rises in fourteen days.\n\n**Three warships** lie in the harbour of the marked land and cut its arms one by one.\n\n**Bar the harbour** for a month. No boat goes out, Calm is 10% lower and the shipyards work 30% slower. The starved beast crawls up the shallows after food, and there it ends.\n\n## Advice\n\nIt has 90 health, half as much again as the beasts of the land, so bring more than one host to the shore, or an engine. Galleys count as warships, merchant ships do not. An island realm with a small fleet should bar the harbour rather than lose its three ships.\n\nThe two haunts belong to two different realms. When it leaves yours, warn your neighbour, or let it be their trouble.",
-    "aliases": [
-      "Kraken",
-      "Tow in a carrion hulk",
-      "Bar the harbour",
-      "The Kraken's Beak",
-      "sea monster"
-    ],
-    "related": [
-      "minibosses",
-      "mini-old-breaker",
-      "boss-serpent-of-the-sea-of-monsters",
-      "trade"
-    ],
-    "updated": "2027-01-02",
-    "subtopic": "Sea monsters",
-    "status": "In development",
-    "image": "/img/wiki/zin/enemies/mini-kraken-of-the-pupor-sea.webp",
-    "alt": "A dark red kraken with thick arms",
-    "caption": "The kraken as it looks in ZIN."
-  }
+ {
+  "slug": "mini-ghellar",
+  "title": "Ghellar",
+  "category": "Encounters",
+  "summary": "Ghellar is a lake beast near Parim in ZIN that takes ferry passengers. She is drawn with an ox and caught with nets or by a hero.",
+  "body": "Ghellar is a lake beast in the reeds near [Parim](/wiki/zin/lore-parim). She drags ferry passengers and cattle under water. She hunts in [Aenor](/wiki/zin/realm-aenor), so she is the first great hunt many players meet.\n\n|  |  |\n| --- | --- |\n| Haunts | Parim's Lake Shore and Flintdale, both in Aenor |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | early in the campaign |\n| If it is beaten | returns after a year at its other haunt |\n| If it is not met | after 60 days 200 to 1,500 people are lost |\n| First trophy | Ghellar's Hide Coats: Host Defence +5% |\n\n## Drawing her out\n\nStake a fat ox on the bank for 10 Authority. Fourteen days later she rushes it. By then one of two things has to be ready:\n\n- **The wardens' nets** hang along the shore. They cost 500 sets of arms.\n- **A [hero](/wiki/zin/heroes) of yours** stands in the marked land and meets her at the ox.\n\nIf she comes back after a year, the nets and the hero change places: she has learned how she was beaten, and only the other way works.\n\n## Finishing her\n\nNets or hero leave her on dry ground at half her strength for twelve days. Two volleys of a host there are enough, or one well-aimed [spell](/wiki/zin/spell-bar) and a hero.\n\n## Which way is better\n\nThe hero costs nothing. In the first months, when arms are short and your heroes sit near the capital anyway, send one. Keep the nets for her return.",
+  "aliases": [
+   "Ghellar",
+   "lake beast",
+   "Hang the wardens' nets",
+   "Ghellar's Hide Coats",
+   "Stake a fat ox on the bank"
+  ],
+  "related": [
+   "minibosses",
+   "lore-parim",
+   "heroes",
+   "realm-aenor"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Middle Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/mini-ghellar.webp",
+  "alt": "Ghellar, a green lizard on two strong legs with a red crest along its back",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-old-delver",
+  "title": "Old Delver",
+  "category": "Encounters",
+  "summary": "Old Delver is a burrowing beast in ZIN that undermines roads and granaries in Aenor. A stream or an engine brings him up.",
+  "body": "Old Delver is a horned burrower under the fields of [Aenor](/wiki/zin/realm-aenor). Ridges run across the ploughland where he has passed, and granaries sink into his tunnels.\n\n|  |  |\n| --- | --- |\n| Haunts | Bracken Vale and Redheath, both in Aenor |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | two months into the campaign |\n| If it is beaten | returns after a year at its other haunt |\n| If it is not met | after 60 days he breaks up and tears up the road |\n| First trophy | The Delver Claws: building speed +6% |\n\n## Drawing him out\n\nFind where his tunnels run, for 10 Authority. He breaks up fourteen days later. Before that, one of these must be done:\n\n- **Turn the stream** into his tunnels. It takes 1,000 people, and he comes up half drowned.\n- **Bring ballistae or [catapults](/wiki/zin/unit-catapults)** into the land. They break in the roof of his tunnel. Engines are also the only way that works when he returns.\n\n## Finishing him\n\nHis hide turns blades: iron does him only half its harm. Engines and [spells](/wiki/zin/magic) finish him far sooner than spears. One engine that has already broken his roof can go on shooting.\n\n## Worth knowing\n\nThe claws are one of the best early trophies, since they speed every building of the realm for the rest of the campaign. If your engines stand at the capital at the start, this hunt costs you 10 Authority and nothing else.",
+  "aliases": [
+   "Old Delver",
+   "Turn the stream",
+   "Find where his tunnels run",
+   "The Delver Claws",
+   "burrower"
+  ],
+  "related": [
+   "minibosses",
+   "unit-catapults",
+   "realm-aenor"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Middle Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "mini-raggedwing",
+  "title": "Raggedwing",
+  "category": "Encounters",
+  "summary": "Raggedwing is a winged beast in ZIN that steals the banners of Krokkum. Its tribute grows every week, and in winter it can be walled in.",
+  "body": "Raggedwing is a winged beast that drops on the clan poles of the trolls of [Krokkum](/wiki/zin/realm-krokkum) by night. It takes the banners and the guards who stand under them.\n\n|  |  |\n| --- | --- |\n| Haunts | Wummbrumog and Ugrum, both in Krokkum |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | normal harm |\n| Strikes with | iron |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days: Calm 4% lower for 90 days |\n| First trophy | The Lost Standards: Calm +4% |\n\n## Two very different answers\n\n**Give it its tribute.** It asks for 500 people, and 300 more for every week it has already lived with you, up to 5,000. It eats until it cannot rise, and the clubs do the rest. This is the quick way, and it gets dearer each week you wait.\n\n**Wall in the winter sleeper.** When frost comes it sleeps in its cave, and the cave can be walled shut. This costs nothing. Until winter you have to bear every raid.\n\n## When to do what\n\nLook at the month in which it arrives. Two months before winter, wait. In spring, pay in the first week, while the price is still about 500 people. Nothing is gained by hesitating and paying in the end.\n\n## The banners\n\nIn its nest lie standards of realms nobody can name any more. They go to the clans, and the realm is calmer for it.",
+  "aliases": [
+   "Raggedwing",
+   "Give it its tribute",
+   "Wall in the winter sleeper",
+   "The Lost Standards"
+  ],
+  "related": [
+   "minibosses",
+   "realm-krokkum",
+   "creature-wurgh-packs"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Middle Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "creature-stone-gaze-mothers",
+  "title": "Stone-gaze mothers",
+  "category": "Encounters",
+  "summary": "Stone-gaze mothers are veiled beings in ZIN whose gaze turns travellers to stone. One host with polished shields or a promise moves them.",
+  "body": "Stone-gaze mothers, in the old tongue tzorrin, are veiled beings who hold a road in [Gerimon](/wiki/zin/realm-gerimon). Who meets their eyes turns to stone, and the road is lined with travellers who did. They are one of the packs, the lesser hunts.\n\n|  |  |\n| --- | --- |\n| Haunts | Kaurelitor and Ruseparekaer, both in Gerimon |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | magic |\n| First seen | early in the campaign |\n| If it is beaten | hold a road again after a year, at their other haunt |\n| If it is not met | after 150 days they tear up the road |\n| First trophy | The Stone Gaze Pact: Host Defence +5% |\n\n## Going out to them\n\nGo out along the statue road, for 10 Authority. Fourteen days remain to decide how they are met.\n\n**One host with polished shields.** Exactly one. A second host in the land means more eyes, and the plan fails. The shields throw their gaze back and the mothers give way.\n\n**Veils and a promise.** For 25 Authority you offer them veils and the word that nobody will trespass. They leave the road without a fight.\n\n## Against their nature\n\n[Magic](/wiki/zin/magic) runs off them, iron bites well. That turns the usual advice round: leave the casters at home and bring spears.\n\n## Not an enemy\n\nThey keep a pact that is kept with them. What moved them once does not move them a second time, so if you used the shields first, have the 25 Authority ready in the following year.",
+  "aliases": [
+   "tzorrin",
+   "Stone-gaze mothers",
+   "Go out along the statue road",
+   "Offer them veils",
+   "The Stone Gaze Pact",
+   "medusa"
+  ],
+  "related": [
+   "minibosses",
+   "realm-gerimon",
+   "magic"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Middle Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "creature-wurgh-packs",
+  "title": "Wurgh packs",
+  "category": "Encounters",
+  "summary": "Wurgh packs are night hunters in the hills of Krokkum in ZIN. Their den can be found only after the first raid.",
+  "body": "Wurghs are hill beasts that hunt in packs on the night paths of [Krokkum](/wiki/zin/realm-krokkum) and take trolls. Orc riders elsewhere have tamed them. These here were never tamed.\n\n|  |  |\n| --- | --- |\n| Haunts | Wummbrumog and Ugrum, both in Krokkum |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | normal harm |\n| Strikes with | iron |\n| First seen | towards the end of the first year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days 200 to 1,500 people are lost |\n| First trophy | The Den Hunters: Recruitable Population +4% |\n\n## Follow them or starve them\n\n**To the den.** Once they have struck, your hunters know the way home they take. Follow them before the next raid and they stand in the open at the den, at half strength for twelve days. A host of yours has to reach that land in the twelve days.\n\n**Watch fires on the passes.** The packs starve behind a ring of fire. The price is high for a small realm: you win only half your Authority for 90 days.\n\n## The first raid\n\nThe den cannot be found before they have struck once. So the first raid is either borne or met with fires. For most rulers it is right to bear it, move a host beside both haunts, and go to the den at the second.\n\nIron bites deep on them, half again as deep as on a man in mail, and two volleys end the pack.",
+  "aliases": [
+   "Wurgh",
+   "Wurghs",
+   "The Den Hunters",
+   "Light the watch fires",
+   "Follow them to the den"
+  ],
+  "related": [
+   "minibosses",
+   "realm-krokkum",
+   "mini-raggedwing"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Middle Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/creature-wurgh-packs.webp",
+  "alt": "A wurgh, a lean dark wolf with long legs",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-kulolo-drowner",
+  "title": "The Kulolo Drowner",
+  "category": "Encounters",
+  "summary": "The Kulolo Drowner is a beast under a pilgrim ford in ZIN. A neighbour can drain the ford, or a relic is given up.",
+  "body": "The Kulolo Drowner lies under the ford where pilgrims cross in water that reaches the knee. It takes them there all the same. Its haunts belong to the [Worshipdom](/wiki/zin/realm-worshipdom).\n\n|  |  |\n| --- | --- |\n| Haunts | Albishesel and Lenlakron |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | in the fourth month |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days it tears up the road |\n| First trophy | The Drowner's Jaw Gate: Calm +5% |\n\n## A hunt that needs a neighbour\n\nClose the ford and stand watch, for 10 Authority. To get at the beast, the ford has to run dry, and the sluices are not yours.\n\n**Pay the neighbour.** A neighbour at peace with you drains the ford for 1,500 of your people, who settle in their land for good. The Drowner then lies in the mud at half strength for twelve days. A host of yours must reach it in that time.\n\n**Give up the relic.** The holy relic goes into the water in a net of chains. The beast coils round it and never rises. The realm loses 15% of its Will to War for 90 days.\n\n## Choosing\n\nWith peace on the border and men to spare, pay. In a war, the relic is the worse bargain, because Will to War is what you need just then. Sometimes it is right to bear a broken road until the peace.",
+  "aliases": [
+   "Kulolo Drowner",
+   "The Drowner",
+   "The Drowner's Jaw Gate",
+   "Pay the neighbour",
+   "Give up the relic",
+   "Close the ford and stand watch"
+  ],
+  "related": [
+   "minibosses",
+   "realm-worshipdom",
+   "mini-kettle-mother",
+   "diplomacy"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Magical Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/mini-kulolo-drowner.webp",
+  "alt": "The Kulolo Drowner, a huge pike with an open mouth and orange fins",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-kettle-mother",
+  "title": "The Kettle Mother",
+  "category": "Encounters",
+  "summary": "The Kettle Mother boils the pilgrim springs in ZIN. She can be walled into a pool that calms the realm, or killed at the price of a workshop.",
+  "body": "The Kettle Mother lies in the hot springs where the pilgrims of the [Worshipdom](/wiki/zin/realm-worshipdom) bathe. When she is restless the water boils and the bathers are scalded.\n\n|  |  |\n| --- | --- |\n| Haunts | Lenlakron and Albishesel |\n| Health | 60 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | magic and steam |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days: Calm 4% lower for 90 days |\n| First trophy | The Kettle Steam Pipes: Forge Output +4% |\n\n## Keep her or kill her\n\nShe is the one beast of the regional hunts that can be kept.\n\n**A walled pool.** Her spring is walled in and the pilgrims pay to bathe in water she warms. The realm is 4% calmer for as long as the pool stands. Every year there are two chances in five that she breaks one of your workshops. Once a year you may end it and pull the pool down, which costs two workshops.\n\n**A workshop pulled down into her spring.** She dies in the steam. One workshop must be built again.\n\n## What it comes to\n\nA realm with many workshops can live with the pool, since a broken one is soon repaired. A poor realm should give the one workshop now. A wall built for 4% Calm is no bargain if it costs a forge every other year.\n\nShe resists [magic](/wiki/zin/magic) and fears iron.",
+  "aliases": [
+   "Kettle Mother",
+   "Kettle",
+   "Keep her in a walled pool",
+   "The Kettle Steam Pipes",
+   "boiling springs"
+  ],
+  "related": [
+   "minibosses",
+   "realm-worshipdom",
+   "mini-kulolo-drowner"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Magical Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/mini-kettle-mother.webp",
+  "alt": "The Kettle Mother, a pale sea serpent with a shark-like head and pink fins",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-nethravel",
+  "title": "Nethravel, Mother of Webs",
+  "category": "Encounters",
+  "summary": "Nethravel, Mother of Webs, is a giant spider in the woods of Lyralora in ZIN. A song or a host as bait overcomes her.",
+  "body": "Nethravel is the mother of a brood of giant spiders in the woods of [Lyralora](/wiki/zin/realm-lyralora). The silk she hangs between the trees is as thick as rope.\n\n|  |  |\n| --- | --- |\n| Haunts | Nerithamiana and Hyalfaenwen, both in Lyralora |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron and poison |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days 200 to 1,500 people are lost |\n| First trophy | The Web Silk Studies: Research Speed +3% |\n\n## Song or bait\n\nMarch to the webs, for 10 Authority. She comes in fourteen days.\n\n**Sing her to sleep.** The lore-keepers know a song that holds her while the egg sacs burn. They sing and study for half a year, and for those 180 days research is 10% slower.\n\n**Send a host as bait.** She wraps whoever stands in the land. Its torches then burn her from inside the web. That host loses a quarter of its strength and most of its order.\n\n## Advice\n\nThe trophy gives back 3% research for ever, so the song pays for itself in under two years. Choose the bait when you are in the middle of a great study, and use your weakest company for it, since any host will do. Magic harms her half again as much as it harms others, which makes the twelve days after the web burns short.",
+  "aliases": [
+   "Nethravel",
+   "Mother of Webs",
+   "spider",
+   "spiders",
+   "Sing her to sleep",
+   "March to the webs",
+   "The Web Silk Studies"
+  ],
+  "related": [
+   "minibosses",
+   "realm-lyralora",
+   "creature-silver-harts"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Magical Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "creature-silver-harts",
+  "title": "Silver harts",
+  "category": "Encounters",
+  "summary": "Silver harts keep the woods of Lyralora healthy in ZIN. The hunt is won by keeping them, with an empty wood and a host beside it.",
+  "body": "Silver harts keep the springs clean and the trees in leaf in the woods of [Lyralora](/wiki/zin/realm-lyralora). This is the one hunt in ZIN in which nothing should die: the harts are being crowded out, and the task is to keep them.\n\n|  |  |\n| --- | --- |\n| Haunts | Saevalith Glades and Ailaruanlora, both in Lyralora |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | iron and magic |\n| First seen | in the second month |\n| If it is beaten | stay, and are crowded out again after two years |\n| If it is not met | after 150 days they leave, the forest sickens and Calm is 4% lower for 90 days |\n| First trophy | The Wood Wardens: Recruitable Population +4% |\n\n## Turning them back\n\nWalk the wood with the foresters, for 10 Authority. Then give them room, in one of two ways:\n\n- **Leave the land empty** and keep a host in a land beside it. The harts turn away from the spears and go back into the wood. No host of yours may stand in the marked land itself.\n- **Guard their paths** for 25 Authority.\n\n## The usual mistake\n\nPlayers who have hunted before move an army in. Here that is the one thing that drives the harts away. Look where your hosts stand on the day before the fourteen days end.",
+  "aliases": [
+   "Silver harts",
+   "white deer",
+   "stag",
+   "Walk the wood with the foresters",
+   "Guard their paths",
+   "The Wood Wardens"
+  ],
+  "related": [
+   "minibosses",
+   "realm-lyralora",
+   "mini-nethravel",
+   "people-and-faith"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Magical Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/creature-silver-harts.webp",
+  "alt": "A white hart in a sunlit wood",
+  "caption": "The sign on its page in the Book of Beings in the game."
+ },
+ {
+  "slug": "creature-glass-beetles",
+  "title": "Glass beetles",
+  "category": "Encounters",
+  "summary": "Glass beetles gnaw gates and roads in Sempos in ZIN. They can be caught at the autumn pressing or swept out of the walls.",
+  "body": "Glass beetles hatch in the terrace walls of [Sempos](/wiki/zin/realm-sempos). Their shells are clear and hard as a window. They gnaw gates off their hinges and hollow out the road.\n\n|  |  |\n| --- | --- |\n| Haunts | Burg-Moruk and Gildanedor, both in Sempos |\n| Health | 40 |\n| Iron does it | half |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | in the fourth month |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days they tear up the road |\n| First trophy | The Glass Shell Ware: 3% fewer workshops on household goods |\n\n## The season decides\n\n**At the pressing.** In autumn the beetles crowd round the presses for the sweet must. A host that stands in the land then turns them on their backs. It works in autumn only, and every host there comes out mauled.\n\n**Every hand to the brooms.** The whole realm sweeps the walls for eggs, until no beetle hatches. It works in any season. You build at half speed for 90 days.\n\n## Advice\n\nThey come for the first time in spring. Sweep if you have nothing great under construction. Otherwise mend the road twice and wait for the pressing. Blades slide off the shells, [spells](/wiki/zin/magic) crack them.\n\nTheir shells are made into cups and lamps, which is where the trophy comes from: fewer workshops are needed for the wares of the people.",
+  "aliases": [
+   "Glass beetles",
+   "beetles",
+   "Go to the presses",
+   "Send every hand to sweep",
+   "The Glass Shell Ware"
+  ],
+  "related": [
+   "minibosses",
+   "realm-sempos",
+   "creature-glass-vipers"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Magical Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "creature-glass-vipers",
+  "title": "Glass vipers",
+  "category": "Encounters",
+  "summary": "Glass vipers are clear snakes on the pressing road of Sempos in ZIN. They must be met at two nests or poisoned at the wells.",
+  "body": "Glass vipers are clear snakes that lie on the warm stones of the pressing road in [Sempos](/wiki/zin/realm-sempos). Nobody sees them at dusk. Carters who stop for the night do not wake.\n\n|  |  |\n| --- | --- |\n| Haunts | Gildanedor and Burg-Moruk, both in Sempos |\n| Health | 40 |\n| Iron does it | half again as much |\n| Magic does it | normal harm |\n| Strikes with | iron and poison |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days 200 to 1,500 people are lost |\n| First trophy | The Safe Pressing Road: Supply Consumption -6% |\n\n## Two nests\n\nThey keep two nests, and that makes this hunt longer than others.\n\n**With a host.** Meet them in the first haunt. They flee to the other, and there they have to be met once more. Each time every host in the land is mauled, so take two different hosts, or give one time to rest between the meetings.\n\n**With poison.** The wells are poisoned and the vipers drink. So do your horses, if nobody watches them: hosts use 20% more supplies for 90 days.\n\n## Advice\n\nIn peace poison the wells, since a standing host eats little. On campaign use a host, because 20% more supplies can stop an army far from home. The trophy makes up for it later, as all your hosts live on less.",
+  "aliases": [
+   "Glass vipers",
+   "vipers",
+   "snakes",
+   "Poison the wells",
+   "The Safe Pressing Road"
+  ],
+  "related": [
+   "minibosses",
+   "realm-sempos",
+   "creature-glass-beetles"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Magical Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/creature-glass-vipers.webp",
+  "alt": "A glass viper, pale and coiled, its mouth open",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-smoke-over-goldoroth",
+  "title": "The Smoke over Goldoroth",
+  "category": "Encounters",
+  "summary": "The Smoke over Goldoroth is a living smoke in the mines in ZIN. No blade harms it, and it is caught in an iron jar.",
+  "body": "The Smoke over Goldoroth lives in the lower galleries of the mines of [Goldoroth](/wiki/zin/realm-goldoroth). It moves against the draught, and it looks for warmth and for breath.\n\n|  |  |\n| --- | --- |\n| Haunts | Zirgilak and Hollypike, both in Goldoroth |\n| Health | 60 |\n| Iron does it | nothing |\n| Magic does it | half again as much |\n| Strikes with | magic |\n| First seen | in the first month |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days: Calm 4% lower for 90 days |\n| First trophy | The Smoke in Iron: Forge Output +4% |\n\n## No blade helps\n\nIron passes through it. Hosts, heroes with swords and engines do nothing, so this hunt is won with the jar and with [spells](/wiki/zin/magic).\n\nPour blessed water down the shafts, for 10 Authority, and the smoke rises. Then:\n\n- **Seal the iron jar**, for 25 more Authority. The smoke goes in and the lid is soldered.\n- **Bank every forge** in the hills. The starved smoke creeps after the last warm ember, which lies in the jar. Workshops yield a tenth less for 90 days.\n\n## Advice\n\nIt is there in the first month, when Goldoroth has little Authority to spare. There is time: it does harm only after 150 days. Save up and use the jar. Bank the forges only if you need the Authority for something that cannot wait.",
+  "aliases": [
+   "Smoke over Goldoroth",
+   "living smoke",
+   "Seal the iron jar",
+   "Bank the forge fires",
+   "The Smoke in Iron",
+   "Pour blessed water down the shafts"
+  ],
+  "related": [
+   "minibosses",
+   "realm-goldoroth",
+   "magic",
+   "mini-old-breaker"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Dark Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "mini-old-breaker",
+  "title": "Old Breaker",
+  "category": "Encounters",
+  "summary": "Old Breaker is a sea beast in ZIN that breaks the galleys of Goldoroth. His hoard lies in whichever haunt he has just left.",
+  "body": "Old Breaker is a sea beast off the harbours of [Goldoroth](/wiki/zin/realm-goldoroth). Galleys limp home with half a hull and teeth marks on the rest. He gathers what he takes in a hoard.\n\n|  |  |\n| --- | --- |\n| Haunts | Dromdun and Dolgdoal, both in Goldoroth |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | normal harm |\n| Strikes with | iron |\n| First seen | in the second year |\n| If it is beaten | stays away for two years |\n| If it is not met | every 75 days he sinks merchant ships, breaks harbour works and takes a galley from a fleet of more than three |\n| First trophy | The Great Jaw: fleet speed and morale +4% |\n\n## The hoard is the key\n\nHe has two haunts and can be in only one. His hoard lies in the other.\n\n**Empty the hoard.** Keep a host in the haunt where he is not, on the day he strikes. It is mauled as it takes the hoard, and his anger damages the harbour he strikes. He comes back to nothing and leaves your coast.\n\n**Leave him the other harbour.** The whole harbour of his other haunt is wrecked. He has what he wants and goes, for two years.\n\n## Before the fourteen days end\n\nRead in the warning which of the two lands is marked, and send the host to the other one. A host that waits for him at the quay gains nothing.\n\nGoldoroth needs both harbours in a war at sea, so the hoard is nearly always the better way. His jaw hangs at the bow of the fleet afterwards.",
+  "aliases": [
+   "Old Breaker",
+   "The Great Jaw",
+   "hoard",
+   "Leave him the other harbour",
+   "Go out against him"
+  ],
+  "related": [
+   "minibosses",
+   "realm-goldoroth",
+   "mini-kraken-of-the-pupor-sea",
+   "mini-smoke-over-goldoroth"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Dark Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/mini-old-breaker.webp",
+  "alt": "Old Breaker, a scarred grey whale with a crust of red coral on its back",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-hollow-rider",
+  "title": "The Hollow Rider",
+  "category": "Encounters",
+  "summary": "The Hollow Rider leads the fallen along an old battle road in Umbravel in ZIN. Three hosts as a pike wall or riderless horses bring him down.",
+  "body": "The Hollow Rider leads the fallen along an old battle road in [Umbravel](/wiki/zin/realm-umbravel). Some of those who walk behind him still wear the colours of the living realm.\n\n|  |  |\n| --- | --- |\n| Haunts | Wolf Scar and Slate Mount, both in Umbravel |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | half again as much |\n| Strikes with | iron, magic and frost |\n| First seen | in the first month |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days he mauls every host in the land |\n| First trophy | The Rider's Lance: Planning Speed +6% |\n\n## Horse and rider\n\nDraw him onto the old battle road, for 10 Authority. In fourteen days he charges.\n\n**A pike wall.** Three hosts of yours stand in the marked land. They bring down the horse first and then him. With two hosts he rides through.\n\n**Riderless horses.** He follows every horse without a rider, nobody knows why. Loose yours and he turns off the road into the scrub, where hunters wait. Your hosts march 15% slower for 90 days.\n\n## Advice\n\nThree hosts in one land is a great deal in the first months, and if the count is not right they are all mauled. Count them the day before. If you plan no war in the next quarter, loose the horses.\n\nIron does him little. [Holy light](/wiki/zin/school-light-and-healing) and fire do more. What walks behind him is explained in [the dead](/wiki/zin/lore-the-dead).",
+  "aliases": [
+   "Hollow Rider",
+   "The Rider's Lance",
+   "Loose our horses riderless",
+   "Draw him onto the old battle road",
+   "pike wall"
+  ],
+  "related": [
+   "minibosses",
+   "realm-umbravel",
+   "lore-the-dead",
+   "armies"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in Umbravel",
+  "status": "In development"
+ },
+ {
+  "slug": "mini-old-one-of-hol",
+  "title": "The Old One of Hol",
+  "category": "Encounters",
+  "summary": "The Old One of Hol is a beast of the fire mountain in ZIN. Sea water from ships or three hosts drive it back.",
+  "body": "The Old One of Hol comes down from its fire mountain when the ground grumbles. It has crushed a village smithy on the way, and no fire does anything to it.\n\n|  |  |\n| --- | --- |\n| Haunts | Pyreshelf and Ironcrag |\n| Health | 60 |\n| Iron does it | half |\n| Magic does it | normal harm |\n| Strikes with | iron and fire |\n| First seen | after two years |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days it smashes a workshop |\n| First trophy | The Cloak of Hol: Entrenchment +6% |\n\n## Water, not fire\n\nDraw it down toward the shore, for 10 Authority.\n\n**Douse it from the ships.** Ten merchant ships are spent to throw cold sea water on it. It grows sluggish and can be driven off.\n\n**Three hosts** stand in the marked land and drive it back into the sea.\n\n## Advice\n\nLeave fire [spells](/wiki/zin/school-fire-and-blood) out of this. Ice and water are the ones to use, and engines do well. Its haunts belong at the start to a power far from there, so you meet this hunt mostly after you have taken land in the [Lands of the Sun](/wiki/zin/lore-lands-of-sun). By then ten merchant ships are easier to spare than three hosts.",
+  "aliases": [
+   "Old One of Hol",
+   "The Cloak of Hol",
+   "Douse it from our ships",
+   "Draw it down toward the shore",
+   "Hol"
+  ],
+  "related": [
+   "minibosses",
+   "lore-lands-of-sun",
+   "volcano-mount-ergo"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Lands of the Sun",
+  "status": "In development",
+  "image": "/img/wiki/zin/beings/mini-old-one-of-hol.webp",
+  "alt": "The Old One of Hol, a heavy orange lizard with a folded throat",
+  "caption": "From the Book of Beings in the game."
+ },
+ {
+  "slug": "mini-unrobed",
+  "title": "The Unrobed",
+  "category": "Encounters",
+  "summary": "The Unrobed is an outcast necromancer in a tomb in ZIN. Its door stands open only for the last six days of his rite.",
+  "body": "The Unrobed is a necromancer without a robe who chants in a tomb in the hills of [Nazerun](/wiki/zin/realm-nazerun). While he chants, the dead turn over in their barrows.\n\n|  |  |\n| --- | --- |\n| Haunts | Hillix and Nafeher, both in Nazerun |\n| Health | 60 |\n| Iron does it | half again as much |\n| Magic does it | half |\n| Strikes with | magic |\n| First seen | towards the end of the first year |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days his rite ends: Calm 4% lower for 90 days |\n| First trophy | The Books of the Unrobed: Research Speed +3% |\n\n## The door and the six days\n\nFind the door of the tomb, for 10 Authority. His last rite takes fourteen days. For the first eight the door stays shut. In the last six it stands open, and only then can your veterans break in. It costs 10 army experience.\n\nThere is no second way. A small realm can send 500 people instead.\n\n## Advice\n\nTwo things go wrong here. The experience is spent on something else on the first day, and then it is missing on the ninth. Or the message that the door is open is clicked away. Keep the 10 experience and watch for the letter.\n\nHe resists [magic](/wiki/zin/magic) as a master of it would. Steel is enough. The necromancers of the red robe are described under [The Red Wake](/wiki/zin/red-wake).",
+  "aliases": [
+   "The Unrobed",
+   "Find the door of the tomb",
+   "Break in on the chanting",
+   "The Books of the Unrobed",
+   "necromancer"
+  ],
+  "related": [
+   "minibosses",
+   "realm-nazerun",
+   "red-wake",
+   "lore-elzon"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Ember Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "mini-ruzhaq",
+  "title": "Ruzhaq of the Night Marches",
+  "category": "Encounters",
+  "summary": "Ruzhaq of the Night Marches robs caravans in the desert in ZIN. Two hosts or a loaded caravan lead to his camp.",
+  "body": "Ruzhaq is a robber of the desert who falls on wagons by night in the lands of [Kingson](/wiki/zin/realm-kingson). His company knows every poison of the south and the cure for it.\n\n|  |  |\n| --- | --- |\n| Haunts | Otedaelor and Tiremaren, both in Kingson |\n| Health | 60 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | in the third month |\n| If it is beaten | stays away for two years |\n| If it is not met | after 150 days 100 to 2,500 sets of arms are carried off |\n| First trophy | The Venom Flasks: Supply Consumption -5% |\n\n## Let him win first\n\nTrail a false [caravan](/wiki/zin/trade), for 10 Authority. He takes it, and that is the plan.\n\n**Two hosts.** One goes as the caravan, one follows with bows. Both have to stand in the marked land on the day. The second host follows him to his camp.\n\n**A loaded caravan.** Leave him a real one. The wagons are heavy and leave deep ruts, all the way to his tent. Trade suffers for 90 days, and more workshops have to make household goods.\n\n## Advice\n\nTwo hosts are the cheaper answer if the border is quiet. Put them back afterwards, because the twelve days in which he can be caught are short. The flasks he carried make the hosts of your realm live on less, which in a desert is worth more than another company.",
+  "aliases": [
+   "Ruzhaq",
+   "Trail a false caravan",
+   "Leave him a loaded caravan",
+   "The Venom Flasks",
+   "robber",
+   "bandit"
+  ],
+  "related": [
+   "minibosses",
+   "realm-kingson",
+   "trade",
+   "lore-south-lands"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the South Lands",
+  "status": "In development"
+ },
+ {
+  "slug": "mini-mukrom-swarms",
+  "title": "Mukrom swarms",
+  "category": "Encounters",
+  "summary": "Mukrom swarms are a pack of creatures of the Middle Lands in ZIN, hunted from Dumlithaul.",
+  "body": "Mukrom swarms are a pack of creatures of the Middle Lands in ZIN and one of the [regional hunts](/wiki/zin/minibosses). Mukrom are thin, bat-winged beasts with yellow eyes, which pour out of their caves at dusk and strip stores and galleries.\n\n|  |  |\n| --- | --- |\n| Haunts | Dumlithaul and Darekarun, both in Aenor |\n| Health | 40 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | near Parim at the start for a player of Aenor, otherwise towards the end of the first year |\n| If it is beaten | returns after a year at the other haunt |\n| If it is not met | after 60 days 100 to 2,500 sets of arms are carried off |\n| First trophy | The Reopened Mine: resources from your land +4% |\n\n## The swarm near Parim\n\nIf you play [Aenor](/wiki/zin/realm-aenor), your first hunt is waiting when the campaign begins. The mukrom are already in the open close to [Parim](/wiki/zin/lore-parim), with 144 health, and stay there for eight weeks.\n\n1. Click Rain of Arrows on the [spell bar](/wiki/zin/spell-bar) at the top right, then the sign on their land. One volley takes half their strength.\n2. Cast it again when it is ready, or let a host in that land loose at them twice. A host reloads in three days.\n\nIf they are still there after eight weeks, they carry off arms, damage the road and go back under the hill for a year.\n\n## The later hunt\n\nFollow them into the caves, for 10 Authority. They come out in fourteen days. Have one of these ready:\n\n- **Hunting lamps**, for 1,000 [Essence](/wiki/zin/resources). Their eyes cannot bear it, and the swarm is driven into the last gallery.\n- **The cave mouths brought down.** The road there breaks and must be built again.\n\nThey are especially open to [light](/wiki/zin/school-light-and-healing).",
+  "aliases": [
+   "Mukrom",
+   "bats",
+   "Follow them into the caves",
+   "Light the hunting lamps",
+   "The Reopened Mine",
+   "Mukrom swarms near Parim"
+  ],
+  "related": [
+   "minibosses",
+   "spell-bar",
+   "realm-aenor",
+   "strike-rain-of-arrows"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Hunts in the Middle Lands",
+  "status": "In development",
+  "image": "/img/wiki/zin/enemies/mini-mukrom-swarms.webp",
+  "alt": "A small winged creature with huge yellow eyes",
+  "caption": "One of a Mukrom swarm."
+ },
+ {
+  "slug": "mini-kraken-of-the-pupor-sea",
+  "title": "The Kraken of the Pupor Sea",
+  "category": "Encounters",
+  "summary": "The Kraken of the Pupor Sea is a sea monster of the seas in ZIN, hunted from Sennalbai.",
+  "body": "The Kraken of the Pupor Sea is a sea monster of the seas in ZIN and one of the [regional hunts](/wiki/zin/minibosses). It is dark red and wider than the harbour it lies in. It crushes ships, strangles the port and then walks into the town.\n\n|  |  |\n| --- | --- |\n| Haunts | Sennalbai in [Hiohon](/wiki/zin/realm-hiohon) and Lusticos in [Adel](/wiki/zin/realm-adel) |\n| Health | 90 |\n| Iron does it | normal harm |\n| Magic does it | half again as much |\n| Strikes with | iron |\n| First seen | early in the campaign |\n| If it is beaten | returns after a year at the other haunt |\n| If it is not met | after 150 days it sinks ships and damages the harbour |\n| First trophy | The Kraken's Beak: fleet morale +6% |\n\n## From the sea to the shore\n\nAt first it stays at sea. After two raids it comes ashore by itself. You can call it sooner: tow in a carrion hulk, for 10 Authority, and it rises in fourteen days.\n\n**Three warships** lie in the harbour of the marked land and cut its arms one by one.\n\n**Bar the harbour** for a month. No boat goes out, Calm is 10% lower and the shipyards work 30% slower. The starved beast crawls up the shallows after food, and there it ends.\n\n## Advice\n\nIt has 90 health, half as much again as the beasts of the land, so bring more than one host to the shore, or an engine. Galleys count as warships, merchant ships do not. An island realm with a small fleet should bar the harbour rather than lose its three ships.\n\nThe two haunts belong to two different realms. When it leaves yours, warn your neighbour, or let it be their trouble.",
+  "aliases": [
+   "Kraken",
+   "Tow in a carrion hulk",
+   "Bar the harbour",
+   "The Kraken's Beak",
+   "sea monster"
+  ],
+  "related": [
+   "minibosses",
+   "mini-old-breaker",
+   "boss-serpent-of-the-sea-of-monsters",
+   "trade"
+  ],
+  "updated": "2027-01-02",
+  "subtopic": "Sea monsters",
+  "status": "In development",
+  "image": "/img/wiki/zin/enemies/mini-kraken-of-the-pupor-sea.webp",
+  "alt": "A dark red kraken with thick arms",
+  "caption": "The kraken as it looks in ZIN."
+ }
 ]

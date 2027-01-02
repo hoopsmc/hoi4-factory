@@ -163,7 +163,10 @@
       "trade",
       "weather"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/beings/wonders-of-the-sea.webp",
+    "alt": "Travellers in furs before a tower of blue ice rising from the frozen sea",
+    "caption": "From the Book of Beings in the game."
   },
   {
     "slug": "voyages",
@@ -233,7 +236,10 @@
       "great-disasters",
       "people-and-faith"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/works-of-the-people.webp",
+    "alt": "Masked figures with lamps before a throne on high steps",
+    "caption": "The people bring a work before their ruler. A picture from the game."
   },
   {
     "slug": "great-rites",
@@ -316,7 +322,10 @@
       "people-and-faith",
       "weather"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/grey-cough.webp",
+    "alt": "A grey-haired man in rags coughs among others on a quay",
+    "caption": "The Grey Cough on the quays. A picture from the game."
   },
   {
     "slug": "ashes-before-the-enemy",
@@ -390,7 +399,10 @@
       "raids",
       "diplomacy"
     ],
-    "updated": "2027-01-02"
+    "updated": "2027-01-02",
+    "image": "/img/wiki/zin/scenes/nameless-days.webp",
+    "alt": "A dark land under torn black clouds with pale light behind them",
+    "caption": "The sky of the Nameless Days. A picture from the game."
   },
   {
     "slug": "night-fighting",
