@@ -18,7 +18,7 @@
       "hall-of-heirlooms",
       "master-smiths"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "image": "/img/wiki/zin/heroes.png",
     "alt": "In the Hall of Heroes, Learn previews Gilded Plate for the Golden King beside the alternative, The Houses of the First Light.",
     "caption": "An assisted demonstration in a development build. At ten battle days the king can learn Gilded Plate to raise his maximum health by 30. His current health stays at 100.",
@@ -46,7 +46,7 @@
       "gathering-spell",
       "old-words"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "status": "In development"
   },
   {
@@ -66,7 +66,7 @@
       "bosses",
       "heroes"
     ],
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "image": "/blog/how-zin-is-built/table.webp",
     "alt": "The Rune Table in play with two signs on the rim and empty shelves",
     "caption": "The Rune Table in a running campaign. The signs available to this court are on the rim.",
