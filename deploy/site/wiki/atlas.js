@@ -141,8 +141,11 @@ async function start(root) {
         return { ch, x: X + ca * t - sa * lift, y: Y + sa * t + ca * lift, turn: l.a + Math.atan(bend * 4 * n) };
       });
       const boxes = set.map(p => [p.x - size * .4, p.y - size * .45, p.x + size * .4, p.y + size * .45]);
-      if (!free(boxes)) continue;
-      hits.push({ l, boxes });
+      // on the smaller whole world a realm's name may step off a capital which has come closer
+      const step = (level || !['great', 'realm'].includes(l.k) ? [0] : [0, -size, size, -size * 1.8]).find(d => free(boxes.map(b => [b[0], b[1] + d, b[2], b[3] + d])));
+      if (step === undefined) continue;
+      for (const p of set) p.y += step;
+      hits.push({ l, boxes: boxes.map(b => [b[0], b[1] + step, b[2], b[3] + step]) });
       for (const p of set) {
         g.save(); g.translate(p.x, p.y); g.rotate(p.turn); if (l.k === 'sea') g.transform(1, 0, -.2, 1, 0, 0);
         if (l.k !== 'sea' && !soft) g.strokeText(p.ch, 0, 0);
