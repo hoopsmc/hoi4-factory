@@ -288,7 +288,8 @@ async function start(root) {
     if (r) show({ ...r, about: about(r) }); else { card.hidden = true; mark = null; draw(true); }
   }
   const index = new Map();
-  for (const l of M.labels) if (!index.has(l.n)) index.set(l.n, { n: l.n, kind: 'dx' in l ? (l.k === 'area' ? 'land' : 'place') : { sea: 'water', land: 'region', wall: 'mountains' }[l.k] || 'realm', at: [l.x, l.y], s: Math.max(M.k[l.z] || 4, l.k === 'land' ? 1 : 3), info: l });
+  const entry = l => ({ n: l.n, kind: 'dx' in l ? (l.k === 'area' ? 'land' : 'place') : { sea: 'water', land: 'region', wall: 'mountains' }[l.k] || 'realm', at: [l.x, l.y], s: Math.max(M.k[l.z] || 4, l.k === 'land' ? 1 : 3), info: l });
+  for (const l of M.labels) if (!index.has(l.n)) index.set(l.n, entry(l));
   for (const r of M.realms) if (r.n) {
     const l = index.get(r.n);
     if (l?.kind === 'realm') l.info = { ...r, about: about(r) };
@@ -366,7 +367,9 @@ async function start(root) {
     canvas.width = W * dpr; canvas.height = H * dpr;
     if (first) {
       first = false; home();
-      const wanted = index.get(decodeURIComponent(location.hash.slice(1)));
+      // A name, or the last part of an article's address: two places can share a name.
+      const asked = decodeURIComponent(location.hash.slice(1)), own = asked && M.labels.find(l => l.u?.endsWith('/' + asked));
+      const wanted = own ? entry(own) : index.get(asked);
       if (wanted) go(wanted);
     } else bound();
     draw(true);

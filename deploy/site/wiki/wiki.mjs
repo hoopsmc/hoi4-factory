@@ -158,8 +158,8 @@ export async function buildWiki(dist, render, root = join(here, 'entries')) {
     // A part that moved into the info box leaves the contents and the search index too.
     // A place shows where it lies, if the atlas has drawn it.
     for (const e of entries) if (key === 'zin' && art.has(`/img/wiki/zin/locator/${e.slug}.svg`)) e.media = {...e.media, locator:`/img/wiki/zin/locator/${e.slug}.svg`};
-    const named = key === 'zin' ? await placesOnMap() : new Map();
-    for (const e of entries) if (named.has(e.url) && !e.slug.startsWith('comics-')) e.onMap = `${mod.url}/map#${encodeURIComponent(named.get(e.url))}`;
+    const named = key === 'zin' ? await placesOnMap() : new Set();
+    for (const e of entries) if (named.has(e.url) && !e.slug.startsWith('comics-')) e.onMap = `${mod.url}/map#${e.slug}`;
     const boxes = new Map(entries.map(e => [e, infobox(e, art, bySlug)]));
     for (const [e, {html}] of boxes) e.headings = e.headings.filter(h => html.includes(`id="${h.id}"`));
     await save({url:`${mod.url}/all-articles`, mod, title:`All articles | ${mod.name} Wiki`, description:`Every article of the ${mod.name} wiki by topic and from A to Z.`, body:fullIndex(mod)});

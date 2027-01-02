@@ -17,10 +17,10 @@ export function atlasBlock(inArticle) {
 </section>`;
 }
 
-// The article's address and the name it has on the map. The map opens at a name after #.
+// The addresses of all articles that stand on the map.
 export async function placesOnMap() {
   const { labels } = JSON.parse(await readFile(join(here, '../tools/atlas/map.json'), 'utf8'));
-  return new Map(labels.filter(l => l.u).map(l => [l.u, l.n]).reverse());
+  return new Set(labels.filter(l => l.u).map(l => l.u));
 }
 
 export async function writeAtlas(dist) {
